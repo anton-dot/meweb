@@ -886,7 +886,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मतलब"
+          "name": "अर्थ होना"
         },
         {
           "lang": "th-TH",
@@ -1690,43 +1690,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Скучать"
+          "name": "Промахиваться"
         },
         {
           "lang": "vi-VN",
-          "name": "Nhớ"
+          "name": "Đánh trượt"
         },
         {
           "lang": "zh-CN",
-          "name": "想念"
+          "name": "没击中"
         },
         {
           "lang": "hi-IN",
-          "name": "याद आना"
+          "name": "निशाना चूकना"
         },
         {
           "lang": "th-TH",
-          "name": "คิดถึง"
+          "name": "พลาดเป้า"
         },
         {
           "lang": "tr-TR",
-          "name": "Özlemek"
+          "name": "Iskalamak"
         },
         {
           "lang": "pt-BR",
-          "name": "Saudade"
+          "name": "Errar o alvo"
         },
         {
           "lang": "de-DE",
-          "name": "Vermissen"
+          "name": "Verfehlen"
         },
         {
           "lang": "id-ID",
-          "name": "Merindukan"
+          "name": "Meleset"
         },
         {
           "lang": "fr-FR",
-          "name": "Manquer"
+          "name": "Rater la cible"
         }
       ]
     },
@@ -2314,7 +2314,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Моль"
+          "name": "Ночная бабочка"
         },
         {
           "lang": "vi-VN",

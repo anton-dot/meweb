@@ -445,52 +445,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Золото",
+          "name": "Золотой (цвет)",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Vàng",
+          "name": "Màu vàng kim",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "黄金",
+          "name": "金色",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "सोना",
+          "name": "सुनहरा रंग",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ทอง",
+          "name": "สีทอง",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Altın",
+          "name": "Altın rengi",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Ouro",
+          "name": "Dourado",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Gold",
+          "name": "Goldfarben",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Emas",
+          "name": "Warna emas",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Or",
+          "name": "Doré",
           "nameA": ""
         }
       ],

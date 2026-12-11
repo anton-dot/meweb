@@ -2574,7 +2574,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Пойманный",
+          "name": "Поймал",
           "nameA": ""
         },
         {
@@ -2589,7 +2589,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "पकड़ा गया",
+          "name": "पकड़ा",
           "nameA": ""
         },
         {
@@ -2599,7 +2599,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Yakalandı",
+          "name": "Yakaladı",
           "nameA": ""
         },
         {
@@ -2609,17 +2609,17 @@
         },
         {
           "lang": "de-DE",
-          "name": "Gefangen",
+          "name": "Fing",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Terjebak",
+          "name": "Menangkap",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Attrapé",
+          "name": "A attrapé",
           "nameA": ""
         }
       ]
@@ -2818,7 +2818,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Купленный",
+          "name": "Купил",
           "nameA": ""
         },
         {
@@ -2863,7 +2863,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Acheté",
+          "name": "A acheté",
           "nameA": ""
         }
       ]
@@ -2879,7 +2879,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Принесенный",
+          "name": "Принёс",
           "nameA": ""
         },
         {
@@ -2924,7 +2924,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Apporté",
+          "name": "A apporté",
           "nameA": ""
         }
       ]
@@ -3062,7 +3062,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Гардероб",
+          "name": "Шкаф для одежды",
           "nameA": ""
         },
         {

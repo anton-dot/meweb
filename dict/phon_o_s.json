@@ -135,32 +135,32 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Апельсин",
+          "name": "Оранжевый",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Cam",
+          "name": "Màu cam",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "橙子",
+          "name": "橙色",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "संतरा",
+          "name": "नारंगी रंग",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ส้ม",
+          "name": "สีส้ม",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Portakal",
+          "name": "Turuncu",
           "nameA": ""
         },
         {
@@ -175,7 +175,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Jeruk",
+          "name": "Jingga",
           "nameA": ""
         },
         {
@@ -321,7 +321,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Ссора",
+          "name": "Ссориться",
           "nameA": ""
         },
         {
@@ -336,7 +336,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "झगड़ा",
+          "name": "झगड़ना",
           "nameA": ""
         },
         {
@@ -346,27 +346,27 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Kavga",
+          "name": "Tartışmak",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Briga",
+          "name": "Brigar",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Streit",
+          "name": "Sich streiten",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Pertengkaran",
+          "name": "Bertengkar",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Querelle",
+          "name": "Se disputer",
           "nameA": ""
         }
       ],
