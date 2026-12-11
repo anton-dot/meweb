@@ -1564,39 +1564,39 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Thành phố, trung tâm"
+          "name": "Thành phố"
         },
         {
           "lang": "zh-CN",
-          "name": "城市，中心"
+          "name": "城市"
         },
         {
           "lang": "hi-IN",
-          "name": "शहर, केंद्र"
+          "name": "शहर"
         },
         {
           "lang": "th-TH",
-          "name": "เมือง, ศูนย์กลาง"
+          "name": "เมือง"
         },
         {
           "lang": "tr-TR",
-          "name": "Şehir, merkez"
+          "name": "Şehir"
         },
         {
           "lang": "pt-BR",
-          "name": "Cidade, centro"
+          "name": "Cidade"
         },
         {
           "lang": "de-DE",
-          "name": "Stadt, Zentrum"
+          "name": "Stadt"
         },
         {
           "lang": "id-ID",
-          "name": "Kota, pusat"
+          "name": "Kota"
         },
         {
           "lang": "fr-FR",
-          "name": "Ville, centre"
+          "name": "Ville"
         }
       ]
     },
