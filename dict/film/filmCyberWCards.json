@@ -17,19 +17,19 @@
     {
       "id": 0,
       "name": "cyber",
-      "transcription": "[ˈsʌɪbə]",
+      "transcription": "[ˈsaɪbə]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "кибер"
+          "name": "кибернетический"
         },
         {
           "lang": "vi-VN",
-          "name": "mạng"
+          "name": "thuộc không gian mạng"
         },
         {
           "lang": "zh-CN",
-          "name": "网络"
+          "name": "网络的"
         },
         {
           "lang": "hi-IN",
@@ -158,7 +158,7 @@
     {
       "id": 3,
       "name": "neon",
-      "transcription": "[ˈniːɑːn]",
+      "transcription": "[ˈniːɒn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -217,7 +217,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "铬合金"
+          "name": "铬"
         },
         {
           "lang": "hi-IN",
@@ -405,7 +405,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "抽烟"
+          "name": "烟雾"
         },
         {
           "lang": "hi-IN",
@@ -429,7 +429,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "merokok"
+          "name": "asap"
         },
         {
           "lang": "fr-FR",
@@ -452,7 +452,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "多雾路段"
+          "name": "雾"
         },
         {
           "lang": "hi-IN",
@@ -515,7 +515,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "confusão"
+          "name": "névoa"
         },
         {
           "lang": "de-DE",
@@ -538,11 +538,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "светиться"
+          "name": "свечение"
         },
         {
           "lang": "vi-VN",
-          "name": "ánh sáng"
+          "name": "ánh sáng dịu"
         },
         {
           "lang": "zh-CN",
@@ -550,11 +550,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "चमकना"
+          "name": "चमक"
         },
         {
           "lang": "th-TH",
-          "name": "เรืองแสง"
+          "name": "แสงเรือง"
         },
         {
           "lang": "tr-TR",
@@ -566,7 +566,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "glühen"
+          "name": "Leuchten"
         },
         {
           "lang": "id-ID",
@@ -574,7 +574,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "briller"
+          "name": "lueur"
         }
       ]
     },
@@ -585,7 +585,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "гул"
+          "name": "беспилотник"
         },
         {
           "lang": "vi-VN",
@@ -597,11 +597,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मुफ़्तक़ोर"
+          "name": "ड्रोन"
         },
         {
           "lang": "th-TH",
-          "name": "เสียงพึมพำ"
+          "name": "โดรน"
         },
         {
           "lang": "tr-TR",
@@ -617,7 +617,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "dengung"
+          "name": "pesawat nirawak"
         },
         {
           "lang": "fr-FR",
@@ -628,7 +628,7 @@
     {
       "id": 13,
       "name": "bot",
-      "transcription": "[bɑːt]",
+      "transcription": "[bɒt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -687,11 +687,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "安卓"
+          "name": "人形机器人"
         },
         {
           "lang": "hi-IN",
-          "name": "android"
+          "name": "मानवाकार रोबोट"
         },
         {
           "lang": "th-TH",
@@ -730,7 +730,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "người máy"
+          "name": "người máy sinh học"
         },
         {
           "lang": "zh-CN",
@@ -809,14 +809,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "cloner"
+          "name": "clone"
         }
       ]
     },
     {
       "id": 17,
       "name": "replicant",
-      "transcription": "",
+      "transcription": "[ˈreplɪkənt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -824,7 +824,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "người sao chép"
+          "name": "người nhân tạo"
         },
         {
           "lang": "zh-CN",
@@ -836,11 +836,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "จำลองแบบ"
+          "name": "มนุษย์จำลอง"
         },
         {
           "lang": "tr-TR",
-          "name": "kopya"
+          "name": "replikant"
         },
         {
           "lang": "pt-BR",
@@ -852,7 +852,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "pengganda"
+          "name": "manusia buatan"
         },
         {
           "lang": "fr-FR",
@@ -879,7 +879,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "ऐ"
+          "name": "कृत्रिम बुद्धिमत्ता"
         },
         {
           "lang": "th-TH",
@@ -973,7 +973,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मुख्य"
+          "name": "केंद्रक"
         },
         {
           "lang": "th-TH",
@@ -985,7 +985,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "essencial"
+          "name": "núcleo"
         },
         {
           "lang": "de-DE",
@@ -1134,7 +1134,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "bingkai utama"
+          "name": "komputer mainframe"
         },
         {
           "lang": "fr-FR",
@@ -1145,11 +1145,11 @@
     {
       "id": 24,
       "name": "console",
-      "transcription": "[kənˈsəʊl]",
+      "transcription": "[ˈkɒnsəʊl]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "приставка"
+          "name": "консоль"
         },
         {
           "lang": "vi-VN",
@@ -1157,15 +1157,15 @@
         },
         {
           "lang": "zh-CN",
-          "name": "安慰"
+          "name": "控制台"
         },
         {
           "lang": "hi-IN",
-          "name": "सांत्वना देना"
+          "name": "कंसोल"
         },
         {
           "lang": "th-TH",
-          "name": "ปลอบประโลม"
+          "name": "คอนโซล"
         },
         {
           "lang": "tr-TR",
@@ -1181,7 +1181,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "menghibur"
+          "name": "konsol"
         },
         {
           "lang": "fr-FR",
@@ -1192,7 +1192,7 @@
     {
       "id": 25,
       "name": "terminal",
-      "transcription": "[ˈtɜːmɪnl]",
+      "transcription": "[ˈtɜːmɪnəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1200,7 +1200,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "phần cuối"
+          "name": "thiết bị đầu cuối"
         },
         {
           "lang": "zh-CN",
@@ -1239,7 +1239,7 @@
     {
       "id": 26,
       "name": "neural link",
-      "transcription": "[ˈnʊrəl lɪŋk]",
+      "transcription": "[ˈnjʊərəl lɪŋk]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1572,43 +1572,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "несоблюдение"
+          "name": "нарушение безопасности"
         },
         {
           "lang": "vi-VN",
-          "name": "sự vi phạm"
+          "name": "sự xâm phạm an ninh"
         },
         {
           "lang": "zh-CN",
-          "name": "违反"
+          "name": "安全漏洞"
         },
         {
           "lang": "hi-IN",
-          "name": "उल्लंघन"
+          "name": "सुरक्षा उल्लंघन"
         },
         {
           "lang": "th-TH",
-          "name": "ฝ่าฝืน"
+          "name": "การละเมิดความปลอดภัย"
         },
         {
           "lang": "tr-TR",
-          "name": "çiğneme"
+          "name": "güvenlik ihlali"
         },
         {
           "lang": "pt-BR",
-          "name": "violação"
+          "name": "violação de segurança"
         },
         {
           "lang": "de-DE",
-          "name": "Verstoß"
+          "name": "Sicherheitsverletzung"
         },
         {
           "lang": "id-ID",
-          "name": "melanggar"
+          "name": "pelanggaran keamanan"
         },
         {
           "lang": "fr-FR",
-          "name": "enfreindre"
+          "name": "violation de sécurité"
         }
       ]
     },
@@ -1619,43 +1619,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "рубить"
+          "name": "взлом"
         },
         {
           "lang": "vi-VN",
-          "name": "Hack"
+          "name": "vụ xâm nhập"
         },
         {
           "lang": "zh-CN",
-          "name": "黑客"
+          "name": "入侵"
         },
         {
           "lang": "hi-IN",
-          "name": "किराये का"
+          "name": "हैकिंग"
         },
         {
           "lang": "th-TH",
-          "name": "สับ"
+          "name": "การแฮ็ก"
         },
         {
           "lang": "tr-TR",
-          "name": "kesmek"
+          "name": "hackleme"
         },
         {
           "lang": "pt-BR",
-          "name": "Hack"
+          "name": "invasão informática"
         },
         {
           "lang": "de-DE",
-          "name": "hacken"
+          "name": "Hack"
         },
         {
           "lang": "id-ID",
-          "name": "hack"
+          "name": "peretasan"
         },
         {
           "lang": "fr-FR",
-          "name": "pirater"
+          "name": "piratage informatique"
         }
       ]
     },
@@ -1733,7 +1733,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "kodlamak"
+          "name": "kod"
         },
         {
           "lang": "pt-BR",
@@ -1803,7 +1803,7 @@
     {
       "id": 38,
       "name": "malware",
-      "transcription": "[ˈmælwer]",
+      "transcription": "[ˈmælweə]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1913,7 +1913,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "शिष्टाचार"
+          "name": "प्रोटोकॉल"
         },
         {
           "lang": "th-TH",
@@ -2136,7 +2136,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "темная сеть"
+          "name": "даркнет"
         },
         {
           "lang": "vi-VN",
@@ -2152,7 +2152,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ตาข่ายมืด"
+          "name": "ดาร์กเน็ต"
         },
         {
           "lang": "tr-TR",
@@ -2168,11 +2168,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "jaring gelap"
+          "name": "darknet"
         },
         {
           "lang": "fr-FR",
-          "name": "filet sombre"
+          "name": "darknet"
         }
       ]
     },
@@ -2183,7 +2183,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "темная паутина"
+          "name": "дарквеб"
         },
         {
           "lang": "vi-VN",
@@ -2207,11 +2207,11 @@
         },
         {
           "lang": "pt-BR",
-          "name": "teia escura"
+          "name": "web obscura"
         },
         {
           "lang": "de-DE",
-          "name": "dunkles Netz"
+          "name": "Dark Web"
         },
         {
           "lang": "id-ID",
@@ -2219,7 +2219,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Web sombre"
+          "name": "dark web"
         }
       ]
     },
@@ -2246,7 +2246,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ควอนตัมสุทธิ"
+          "name": "เครือข่ายควอนตัม"
         },
         {
           "lang": "tr-TR",
@@ -2262,7 +2262,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "jaring kuantum"
+          "name": "jaringan kuantum"
         },
         {
           "lang": "fr-FR",
@@ -2418,11 +2418,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "сим мир"
+          "name": "симулированный мир"
         },
         {
           "lang": "vi-VN",
-          "name": "thế giới sim"
+          "name": "thế giới mô phỏng"
         },
         {
           "lang": "zh-CN",
@@ -2450,7 +2450,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "dunia sim"
+          "name": "dunia simulasi"
         },
         {
           "lang": "fr-FR",
@@ -2461,15 +2461,15 @@
     {
       "id": 52,
       "name": "augmented world",
-      "transcription": "[ wɜːrld]",
+      "transcription": "[ɔːɡˈmentɪd wɜːld]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "дополненный мир"
+          "name": "мир дополненной реальности"
         },
         {
           "lang": "vi-VN",
-          "name": "thế giới mở rộng"
+          "name": "thế giới thực tế tăng cường"
         },
         {
           "lang": "zh-CN",
@@ -2481,7 +2481,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "โลกที่เพิ่มขึ้น"
+          "name": "โลกความเป็นจริงเสริม"
         },
         {
           "lang": "tr-TR",
@@ -2508,7 +2508,7 @@
     {
       "id": 53,
       "name": "holo room",
-      "transcription": "[ruːm]",
+      "transcription": "[ˈhɒləʊ ruːm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2532,7 +2532,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "sanal oda"
+          "name": "holografik oda"
         },
         {
           "lang": "pt-BR",
@@ -2544,7 +2544,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "ruang halo"
+          "name": "ruang holografik"
         },
         {
           "lang": "fr-FR",
@@ -2555,7 +2555,7 @@
     {
       "id": 54,
       "name": "VR pod",
-      "transcription": "[pɑːd]",
+      "transcription": "[ˌviː ˈɑː pɒd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2563,7 +2563,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Nhóm VR"
+          "name": "khoang thực tế ảo"
         },
         {
           "lang": "zh-CN",
@@ -2602,7 +2602,7 @@
     {
       "id": 55,
       "name": "AR lens",
-      "transcription": "[lenz]",
+      "transcription": "[ˌeɪ ˈɑː lenz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2704,7 +2704,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "ổ thần kinh"
+          "name": "bộ truyền động thần kinh"
         },
         {
           "lang": "zh-CN",
@@ -2736,14 +2736,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "lecteur neuronal"
+          "name": "dispositif d'entraînement neuronal"
         }
       ]
     },
     {
       "id": 58,
       "name": "bio implant",
-      "transcription": "[ˈbaɪəʊ ɪmˈplænt]",
+      "transcription": "[ˈbaɪəʊ ˈɪmplɑːnt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2751,7 +2751,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "cấy ghép sinh học"
+          "name": "vật cấy ghép sinh học"
         },
         {
           "lang": "zh-CN",
@@ -2790,7 +2790,7 @@
     {
       "id": 59,
       "name": "brain implant",
-      "transcription": "[breɪn ɪmˈplænt]",
+      "transcription": "[breɪn ˈɪmplɑːnt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2798,7 +2798,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "cấy ghép não"
+          "name": "thiết bị cấy ghép não"
         },
         {
           "lang": "zh-CN",
@@ -2837,7 +2837,7 @@
     {
       "id": 60,
       "name": "optic implant",
-      "transcription": "[ˈɑːptɪk ɪmˈplænt]",
+      "transcription": "[ˈɒptɪk ˈɪmplɑːnt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2845,7 +2845,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "cấy ghép quang"
+          "name": "thiết bị cấy ghép thị giác"
         },
         {
           "lang": "zh-CN",
@@ -2857,7 +2857,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "การปลูกถ่ายแก้วนำแสง"
+          "name": "อุปกรณ์ฝังเพื่อการมองเห็น"
         },
         {
           "lang": "tr-TR",
@@ -2888,7 +2888,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "голосовой мод"
+          "name": "модификатор голоса"
         },
         {
           "lang": "vi-VN",
@@ -2904,7 +2904,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "โหมดเสียง"
+          "name": "ตัวปรับเสียง"
         },
         {
           "lang": "tr-TR",
@@ -2935,11 +2935,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мод памяти"
+          "name": "модификация памяти"
         },
         {
           "lang": "vi-VN",
-          "name": "chế độ bộ nhớ"
+          "name": "bản sửa đổi bộ nhớ"
         },
         {
           "lang": "zh-CN",
@@ -3170,7 +3170,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "нано ядро"
+          "name": "наноядро"
         },
         {
           "lang": "vi-VN",
@@ -3362,7 +3362,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "ổ lượng tử"
+          "name": "bộ truyền động lượng tử"
         },
         {
           "lang": "zh-CN",
@@ -3394,7 +3394,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "lecteur quantique"
+          "name": "propulseur quantique"
         }
       ]
     },
@@ -3515,7 +3515,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ตารางไฟฟ้า"
+          "name": "โครงข่ายไฟฟ้า"
         },
         {
           "lang": "tr-TR",
@@ -3609,7 +3609,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ภาคหนึ่ง"
+          "name": "เขตหนึ่ง"
         },
         {
           "lang": "tr-TR",
@@ -3656,7 +3656,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ภาคเก้า"
+          "name": "เขตเก้า"
         },
         {
           "lang": "tr-TR",
@@ -3738,7 +3738,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "vùng không"
+          "name": "vùng số không"
         },
         {
           "lang": "zh-CN",
@@ -3836,7 +3836,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "蓝色部门"
+          "name": "蓝色区域"
         },
         {
           "lang": "hi-IN",
@@ -4063,15 +4063,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "высокий рост"
+          "name": "высотное здание"
         },
         {
           "lang": "vi-VN",
-          "name": "cao tầng"
+          "name": "tòa nhà cao tầng"
         },
         {
           "lang": "zh-CN",
-          "name": "高层"
+          "name": "高层建筑"
         },
         {
           "lang": "hi-IN",
@@ -4079,7 +4079,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "สูงขึ้น"
+          "name": "อาคารสูง"
         },
         {
           "lang": "tr-TR",
@@ -4095,11 +4095,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "bertingkat tinggi"
+          "name": "gedung bertingkat tinggi"
         },
         {
           "lang": "fr-FR",
-          "name": "grande hauteur"
+          "name": "immeuble de grande hauteur"
         }
       ]
     },
@@ -4173,7 +4173,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ความยิ่งใหญ่"
+          "name": "มหานคร"
         },
         {
           "lang": "tr-TR",
@@ -4251,7 +4251,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "дождевая аллея"
+          "name": "переулок под дождём"
         },
         {
           "lang": "vi-VN",
@@ -4287,7 +4287,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "allée de pluie"
+          "name": "ruelle sous la pluie"
         }
       ]
     },
@@ -4623,15 +4623,15 @@
     {
       "id": 98,
       "name": "holo bar",
-      "transcription": "[bɑːr]",
+      "transcription": "[ˈhɒləʊ bɑː]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "голо-бар"
+          "name": "голографический бар"
         },
         {
           "lang": "vi-VN",
-          "name": "thanh ba chiều"
+          "name": "quán bar holographic"
         },
         {
           "lang": "zh-CN",
@@ -4651,7 +4651,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "barra holográfica"
+          "name": "bar holográfico"
         },
         {
           "lang": "de-DE",
@@ -4659,11 +4659,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "bilah halo"
+          "name": "bar holografik"
         },
         {
           "lang": "fr-FR",
-          "name": "barre holographique"
+          "name": "bar holographique"
         }
       ]
     },
@@ -4721,7 +4721,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "концентратор данных"
+          "name": "центр данных"
         },
         {
           "lang": "vi-VN",
@@ -4862,7 +4862,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "трейдер данных"
+          "name": "торговец данными"
         },
         {
           "lang": "vi-VN",
@@ -4909,7 +4909,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "информационный дилер"
+          "name": "торговец информацией"
         },
         {
           "lang": "vi-VN",
@@ -4960,7 +4960,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "đại lý công ty"
+          "name": "đặc vụ tập đoàn"
         },
         {
           "lang": "zh-CN",
@@ -4992,7 +4992,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "mandataire social"
+          "name": "agent d'entreprise"
         }
       ]
     },
@@ -5046,7 +5046,7 @@
     {
       "id": 107,
       "name": "combat droid",
-      "transcription": "[ˈkɑːmbæt]",
+      "transcription": "[ˈkɒmbæt drɔɪd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5054,7 +5054,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "chiến đấu droid"
+          "name": "droid chiến đấu"
         },
         {
           "lang": "zh-CN",
@@ -5082,7 +5082,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "memerangi droid"
+          "name": "droid tempur"
         },
         {
           "lang": "fr-FR",
@@ -5140,11 +5140,11 @@
     {
       "id": 109,
       "name": "mech suit",
-      "transcription": "[suːt]",
+      "transcription": "[mek suːt]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "механический костюм"
+          "name": "механизированный костюм"
         },
         {
           "lang": "vi-VN",
@@ -5168,7 +5168,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "terno mecânico"
+          "name": "traje mecanizado"
         },
         {
           "lang": "de-DE",
@@ -5195,7 +5195,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "áo giáp quyền lực"
+          "name": "áo giáp trợ lực"
         },
         {
           "lang": "zh-CN",
@@ -5215,7 +5215,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "armadura de poder"
+          "name": "armadura motorizada"
         },
         {
           "lang": "de-DE",
@@ -5375,7 +5375,7 @@
     {
       "id": 114,
       "name": "EMP grenade",
-      "transcription": "[ɡrəˈneɪd]",
+      "transcription": "[ˌiː em ˈpiː ɡrəˈneɪd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5614,7 +5614,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "тактический козырек"
+          "name": "тактический визор"
         },
         {
           "lang": "vi-VN",
@@ -5669,7 +5669,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "夜视仪"
+          "name": "夜视"
         },
         {
           "lang": "hi-IN",
@@ -5912,7 +5912,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "สัญญาณเตือน"
+          "name": "อุปกรณ์ส่งสัญญาณติดตาม"
         },
         {
           "lang": "tr-TR",
@@ -5939,11 +5939,11 @@
     {
       "id": 126,
       "name": "comlink",
-      "transcription": "",
+      "transcription": "[ˈkɒmlɪŋk]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "комлинк"
+          "name": "устройство связи"
         },
         {
           "lang": "vi-VN",
@@ -5951,11 +5951,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "康联"
+          "name": "通信装置"
         },
         {
           "lang": "hi-IN",
-          "name": "comlink"
+          "name": "संचार उपकरण"
         },
         {
           "lang": "th-TH",
@@ -5975,7 +5975,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "comlink"
+          "name": "perangkat komunikasi"
         },
         {
           "lang": "fr-FR",
@@ -6131,7 +6131,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "нейронный козырек"
+          "name": "нейронный визор"
         },
         {
           "lang": "vi-VN",
@@ -6178,7 +6178,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "колода памяти"
+          "name": "модуль памяти"
         },
         {
           "lang": "vi-VN",
@@ -6186,7 +6186,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "记忆卡组"
+          "name": "记忆模块"
         },
         {
           "lang": "hi-IN",
@@ -6194,11 +6194,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "สำรับหน่วยความจำ"
+          "name": "โมดูลหน่วยความจำ"
         },
         {
           "lang": "tr-TR",
-          "name": "bellek güvertesi"
+          "name": "bellek modülü"
         },
         {
           "lang": "pt-BR",
@@ -6214,7 +6214,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "jeu de mémoire"
+          "name": "module de mémoire"
         }
       ]
     },
@@ -6268,7 +6268,7 @@
     {
       "id": 133,
       "name": "crypto key",
-      "transcription": "[ kiː]",
+      "transcription": "[ˈkrɪptəʊ kiː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6362,7 +6362,7 @@
     {
       "id": 135,
       "name": "holo screen",
-      "transcription": "[skriːn]",
+      "transcription": "[ˈhɒləʊ skriːn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6386,7 +6386,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "sanal ekran"
+          "name": "holografik ekran"
         },
         {
           "lang": "pt-BR",
@@ -6511,7 +6511,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "dấu hiệu neon"
+          "name": "biển hiệu neon"
         },
         {
           "lang": "zh-CN",
@@ -6684,14 +6684,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "tour d'éclairage"
+          "name": "lumière de la tour"
         }
       ]
     },
     {
       "id": 142,
       "name": "holo ad",
-      "transcription": "[æd]",
+      "transcription": "[ˈhɒləʊ æd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6711,11 +6711,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "สวัสดีโฆษณา"
+          "name": "โฆษณาโฮโลแกรม"
         },
         {
           "lang": "tr-TR",
-          "name": "sanal reklam"
+          "name": "holografik reklam"
         },
         {
           "lang": "pt-BR",
@@ -6727,7 +6727,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "halo iklan"
+          "name": "iklan holografik"
         },
         {
           "lang": "fr-FR",
@@ -6742,7 +6742,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "рекламный щит дрон"
+          "name": "дрон с рекламным щитом"
         },
         {
           "lang": "vi-VN",
@@ -6821,7 +6821,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "melayangkan mobil"
+          "name": "mobil melayang"
         },
         {
           "lang": "fr-FR",
@@ -6836,11 +6836,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "парящий велосипед"
+          "name": "парящий мотоцикл"
         },
         {
           "lang": "vi-VN",
-          "name": "xe đạp di chuột"
+          "name": "xe máy bay"
         },
         {
           "lang": "zh-CN",
@@ -6856,7 +6856,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "vurgulu bisiklet"
+          "name": "uçan motosiklet"
         },
         {
           "lang": "pt-BR",
@@ -6872,7 +6872,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "vélo stationnaire"
+          "name": "moto volante"
         }
       ]
     },
@@ -6919,7 +6919,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "train stationnaire"
+          "name": "train en lévitation"
         }
       ]
     },
@@ -6989,11 +6989,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "परिवहन फली"
+          "name": "परिवहन कैप्सूल"
         },
         {
           "lang": "th-TH",
-          "name": "ฝักขนส่ง"
+          "name": "แคปซูลขนส่ง"
         },
         {
           "lang": "tr-TR",
@@ -7165,7 +7165,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "небесный переулок"
+          "name": "воздушная трасса"
         },
         {
           "lang": "vi-VN",
@@ -7173,7 +7173,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "天空巷"
+          "name": "空中航道"
         },
         {
           "lang": "hi-IN",
@@ -7306,7 +7306,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "колониальный корабль"
+          "name": "корабль колонистов"
         },
         {
           "lang": "vi-VN",
@@ -7361,7 +7361,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "轨道底座"
+          "name": "轨道基地"
         },
         {
           "lang": "hi-IN",
@@ -7373,7 +7373,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "yörünge tabanı"
+          "name": "yörünge üssü"
         },
         {
           "lang": "pt-BR",
@@ -7385,7 +7385,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "dasar orbital"
+          "name": "pangkalan orbital"
         },
         {
           "lang": "fr-FR",
@@ -7483,7 +7483,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "gare de mars"
+          "name": "station martienne"
         }
       ]
     },
@@ -7502,7 +7502,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "小行星地雷"
+          "name": "小行星矿场"
         },
         {
           "lang": "hi-IN",
@@ -7553,7 +7553,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अन्तरिक्षतट"
+          "name": "अंतरिक्ष बंदरगाह"
         },
         {
           "lang": "th-TH",
@@ -7573,7 +7573,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "lapangan kapal angkasa"
+          "name": "pelabuhan antariksa"
         },
         {
           "lang": "fr-FR",
@@ -8101,11 +8101,11 @@
     {
       "id": 172,
       "name": "corporate HQ",
-      "transcription": "[ˈkɔːrpərət]",
+      "transcription": "[ˈkɔːpərət ˌeɪtʃ ˈkjuː]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "корпоративный штаб"
+          "name": "штаб-квартира корпорации"
         },
         {
           "lang": "vi-VN",
@@ -8403,7 +8403,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ถังโคลน"
+          "name": "ถังโคลนนิ่ง"
         },
         {
           "lang": "tr-TR",
@@ -8430,7 +8430,7 @@
     {
       "id": 179,
       "name": "cryotube",
-      "transcription": "",
+      "transcription": "[ˈkraɪəʊtjuːb]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8438,7 +8438,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "ống lạnh"
+          "name": "ống đông lạnh"
         },
         {
           "lang": "zh-CN",
@@ -8497,7 +8497,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ฝักนอน"
+          "name": "แคปซูลนอนหลับ"
         },
         {
           "lang": "tr-TR",
@@ -8513,7 +8513,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "tempat tidur"
+          "name": "kapsul tidur"
         },
         {
           "lang": "fr-FR",
@@ -8524,7 +8524,7 @@
     {
       "id": 181,
       "name": "med bay",
-      "transcription": "[beɪ]",
+      "transcription": "[med beɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8532,11 +8532,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "vịnh y tế"
+          "name": "khoang y tế"
         },
         {
           "lang": "zh-CN",
-          "name": "梅德湾"
+          "name": "医疗舱"
         },
         {
           "lang": "hi-IN",
@@ -8544,7 +8544,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "อ่าวเมด"
+          "name": "ห้องพยาบาล"
         },
         {
           "lang": "tr-TR",
@@ -8552,7 +8552,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "baía médica"
+          "name": "compartimento médico"
         },
         {
           "lang": "de-DE",
@@ -8560,11 +8560,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "teluk medis"
+          "name": "ruang medis"
         },
         {
           "lang": "fr-FR",
-          "name": "baie médicale"
+          "name": "infirmerie"
         }
       ]
     },
@@ -8763,15 +8763,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "черная клиника"
+          "name": "подпольная клиника"
         },
         {
           "lang": "vi-VN",
-          "name": "phòng khám da đen"
+          "name": "phòng khám chui"
         },
         {
           "lang": "zh-CN",
-          "name": "黑人诊所"
+          "name": "地下诊所"
         },
         {
           "lang": "hi-IN",
@@ -8779,7 +8779,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "คลินิกดำ"
+          "name": "คลินิกเถื่อน"
         },
         {
           "lang": "tr-TR",
@@ -8810,7 +8810,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "лаборатория аугментации"
+          "name": "лаборатория модификации тела"
         },
         {
           "lang": "vi-VN",
@@ -8951,7 +8951,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "торговец барахлом"
+          "name": "торговец ломом"
         },
         {
           "lang": "vi-VN",
@@ -9096,7 +9096,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Mermenary"
+          "name": "lính đánh thuê"
         },
         {
           "lang": "zh-CN",
@@ -9104,7 +9104,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "किराये का"
+          "name": "भाड़े का सैनिक"
         },
         {
           "lang": "th-TH",
@@ -9112,7 +9112,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "paralı"
+          "name": "paralı asker"
         },
         {
           "lang": "pt-BR",
@@ -9124,7 +9124,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "mata duitan"
+          "name": "tentara bayaran"
         },
         {
           "lang": "fr-FR",
@@ -9233,7 +9233,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "чиновник"
+          "name": "офицер"
         },
         {
           "lang": "vi-VN",
@@ -9284,11 +9284,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "đại lý"
+          "name": "đặc vụ"
         },
         {
           "lang": "zh-CN",
-          "name": "代理人"
+          "name": "特工"
         },
         {
           "lang": "hi-IN",
@@ -9343,7 +9343,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "สอดแนม"
+          "name": "สายลับ"
         },
         {
           "lang": "tr-TR",
@@ -9359,11 +9359,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "mengintai"
+          "name": "mata-mata"
         },
         {
           "lang": "fr-FR",
-          "name": "espionner"
+          "name": "espion"
         }
       ]
     },
@@ -9378,7 +9378,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Á hậu"
+          "name": "người chạy bộ"
         },
         {
           "lang": "zh-CN",
@@ -9421,43 +9421,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "чистый бегун"
+          "name": "нетраннер (сетевой хакер)"
         },
         {
           "lang": "vi-VN",
-          "name": "người chạy lưới"
+          "name": "hacker mạng"
         },
         {
           "lang": "zh-CN",
-          "name": "网跑者"
+          "name": "网络黑客"
         },
         {
           "lang": "hi-IN",
-          "name": "नेट धावक"
+          "name": "नेट रनर"
         },
         {
           "lang": "th-TH",
-          "name": "นักวิ่งสุทธิ"
+          "name": "แฮ็กเกอร์เครือข่าย"
         },
         {
           "lang": "tr-TR",
-          "name": "ağ koşucusu"
+          "name": "ağ korsanı"
         },
         {
           "lang": "pt-BR",
-          "name": "corredor de rede"
+          "name": "hacker de rede"
         },
         {
           "lang": "de-DE",
-          "name": "Netzläufer"
+          "name": "Netrunner"
         },
         {
           "lang": "id-ID",
-          "name": "pelari bersih"
+          "name": "peretas jaringan"
         },
         {
           "lang": "fr-FR",
-          "name": "coureur de filet"
+          "name": "netrunner"
         }
       ]
     },
@@ -9515,31 +9515,31 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "фиксатор"
+          "name": "посредник (фиксер)"
         },
         {
           "lang": "vi-VN",
-          "name": "người sửa chữa"
+          "name": "người môi giới"
         },
         {
           "lang": "zh-CN",
-          "name": "固定器"
+          "name": "中间人"
         },
         {
           "lang": "hi-IN",
-          "name": "तरक्की कर दलाल बन"
+          "name": "बिचौलिया"
         },
         {
           "lang": "th-TH",
-          "name": "ผู้ให้บริการ"
+          "name": "นายหน้า"
         },
         {
           "lang": "tr-TR",
-          "name": "tamirci"
+          "name": "aracı"
         },
         {
           "lang": "pt-BR",
-          "name": "fixador"
+          "name": "intermediário"
         },
         {
           "lang": "de-DE",
@@ -9547,11 +9547,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "tukang suap"
+          "name": "perantara"
         },
         {
           "lang": "fr-FR",
-          "name": "fixateur"
+          "name": "intermédiaire"
         }
       ]
     },
@@ -9609,7 +9609,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "механический"
+          "name": "механик"
         },
         {
           "lang": "vi-VN",
@@ -9617,7 +9617,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "机械"
+          "name": "机械师"
         },
         {
           "lang": "hi-IN",
@@ -9629,7 +9629,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "mekanik"
+          "name": "tamirci"
         },
         {
           "lang": "pt-BR",
@@ -9797,15 +9797,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "обработчик ИИ"
+          "name": "оператор ИИ"
         },
         {
           "lang": "vi-VN",
-          "name": "trình xử lý AI"
+          "name": "người điều khiển AI"
         },
         {
           "lang": "zh-CN",
-          "name": "人工智能处理程序"
+          "name": "人工智能操作员"
         },
         {
           "lang": "hi-IN",
@@ -9833,7 +9833,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Gestionnaire d'IA"
+          "name": "opérateur d'IA"
         }
       ]
     },
@@ -9934,7 +9934,7 @@
     {
       "id": 211,
       "name": "pilot",
-      "transcription": "[ˈpaɪlɒt]",
+      "transcription": "[ˈpaɪlət]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10013,7 +10013,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Treiber"
+          "name": "Fahrer"
         },
         {
           "lang": "id-ID",
@@ -10036,11 +10036,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Chuyển phát nhanh"
+          "name": "nhân viên giao hàng"
         },
         {
           "lang": "zh-CN",
-          "name": "导游"
+          "name": "信使"
         },
         {
           "lang": "hi-IN",
@@ -10056,7 +10056,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "correio"
+          "name": "mensageiro"
         },
         {
           "lang": "de-DE",
@@ -10068,7 +10068,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "courrier"
+          "name": "coursier"
         }
       ]
     },
@@ -10091,7 +10091,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जासूसी"
+          "name": "जासूस"
         },
         {
           "lang": "th-TH",
@@ -10205,7 +10205,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "selamat"
+          "name": "penyintas"
         },
         {
           "lang": "fr-FR",
@@ -10224,7 +10224,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "chạy trốn"
+          "name": "kẻ chạy trốn"
         },
         {
           "lang": "zh-CN",
@@ -10236,7 +10236,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ผู้ลี้ภัย"
+          "name": "ผู้หลบหนี"
         },
         {
           "lang": "tr-TR",
@@ -10314,7 +10314,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "хакерская девушка"
+          "name": "девушка-хакер"
         },
         {
           "lang": "vi-VN",
@@ -10350,7 +10350,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "fille de pirate informatique"
+          "name": "hackeuse"
         }
       ]
     },
@@ -10530,7 +10530,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Code verloren"
+          "name": "verlorener Code"
         },
         {
           "lang": "id-ID",
@@ -10639,7 +10639,7 @@
     {
       "id": 226,
       "name": "glitched system",
-      "transcription": "[ˈsɪstəm]",
+      "transcription": "[ɡlɪtʃt ˈsɪstəm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10663,7 +10663,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "aksaklık sistemi"
+          "name": "arızalı sistem"
         },
         {
           "lang": "pt-BR",
@@ -10686,7 +10686,7 @@
     {
       "id": 227,
       "name": "corrupted file",
-      "transcription": "[kəˈrəptəd faɪl]",
+      "transcription": "[kəˈrʌptɪd faɪl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10804,7 +10804,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "sinyal kaybı"
+          "name": "sinyal kayboldu"
         },
         {
           "lang": "pt-BR",
@@ -11019,7 +11019,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "сетевое застревание"
+          "name": "перегрузка сети"
         },
         {
           "lang": "vi-VN",
@@ -11055,7 +11055,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "bourrage réseau"
+          "name": "congestion du réseau"
         }
       ]
     },
@@ -11113,7 +11113,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "система оффлайн"
+          "name": "система офлайн"
         },
         {
           "lang": "vi-VN",
@@ -11599,7 +11599,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "การรับส่ง"
+          "name": "ได้รับการส่งข้อมูลแล้ว"
         },
         {
           "lang": "tr-TR",
@@ -11662,7 +11662,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "pesan diterjemahkan"
+          "name": "pesan didekode"
         },
         {
           "lang": "fr-FR",
@@ -11818,27 +11818,27 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "объективно безопасный"
+          "name": "цель защищена"
         },
         {
           "lang": "vi-VN",
-          "name": "khách quan an toàn"
+          "name": "mục tiêu đã được bảo vệ"
         },
         {
           "lang": "zh-CN",
-          "name": "客观安全"
+          "name": "目标已确保安全"
         },
         {
           "lang": "hi-IN",
-          "name": "उद्देश्य सुरक्षित"
+          "name": "लक्ष्य सुरक्षित है"
         },
         {
           "lang": "th-TH",
-          "name": "วัตถุประสงค์ที่ปลอดภัย"
+          "name": "เป้าหมายปลอดภัย"
         },
         {
           "lang": "tr-TR",
-          "name": "objektif güvenli"
+          "name": "hedef güvenli"
         },
         {
           "lang": "pt-BR",
@@ -11846,11 +11846,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "objektiv sicher"
+          "name": "Ziel gesichert"
         },
         {
           "lang": "id-ID",
-          "name": "aman secara obyektif"
+          "name": "sasaran aman"
         },
         {
           "lang": "fr-FR",
@@ -12100,19 +12100,19 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "переопределить активно"
+          "name": "режим переопределения активен"
         },
         {
           "lang": "vi-VN",
-          "name": "ghi đè hoạt động"
+          "name": "chế độ ghi đè đang hoạt động"
         },
         {
           "lang": "zh-CN",
-          "name": "覆盖活动"
+          "name": "覆盖模式已启用"
         },
         {
           "lang": "hi-IN",
-          "name": "सक्रिय को ओवरराइड करें"
+          "name": "ओवरराइड सक्रिय है"
         },
         {
           "lang": "th-TH",
@@ -12120,7 +12120,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "etkin olanı geçersiz kıl"
+          "name": "geçersiz kılma etkin"
         },
         {
           "lang": "pt-BR",
@@ -12198,7 +12198,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "mức độ quan trọng"
+          "name": "mức tới hạn"
         },
         {
           "lang": "zh-CN",
@@ -12206,7 +12206,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "महत्वपूर्ण स्तर"
+          "name": "गंभीर स्तर"
         },
         {
           "lang": "th-TH",
@@ -12288,7 +12288,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "батарея разряжена"
+          "name": "низкий заряд батареи"
         },
         {
           "lang": "vi-VN",
@@ -12339,7 +12339,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "tăng điện"
+          "name": "đột biến điện áp"
         },
         {
           "lang": "zh-CN",
@@ -12347,7 +12347,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "शक्ति का लहर उठना"
+          "name": "वोल्टेज में अचानक वृद्धि"
         },
         {
           "lang": "th-TH",
@@ -12617,7 +12617,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "контакт потерян"
+          "name": "связь потеряна"
         },
         {
           "lang": "vi-VN",
@@ -12664,7 +12664,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "под атакой"
+          "name": "под ударом"
         },
         {
           "lang": "vi-VN",
@@ -13322,7 +13322,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "безопасный дом"
+          "name": "конспиративная квартира"
         },
         {
           "lang": "vi-VN",
@@ -13518,7 +13518,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "根据"
+          "name": "基地"
         },
         {
           "lang": "hi-IN",
@@ -13530,7 +13530,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "temel"
+          "name": "üs"
         },
         {
           "lang": "pt-BR",
@@ -13542,7 +13542,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "basis"
+          "name": "pangkalan"
         },
         {
           "lang": "fr-FR",
@@ -13671,7 +13671,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "sığınmak"
+          "name": "sığınak"
         },
         {
           "lang": "pt-BR",
@@ -13702,7 +13702,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Dock"
+          "name": "bến tàu"
         },
         {
           "lang": "zh-CN",
@@ -13816,11 +13816,11 @@
         },
         {
           "lang": "pt-BR",
-          "name": "eixo"
+          "name": "centro"
         },
         {
           "lang": "de-DE",
-          "name": "Nabe"
+          "name": "Zentrum"
         },
         {
           "lang": "id-ID",
@@ -13828,7 +13828,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "moyeu"
+          "name": "centre"
         }
       ]
     },
@@ -13937,7 +13937,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "phần cuối"
+          "name": "thiết bị đầu cuối"
         },
         {
           "lang": "zh-CN",
@@ -14059,7 +14059,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "menjembatani"
+          "name": "jembatan"
         },
         {
           "lang": "fr-FR",
@@ -14074,7 +14074,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "подъемник"
+          "name": "лифт"
         },
         {
           "lang": "vi-VN",
@@ -14184,7 +14184,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "อ่าวบำรุงรักษา"
+          "name": "พื้นที่ซ่อมบำรุง"
         },
         {
           "lang": "tr-TR",
@@ -14204,7 +14204,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "baie de maintenance"
+          "name": "zone de maintenance"
         }
       ]
     },
@@ -14403,7 +14403,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "стержневая камера"
+          "name": "камера ядра"
         },
         {
           "lang": "vi-VN",
@@ -14862,7 +14862,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "survie"
+          "name": "maintien des fonctions vitales"
         }
       ]
     },
@@ -14877,7 +14877,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "vỏ oxy"
+          "name": "khoang oxy"
         },
         {
           "lang": "zh-CN",
@@ -14889,7 +14889,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ฝักออกซิเจน"
+          "name": "แคปซูลออกซิเจน"
         },
         {
           "lang": "tr-TR",
@@ -14909,7 +14909,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "dosette d'oxygène"
+          "name": "capsule d'oxygène"
         }
       ]
     },
@@ -15010,11 +15010,11 @@
     {
       "id": 319,
       "name": "nutri pack",
-      "transcription": "[pæk]",
+      "transcription": "[ˈnjuːtri pæk]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "пакет питательных веществ"
+          "name": "питательный паёк"
         },
         {
           "lang": "vi-VN",
@@ -15151,7 +15151,7 @@
     {
       "id": 322,
       "name": "money transfer",
-      "transcription": "[ˈmʌnɪ trænsˈfɜːr]",
+      "transcription": "[ˈmʌni ˈtrænsfɜː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -15245,7 +15245,7 @@
     {
       "id": 324,
       "name": "crypto coin",
-      "transcription": "[ kɔɪn]",
+      "transcription": "[ˈkrɪptəʊ kɔɪn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -15292,7 +15292,7 @@
     {
       "id": 325,
       "name": "digital ID",
-      "transcription": "[ˈdɪdʒɪtl ɪd]",
+      "transcription": "[ˈdɪdʒɪtəl ˌaɪ ˈdiː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -15343,7 +15343,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "гражданский кодекс"
+          "name": "код гражданина"
         },
         {
           "lang": "vi-VN",
@@ -15371,7 +15371,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Bürgergesetzbuch"
+          "name": "Bürgercode"
         },
         {
           "lang": "id-ID",
@@ -15386,7 +15386,7 @@
     {
       "id": 327,
       "name": "ID tag",
-      "transcription": "[ɪd tæɡ]",
+      "transcription": "[ˌaɪ ˈdiː tæɡ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -15437,7 +15437,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "номер тега"
+          "name": "номерная метка"
         },
         {
           "lang": "vi-VN",
@@ -15480,7 +15480,7 @@
     {
       "id": 329,
       "name": "bio scan ID",
-      "transcription": "[ˈbaɪəʊ skæn ɪd]",
+      "transcription": "[ˈbaɪəʊ skæn ˌaɪ ˈdiː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -15876,7 +15876,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ชั้นเรียนขององค์กร"
+          "name": "ชนชั้นองค์กร"
         },
         {
           "lang": "tr-TR",
@@ -15982,7 +15982,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Oberklasse"
+          "name": "Oberschicht"
         },
         {
           "lang": "id-ID",
@@ -16001,43 +16001,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "низкая жизнь"
+          "name": "подонок"
         },
         {
           "lang": "vi-VN",
-          "name": "cuộc sống thấp"
+          "name": "kẻ đê tiện"
         },
         {
           "lang": "zh-CN",
-          "name": "低生活"
+          "name": "卑鄙小人"
         },
         {
           "lang": "hi-IN",
-          "name": "कम जीवन"
+          "name": "नीच व्यक्ति"
         },
         {
           "lang": "th-TH",
-          "name": "ชีวิตต่ำ"
+          "name": "คนต่ำช้า"
         },
         {
           "lang": "tr-TR",
-          "name": "düşük hayat"
+          "name": "aşağılık kişi"
         },
         {
           "lang": "pt-BR",
-          "name": "vida baixa"
+          "name": "indivíduo desprezível"
         },
         {
           "lang": "de-DE",
-          "name": "niedriges Leben"
+          "name": "Gesindel"
         },
         {
           "lang": "id-ID",
-          "name": "kehidupan rendah"
+          "name": "orang hina"
         },
         {
           "lang": "fr-FR",
-          "name": "faible durée de vie"
+          "name": "salaud"
         }
       ]
     },
@@ -16048,7 +16048,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "технический наркоман"
+          "name": "техноман"
         },
         {
           "lang": "vi-VN",
@@ -16131,7 +16131,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "pirate informatique"
+          "name": "biohacker"
         }
       ]
     },
@@ -16189,7 +16189,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "уличный парень"
+          "name": "уличный ребёнок"
         },
         {
           "lang": "vi-VN",
@@ -16232,47 +16232,47 @@
     {
       "id": 345,
       "name": "aug soldier",
-      "transcription": "[ˈsəʊldʒər]",
+      "transcription": "[ɔːɡ ˈsəʊldʒə]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "августовский солдат"
+          "name": "аугментированный солдат"
         },
         {
           "lang": "vi-VN",
-          "name": "người lính tháng tám"
+          "name": "binh sĩ được cường hóa"
         },
         {
           "lang": "zh-CN",
-          "name": "八月士兵"
+          "name": "强化士兵"
         },
         {
           "lang": "hi-IN",
-          "name": "अगस्त सैनिक"
+          "name": "संवर्धित सैनिक"
         },
         {
           "lang": "th-TH",
-          "name": "ทหารส.ค"
+          "name": "ทหารเสริมสมรรถนะ"
         },
         {
           "lang": "tr-TR",
-          "name": "Ağustos askeri"
+          "name": "güçlendirilmiş asker"
         },
         {
           "lang": "pt-BR",
-          "name": "soldado agosto"
+          "name": "soldado aprimorado"
         },
         {
           "lang": "de-DE",
-          "name": "August Soldat"
+          "name": "augmentierter Soldat"
         },
         {
           "lang": "id-ID",
-          "name": "prajurit Agustus"
+          "name": "prajurit yang ditingkatkan"
         },
         {
           "lang": "fr-FR",
-          "name": "août soldat"
+          "name": "soldat augmenté"
         }
       ]
     },
@@ -16330,7 +16330,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "дилер памяти"
+          "name": "торговец воспоминаниями"
         },
         {
           "lang": "vi-VN",
@@ -16338,7 +16338,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "内存经销商"
+          "name": "记忆商人"
         },
         {
           "lang": "hi-IN",
@@ -16358,7 +16358,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Speicherhändler"
+          "name": "Erinnerungshändler"
         },
         {
           "lang": "id-ID",
@@ -16428,7 +16428,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Á hậu ma"
+          "name": "người chạy ma"
         },
         {
           "lang": "zh-CN",
@@ -16753,43 +16753,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мошеннический ИИ"
+          "name": "вышедший из-под контроля ИИ"
         },
         {
           "lang": "vi-VN",
-          "name": "AI lừa đảo"
+          "name": "AI ngoài tầm kiểm soát"
         },
         {
           "lang": "zh-CN",
-          "name": "流氓人工智能"
+          "name": "失控人工智能"
         },
         {
           "lang": "hi-IN",
-          "name": "दुष्ट ए.आई"
+          "name": "अनियंत्रित कृत्रिम बुद्धिमत्ता"
         },
         {
           "lang": "th-TH",
-          "name": "AI อันธพาล"
+          "name": "เอไอที่หลุดจากการควบคุม"
         },
         {
           "lang": "tr-TR",
-          "name": "haydut yapay zeka"
+          "name": "kontrolden çıkmış yapay zekâ"
         },
         {
           "lang": "pt-BR",
-          "name": "IA desonesta"
+          "name": "IA fora de controle"
         },
         {
           "lang": "de-DE",
-          "name": "Schurken-KI"
+          "name": "außer Kontrolle geratene KI"
         },
         {
           "lang": "id-ID",
-          "name": "AI nakal"
+          "name": "AI lepas kendali"
         },
         {
           "lang": "fr-FR",
-          "name": "IA malveillante"
+          "name": "IA hors de contrôle"
         }
       ]
     },
@@ -16890,7 +16890,7 @@
     {
       "id": 359,
       "name": "omninet",
-      "transcription": "",
+      "transcription": "[ˈɒmnɪnet]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -16937,7 +16937,7 @@
     {
       "id": 360,
       "name": "overmind",
-      "transcription": "",
+      "transcription": "[ˈəʊvəmaɪnd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -16945,27 +16945,27 @@
         },
         {
           "lang": "vi-VN",
-          "name": "quá bận tâm"
+          "name": "siêu trí tuệ"
         },
         {
           "lang": "zh-CN",
-          "name": "过度关注"
+          "name": "超脑"
         },
         {
           "lang": "hi-IN",
-          "name": "ओवरमाइंड"
+          "name": "महामस्तिष्क"
         },
         {
           "lang": "th-TH",
-          "name": "เกินเลย"
+          "name": "จิตเหนือปัญญา"
         },
         {
           "lang": "tr-TR",
-          "name": "aşırı akılda tutmak"
+          "name": "üst zihin"
         },
         {
           "lang": "pt-BR",
-          "name": "mente excessiva"
+          "name": "supermente"
         },
         {
           "lang": "de-DE",
@@ -16973,11 +16973,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "melupakan"
+          "name": "pikiran superior"
         },
         {
           "lang": "fr-FR",
-          "name": "suresprit"
+          "name": "superesprit"
         }
       ]
     },
@@ -17270,7 +17270,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "технический жрец"
+          "name": "техножрец"
         },
         {
           "lang": "vi-VN",
@@ -17364,7 +17364,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "машинный дух"
+          "name": "дух машины"
         },
         {
           "lang": "vi-VN",
@@ -17396,7 +17396,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "semangat mesin"
+          "name": "roh mesin"
         },
         {
           "lang": "fr-FR",
@@ -17682,7 +17682,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "monde de pépins"
+          "name": "monde défaillant"
         }
       ]
     },
@@ -17834,7 +17834,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "потерянное человечество"
+          "name": "утраченная человечность"
         },
         {
           "lang": "vi-VN",
@@ -17850,11 +17850,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "สูญเสียมนุษยชาติ"
+          "name": "ความเป็นมนุษย์ที่สูญเสียไป"
         },
         {
           "lang": "tr-TR",
-          "name": "insanlığı kaybettim"
+          "name": "yitirilen insanlık"
         },
         {
           "lang": "pt-BR",
@@ -17862,7 +17862,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "verlorene Menschheit"
+          "name": "verlorene Menschlichkeit"
         },
         {
           "lang": "id-ID",
@@ -18069,7 +18069,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "металлический соул"
+          "name": "металлическая душа"
         },
         {
           "lang": "vi-VN",
@@ -18394,7 +18394,7 @@
     {
       "id": 391,
       "name": "hollow eyes",
-      "transcription": "[ˈhɑːləʊ ˈaɪz]",
+      "transcription": "[ˈhɒləʊ aɪz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -18430,7 +18430,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "mata berlubang"
+          "name": "tatapan kosong"
         },
         {
           "lang": "fr-FR",
@@ -18492,7 +18492,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "электрический соул"
+          "name": "электрическая душа"
         },
         {
           "lang": "vi-VN",
@@ -18582,11 +18582,11 @@
     {
       "id": 395,
       "name": "lost tomorrow",
-      "transcription": "[lɔːst təˈmɑːrəʊ]",
+      "transcription": "[lɒst təˈmɒrəʊ]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "потеряно завтра"
+          "name": "потерянное завтра"
         },
         {
           "lang": "vi-VN",
@@ -18598,11 +18598,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कल खो गया"
+          "name": "खोया हुआ आने वाला कल"
         },
         {
           "lang": "th-TH",
-          "name": "แพ้พรุ่งนี้"
+          "name": "วันพรุ่งนี้ที่สูญหาย"
         },
         {
           "lang": "tr-TR",
@@ -18622,7 +18622,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "perdu demain"
+          "name": "lendemain perdu"
         }
       ]
     },
@@ -19103,7 +19103,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "неисправность"
+          "name": "выключение системы"
         },
         {
           "lang": "vi-VN",
@@ -19123,15 +19123,15 @@
         },
         {
           "lang": "tr-TR",
-          "name": "kapat"
+          "name": "kapatma"
         },
         {
           "lang": "pt-BR",
-          "name": "desligar"
+          "name": "desligamento"
         },
         {
           "lang": "de-DE",
-          "name": "abschalten"
+          "name": "Abschaltung"
         },
         {
           "lang": "id-ID",
@@ -19139,7 +19139,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "fermer"
+          "name": "arrêt"
         }
       ]
     },
@@ -19291,7 +19291,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "цифровой пульс"
+          "name": "цифровой импульс"
         },
         {
           "lang": "vi-VN",
@@ -19385,7 +19385,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "основное нарушение"
+          "name": "нарушение защиты ядра"
         },
         {
           "lang": "vi-VN",
@@ -19546,7 +19546,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "sistem yeniden başlat"
+          "name": "sistemin yeniden başlatılması"
         },
         {
           "lang": "pt-BR",
