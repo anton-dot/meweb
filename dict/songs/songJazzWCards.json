@@ -163,7 +163,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "गली"
+          "name": "सड़क"
         },
         {
           "lang": "th-TH",
@@ -731,7 +731,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "แก้วไวน์"
+          "name": "แก้วสำหรับดื่ม"
         },
         {
           "lang": "tr-TR",
@@ -1467,7 +1467,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "этап"
+          "name": "сцена"
         },
         {
           "lang": "vi-VN",
@@ -2454,7 +2454,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "темный"
+          "name": "темнота"
         },
         {
           "lang": "vi-VN",
@@ -2783,7 +2783,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "разрыдаться"
+          "name": "слёзы"
         },
         {
           "lang": "vi-VN",
@@ -2924,7 +2924,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "прикасаться"
+          "name": "прикосновение"
         },
         {
           "lang": "vi-VN",
@@ -2971,7 +2971,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "целовать"
+          "name": "поцелуй"
         },
         {
           "lang": "vi-VN",
@@ -3206,7 +3206,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "смеяться"
+          "name": "смех"
         },
         {
           "lang": "vi-VN",
@@ -3394,7 +3394,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "паз"
+          "name": "грув (ритмический рисунок)"
         },
         {
           "lang": "vi-VN",
@@ -3492,7 +3492,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "rung cảm"
+          "name": "bầu không khí"
         },
         {
           "lang": "zh-CN",
@@ -3500,7 +3500,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अनुभूति"
+          "name": "माहौल"
         },
         {
           "lang": "th-TH",
@@ -3508,11 +3508,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "titreşim"
+          "name": "atmosfer"
         },
         {
           "lang": "pt-BR",
-          "name": "vibração"
+          "name": "clima"
         },
         {
           "lang": "de-DE",
@@ -4287,7 +4287,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "надеяться"
+          "name": "надежда"
         },
         {
           "lang": "vi-VN",
@@ -4389,7 +4389,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "害怕"
+          "name": "恐惧"
         },
         {
           "lang": "hi-IN",
@@ -4397,7 +4397,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "กลัว"
+          "name": "ความกลัว"
         },
         {
           "lang": "tr-TR",
@@ -4851,7 +4851,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "сиять"
+          "name": "блеск"
         },
         {
           "lang": "vi-VN",
@@ -4898,7 +4898,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "светиться"
+          "name": "свечение"
         },
         {
           "lang": "vi-VN",
@@ -5607,7 +5607,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "chim sơn ca"
+          "name": "chim biết hót"
         },
         {
           "lang": "zh-CN",
@@ -5979,7 +5979,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "канавка"
+          "name": "грув (ритмический рисунок)"
         },
         {
           "lang": "vi-VN",
@@ -6261,7 +6261,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "этап"
+          "name": "сцена"
         },
         {
           "lang": "vi-VN",
@@ -6363,7 +6363,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "窗帘"
+          "name": "幕布"
         },
         {
           "lang": "hi-IN",
@@ -6563,7 +6563,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "üzücü"
+          "name": "üzgün"
         },
         {
           "lang": "pt-BR",
@@ -6641,7 +6641,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "vị đắng"
+          "name": "đắng"
         },
         {
           "lang": "zh-CN",
@@ -6962,7 +6962,7 @@
     {
       "id": 147,
       "name": "soft",
-      "transcription": "[sɔːft]",
+      "transcription": "[sɒft]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7472,7 +7472,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "pulsation"
+          "name": "battement de cœur"
         }
       ]
     },
