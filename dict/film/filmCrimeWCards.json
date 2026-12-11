@@ -205,19 +205,19 @@
     {
       "id": 4,
       "name": "suspect",
-      "transcription": "[səˈspekt]",
+      "transcription": "[ˈsʌspekt]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "подозревать"
+          "name": "подозреваемый"
         },
         {
           "lang": "vi-VN",
-          "name": "nghi ngờ"
+          "name": "nghi phạm"
         },
         {
           "lang": "zh-CN",
-          "name": "怀疑"
+          "name": "嫌疑人"
         },
         {
           "lang": "hi-IN",
@@ -225,11 +225,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "สงสัย"
+          "name": "ผู้ต้องสงสัย"
         },
         {
           "lang": "tr-TR",
-          "name": "şüphelenmek"
+          "name": "şüpheli"
         },
         {
           "lang": "pt-BR",
@@ -237,11 +237,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "verdächtig"
+          "name": "Verdächtiger"
         },
         {
           "lang": "id-ID",
-          "name": "mengira"
+          "name": "tersangka"
         },
         {
           "lang": "fr-FR",
@@ -315,7 +315,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जासूसी"
+          "name": "जासूस"
         },
         {
           "lang": "th-TH",
@@ -346,7 +346,7 @@
     {
       "id": 7,
       "name": "cop",
-      "transcription": "[kɑːp]",
+      "transcription": "[kɒp]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -397,15 +397,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "чиновник"
+          "name": "сотрудник полиции"
         },
         {
           "lang": "vi-VN",
-          "name": "Cán bộ"
+          "name": "cảnh sát"
         },
         {
           "lang": "zh-CN",
-          "name": "官"
+          "name": "警官"
         },
         {
           "lang": "hi-IN",
@@ -413,11 +413,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "เจ้าหน้าที่"
+          "name": "เจ้าหน้าที่ตำรวจ"
         },
         {
           "lang": "tr-TR",
-          "name": "memur"
+          "name": "polis memuru"
         },
         {
           "lang": "pt-BR",
@@ -425,7 +425,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Offizier"
+          "name": "Polizeibeamter"
         },
         {
           "lang": "id-ID",
@@ -433,7 +433,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "officier"
+          "name": "policier"
         }
       ]
     },
@@ -448,11 +448,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "đại lý"
+          "name": "đặc vụ"
         },
         {
           "lang": "zh-CN",
-          "name": "代理人"
+          "name": "特工"
         },
         {
           "lang": "hi-IN",
@@ -487,7 +487,7 @@
     {
       "id": 10,
       "name": "criminal",
-      "transcription": "[ˈkrɪmɪnl]",
+      "transcription": "[ˈkrɪmɪnəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -499,11 +499,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "刑事"
+          "name": "罪犯"
         },
         {
           "lang": "hi-IN",
-          "name": "आपराधिक"
+          "name": "अपराधी"
         },
         {
           "lang": "th-TH",
@@ -519,11 +519,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "kriminell"
+          "name": "Krimineller"
         },
         {
           "lang": "id-ID",
-          "name": "pidana"
+          "name": "penjahat"
         },
         {
           "lang": "fr-FR",
@@ -699,15 +699,15 @@
         },
         {
           "lang": "tr-TR",
-          "name": "mafya"
+          "name": "kalabalık"
         },
         {
           "lang": "pt-BR",
-          "name": "MOB"
+          "name": "multidão"
         },
         {
           "lang": "de-DE",
-          "name": "Mob"
+          "name": "Menschenmenge"
         },
         {
           "lang": "id-ID",
@@ -722,7 +722,7 @@
     {
       "id": 15,
       "name": "prison",
-      "transcription": "[prɪzn]",
+      "transcription": "[ˈprɪzən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -820,19 +820,19 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ячейка"
+          "name": "тюремная камера"
         },
         {
           "lang": "vi-VN",
-          "name": "tế bào"
+          "name": "phòng giam"
         },
         {
           "lang": "zh-CN",
-          "name": "细胞"
+          "name": "牢房"
         },
         {
           "lang": "hi-IN",
-          "name": "कक्ष"
+          "name": "जेल की कोठरी"
         },
         {
           "lang": "th-TH",
@@ -840,23 +840,23 @@
         },
         {
           "lang": "tr-TR",
-          "name": "hücre"
+          "name": "hapishane hücresi"
         },
         {
           "lang": "pt-BR",
-          "name": "célula"
+          "name": "cela"
         },
         {
           "lang": "de-DE",
-          "name": "Zelle"
+          "name": "Gefängniszelle"
         },
         {
           "lang": "id-ID",
-          "name": "sel"
+          "name": "sel tahanan"
         },
         {
           "lang": "fr-FR",
-          "name": "cellule"
+          "name": "cellule de prison"
         }
       ]
     },
@@ -918,7 +918,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "phán xét"
+          "name": "thẩm phán"
         },
         {
           "lang": "zh-CN",
@@ -1008,11 +1008,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "пробный"
+          "name": "судебный процесс"
         },
         {
           "lang": "vi-VN",
-          "name": "sự thử nghiệm"
+          "name": "phiên tòa"
         },
         {
           "lang": "zh-CN",
@@ -1020,11 +1020,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "परीक्षण"
+          "name": "मुकदमा"
         },
         {
           "lang": "th-TH",
-          "name": "การทดลอง"
+          "name": "การพิจารณาคดี"
         },
         {
           "lang": "tr-TR",
@@ -1036,11 +1036,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "Versuch"
+          "name": "Gerichtsverfahren"
         },
         {
           "lang": "id-ID",
-          "name": "uji coba"
+          "name": "persidangan"
         },
         {
           "lang": "fr-FR",
@@ -1130,7 +1130,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "nachweisen"
+          "name": "Nachweis"
         },
         {
           "lang": "id-ID",
@@ -1149,7 +1149,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ключ"
+          "name": "улика"
         },
         {
           "lang": "vi-VN",
@@ -1173,7 +1173,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "dica"
+          "name": "pista"
         },
         {
           "lang": "de-DE",
@@ -1196,7 +1196,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "дактилоскопический"
+          "name": "отпечаток пальца"
         },
         {
           "lang": "vi-VN",
@@ -1290,7 +1290,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "пушка"
+          "name": "огнестрельное оружие"
         },
         {
           "lang": "vi-VN",
@@ -1314,19 +1314,19 @@
         },
         {
           "lang": "pt-BR",
-          "name": "pistola"
+          "name": "arma de fogo"
         },
         {
           "lang": "de-DE",
-          "name": "Pistole"
+          "name": "Schusswaffe"
         },
         {
           "lang": "id-ID",
-          "name": "pistol"
+          "name": "senjata api"
         },
         {
           "lang": "fr-FR",
-          "name": "pistolet"
+          "name": "arme à feu"
         }
       ]
     },
@@ -1717,7 +1717,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "trường hợp"
+          "name": "vụ án"
         },
         {
           "lang": "zh-CN",
@@ -1729,7 +1729,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "กรณี"
+          "name": "คดี"
         },
         {
           "lang": "tr-TR",
@@ -1792,11 +1792,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "mengajukan"
+          "name": "berkas"
         },
         {
           "lang": "fr-FR",
-          "name": "déposer"
+          "name": "fichier"
         }
       ]
     },
@@ -1811,7 +1811,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "ghi "
+          "name": "bản ghi"
         },
         {
           "lang": "zh-CN",
@@ -1835,7 +1835,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "aufzeichnen"
+          "name": "Aufzeichnung"
         },
         {
           "lang": "id-ID",
@@ -1843,14 +1843,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "enregistrer"
+          "name": "enregistrement"
         }
       ]
     },
     {
       "id": 39,
       "name": "suspect list",
-      "transcription": "[səˈspekt lɪst]",
+      "transcription": "[ˈsʌspekt lɪst]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1901,43 +1901,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ордер"
+          "name": "судебный ордер"
         },
         {
           "lang": "vi-VN",
-          "name": "bảo đảm"
+          "name": "lệnh của tòa án"
         },
         {
           "lang": "zh-CN",
-          "name": "保证"
+          "name": "司法令状"
         },
         {
           "lang": "hi-IN",
-          "name": "वारंट"
+          "name": "न्यायिक वारंट"
         },
         {
           "lang": "th-TH",
-          "name": "รับรอง"
+          "name": "หมายศาล"
         },
         {
           "lang": "tr-TR",
-          "name": "garanti"
+          "name": "mahkeme emri"
         },
         {
           "lang": "pt-BR",
-          "name": "mandado"
+          "name": "mandado judicial"
         },
         {
           "lang": "de-DE",
-          "name": "Gewährleistung"
+          "name": "richterlicher Beschluss"
         },
         {
           "lang": "id-ID",
-          "name": "menjamin"
+          "name": "surat perintah pengadilan"
         },
         {
           "lang": "fr-FR",
-          "name": "garantir"
+          "name": "mandat judiciaire"
         }
       ]
     },
@@ -1968,23 +1968,23 @@
         },
         {
           "lang": "tr-TR",
-          "name": "tutuklamak"
+          "name": "tutuklama"
         },
         {
           "lang": "pt-BR",
-          "name": "prender prisão"
+          "name": "prisão"
         },
         {
           "lang": "de-DE",
-          "name": "verhaften"
+          "name": "Festnahme"
         },
         {
           "lang": "id-ID",
-          "name": "menangkap"
+          "name": "penangkapan"
         },
         {
           "lang": "fr-FR",
-          "name": "arrêter"
+          "name": "arrestation"
         }
       ]
     },
@@ -2015,19 +2015,19 @@
         },
         {
           "lang": "tr-TR",
-          "name": "aramak"
+          "name": "arama"
         },
         {
           "lang": "pt-BR",
-          "name": "procurar"
+          "name": "busca"
         },
         {
           "lang": "de-DE",
-          "name": "suchen"
+          "name": "Suche"
         },
         {
           "lang": "id-ID",
-          "name": "mencari"
+          "name": "pencarian"
         },
         {
           "lang": "fr-FR",
@@ -2136,11 +2136,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "исповедоваться"
+          "name": "признаться"
         },
         {
           "lang": "vi-VN",
-          "name": "xưng"
+          "name": "thú nhận"
         },
         {
           "lang": "zh-CN",
@@ -2172,7 +2172,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "confesser"
+          "name": "avouer"
         }
       ]
     },
@@ -2234,11 +2234,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "nói dối"
+          "name": "lời nói dối"
         },
         {
           "lang": "zh-CN",
-          "name": "说谎"
+          "name": "谎言"
         },
         {
           "lang": "hi-IN",
@@ -2246,7 +2246,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "โกหก"
+          "name": "คำโกหก"
         },
         {
           "lang": "tr-TR",
@@ -2262,7 +2262,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "berbohong"
+          "name": "kebohongan"
         },
         {
           "lang": "fr-FR",
@@ -2332,7 +2332,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "alibi"
+          "name": "不在场证明"
         },
         {
           "lang": "hi-IN",
@@ -2340,11 +2340,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "ข้อแก้ตัว"
+          "name": "หลักฐานว่าไม่อยู่ในที่เกิดเหตุ"
         },
         {
           "lang": "tr-TR",
-          "name": "mazeret"
+          "name": "suç mahallinde bulunmadığına dair kanıt"
         },
         {
           "lang": "pt-BR",
@@ -2418,7 +2418,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "криминальная лаборатория"
+          "name": "криминалистическая лаборатория"
         },
         {
           "lang": "vi-VN",
@@ -2454,7 +2454,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "laboratoire du crime"
+          "name": "laboratoire de police scientifique"
         }
       ]
     },
@@ -2618,7 +2618,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "झगड़ा"
+          "name": "कैमरा"
         },
         {
           "lang": "th-TH",
@@ -2653,7 +2653,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "метраж"
+          "name": "видеозапись"
         },
         {
           "lang": "vi-VN",
@@ -2669,7 +2669,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ภาพ"
+          "name": "ภาพบันทึก"
         },
         {
           "lang": "tr-TR",
@@ -2704,7 +2704,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "bảo vệ"
+          "name": "an ninh"
         },
         {
           "lang": "zh-CN",
@@ -2743,7 +2743,7 @@
     {
       "id": 58,
       "name": "suspect profile",
-      "transcription": "[səˈspekt ˈprəʊfaɪl]",
+      "transcription": "[ˈsʌspekt ˈprəʊfaɪl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2763,7 +2763,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "โปรไฟล์ที่น่าสงสัย"
+          "name": "ประวัติผู้ต้องสงสัย"
         },
         {
           "lang": "tr-TR",
@@ -2771,11 +2771,11 @@
         },
         {
           "lang": "pt-BR",
-          "name": "perfil suspeito"
+          "name": "perfil do suspeito"
         },
         {
           "lang": "de-DE",
-          "name": "Verdächtiges Profil"
+          "name": "Profil des Verdächtigen"
         },
         {
           "lang": "id-ID",
@@ -2783,7 +2783,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "profil suspect"
+          "name": "profil du suspect"
         }
       ]
     },
@@ -2794,7 +2794,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "судебный"
+          "name": "криминалистический"
         },
         {
           "lang": "vi-VN",
@@ -2810,7 +2810,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "นิวเคลียส"
+          "name": "ทางนิติวิทยาศาสตร์"
         },
         {
           "lang": "tr-TR",
@@ -2830,7 +2830,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "légal"
+          "name": "criminalistique"
         }
       ]
     },
@@ -2986,7 +2986,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "trường hợp đóng cửa"
+          "name": "vụ án đã khép lại"
         },
         {
           "lang": "zh-CN",
@@ -3174,7 +3174,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "bỏ trốn"
+          "name": "cuộc trốn thoát"
         },
         {
           "lang": "zh-CN",
@@ -3190,11 +3190,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "kaçmak"
+          "name": "kaçış"
         },
         {
           "lang": "pt-BR",
-          "name": "escapar"
+          "name": "fuga"
         },
         {
           "lang": "de-DE",
@@ -3202,11 +3202,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "melarikan diri"
+          "name": "pelarian"
         },
         {
           "lang": "fr-FR",
-          "name": "s'échapper"
+          "name": "évasion"
         }
       ]
     },
@@ -3221,39 +3221,39 @@
         },
         {
           "lang": "vi-VN",
-          "name": "nơi nghỉ ngơi"
+          "name": "cuộc chạy trốn"
         },
         {
           "lang": "zh-CN",
-          "name": "逃离"
+          "name": "逃脱"
         },
         {
           "lang": "hi-IN",
-          "name": "दूर हो जाओ"
+          "name": "पलायन"
         },
         {
           "lang": "th-TH",
-          "name": "การพักผ่อน"
+          "name": "การหลบหนี"
         },
         {
           "lang": "tr-TR",
-          "name": "kurtulmak"
+          "name": "kaçış"
         },
         {
           "lang": "pt-BR",
-          "name": "fugir"
+          "name": "fuga"
         },
         {
           "lang": "de-DE",
-          "name": "Kurzurlaub"
+          "name": "Flucht"
         },
         {
           "lang": "id-ID",
-          "name": "liburan"
+          "name": "pelarian"
         },
         {
           "lang": "fr-FR",
-          "name": "partir"
+          "name": "fuite"
         }
       ]
     },
@@ -3264,11 +3264,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "преследовать"
+          "name": "погоня"
         },
         {
           "lang": "vi-VN",
-          "name": "đuổi"
+          "name": "cuộc truy đuổi"
         },
         {
           "lang": "zh-CN",
@@ -3284,11 +3284,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "takip etmek"
+          "name": "kovalamaca"
         },
         {
           "lang": "pt-BR",
-          "name": "perseguir"
+          "name": "perseguição"
         },
         {
           "lang": "de-DE",
@@ -3296,7 +3296,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "mengejar"
+          "name": "pengejaran"
         },
         {
           "lang": "fr-FR",
@@ -3460,7 +3460,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "点球大战"
+          "name": "枪战"
         },
         {
           "lang": "hi-IN",
@@ -3468,11 +3468,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "การยิงประตู"
+          "name": "การยิงปะทะ"
         },
         {
           "lang": "tr-TR",
-          "name": "çatışmada"
+          "name": "silahlı çatışma"
         },
         {
           "lang": "pt-BR",
@@ -3499,43 +3499,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "резервное копирование"
+          "name": "подкрепление"
         },
         {
           "lang": "vi-VN",
-          "name": "hỗ trợ"
+          "name": "lực lượng hỗ trợ"
         },
         {
           "lang": "zh-CN",
-          "name": "备份"
+          "name": "增援"
         },
         {
           "lang": "hi-IN",
-          "name": "बैकअप"
+          "name": "अतिरिक्त सहायता"
         },
         {
           "lang": "th-TH",
-          "name": "การสำรอง"
+          "name": "กำลังเสริม"
         },
         {
           "lang": "tr-TR",
-          "name": "yedekleme"
+          "name": "takviye"
         },
         {
           "lang": "pt-BR",
-          "name": "backup"
+          "name": "reforço"
         },
         {
           "lang": "de-DE",
-          "name": "Backup"
+          "name": "Verstärkung"
         },
         {
           "lang": "id-ID",
-          "name": "cadangan"
+          "name": "bantuan cadangan"
         },
         {
           "lang": "fr-FR",
-          "name": "sauvegarde"
+          "name": "renfort"
         }
       ]
     },
@@ -3687,15 +3687,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "отправка"
+          "name": "диспетчерская служба"
         },
         {
           "lang": "vi-VN",
-          "name": "gửi đi"
+          "name": "bộ phận điều phối"
         },
         {
           "lang": "zh-CN",
-          "name": "派遣"
+          "name": "调度中心"
         },
         {
           "lang": "hi-IN",
@@ -3707,7 +3707,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "sevk etmek"
+          "name": "çağrı merkezi"
         },
         {
           "lang": "pt-BR",
@@ -3715,7 +3715,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "versenden"
+          "name": "Leitstelle"
         },
         {
           "lang": "id-ID",
@@ -3723,14 +3723,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "expédition"
+          "name": "centre de répartition"
         }
       ]
     },
     {
       "id": 79,
       "name": "suspect vehicle",
-      "transcription": "[səˈspekt ˈviːəkl]",
+      "transcription": "[ˈsʌspekt ˈviːəkəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3813,7 +3813,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "pelat"
+          "name": "pelat nomor"
         },
         {
           "lang": "fr-FR",
@@ -3828,7 +3828,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "остановка движения"
+          "name": "остановка автомобиля полицией"
         },
         {
           "lang": "vi-VN",
@@ -3836,7 +3836,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "交通站"
+          "name": "警方拦车检查"
         },
         {
           "lang": "hi-IN",
@@ -3856,7 +3856,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Verkehrsstopp"
+          "name": "Verkehrskontrolle"
         },
         {
           "lang": "id-ID",
@@ -3864,7 +3864,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "arrêt de la circulation"
+          "name": "contrôle routier"
         }
       ]
     },
@@ -3969,11 +3969,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "щедрость"
+          "name": "награда за поимку"
         },
         {
           "lang": "vi-VN",
-          "name": "Bounty"
+          "name": "tiền thưởng"
         },
         {
           "lang": "zh-CN",
@@ -3985,11 +3985,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "ความโปรดปราน"
+          "name": "เงินรางวัล"
         },
         {
           "lang": "tr-TR",
-          "name": "cimri"
+          "name": "ödül"
         },
         {
           "lang": "pt-BR",
@@ -4001,7 +4001,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "karunia"
+          "name": "hadiah buronan"
         },
         {
           "lang": "fr-FR",
@@ -4044,7 +4044,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "belohnen"
+          "name": "Belohnung"
         },
         {
           "lang": "id-ID",
@@ -4110,31 +4110,31 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "осведомитель"
+          "name": "стукач"
         },
         {
           "lang": "vi-VN",
-          "name": "Snitch"
+          "name": "kẻ chỉ điểm"
         },
         {
           "lang": "zh-CN",
-          "name": "小偷"
+          "name": "告密者"
         },
         {
           "lang": "hi-IN",
-          "name": "नाक"
+          "name": "मुखबिर"
         },
         {
           "lang": "th-TH",
-          "name": "สนิช"
+          "name": "สายข่าว"
         },
         {
           "lang": "tr-TR",
-          "name": "snitch"
+          "name": "ispiyoncu"
         },
         {
           "lang": "pt-BR",
-          "name": "Crite"
+          "name": "dedo-duro"
         },
         {
           "lang": "de-DE",
@@ -4142,7 +4142,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "mengadu"
+          "name": "tukang mengadu"
         },
         {
           "lang": "fr-FR",
@@ -4204,11 +4204,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "анонимный совет"
+          "name": "анонимное сообщение"
         },
         {
           "lang": "vi-VN",
-          "name": "mẹo ẩn danh"
+          "name": "tin báo nặc danh"
         },
         {
           "lang": "zh-CN",
@@ -4240,7 +4240,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "conseil anonyme"
+          "name": "signalement anonyme"
         }
       ]
     },
@@ -4251,11 +4251,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "телефонный звонок"
+          "name": "прослушивание телефона"
         },
         {
           "lang": "vi-VN",
-          "name": "vòi điện thoại"
+          "name": "nghe lén điện thoại"
         },
         {
           "lang": "zh-CN",
@@ -4267,23 +4267,23 @@
         },
         {
           "lang": "th-TH",
-          "name": "แตะโทรศัพท์"
+          "name": "การดักฟังโทรศัพท์"
         },
         {
           "lang": "tr-TR",
-          "name": "telefon musluğu"
+          "name": "telefon dinleme"
         },
         {
           "lang": "pt-BR",
-          "name": "toque de telefone"
+          "name": "escuta telefônica"
         },
         {
           "lang": "de-DE",
-          "name": "Telefon tippen"
+          "name": "Telefonüberwachung"
         },
         {
           "lang": "id-ID",
-          "name": "ketukan telepon"
+          "name": "penyadapan telepon"
         },
         {
           "lang": "fr-FR",
@@ -4388,47 +4388,47 @@
     {
       "id": 93,
       "name": "bug",
-      "transcription": "[buːg]",
+      "transcription": "[bʌɡ]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "жук"
+          "name": "подслушивающее устройство"
         },
         {
           "lang": "vi-VN",
-          "name": "sâu bọ"
+          "name": "thiết bị nghe lén"
         },
         {
           "lang": "zh-CN",
-          "name": "漏洞"
+          "name": "窃听器"
         },
         {
           "lang": "hi-IN",
-          "name": "कीड़ा"
+          "name": "गुप्त श्रवण उपकरण"
         },
         {
           "lang": "th-TH",
-          "name": "ข้อผิดพลาด"
+          "name": "เครื่องดักฟัง"
         },
         {
           "lang": "tr-TR",
-          "name": "böcek"
+          "name": "dinleme cihazı"
         },
         {
           "lang": "pt-BR",
-          "name": "erro"
+          "name": "escuta clandestina"
         },
         {
           "lang": "de-DE",
-          "name": "Insekt"
+          "name": "Wanze"
         },
         {
           "lang": "id-ID",
-          "name": "serangga"
+          "name": "alat penyadap"
         },
         {
           "lang": "fr-FR",
-          "name": "bogue"
+          "name": "micro espion"
         }
       ]
     },
@@ -4631,7 +4631,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Dock"
+          "name": "bến tàu"
         },
         {
           "lang": "zh-CN",
@@ -4960,7 +4960,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Bộ vệ sĩ"
+          "name": "vệ sĩ"
         },
         {
           "lang": "zh-CN",
@@ -5003,7 +5003,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "детективная команда"
+          "name": "группа детективов"
         },
         {
           "lang": "vi-VN",
@@ -5015,7 +5015,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जासूसी टीम"
+          "name": "जासूसों की टीम"
         },
         {
           "lang": "th-TH",
@@ -5039,7 +5039,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "équipe de détective"
+          "name": "équipe de détectives"
         }
       ]
     },
@@ -5187,7 +5187,7 @@
     {
       "id": 110,
       "name": "FBI",
-      "transcription": "[]",
+      "transcription": "[ˌef biː ˈaɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5234,7 +5234,7 @@
     {
       "id": 111,
       "name": "CIA",
-      "transcription": "[]",
+      "transcription": "[ˌsiː aɪ ˈeɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5285,43 +5285,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "удар"
+          "name": "полицейский спецназ"
         },
         {
           "lang": "vi-VN",
-          "name": "swat"
+          "name": "đội cảnh sát đặc nhiệm"
         },
         {
           "lang": "zh-CN",
-          "name": "扑打"
+          "name": "特警队"
         },
         {
           "lang": "hi-IN",
-          "name": "शक्तिशाली मार"
+          "name": "विशेष पुलिस दस्ता"
         },
         {
           "lang": "th-TH",
-          "name": "ตบ"
+          "name": "หน่วยตำรวจปฏิบัติการพิเศษ"
         },
         {
           "lang": "tr-TR",
-          "name": "swat"
+          "name": "özel polis timi"
         },
         {
           "lang": "pt-BR",
-          "name": "golpe"
+          "name": "unidade policial especial"
         },
         {
           "lang": "de-DE",
-          "name": "Swat"
+          "name": "Spezialeinsatzkommando"
         },
         {
           "lang": "id-ID",
-          "name": "swat"
+          "name": "unit polisi khusus"
         },
         {
           "lang": "fr-FR",
-          "name": "écraser"
+          "name": "unité d'intervention policière"
         }
       ]
     },
@@ -5332,7 +5332,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "единица измерения"
+          "name": "подразделение"
         },
         {
           "lang": "vi-VN",
@@ -5379,7 +5379,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "команда"
+          "name": "отряд"
         },
         {
           "lang": "vi-VN",
@@ -5399,7 +5399,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "kadro"
+          "name": "manga"
         },
         {
           "lang": "pt-BR",
@@ -5407,7 +5407,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Kader"
+          "name": "Trupp"
         },
         {
           "lang": "id-ID",
@@ -5422,7 +5422,7 @@
     {
       "id": 115,
       "name": "mission",
-      "transcription": "[mɪʃn]",
+      "transcription": "[ˈmɪʃən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5505,7 +5505,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "target"
+          "name": "sasaran"
         },
         {
           "lang": "fr-FR",
@@ -5528,7 +5528,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "手术"
+          "name": "行动"
         },
         {
           "lang": "hi-IN",
@@ -5540,7 +5540,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "ameliyat"
+          "name": "operasyon"
         },
         {
           "lang": "pt-BR",
@@ -5548,7 +5548,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Betrieb"
+          "name": "Operation"
         },
         {
           "lang": "id-ID",
@@ -5610,43 +5610,43 @@
     {
       "id": 119,
       "name": "intel",
-      "transcription": "[]",
+      "transcription": "[ˈɪntel]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "информация"
+          "name": "разведывательные сведения"
         },
         {
           "lang": "vi-VN",
-          "name": "thông tin"
+          "name": "tin tình báo"
         },
         {
           "lang": "zh-CN",
-          "name": "英特尔"
+          "name": "情报"
         },
         {
           "lang": "hi-IN",
-          "name": "इंटेल"
+          "name": "खुफिया जानकारी"
         },
         {
           "lang": "th-TH",
-          "name": "อินเทล"
+          "name": "ข่าวกรอง"
         },
         {
           "lang": "tr-TR",
-          "name": "bilgi"
+          "name": "istihbarat"
         },
         {
           "lang": "pt-BR",
-          "name": "informações"
+          "name": "informações de inteligência"
         },
         {
           "lang": "de-DE",
-          "name": "Intel"
+          "name": "Aufklärungsinformationen"
         },
         {
           "lang": "id-ID",
-          "name": "intel"
+          "name": "informasi intelijen"
         },
         {
           "lang": "fr-FR",
@@ -5665,31 +5665,31 @@
         },
         {
           "lang": "vi-VN",
-          "name": "phân loại"
+          "name": "mật"
         },
         {
           "lang": "zh-CN",
-          "name": "分类"
+          "name": "机密的"
         },
         {
           "lang": "hi-IN",
-          "name": "वर्गीकृत"
+          "name": "गोपनीय"
         },
         {
           "lang": "th-TH",
-          "name": "จัดประเภท"
+          "name": "เป็นความลับ"
         },
         {
           "lang": "tr-TR",
-          "name": "sınıflandırılmış"
+          "name": "gizli"
         },
         {
           "lang": "pt-BR",
-          "name": "classificado"
+          "name": "sigiloso"
         },
         {
           "lang": "de-DE",
-          "name": "klassifiziert"
+          "name": "geheim"
         },
         {
           "lang": "id-ID",
@@ -5755,43 +5755,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "нераскрытое дело"
+          "name": "давнее нераскрытое дело"
         },
         {
           "lang": "vi-VN",
-          "name": "trường hợp lạnh"
+          "name": "vụ án tồn đọng chưa được giải quyết"
         },
         {
           "lang": "zh-CN",
-          "name": "悬案"
+          "name": "积年悬案"
         },
         {
           "lang": "hi-IN",
-          "name": "ठंडा मामला"
+          "name": "पुराना अनसुलझा मामला"
         },
         {
           "lang": "th-TH",
-          "name": "กรณีเย็น"
+          "name": "คดีเก่าที่ยังไม่คลี่คลาย"
         },
         {
           "lang": "tr-TR",
-          "name": "çözülmemiş vaka"
+          "name": "eski çözülememiş dava"
         },
         {
           "lang": "pt-BR",
-          "name": "caso arquivado"
+          "name": "caso antigo não resolvido"
         },
         {
           "lang": "de-DE",
-          "name": "kalter Fall"
+          "name": "ungelöster Altfall"
         },
         {
           "lang": "id-ID",
-          "name": "kasus dingin"
+          "name": "kasus lama yang belum terpecahkan"
         },
         {
           "lang": "fr-FR",
-          "name": "affaire froide"
+          "name": "affaire ancienne non élucidée"
         }
       ]
     },
@@ -5802,15 +5802,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "открыть дело"
+          "name": "открытое дело"
         },
         {
           "lang": "vi-VN",
-          "name": "trường hợp mở"
+          "name": "vụ án đang mở"
         },
         {
           "lang": "zh-CN",
-          "name": "开箱"
+          "name": "未结案件"
         },
         {
           "lang": "hi-IN",
@@ -5830,7 +5830,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "offenes Gehäuse"
+          "name": "offener Fall"
         },
         {
           "lang": "id-ID",
@@ -5849,11 +5849,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "исследовать"
+          "name": "расследовать"
         },
         {
           "lang": "vi-VN",
-          "name": "khảo sát"
+          "name": "điều tra"
         },
         {
           "lang": "zh-CN",
@@ -6272,43 +6272,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "замерзать"
+          "name": "замри"
         },
         {
           "lang": "vi-VN",
-          "name": "đông cứng"
+          "name": "đứng im"
         },
         {
           "lang": "zh-CN",
-          "name": "冻结"
+          "name": "不许动"
         },
         {
           "lang": "hi-IN",
-          "name": "जमाना"
+          "name": "हिलो मत"
         },
         {
           "lang": "th-TH",
-          "name": "แช่แข็ง"
+          "name": "อย่าขยับ"
         },
         {
           "lang": "tr-TR",
-          "name": "dondurmak"
+          "name": "kıpırdama"
         },
         {
           "lang": "pt-BR",
-          "name": "congelar"
+          "name": "não se mexa"
         },
         {
           "lang": "de-DE",
-          "name": "einfrieren"
+          "name": "keine Bewegung"
         },
         {
           "lang": "id-ID",
-          "name": "membekukan"
+          "name": "jangan bergerak"
         },
         {
           "lang": "fr-FR",
-          "name": "geler"
+          "name": "ne bouge pas"
         }
       ]
     },
@@ -6691,7 +6691,7 @@
     {
       "id": 142,
       "name": "suspect armed",
-      "transcription": "[səˈspekt ɑːrmd]",
+      "transcription": "[ˈsʌspekt ɑːmd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6738,7 +6738,7 @@
     {
       "id": 143,
       "name": "suspect down",
-      "transcription": "[səˈspekt daʊn]",
+      "transcription": "[ˈsʌspekt daʊn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7827,7 +7827,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "số trường hợp"
+          "name": "số hồ sơ vụ án"
         },
         {
           "lang": "zh-CN",
@@ -7874,7 +7874,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "giám định y tế"
+          "name": "bác sĩ pháp y"
         },
         {
           "lang": "zh-CN",
@@ -7890,7 +7890,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "tabip"
+          "name": "adli tıp uzmanı"
         },
         {
           "lang": "pt-BR",
@@ -7929,7 +7929,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "चिकित्सक"
+          "name": "रोगविज्ञानी"
         },
         {
           "lang": "th-TH",
@@ -8109,7 +8109,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "luật sư quận"
+          "name": "công tố viên quận"
         },
         {
           "lang": "zh-CN",
@@ -8152,7 +8152,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "общественный защитник"
+          "name": "государственный защитник"
         },
         {
           "lang": "vi-VN",
@@ -8164,11 +8164,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सार्वजनिक रक्षक"
+          "name": "सरकारी बचाव वकील"
         },
         {
           "lang": "th-TH",
-          "name": "ผู้พิทักษ์สาธารณะ"
+          "name": "ทนายจำเลยที่รัฐจัดให้"
         },
         {
           "lang": "tr-TR",
@@ -8188,7 +8188,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "défenseur public"
+          "name": "avocat commis d'office"
         }
       ]
     },
@@ -8513,7 +8513,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "penyataan"
+          "name": "pernyataan"
         },
         {
           "lang": "fr-FR",
@@ -8532,7 +8532,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Tái tội"
+          "name": "tội khai man"
         },
         {
           "lang": "zh-CN",
@@ -8544,11 +8544,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "การเท็จ"
+          "name": "การให้การเท็จ"
         },
         {
           "lang": "tr-TR",
-          "name": "yalan"
+          "name": "yalan yere tanıklık"
         },
         {
           "lang": "pt-BR",
@@ -8642,7 +8642,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "sahtekar"
+          "name": "dolandırıcılık"
         },
         {
           "lang": "pt-BR",
@@ -8689,7 +8689,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "gasp"
+          "name": "haraç alma"
         },
         {
           "lang": "pt-BR",
@@ -9045,7 +9045,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "контрабанда"
+          "name": "контрабандный товар"
         },
         {
           "lang": "vi-VN",
@@ -9065,7 +9065,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "kaçak"
+          "name": "kaçak mal"
         },
         {
           "lang": "pt-BR",
@@ -9096,11 +9096,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "thuốc"
+          "name": "ma túy"
         },
         {
           "lang": "zh-CN",
-          "name": "药物"
+          "name": "毒品"
         },
         {
           "lang": "hi-IN",
@@ -9159,7 +9159,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "paketi"
+          "name": "paket"
         },
         {
           "lang": "pt-BR",
@@ -9175,7 +9175,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "emballer"
+          "name": "colis"
         }
       ]
     },
@@ -9186,7 +9186,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "отгрузка"
+          "name": "партия товара"
         },
         {
           "lang": "vi-VN",
@@ -9300,7 +9300,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "anlaşmak"
+          "name": "anlaşma"
         },
         {
           "lang": "pt-BR",
@@ -9308,7 +9308,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "handeln"
+          "name": "Geschäft"
         },
         {
           "lang": "id-ID",
@@ -9417,7 +9417,7 @@
     {
       "id": 200,
       "name": "suspect on run",
-      "transcription": "[səˈspekt ɑːn rʌn]",
+      "transcription": "[ˈsʌspekt ɒn rʌn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9437,7 +9437,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "สงสัยกำลังวิ่ง."
+          "name": "ผู้ต้องสงสัยกำลังหลบหนี"
         },
         {
           "lang": "tr-TR",
@@ -9605,7 +9605,7 @@
     {
       "id": 204,
       "name": "suspect apprehended",
-      "transcription": "[səˈspekt ˌæprəˈhendəd]",
+      "transcription": "[ˈsʌspekt ˌæprɪˈhendɪd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9660,7 +9660,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "trường hợp được giải quyết"
+          "name": "vụ án đã được phá"
         },
         {
           "lang": "zh-CN",
@@ -9672,7 +9672,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "กรณีแก้ไขแล้ว"
+          "name": "คลี่คลายคดีแล้ว"
         },
         {
           "lang": "tr-TR",
@@ -10263,7 +10263,7 @@
     {
       "id": 218,
       "name": "follow me",
-      "transcription": "[ˈfɑːləʊ]",
+      "transcription": "[ˈfɒləʊ miː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10310,7 +10310,7 @@
     {
       "id": 219,
       "name": "let’s move",
-      "transcription": "[muːv]",
+      "transcription": "[lets muːv]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10361,43 +10361,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "скопируйте это"
+          "name": "принято"
         },
         {
           "lang": "vi-VN",
-          "name": "sao chép cái đó"
+          "name": "đã rõ"
         },
         {
           "lang": "zh-CN",
-          "name": "复制那个"
+          "name": "收到"
         },
         {
           "lang": "hi-IN",
-          "name": "उस की नकल करें"
+          "name": "समझ गया"
         },
         {
           "lang": "th-TH",
-          "name": "คัดลอกสิ่งนั้น"
+          "name": "รับทราบ"
         },
         {
           "lang": "tr-TR",
-          "name": "şunu kopyala"
+          "name": "anlaşıldı"
         },
         {
           "lang": "pt-BR",
-          "name": "copie isso"
+          "name": "entendido"
         },
         {
           "lang": "de-DE",
-          "name": "kopiere das"
+          "name": "verstanden"
         },
         {
           "lang": "id-ID",
-          "name": "salin itu"
+          "name": "dimengerti"
         },
         {
           "lang": "fr-FR",
-          "name": "copie ça"
+          "name": "bien reçu"
         }
       ]
     },
@@ -10408,7 +10408,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "заметано"
+          "name": "понял, принято"
         },
         {
           "lang": "vi-VN",
@@ -10420,7 +10420,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "वह रोजर"
+          "name": "समझ गया"
         },
         {
           "lang": "th-TH",
@@ -10451,47 +10451,47 @@
     {
       "id": 222,
       "name": "over and out",
-      "transcription": "[ˈəʊvər aʊt]",
+      "transcription": "[ˈəʊvər ənd aʊt]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "снова и снова"
+          "name": "конец связи"
         },
         {
           "lang": "vi-VN",
-          "name": "hết lần này đến lần khác"
+          "name": "kết thúc liên lạc"
         },
         {
           "lang": "zh-CN",
-          "name": "一遍又一遍"
+          "name": "通话结束"
         },
         {
           "lang": "hi-IN",
-          "name": "बात पूरी की"
+          "name": "संचार समाप्त"
         },
         {
           "lang": "th-TH",
-          "name": "ซ้ำแล้วซ้ำเล่า"
+          "name": "จบการติดต่อ"
         },
         {
           "lang": "tr-TR",
-          "name": "defalarca"
+          "name": "iletişim tamam"
         },
         {
           "lang": "pt-BR",
-          "name": "mais e mais"
+          "name": "câmbio, desligo"
         },
         {
           "lang": "de-DE",
-          "name": "vorbei und raus"
+          "name": "Ende"
         },
         {
           "lang": "id-ID",
-          "name": "berulang-ulang"
+          "name": "komunikasi selesai"
         },
         {
           "lang": "fr-FR",
-          "name": "encore et encore"
+          "name": "terminé"
         }
       ]
     },
@@ -10502,50 +10502,50 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "десять четыре"
+          "name": "принято (радиокод)"
         },
         {
           "lang": "vi-VN",
-          "name": "mười bốn"
+          "name": "đã rõ (mã vô tuyến)"
         },
         {
           "lang": "zh-CN",
-          "name": "十点四"
+          "name": "收到（无线电代码）"
         },
         {
           "lang": "hi-IN",
-          "name": "दस चार"
+          "name": "समझ गया (रेडियो कोड)"
         },
         {
           "lang": "th-TH",
-          "name": "สิบสี่"
+          "name": "รับทราบ (รหัสวิทยุ)"
         },
         {
           "lang": "tr-TR",
-          "name": "on dört"
+          "name": "anlaşıldı (telsiz kodu)"
         },
         {
           "lang": "pt-BR",
-          "name": "dez quatro"
+          "name": "entendido (código de rádio)"
         },
         {
           "lang": "de-DE",
-          "name": "zehn vier"
+          "name": "verstanden (Funkcode)"
         },
         {
           "lang": "id-ID",
-          "name": "sepuluh empat"
+          "name": "dimengerti (kode radio)"
         },
         {
           "lang": "fr-FR",
-          "name": "dix quatre"
+          "name": "bien reçu (code radio)"
         }
       ]
     },
     {
       "id": 224,
       "name": "where’s suspect",
-      "transcription": "[səˈspekt]",
+      "transcription": "[weəz ˈsʌspekt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10592,7 +10592,7 @@
     {
       "id": 225,
       "name": "where’s victim",
-      "transcription": "[ˈvɪktɪm]",
+      "transcription": "[weəz ˈvɪktɪm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10639,7 +10639,7 @@
     {
       "id": 226,
       "name": "where’s gun",
-      "transcription": "[ɡʌn]",
+      "transcription": "[weəz ɡʌn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10874,7 +10874,7 @@
     {
       "id": 231,
       "name": "tell me what you saw",
-      "transcription": "[tel wʌt sɔː]",
+      "transcription": "[tel miː wɒt juː sɔː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10921,7 +10921,7 @@
     {
       "id": 232,
       "name": "what did you hear",
-      "transcription": "[wʌt dɪd hɪr]",
+      "transcription": "[wɒt dɪd juː hɪə]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10968,7 +10968,7 @@
     {
       "id": 233,
       "name": "don’t lie to me",
-      "transcription": "[ˈdəʊnt laɪ]",
+      "transcription": "[dəʊnt laɪ tə miː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -11015,7 +11015,7 @@
     {
       "id": 234,
       "name": "tell me truth",
-      "transcription": "[tel truːθ]",
+      "transcription": "[tel miː truːθ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -11156,7 +11156,7 @@
     {
       "id": 237,
       "name": "we have evidence",
-      "transcription": "[ˈevɪdəns]",
+      "transcription": "[wiː hæv ˈevɪdəns]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -11203,7 +11203,7 @@
     {
       "id": 238,
       "name": "we have witnesses",
-      "transcription": "[ˈwɪtnəsɪz]",
+      "transcription": "[wiː hæv ˈwɪtnəsɪz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -11250,27 +11250,27 @@
     {
       "id": 239,
       "name": "we have prints",
-      "transcription": "[ˈprɪnts]",
+      "transcription": "[wiː hæv prɪnts]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "у нас есть отпечатки"
+          "name": "у нас есть отпечатки пальцев"
         },
         {
           "lang": "vi-VN",
-          "name": "chúng tôi có bản in"
+          "name": "chúng tôi có dấu vân tay"
         },
         {
           "lang": "zh-CN",
-          "name": "我们有印刷品"
+          "name": "我们有指纹"
         },
         {
           "lang": "hi-IN",
-          "name": "हमारे पास प्रिंट हैं"
+          "name": "हमारे पास उँगलियों के निशान हैं"
         },
         {
           "lang": "th-TH",
-          "name": "เรามีลายพิมพ์"
+          "name": "เรามีลายนิ้วมือ"
         },
         {
           "lang": "tr-TR",
@@ -11278,15 +11278,15 @@
         },
         {
           "lang": "pt-BR",
-          "name": "temos estampas"
+          "name": "temos impressões digitais"
         },
         {
           "lang": "de-DE",
-          "name": "Wir haben Drucke"
+          "name": "wir haben Fingerabdrücke"
         },
         {
           "lang": "id-ID",
-          "name": "kami punya cetakan"
+          "name": "kami punya sidik jari"
         },
         {
           "lang": "fr-FR",
@@ -11297,7 +11297,7 @@
     {
       "id": 240,
       "name": "you’re under arrest",
-      "transcription": "[ˈʌndər əˈrest]",
+      "transcription": "[jʊər ˈʌndər əˈrest]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -11458,7 +11458,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "คุณมีสิทธิ์ที่จะมอบอำนาจ"
+          "name": "คุณมีสิทธิ์มีทนายความ"
         },
         {
           "lang": "tr-TR",
@@ -11474,7 +11474,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kamu punya hak untuk menjadi pengacara"
+          "name": "kamu berhak mendapatkan pengacara"
         },
         {
           "lang": "fr-FR",
@@ -11583,43 +11583,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "забронировать его"
+          "name": "оформить задержанного"
         },
         {
           "lang": "vi-VN",
-          "name": "đặt chỗ cho anh ấy"
+          "name": "làm thủ tục tiếp nhận người bị bắt"
         },
         {
           "lang": "zh-CN",
-          "name": "预订他"
+          "name": "办理拘捕登记"
         },
         {
           "lang": "hi-IN",
-          "name": "उसे बुक करो"
+          "name": "गिरफ़्तार व्यक्ति का पंजीकरण करना"
         },
         {
           "lang": "th-TH",
-          "name": "จองเขา"
+          "name": "ลงทะเบียนผู้ถูกจับกุม"
         },
         {
           "lang": "tr-TR",
-          "name": "ona rezervasyon yap"
+          "name": "gözaltı kaydını yapmak"
         },
         {
           "lang": "pt-BR",
-          "name": "reserve ele"
+          "name": "registrar o detido"
         },
         {
           "lang": "de-DE",
-          "name": "buche ihn"
+          "name": "den Festgenommenen registrieren"
         },
         {
           "lang": "id-ID",
-          "name": "pesan dia"
+          "name": "mencatat tersangka yang ditahan"
         },
         {
           "lang": "fr-FR",
-          "name": "réservez-le"
+          "name": "enregistrer la personne arrêtée"
         }
       ]
     },
@@ -11775,7 +11775,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "trường hợp được giải quyết"
+          "name": "vụ án đã được phá"
         },
         {
           "lang": "zh-CN",
@@ -11787,7 +11787,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "กรณีแก้ไขแล้ว"
+          "name": "คลี่คลายคดีแล้ว"
         },
         {
           "lang": "tr-TR",
@@ -12006,7 +12006,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "последние новости"
+          "name": "срочные новости"
         },
         {
           "lang": "vi-VN",
@@ -12049,7 +12049,7 @@
     {
       "id": 256,
       "name": "suspect found",
-      "transcription": "[səˈspekt faʊnd]",
+      "transcription": "[ˈsʌspekt faʊnd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -12163,7 +12163,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ปืนหายแล้ว"
+          "name": "พบปืนแล้ว"
         },
         {
           "lang": "tr-TR",
@@ -12179,7 +12179,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "senjata pulih"
+          "name": "senjata ditemukan"
         },
         {
           "lang": "fr-FR",
@@ -12433,7 +12433,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "câu chuyện hàng đầu"
+          "name": "tin chính"
         },
         {
           "lang": "zh-CN",
@@ -12449,7 +12449,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "en önemli hikaye"
+          "name": "manşet haber"
         },
         {
           "lang": "pt-BR",
@@ -12461,7 +12461,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "cerita teratas"
+          "name": "berita utama"
         },
         {
           "lang": "fr-FR",
@@ -12523,7 +12523,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "пойман на камеру"
+          "name": "попал на видеозапись"
         },
         {
           "lang": "vi-VN",
@@ -12570,7 +12570,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "отснятый материал выпущен"
+          "name": "видеозапись опубликована"
         },
         {
           "lang": "vi-VN",
@@ -12613,7 +12613,7 @@
     {
       "id": 268,
       "name": "suspect spotted",
-      "transcription": "[səˈspekt ˈspɑːtɪd]",
+      "transcription": "[ˈsʌspekt ˈspɒtɪd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -12660,7 +12660,7 @@
     {
       "id": 269,
       "name": "armed suspect",
-      "transcription": "[ɑːrmd səˈspekt]",
+      "transcription": "[ɑːmd ˈsʌspekt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -12852,11 +12852,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "новая разработка"
+          "name": "новый поворот событий"
         },
         {
           "lang": "vi-VN",
-          "name": "sự phát triển mới"
+          "name": "diễn biến mới"
         },
         {
           "lang": "zh-CN",
@@ -12880,7 +12880,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Neuentwicklung"
+          "name": "neue Entwicklung"
         },
         {
           "lang": "id-ID",
@@ -13036,7 +13036,7 @@
     {
       "id": 277,
       "name": "prime suspect",
-      "transcription": "[praɪm səˈspekt]",
+      "transcription": "[praɪm ˈsʌspekt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -13322,15 +13322,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "грязный полицейский"
+          "name": "продажный полицейский"
         },
         {
           "lang": "vi-VN",
-          "name": "cảnh sát bẩn thỉu"
+          "name": "cảnh sát tham nhũng"
         },
         {
           "lang": "zh-CN",
-          "name": "肮脏的警察"
+          "name": "腐败警察"
         },
         {
           "lang": "hi-IN",
@@ -13338,7 +13338,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ตำรวจสกปรก"
+          "name": "ตำรวจทุจริต"
         },
         {
           "lang": "tr-TR",
@@ -13350,7 +13350,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "dreckiger Polizist"
+          "name": "korrupter Polizist"
         },
         {
           "lang": "id-ID",
@@ -13358,7 +13358,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "sale flic"
+          "name": "flic véreux"
         }
       ]
     },
@@ -13369,43 +13369,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "внутренняя работа"
+          "name": "преступление с участием инсайдера"
         },
         {
           "lang": "vi-VN",
-          "name": "công việc nội bộ"
+          "name": "vụ án có người nội bộ tham gia"
         },
         {
           "lang": "zh-CN",
-          "name": "内部工作"
+          "name": "内鬼参与的犯罪"
         },
         {
           "lang": "hi-IN",
-          "name": "अंदर की नौकरी"
+          "name": "अंदरूनी व्यक्ति की मिलीभगत वाला अपराध"
         },
         {
           "lang": "th-TH",
-          "name": "งานภายใน"
+          "name": "อาชญากรรมที่มีคนในร่วมมือ"
         },
         {
           "lang": "tr-TR",
-          "name": "içeride iş"
+          "name": "içeriden birinin karıştığı suç"
         },
         {
           "lang": "pt-BR",
-          "name": "trabalho interno"
+          "name": "crime com participação de alguém de dentro"
         },
         {
           "lang": "de-DE",
-          "name": "Insider-Job"
+          "name": "Straftat mit Insiderbeteiligung"
         },
         {
           "lang": "id-ID",
-          "name": "pekerjaan di dalam"
+          "name": "kejahatan yang melibatkan orang dalam"
         },
         {
           "lang": "fr-FR",
-          "name": "travail à l'intérieur"
+          "name": "crime impliquant un complice interne"
         }
       ]
     },
@@ -13506,7 +13506,7 @@
     {
       "id": 287,
       "name": "close case",
-      "transcription": "[kloʊz keɪs]",
+      "transcription": "[kləʊz keɪs]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -14775,7 +14775,7 @@
     {
       "id": 314,
       "name": "be ready",
-      "transcription": "[ˈredɪ]",
+      "transcription": "[biː ˈredi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -14963,7 +14963,7 @@
     {
       "id": 318,
       "name": "be careful",
-      "transcription": "[ˈkerfl]",
+      "transcription": "[biː ˈkeəfəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -15621,7 +15621,7 @@
     {
       "id": 332,
       "name": "time’s up",
-      "transcription": "[ʌp]",
+      "transcription": "[taɪmz ʌp]",
       "translates": [
         {
           "lang": "ru-RU",
