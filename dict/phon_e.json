@@ -1216,7 +1216,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Échapper",
+          "name": "S'échapper",
           "nameA": ""
         }
       ]
@@ -1557,12 +1557,12 @@
         },
         {
           "lang": "th-TH",
-          "name": "การออกกำลังกาย",
+          "name": "แบบฝึกหัด",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Egzersiz",
+          "name": "Alıştırma",
           "nameA": ""
         },
         {
@@ -1643,7 +1643,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Attendre",
+          "name": "S'attendre à",
           "nameA": ""
         }
       ]

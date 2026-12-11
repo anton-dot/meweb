@@ -235,7 +235,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Garam",
+          "name": "Garasi",
           "nameA": ""
         },
         {
@@ -1257,7 +1257,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Hoşçakal",
+          "name": "Hoşça kal",
           "nameA": ""
         },
         {
@@ -1857,7 +1857,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "छोटी खीरा",
+          "name": "छोटा खीरा",
           "nameA": ""
         },
         {
@@ -2452,37 +2452,37 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Хихикать",
+          "name": "Хихиканье",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Cười khúc khích",
+          "name": "Tiếng cười khúc khích",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "咯咯笑",
+          "name": "咯咯笑声",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "खिसियाना",
+          "name": "खिलखिलाहट",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "หัวเราะคิกคัก",
+          "name": "เสียงหัวเราะคิกคัก",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Kıkırdamak",
+          "name": "Kıkırdama",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Rir",
+          "name": "Risadinha",
           "nameA": ""
         },
         {
@@ -2492,12 +2492,12 @@
         },
         {
           "lang": "id-ID",
-          "name": "Tertawa kecil",
+          "name": "Kikikan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Rire",
+          "name": "Petit rire",
           "nameA": ""
         }
       ]

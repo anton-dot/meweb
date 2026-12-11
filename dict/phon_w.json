@@ -88,7 +88,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "इंतज़ार",
+          "name": "इंतज़ार करना",
           "nameA": ""
         },
         {
@@ -179,7 +179,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Réveiller",
+          "name": "Se réveiller",
           "nameA": ""
         }
       ]
@@ -708,12 +708,12 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Giyinmek",
+          "name": "Giymek",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Vestir",
+          "name": "Usar",
           "nameA": ""
         },
         {
@@ -815,7 +815,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "网",
+          "name": "蜘蛛网",
           "nameA": ""
         },
         {
@@ -840,7 +840,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Netz",
+          "name": "Spinnennetz",
           "nameA": ""
         },
         {
@@ -1308,7 +1308,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जीत",
+          "name": "जीतना",
           "nameA": ""
         },
         {
@@ -1379,7 +1379,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Rüzgar",
+          "name": "Rüzgâr",
           "nameA": ""
         },
         {
@@ -2040,7 +2040,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "चिंता",
+          "name": "चिंता करना",
           "nameA": ""
         },
         {
@@ -2055,12 +2055,12 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Preocupar",
+          "name": "Preocupar-se",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Sorgen",
+          "name": "Sich Sorgen machen",
           "nameA": ""
         },
         {
@@ -2070,7 +2070,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Inquiéter",
+          "name": "S'inquiéter",
           "nameA": ""
         }
       ]
@@ -2736,7 +2736,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Bisikan",
+          "name": "Berbisik",
           "nameA": ""
         },
         {
@@ -2772,7 +2772,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सीटी",
+          "name": "सीटी बजाना",
           "nameA": ""
         },
         {

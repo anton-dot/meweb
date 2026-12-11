@@ -614,7 +614,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Áo vest"
+          "name": "Áo gi-lê"
         },
         {
           "lang": "zh-CN",
@@ -876,7 +876,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ตะไคร่น้ำ"
+          "name": "มอส"
         },
         {
           "lang": "tr-TR",
@@ -930,7 +930,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Geçiş"
+          "name": "Geçiş kartı"
         },
         {
           "lang": "pt-BR",
@@ -1310,7 +1310,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "центр"
+          "name": "Центр"
         },
         {
           "lang": "vi-VN",
@@ -1372,7 +1372,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अजवाइन"
+          "name": "सेलरी"
         },
         {
           "lang": "th-TH",
@@ -1476,7 +1476,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ละครสัตว์"
+          "name": "คณะละครสัตว์"
         },
         {
           "lang": "tr-TR",
@@ -1764,7 +1764,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Đá"
+          "name": "Nước đá"
         },
         {
           "lang": "zh-CN",
@@ -1830,7 +1830,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Kalem"
+          "name": "Kurşun kalem"
         },
         {
           "lang": "pt-BR",
@@ -2072,7 +2072,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सुनो"
+          "name": "सुनना"
         },
         {
           "lang": "th-TH",
@@ -2122,7 +2122,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सीटी"
+          "name": "सीटी बजाना"
         },
         {
           "lang": "th-TH",

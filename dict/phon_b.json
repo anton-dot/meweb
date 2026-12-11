@@ -2310,7 +2310,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Кусочек"
+          "name": "Немного"
         },
         {
           "lang": "vi-VN",
@@ -3010,7 +3010,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Ботинок"
+          "name": "Сапог"
         },
         {
           "lang": "vi-VN",
@@ -3022,7 +3022,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जूता"
+          "name": "बूट"
         },
         {
           "lang": "th-TH",
@@ -3942,7 +3942,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Bata"
+          "name": "Batu bata"
         },
         {
           "lang": "fr-FR",
@@ -5084,7 +5084,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Bóia"
+          "name": "Boia"
         },
         {
           "lang": "de-DE",
