@@ -683,12 +683,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Головоломка",
+          "name": "Пазл",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Câu đố",
+          "name": "Trò chơi ghép hình",
           "nameA": ""
         },
         {
@@ -698,17 +698,17 @@
         },
         {
           "lang": "hi-IN",
-          "name": "पहेली",
+          "name": "जिगसॉ पहेली",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ปริศนา",
+          "name": "จิ๊กซอว์",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Bulmaca",
+          "name": "Yapboz",
           "nameA": ""
         },
         {
@@ -723,7 +723,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Teka-teki",
+          "name": "Puzzle",
           "nameA": ""
         },
         {

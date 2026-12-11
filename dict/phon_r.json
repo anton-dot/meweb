@@ -164,11 +164,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Bộ tản nhiệt"
+          "name": "Bộ tản nhiệt sưởi ấm"
         },
         {
           "lang": "zh-CN",
-          "name": "散热器"
+          "name": "暖气片"
         },
         {
           "lang": "hi-IN",
@@ -176,7 +176,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "หม้อน้ำ"
+          "name": "เครื่องทำความร้อนแบบหม้อน้ำ"
         },
         {
           "lang": "tr-TR",
@@ -192,7 +192,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Radiator"
+          "name": "Radiator pemanas"
         },
         {
           "lang": "fr-FR",
@@ -768,19 +768,19 @@
         },
         {
           "lang": "zh-CN",
-          "name": "记录"
+          "name": "录音"
         },
         {
           "lang": "hi-IN",
-          "name": "रिकॉर्ड"
+          "name": "ध्वनि रिकॉर्डिंग"
         },
         {
           "lang": "th-TH",
-          "name": "บันทึก"
+          "name": "เสียงบันทึก"
         },
         {
           "lang": "tr-TR",
-          "name": "Kayıt"
+          "name": "Ses kaydı"
         },
         {
           "lang": "pt-BR",
@@ -864,11 +864,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Phản chiếu"
+          "name": "Hình ảnh phản chiếu"
         },
         {
           "lang": "zh-CN",
-          "name": "反射"
+          "name": "倒影"
         },
         {
           "lang": "hi-IN",
@@ -884,11 +884,11 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Reflexões"
+          "name": "Reflexos"
         },
         {
           "lang": "de-DE",
-          "name": "Reflexionen"
+          "name": "Spiegelbilder"
         },
         {
           "lang": "id-ID",
@@ -896,7 +896,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Réflexions"
+          "name": "Reflets"
         }
       ]
     },
@@ -988,7 +988,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Erinnern"
+          "name": "Jemanden erinnern"
         },
         {
           "lang": "id-ID",
@@ -1468,7 +1468,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "米饭"
+          "name": "大米"
         },
         {
           "lang": "hi-IN",
@@ -2234,7 +2234,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Sala"
+          "name": "Cômodo"
         },
         {
           "lang": "de-DE",
@@ -3742,7 +3742,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Burung nuri"
+          "name": "Burung bayan"
         },
         {
           "lang": "fr-FR",

@@ -3001,52 +3001,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Воротник",
+          "name": "Ошейник",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Cổ áo",
+          "name": "Vòng cổ thú cưng",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "衣领",
+          "name": "宠物项圈",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "कॉलर",
+          "name": "पालतू जानवर का पट्टा",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ปกเสื้อ",
+          "name": "ปลอกคอสัตว์เลี้ยง",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Yaka",
+          "name": "Hayvan tasması",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Colarinho",
+          "name": "Coleira",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Kragen",
+          "name": "Halsband",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Kerah",
+          "name": "Kalung hewan peliharaan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Col",
+          "name": "Collier pour animaux",
           "nameA": ""
         }
       ]
