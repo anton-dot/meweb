@@ -10,7 +10,43 @@
   "Translations": [
     {
       "lang": "ru-RU",
-      "name": "test"
+      "name": "Общие слова из песен"
+    },
+    {
+      "lang": "vi-VN",
+      "name": "Từ vựng phổ biến trong bài hát"
+    },
+    {
+      "lang": "zh-CN",
+      "name": "歌曲常用词汇"
+    },
+    {
+      "lang": "hi-IN",
+      "name": "गीतों के सामान्य शब्द"
+    },
+    {
+      "lang": "th-TH",
+      "name": "คำศัพท์ทั่วไปในเพลง"
+    },
+    {
+      "lang": "tr-TR",
+      "name": "Şarkılarda sık kullanılan kelimeler"
+    },
+    {
+      "lang": "pt-BR",
+      "name": "Palavras comuns em canções"
+    },
+    {
+      "lang": "de-DE",
+      "name": "Häufige Wörter in Liedern"
+    },
+    {
+      "lang": "id-ID",
+      "name": "Kosakata umum dalam lagu"
+    },
+    {
+      "lang": "fr-FR",
+      "name": "Mots courants dans les chansons"
     }
   ],
   "items": [
@@ -444,11 +480,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "целовать"
+          "name": "Поцелуй"
         },
         {
           "lang": "vi-VN",
-          "name": "hôn"
+          "name": "Nụ hôn"
         },
         {
           "lang": "zh-CN",
@@ -464,11 +500,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "öpücük"
+          "name": "Öpücük"
         },
         {
           "lang": "pt-BR",
-          "name": "beijo"
+          "name": "Beijo"
         },
         {
           "lang": "de-DE",
@@ -476,11 +512,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "ciuman"
+          "name": "Ciuman"
         },
         {
           "lang": "fr-FR",
-          "name": "baiser"
+          "name": "Baiser"
         }
       ]
     },
@@ -503,7 +539,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "चिल्लाना"
+          "name": "रोना"
         },
         {
           "lang": "th-TH",
@@ -558,7 +594,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "gülümsemek"
+          "name": "Gülümseme"
         },
         {
           "lang": "pt-BR",
@@ -566,7 +602,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "lächeln"
+          "name": "Lächeln"
         },
         {
           "lang": "id-ID",
@@ -632,11 +668,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "надеяться"
+          "name": "Надежда"
         },
         {
           "lang": "vi-VN",
-          "name": "mong"
+          "name": "Niềm hy vọng"
         },
         {
           "lang": "zh-CN",
@@ -648,15 +684,15 @@
         },
         {
           "lang": "th-TH",
-          "name": "หวัง"
+          "name": "ความหวัง"
         },
         {
           "lang": "tr-TR",
-          "name": "umut"
+          "name": "Umut"
         },
         {
           "lang": "pt-BR",
-          "name": "ter esperança"
+          "name": "Esperança"
         },
         {
           "lang": "de-DE",
@@ -664,11 +700,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "harapan"
+          "name": "Harapan"
         },
         {
           "lang": "fr-FR",
-          "name": "espoir"
+          "name": "Espoir"
         }
       ]
     },
@@ -805,7 +841,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "lampu"
+          "name": "Cahaya"
         },
         {
           "lang": "fr-FR",
@@ -820,15 +856,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "темный"
+          "name": "Темнота"
         },
         {
           "lang": "vi-VN",
-          "name": "tối tăm"
+          "name": "Bóng tối"
         },
         {
           "lang": "zh-CN",
-          "name": "黑暗的"
+          "name": "黑暗"
         },
         {
           "lang": "hi-IN",
@@ -836,27 +872,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "มืด"
+          "name": "ความมืด"
         },
         {
           "lang": "tr-TR",
-          "name": "karanlık"
+          "name": "Karanlık"
         },
         {
           "lang": "pt-BR",
-          "name": "escuro"
+          "name": "Escuridão"
         },
         {
           "lang": "de-DE",
-          "name": "dunkel"
+          "name": "Dunkelheit"
         },
         {
           "lang": "id-ID",
-          "name": "gelap"
+          "name": "Kegelapan"
         },
         {
           "lang": "fr-FR",
-          "name": "sombre"
+          "name": "Obscurité"
         }
       ]
     },
@@ -867,15 +903,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "светить"
+          "name": "Блеск"
         },
         {
           "lang": "vi-VN",
-          "name": "chiếu sáng"
+          "name": "Ánh sáng lấp lánh"
         },
         {
           "lang": "zh-CN",
-          "name": "闪耀"
+          "name": "光泽"
         },
         {
           "lang": "hi-IN",
@@ -883,15 +919,15 @@
         },
         {
           "lang": "th-TH",
-          "name": "ส่องแสง"
+          "name": "ความแวววาว"
         },
         {
           "lang": "tr-TR",
-          "name": "parlamak"
+          "name": "Parlaklık"
         },
         {
           "lang": "pt-BR",
-          "name": "brilhar"
+          "name": "Brilho"
         },
         {
           "lang": "de-DE",
@@ -899,11 +935,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "bersinar"
+          "name": "Kilau"
         },
         {
           "lang": "fr-FR",
-          "name": "briller"
+          "name": "Éclat"
         }
       ]
     },
@@ -914,11 +950,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "гореть"
+          "name": "Ожог"
         },
         {
           "lang": "vi-VN",
-          "name": "đốt cháy"
+          "name": "Vết bỏng"
         },
         {
           "lang": "zh-CN",
@@ -926,31 +962,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जलाना"
+          "name": "जलने का घाव"
         },
         {
           "lang": "th-TH",
-          "name": "เผา"
+          "name": "แผลไหม้"
         },
         {
           "lang": "tr-TR",
-          "name": "yakmak"
+          "name": "Yanık"
         },
         {
           "lang": "pt-BR",
-          "name": "queimar"
+          "name": "Queimadura"
         },
         {
           "lang": "de-DE",
-          "name": "brennen"
+          "name": "Verbrennung"
         },
         {
           "lang": "id-ID",
-          "name": "membakar"
+          "name": "Luka bakar"
         },
         {
           "lang": "fr-FR",
-          "name": "brûler"
+          "name": "Brûlure"
         }
       ]
     },
@@ -1447,7 +1483,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ที่รัก"
+          "name": "ทารก"
         },
         {
           "lang": "tr-TR",
@@ -1463,7 +1499,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Sayang"
+          "name": "Bayi"
         },
         {
           "lang": "fr-FR",
@@ -1482,7 +1518,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "ngọt "
+          "name": "ngọt"
         },
         {
           "lang": "zh-CN",
@@ -1490,7 +1526,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मिठाई"
+          "name": "मीठा"
         },
         {
           "lang": "th-TH",
@@ -1627,7 +1663,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "荒野"
+          "name": "野生的"
         },
         {
           "lang": "hi-IN",
@@ -1760,11 +1796,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "бесплатно"
+          "name": "Свободный"
         },
         {
           "lang": "vi-VN",
-          "name": "miễn phí"
+          "name": "Tự do"
         },
         {
           "lang": "zh-CN",
@@ -1776,27 +1812,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "ฟรี"
+          "name": "อิสระ"
         },
         {
           "lang": "tr-TR",
-          "name": "özgür"
+          "name": "Özgür"
         },
         {
           "lang": "pt-BR",
-          "name": "livre"
+          "name": "Livre"
         },
         {
           "lang": "de-DE",
-          "name": "frei"
+          "name": "Frei"
         },
         {
           "lang": "id-ID",
-          "name": "bebas"
+          "name": "Bebas"
         },
         {
           "lang": "fr-FR",
-          "name": "gratuit"
+          "name": "Libre"
         }
       ]
     },
@@ -1854,15 +1890,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "падать"
+          "name": "Падение"
         },
         {
           "lang": "vi-VN",
-          "name": "ngã"
+          "name": "Cú ngã"
         },
         {
           "lang": "zh-CN",
-          "name": "落下"
+          "name": "跌落"
         },
         {
           "lang": "hi-IN",
@@ -1870,27 +1906,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "ตก"
+          "name": "การล้ม"
         },
         {
           "lang": "tr-TR",
-          "name": "düşmek"
+          "name": "Düşüş"
         },
         {
           "lang": "pt-BR",
-          "name": "cair"
+          "name": "Queda"
         },
         {
           "lang": "de-DE",
-          "name": "fallen"
+          "name": "Sturz"
         },
         {
           "lang": "id-ID",
-          "name": "jatuh"
+          "name": "Jatuh"
         },
         {
           "lang": "fr-FR",
-          "name": "automne"
+          "name": "Chute"
         }
       ]
     },
@@ -1901,11 +1937,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "рост"
+          "name": "Подъём"
         },
         {
           "lang": "vi-VN",
-          "name": "tăng lên"
+          "name": "Sự đi lên"
         },
         {
           "lang": "zh-CN",
@@ -1913,31 +1949,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "उठना"
+          "name": "उठान"
         },
         {
           "lang": "th-TH",
-          "name": "ลุกขึ้น"
+          "name": "การเพิ่มขึ้น"
         },
         {
           "lang": "tr-TR",
-          "name": "yükselmek"
+          "name": "Yükseliş"
         },
         {
           "lang": "pt-BR",
-          "name": "ascender"
+          "name": "Ascensão"
         },
         {
           "lang": "de-DE",
-          "name": "erheben"
+          "name": "Anstieg"
         },
         {
           "lang": "id-ID",
-          "name": "bangkit"
+          "name": "Kenaikan"
         },
         {
           "lang": "fr-FR",
-          "name": "augmenter"
+          "name": "Montée"
         }
       ]
     },
@@ -1948,11 +1984,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "трогать"
+          "name": "Прикосновение"
         },
         {
           "lang": "vi-VN",
-          "name": "chạm"
+          "name": "Sự chạm vào"
         },
         {
           "lang": "zh-CN",
@@ -1960,31 +1996,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "छूना"
+          "name": "स्पर्श"
         },
         {
           "lang": "th-TH",
-          "name": "สัมผัส"
+          "name": "การสัมผัส"
         },
         {
           "lang": "tr-TR",
-          "name": "dokunmak"
+          "name": "Dokunuş"
         },
         {
           "lang": "pt-BR",
-          "name": "tocar"
+          "name": "Toque"
         },
         {
           "lang": "de-DE",
-          "name": "berühren"
+          "name": "Berührung"
         },
         {
           "lang": "id-ID",
-          "name": "menyentuh"
+          "name": "Sentuhan"
         },
         {
           "lang": "fr-FR",
-          "name": "touche"
+          "name": "Contact"
         }
       ]
     },
@@ -2031,7 +2067,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "prise"
+          "name": "Tenir"
         }
       ]
     },
@@ -2042,7 +2078,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "полагать"
+          "name": "Верить"
         },
         {
           "lang": "vi-VN",
@@ -2054,7 +2090,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "विश्वास"
+          "name": "विश्वास करना"
         },
         {
           "lang": "th-TH",
@@ -2219,7 +2255,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "viens"
+          "name": "Venir"
         }
       ]
     },
@@ -2324,11 +2360,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "танцевать"
+          "name": "Танец"
         },
         {
           "lang": "vi-VN",
-          "name": "nhảy"
+          "name": "Điệu nhảy"
         },
         {
           "lang": "zh-CN",
@@ -2340,27 +2376,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "เต้นรำ"
+          "name": "การเต้นรำ"
         },
         {
           "lang": "tr-TR",
-          "name": "dans"
+          "name": "Dans"
         },
         {
           "lang": "pt-BR",
-          "name": "dança"
+          "name": "Dança"
         },
         {
           "lang": "de-DE",
-          "name": "tanzen"
+          "name": "Tanz"
         },
         {
           "lang": "id-ID",
-          "name": "menari"
+          "name": "Tarian"
         },
         {
           "lang": "fr-FR",
-          "name": "danse"
+          "name": "Danse"
         }
       ]
     },
@@ -2383,7 +2419,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "गाओ"
+          "name": "गाना"
         },
         {
           "lang": "th-TH",
@@ -2430,7 +2466,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सुनो"
+          "name": "सुनना"
         },
         {
           "lang": "th-TH",
@@ -2512,43 +2548,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "шепот"
+          "name": "Шёпот"
         },
         {
           "lang": "vi-VN",
-          "name": "thì thầm"
+          "name": "Tiếng thì thầm"
         },
         {
           "lang": "zh-CN",
-          "name": "耳语"
+          "name": "低语"
         },
         {
           "lang": "hi-IN",
-          "name": "फुसफुसाना"
+          "name": "फुसफुसाहट"
         },
         {
           "lang": "th-TH",
-          "name": "กระซิบ"
+          "name": "เสียงกระซิบ"
         },
         {
           "lang": "tr-TR",
-          "name": "fısıltı"
+          "name": "Fısıltı"
         },
         {
           "lang": "pt-BR",
-          "name": "sussurrar"
+          "name": "Sussurro"
         },
         {
           "lang": "de-DE",
-          "name": "flüstern"
+          "name": "Flüstern"
         },
         {
           "lang": "id-ID",
-          "name": "berbisik"
+          "name": "Bisikan"
         },
         {
           "lang": "fr-FR",
-          "name": "chuchoter"
+          "name": "Murmure"
         }
       ]
     },
@@ -2559,31 +2595,31 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "вызов"
+          "name": "Телефонный звонок"
         },
         {
           "lang": "vi-VN",
-          "name": "gọi "
+          "name": "Cuộc gọi"
         },
         {
           "lang": "zh-CN",
-          "name": "称呼"
+          "name": "电话"
         },
         {
           "lang": "hi-IN",
-          "name": "पुकारना"
+          "name": "फ़ोन कॉल"
         },
         {
           "lang": "th-TH",
-          "name": "เรียก"
+          "name": "การโทร"
         },
         {
           "lang": "tr-TR",
-          "name": "Arama"
+          "name": "Telefon araması"
         },
         {
           "lang": "pt-BR",
-          "name": "chamar"
+          "name": "Ligação telefônica"
         },
         {
           "lang": "de-DE",
@@ -2591,11 +2627,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "panggilan"
+          "name": "Panggilan telepon"
         },
         {
           "lang": "fr-FR",
-          "name": "appel"
+          "name": "Appel téléphonique"
         }
       ]
     },
@@ -2626,7 +2662,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Unutma"
+          "name": "Hatırlamak"
         },
         {
           "lang": "pt-BR",
@@ -2634,7 +2670,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "erinnern"
+          "name": "Sich erinnern"
         },
         {
           "lang": "id-ID",
@@ -2642,7 +2678,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "souviens-toi"
+          "name": "Se souvenir"
         }
       ]
     },
@@ -2665,7 +2701,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "भूल जाओ"
+          "name": "भूलना"
         },
         {
           "lang": "th-TH",
@@ -2736,7 +2772,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "pense"
+          "name": "Penser"
         }
       ]
     },
@@ -2802,11 +2838,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "寻找"
+          "name": "找到"
         },
         {
           "lang": "hi-IN",
-          "name": "खोजो"
+          "name": "ढूँढ़ पाना"
         },
         {
           "lang": "th-TH",
@@ -2845,7 +2881,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "thua"
+          "name": "Mất"
         },
         {
           "lang": "zh-CN",
@@ -2908,7 +2944,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "istek"
+          "name": "İstemek"
         },
         {
           "lang": "pt-BR",
@@ -2935,11 +2971,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "нуждаться"
+          "name": "Потребность"
         },
         {
           "lang": "vi-VN",
-          "name": "nhu cầu"
+          "name": "Nhu cầu"
         },
         {
           "lang": "zh-CN",
@@ -2955,23 +2991,23 @@
         },
         {
           "lang": "tr-TR",
-          "name": "ihtiyaç"
+          "name": "İhtiyaç"
         },
         {
           "lang": "pt-BR",
-          "name": "precisar"
+          "name": "Necessidade"
         },
         {
           "lang": "de-DE",
-          "name": "brauchen"
+          "name": "Bedarf"
         },
         {
           "lang": "id-ID",
-          "name": "membutuhkan"
+          "name": "Kebutuhan"
         },
         {
           "lang": "fr-FR",
-          "name": "besoin"
+          "name": "Besoin"
         }
       ]
     },
@@ -3096,7 +3132,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "kale"
+          "name": "Tutmak"
         },
         {
           "lang": "pt-BR",
@@ -3123,11 +3159,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "перерыв"
+          "name": "Перерыв"
         },
         {
           "lang": "vi-VN",
-          "name": "phá vỡ"
+          "name": "Giờ nghỉ"
         },
         {
           "lang": "zh-CN",
@@ -3135,31 +3171,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "तोड़ना"
+          "name": "अवकाश"
         },
         {
           "lang": "th-TH",
-          "name": "หยุดพัก"
+          "name": "ช่วงพัก"
         },
         {
           "lang": "tr-TR",
-          "name": "kırmak"
+          "name": "Mola"
         },
         {
           "lang": "pt-BR",
-          "name": "quebrar"
+          "name": "Pausa"
         },
         {
           "lang": "de-DE",
-          "name": "brechen"
+          "name": "Pause"
         },
         {
           "lang": "id-ID",
-          "name": "merusak"
+          "name": "Jeda"
         },
         {
           "lang": "fr-FR",
-          "name": "casser"
+          "name": "Pause"
         }
       ]
     },
@@ -3217,15 +3253,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "изменять"
+          "name": "Изменение"
         },
         {
           "lang": "vi-VN",
-          "name": "thay đổi"
+          "name": "Sự thay đổi"
         },
         {
           "lang": "zh-CN",
-          "name": "改变"
+          "name": "变化"
         },
         {
           "lang": "hi-IN",
@@ -3233,27 +3269,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "เปลี่ยน"
+          "name": "การเปลี่ยนแปลง"
         },
         {
           "lang": "tr-TR",
-          "name": "değiştirmek"
+          "name": "Değişim"
         },
         {
           "lang": "pt-BR",
-          "name": "mudar"
+          "name": "Mudança"
         },
         {
           "lang": "de-DE",
-          "name": "ändern"
+          "name": "Veränderung"
         },
         {
           "lang": "id-ID",
-          "name": "mengubah"
+          "name": "Perubahan"
         },
         {
           "lang": "fr-FR",
-          "name": "changement"
+          "name": "Changement"
         }
       ]
     },
@@ -3264,15 +3300,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "повернуть"
+          "name": "Поворот"
         },
         {
           "lang": "vi-VN",
-          "name": "xoay"
+          "name": "Chỗ rẽ"
         },
         {
           "lang": "zh-CN",
-          "name": "转动"
+          "name": "转弯"
         },
         {
           "lang": "hi-IN",
@@ -3280,27 +3316,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "เปลี่ยน"
+          "name": "ทางเลี้ยว"
         },
         {
           "lang": "tr-TR",
-          "name": "dönüş"
+          "name": "Dönüş"
         },
         {
           "lang": "pt-BR",
-          "name": "vez"
+          "name": "Curva"
         },
         {
           "lang": "de-DE",
-          "name": "drehen"
+          "name": "Wendung"
         },
         {
           "lang": "id-ID",
-          "name": "berbelok"
+          "name": "Belokan"
         },
         {
           "lang": "fr-FR",
-          "name": "tourner"
+          "name": "Virage"
         }
       ]
     },
@@ -3323,7 +3359,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "इंतज़ार"
+          "name": "इंतज़ार करना"
         },
         {
           "lang": "th-TH",
@@ -3335,7 +3371,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "espere"
+          "name": "Esperar"
         },
         {
           "lang": "de-DE",
@@ -3343,11 +3379,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "Tunggu"
+          "name": "Menunggu"
         },
         {
           "lang": "fr-FR",
-          "name": "attendez"
+          "name": "Attendre"
         }
       ]
     },
@@ -3358,11 +3394,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "двигаться"
+          "name": "Движение"
         },
         {
           "lang": "vi-VN",
-          "name": "di chuyển"
+          "name": "Sự di chuyển"
         },
         {
           "lang": "zh-CN",
@@ -3370,31 +3406,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कदम"
+          "name": "गति"
         },
         {
           "lang": "th-TH",
-          "name": "เคลื่อนไหว"
+          "name": "การเคลื่อนไหว"
         },
         {
           "lang": "tr-TR",
-          "name": "taşınmak"
+          "name": "Hareket"
         },
         {
           "lang": "pt-BR",
-          "name": "mover"
+          "name": "Movimento"
         },
         {
           "lang": "de-DE",
-          "name": "bewegen"
+          "name": "Bewegung"
         },
         {
           "lang": "id-ID",
-          "name": "bergerak"
+          "name": "Gerakan"
         },
         {
           "lang": "fr-FR",
-          "name": "se déplacer"
+          "name": "Mouvement"
         }
       ]
     },
@@ -3405,11 +3441,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "начинать"
+          "name": "Начало"
         },
         {
           "lang": "vi-VN",
-          "name": "bắt đầu"
+          "name": "Sự bắt đầu"
         },
         {
           "lang": "zh-CN",
@@ -3417,31 +3453,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "शुरू"
+          "name": "शुरुआत"
         },
         {
           "lang": "th-TH",
-          "name": "เริ่ม"
+          "name": "จุดเริ่มต้น"
         },
         {
           "lang": "tr-TR",
-          "name": "başlangıç"
+          "name": "Başlangıç"
         },
         {
           "lang": "pt-BR",
-          "name": "começar"
+          "name": "Início"
         },
         {
           "lang": "de-DE",
-          "name": "Start"
+          "name": "Anfang"
         },
         {
           "lang": "id-ID",
-          "name": "awal"
+          "name": "Awal"
         },
         {
           "lang": "fr-FR",
-          "name": "commencer"
+          "name": "Début"
         }
       ]
     },
@@ -3511,7 +3547,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "शुरू"
+          "name": "शुरू करना"
         },
         {
           "lang": "th-TH",
@@ -3546,11 +3582,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "заканчивать"
+          "name": "Завершение"
         },
         {
           "lang": "vi-VN",
-          "name": "hoàn thành"
+          "name": "Sự kết thúc"
         },
         {
           "lang": "zh-CN",
@@ -3558,31 +3594,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "खत्म करना"
+          "name": "समापन"
         },
         {
           "lang": "th-TH",
-          "name": "เสร็จ"
+          "name": "การสิ้นสุด"
         },
         {
           "lang": "tr-TR",
-          "name": "sona ermek"
+          "name": "Bitiş"
         },
         {
           "lang": "pt-BR",
-          "name": "terminar"
+          "name": "Conclusão"
         },
         {
           "lang": "de-DE",
-          "name": "beenden"
+          "name": "Abschluss"
         },
         {
           "lang": "id-ID",
-          "name": "menyelesaikan"
+          "name": "Penyelesaian"
         },
         {
           "lang": "fr-FR",
-          "name": "finition"
+          "name": "Fin"
         }
       ]
     },
@@ -3593,43 +3629,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "жить"
+          "name": "Жить"
         },
         {
           "lang": "vi-VN",
-          "name": "sống"
+          "name": "Sống"
         },
         {
           "lang": "zh-CN",
-          "name": "居住"
+          "name": "生活"
         },
         {
           "lang": "hi-IN",
-          "name": "रहना"
+          "name": "जीना"
         },
         {
           "lang": "th-TH",
-          "name": "สด"
+          "name": "ใช้ชีวิต"
         },
         {
           "lang": "tr-TR",
-          "name": "canlı"
+          "name": "Yaşamak"
         },
         {
           "lang": "pt-BR",
-          "name": "ao vivo"
+          "name": "Viver"
         },
         {
           "lang": "de-DE",
-          "name": "live"
+          "name": "Leben"
         },
         {
           "lang": "id-ID",
-          "name": "hidup"
+          "name": "Hidup"
         },
         {
           "lang": "fr-FR",
-          "name": "en direct"
+          "name": "Vivre"
         }
       ]
     },
@@ -3750,7 +3786,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "หน่วยความจำ"
+          "name": "ความทรงจำ"
         },
         {
           "lang": "tr-TR",
@@ -3813,7 +3849,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "merasa"
+          "name": "Perasaan"
         },
         {
           "lang": "fr-FR",
@@ -3887,7 +3923,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सपने देखने"
+          "name": "सपने देखने वाला"
         },
         {
           "lang": "th-TH",
@@ -4063,15 +4099,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ложь"
+          "name": "Ложь"
         },
         {
           "lang": "vi-VN",
-          "name": "nói dối"
+          "name": "Lời nói dối"
         },
         {
           "lang": "zh-CN",
-          "name": "说谎"
+          "name": "谎言"
         },
         {
           "lang": "hi-IN",
@@ -4079,15 +4115,15 @@
         },
         {
           "lang": "th-TH",
-          "name": "โกหก"
+          "name": "คำโกหก"
         },
         {
           "lang": "tr-TR",
-          "name": "yalan"
+          "name": "Yalan"
         },
         {
           "lang": "pt-BR",
-          "name": "mentira"
+          "name": "Mentira"
         },
         {
           "lang": "de-DE",
@@ -4095,11 +4131,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "berbohong"
+          "name": "Kebohongan"
         },
         {
           "lang": "fr-FR",
-          "name": "mensonge"
+          "name": "Mensonge"
         }
       ]
     },
@@ -4157,11 +4193,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "обещать"
+          "name": "Обещание"
         },
         {
           "lang": "vi-VN",
-          "name": "hứa"
+          "name": "Lời hứa"
         },
         {
           "lang": "zh-CN",
@@ -4173,27 +4209,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "สัญญา"
+          "name": "คำสัญญา"
         },
         {
           "lang": "tr-TR",
-          "name": "söz"
+          "name": "Söz"
         },
         {
           "lang": "pt-BR",
-          "name": "promessa"
+          "name": "Promessa"
         },
         {
           "lang": "de-DE",
-          "name": "versprechen"
+          "name": "Versprechen"
         },
         {
           "lang": "id-ID",
-          "name": "janji"
+          "name": "Janji"
         },
         {
           "lang": "fr-FR",
-          "name": "promesse"
+          "name": "Promesse"
         }
       ]
     },
@@ -4349,7 +4385,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "trang chủ"
+          "name": "Nhà"
         },
         {
           "lang": "zh-CN",
@@ -4373,7 +4409,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "heim"
+          "name": "Zuhause"
         },
         {
           "lang": "id-ID",
@@ -4956,43 +4992,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "бить"
+          "name": "Музыкальный бит"
         },
         {
           "lang": "vi-VN",
-          "name": "tiết tấu"
+          "name": "Nhịp nhạc"
         },
         {
           "lang": "zh-CN",
-          "name": "打"
+          "name": "节拍"
         },
         {
           "lang": "hi-IN",
-          "name": "मारो"
+          "name": "ताल"
         },
         {
           "lang": "th-TH",
-          "name": "ตี"
+          "name": "จังหวะดนตรี"
         },
         {
           "lang": "tr-TR",
-          "name": "vurmak"
+          "name": "Ritim"
         },
         {
           "lang": "pt-BR",
-          "name": "bater"
+          "name": "Batida"
         },
         {
           "lang": "de-DE",
-          "name": "schlagen"
+          "name": "Beat"
         },
         {
           "lang": "id-ID",
-          "name": "mengalahkan"
+          "name": "Ketukan"
         },
         {
           "lang": "fr-FR",
-          "name": "battre"
+          "name": "Battement"
         }
       ]
     },
@@ -5027,7 +5063,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "guitarra"
+          "name": "Guitarra"
         },
         {
           "lang": "de-DE",
@@ -5109,7 +5145,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "राग"
+          "name": "धुन"
         },
         {
           "lang": "th-TH",
@@ -5332,11 +5368,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "трогать"
+          "name": "Прикосновение"
         },
         {
           "lang": "vi-VN",
-          "name": "chạm"
+          "name": "Sự chạm vào"
         },
         {
           "lang": "zh-CN",
@@ -5344,31 +5380,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "छूना"
+          "name": "स्पर्श"
         },
         {
           "lang": "th-TH",
-          "name": "สัมผัส"
+          "name": "การสัมผัส"
         },
         {
           "lang": "tr-TR",
-          "name": "dokunmak"
+          "name": "Dokunuş"
         },
         {
           "lang": "pt-BR",
-          "name": "tocar"
+          "name": "Toque"
         },
         {
           "lang": "de-DE",
-          "name": "berühren"
+          "name": "Berührung"
         },
         {
           "lang": "id-ID",
-          "name": "menyentuh"
+          "name": "Sentuhan"
         },
         {
           "lang": "fr-FR",
-          "name": "touche"
+          "name": "Contact"
         }
       ]
     },
@@ -5379,15 +5415,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "крик"
+          "name": "Крик"
         },
         {
           "lang": "vi-VN",
-          "name": "la hét"
+          "name": "Tiếng hét"
         },
         {
           "lang": "zh-CN",
-          "name": "尖叫"
+          "name": "尖叫声"
         },
         {
           "lang": "hi-IN",
@@ -5395,27 +5431,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "กรีดร้อง"
+          "name": "เสียงกรีดร้อง"
         },
         {
           "lang": "tr-TR",
-          "name": "bağırmak"
+          "name": "Çığlık"
         },
         {
           "lang": "pt-BR",
-          "name": "gritar"
+          "name": "Grito"
         },
         {
           "lang": "de-DE",
-          "name": "schreien"
+          "name": "Schrei"
         },
         {
           "lang": "id-ID",
-          "name": "berteriak"
+          "name": "Jeritan"
         },
         {
           "lang": "fr-FR",
-          "name": "crier"
+          "name": "Cri"
         }
       ]
     },
@@ -5430,7 +5466,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "bóng tối"
+          "name": "Cái bóng"
         },
         {
           "lang": "zh-CN",
@@ -5485,7 +5521,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बिजली चमकना"
+          "name": "बिजली की चमक"
         },
         {
           "lang": "th-TH",
@@ -5516,7 +5552,7 @@
     {
       "id": 117,
       "name": "fireflies",
-      "transcription": "[ˈfaɪəflaɪz]",
+      "transcription": "[ˈfaɪərflaɪz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5704,7 +5740,7 @@
     {
       "id": 121,
       "name": "tomorrow",
-      "transcription": "[təˈmɑːrəʊ]",
+      "transcription": "[təˈmɑːroʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5767,7 +5803,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कल"
+          "name": "बीता हुआ कल"
         },
         {
           "lang": "th-TH",
@@ -5892,7 +5928,7 @@
     {
       "id": 125,
       "name": "forevermore",
-      "transcription": "[]",
+      "transcription": "[fəˌrɛvərˈmɔːr]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5990,15 +6026,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "желание"
+          "name": "Желание"
         },
         {
           "lang": "vi-VN",
-          "name": "ước"
+          "name": "Điều ước"
         },
         {
           "lang": "zh-CN",
-          "name": "希望"
+          "name": "愿望"
         },
         {
           "lang": "hi-IN",
@@ -6006,15 +6042,15 @@
         },
         {
           "lang": "th-TH",
-          "name": "ปรารถนา"
+          "name": "ความปรารถนา"
         },
         {
           "lang": "tr-TR",
-          "name": "dilek"
+          "name": "Dilek"
         },
         {
           "lang": "pt-BR",
-          "name": "desejar"
+          "name": "Desejo"
         },
         {
           "lang": "de-DE",
@@ -6022,11 +6058,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "mengharapkan"
+          "name": "Keinginan"
         },
         {
           "lang": "fr-FR",
-          "name": "souhait"
+          "name": "Souhait"
         }
       ]
     },
@@ -6069,7 +6105,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "menginginkan"
+          "name": "Keinginan"
         },
         {
           "lang": "fr-FR",
@@ -6249,7 +6285,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "esquentar"
+          "name": "Quente"
         },
         {
           "lang": "de-DE",
@@ -6680,7 +6716,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "lebih aneh"
+          "name": "Orang asing"
         },
         {
           "lang": "fr-FR",
@@ -6711,7 +6747,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "หน่วยความจำ"
+          "name": "ความทรงจำ"
         },
         {
           "lang": "tr-TR",
@@ -6895,7 +6931,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बुरा अनुभव"
+          "name": "बुरा सपना"
         },
         {
           "lang": "th-TH",
@@ -6930,7 +6966,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "угасание"
+          "name": "Угасание"
         },
         {
           "lang": "vi-VN",
@@ -6962,7 +6998,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kabur"
+          "name": "Pemudaran"
         },
         {
           "lang": "fr-FR",
@@ -6981,7 +7017,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "đốt cháy"
+          "name": "Đang cháy"
         },
         {
           "lang": "zh-CN",
@@ -6989,11 +7025,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जलना"
+          "name": "जलता हुआ"
         },
         {
           "lang": "th-TH",
-          "name": "การเผาไหม้"
+          "name": "กำลังไหม้"
         },
         {
           "lang": "tr-TR",
@@ -7005,11 +7041,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "Verbrennung"
+          "name": "Brennend"
         },
         {
           "lang": "id-ID",
-          "name": "pembakaran"
+          "name": "Terbakar"
         },
         {
           "lang": "fr-FR",
@@ -7024,7 +7060,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "летающий"
+          "name": "Полёт"
         },
         {
           "lang": "vi-VN",
@@ -7044,7 +7080,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "uçan"
+          "name": "Uçuş"
         },
         {
           "lang": "pt-BR",
@@ -7052,7 +7088,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "fliegen"
+          "name": "Flug"
         },
         {
           "lang": "id-ID",
@@ -7060,7 +7096,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "vol"
+          "name": "Vol"
         }
       ]
     },
@@ -7071,11 +7107,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "падение"
+          "name": "Падение"
         },
         {
           "lang": "vi-VN",
-          "name": "rơi xuống"
+          "name": "Sự rơi"
         },
         {
           "lang": "zh-CN",
@@ -7087,27 +7123,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "ล้ม"
+          "name": "การตก"
         },
         {
           "lang": "tr-TR",
-          "name": "Düşmek"
+          "name": "Düşme"
         },
         {
           "lang": "pt-BR",
-          "name": "caindo"
+          "name": "Queda"
         },
         {
           "lang": "de-DE",
-          "name": "fallen"
+          "name": "Fallen"
         },
         {
           "lang": "id-ID",
-          "name": "jatuh"
+          "name": "Jatuh"
         },
         {
           "lang": "fr-FR",
-          "name": "chute"
+          "name": "Chute"
         }
       ]
     },
@@ -7118,11 +7154,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "бег"
+          "name": "Бег"
         },
         {
           "lang": "vi-VN",
-          "name": "đang chạy"
+          "name": "Việc chạy bộ"
         },
         {
           "lang": "zh-CN",
@@ -7130,31 +7166,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "दौड़ना"
+          "name": "दौड़"
         },
         {
           "lang": "th-TH",
-          "name": "วิ่ง"
+          "name": "การวิ่ง"
         },
         {
           "lang": "tr-TR",
-          "name": "koşma"
+          "name": "Koşu"
         },
         {
           "lang": "pt-BR",
-          "name": "correndo"
+          "name": "Corrida"
         },
         {
           "lang": "de-DE",
-          "name": "läuft"
+          "name": "Laufen"
         },
         {
           "lang": "id-ID",
-          "name": "berlari"
+          "name": "Lari"
         },
         {
           "lang": "fr-FR",
-          "name": "en cours d'exécution"
+          "name": "Course à pied"
         }
       ]
     },
@@ -7165,11 +7201,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ожидающий"
+          "name": "Ожидание"
         },
         {
           "lang": "vi-VN",
-          "name": "chờ"
+          "name": "Sự chờ đợi"
         },
         {
           "lang": "zh-CN",
@@ -7177,19 +7213,19 @@
         },
         {
           "lang": "hi-IN",
-          "name": "इंतज़ार में"
+          "name": "इंतज़ार"
         },
         {
           "lang": "th-TH",
-          "name": "ซึ่งรอคอย"
+          "name": "การรอคอย"
         },
         {
           "lang": "tr-TR",
-          "name": "beklemek"
+          "name": "Bekleyiş"
         },
         {
           "lang": "pt-BR",
-          "name": "esperando"
+          "name": "Espera"
         },
         {
           "lang": "de-DE",
@@ -7197,11 +7233,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "menunggu"
+          "name": "Penantian"
         },
         {
           "lang": "fr-FR",
-          "name": "en attendant"
+          "name": "Attente"
         }
       ]
     },
@@ -7212,15 +7248,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "плач"
+          "name": "Плач"
         },
         {
           "lang": "vi-VN",
-          "name": "khóc"
+          "name": "Tiếng khóc"
         },
         {
           "lang": "zh-CN",
-          "name": "哭"
+          "name": "哭泣"
         },
         {
           "lang": "hi-IN",
@@ -7228,15 +7264,15 @@
         },
         {
           "lang": "th-TH",
-          "name": "ร้องไห้"
+          "name": "การร้องไห้"
         },
         {
           "lang": "tr-TR",
-          "name": "ağlamak"
+          "name": "Ağlama"
         },
         {
           "lang": "pt-BR",
-          "name": "choro"
+          "name": "Choro"
         },
         {
           "lang": "de-DE",
@@ -7244,11 +7280,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "menangis"
+          "name": "Tangisan"
         },
         {
           "lang": "fr-FR",
-          "name": "pleurs"
+          "name": "Pleurs"
         }
       ]
     },
@@ -7259,7 +7295,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "улыбается"
+          "name": "Улыбающийся"
         },
         {
           "lang": "vi-VN",
@@ -7306,11 +7342,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "больно"
+          "name": "Причиняющий боль"
         },
         {
           "lang": "vi-VN",
-          "name": "làm tổn thương"
+          "name": "Gây đau"
         },
         {
           "lang": "zh-CN",
@@ -7334,7 +7370,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "tut weh"
+          "name": "Schmerzhaft"
         },
         {
           "lang": "id-ID",
@@ -7342,7 +7378,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "blesser"
+          "name": "Douloureux"
         }
       ]
     },
@@ -7432,7 +7468,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "merasa"
+          "name": "Perasaan"
         },
         {
           "lang": "fr-FR",
@@ -7447,11 +7483,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "дыхание"
+          "name": "Дыхание"
         },
         {
           "lang": "vi-VN",
-          "name": "thở"
+          "name": "Sự hít thở"
         },
         {
           "lang": "zh-CN",
@@ -7459,7 +7495,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "साँस लेने"
+          "name": "श्वसन"
         },
         {
           "lang": "th-TH",
@@ -7467,11 +7503,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "nefes almak"
+          "name": "Nefes alma"
         },
         {
           "lang": "pt-BR",
-          "name": "respirando"
+          "name": "Respiração"
         },
         {
           "lang": "de-DE",
@@ -7479,11 +7515,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "pernafasan"
+          "name": "Pernapasan"
         },
         {
           "lang": "fr-FR",
-          "name": "respiration"
+          "name": "Respiration"
         }
       ]
     },
@@ -7549,11 +7585,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "活的"
+          "name": "生活"
         },
         {
           "lang": "hi-IN",
-          "name": "जीविका"
+          "name": "जीवन"
         },
         {
           "lang": "th-TH",
@@ -7561,11 +7597,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "yaşamak"
+          "name": "Yaşam"
         },
         {
           "lang": "pt-BR",
-          "name": "vivendo"
+          "name": "Vida"
         },
         {
           "lang": "de-DE",
@@ -7635,11 +7671,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мышление"
+          "name": "Мышление"
         },
         {
           "lang": "vi-VN",
-          "name": "suy nghĩ"
+          "name": "Tư duy"
         },
         {
           "lang": "zh-CN",
@@ -7647,19 +7683,19 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सोच"
+          "name": "चिंतन"
         },
         {
           "lang": "th-TH",
-          "name": "กำลังคิด"
+          "name": "การคิด"
         },
         {
           "lang": "tr-TR",
-          "name": "düşünme"
+          "name": "Düşünme"
         },
         {
           "lang": "pt-BR",
-          "name": "pensamento"
+          "name": "Pensamento"
         },
         {
           "lang": "de-DE",
@@ -7667,11 +7703,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "pemikiran"
+          "name": "Pemikiran"
         },
         {
           "lang": "fr-FR",
-          "name": "pensée"
+          "name": "Pensée"
         }
       ]
     },
@@ -7729,7 +7765,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "проведение"
+          "name": "Удерживание"
         },
         {
           "lang": "vi-VN",
@@ -7745,7 +7781,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "โฮลดิ้ง"
+          "name": "การถือ"
         },
         {
           "lang": "tr-TR",
@@ -7753,7 +7789,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "contenção"
+          "name": "Ato de segurar"
         },
         {
           "lang": "de-DE",
@@ -7765,7 +7801,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "holding"
+          "name": "Maintien"
         }
       ]
     },
@@ -7870,11 +7906,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "танцы"
+          "name": "Танцы"
         },
         {
           "lang": "vi-VN",
-          "name": "khiêu vũ"
+          "name": "Việc nhảy múa"
         },
         {
           "lang": "zh-CN",
@@ -7890,11 +7926,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "dans"
+          "name": "Dans"
         },
         {
           "lang": "pt-BR",
-          "name": "dança"
+          "name": "Dança"
         },
         {
           "lang": "de-DE",
@@ -7902,11 +7938,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "tarian"
+          "name": "Tarian"
         },
         {
           "lang": "fr-FR",
-          "name": "dansant"
+          "name": "Danse"
         }
       ]
     },
@@ -7917,11 +7953,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "пение"
+          "name": "Пение"
         },
         {
           "lang": "vi-VN",
-          "name": "ca hát"
+          "name": "Ca hát"
         },
         {
           "lang": "zh-CN",
@@ -7933,15 +7969,15 @@
         },
         {
           "lang": "th-TH",
-          "name": "ร้องเพลง"
+          "name": "การร้องเพลง"
         },
         {
           "lang": "tr-TR",
-          "name": "şarkı söylemek"
+          "name": "Şarkı söyleme"
         },
         {
           "lang": "pt-BR",
-          "name": "cantoria"
+          "name": "Canto"
         },
         {
           "lang": "de-DE",
@@ -7949,11 +7985,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "nyanyian"
+          "name": "Bernyanyi"
         },
         {
           "lang": "fr-FR",
-          "name": "chant"
+          "name": "Chant"
         }
       ]
     },
@@ -8058,11 +8094,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "выздоровление"
+          "name": "Исцеление"
         },
         {
           "lang": "vi-VN",
-          "name": "đang lành lại"
+          "name": "Sự chữa lành"
         },
         {
           "lang": "zh-CN",
@@ -8070,19 +8106,19 @@
         },
         {
           "lang": "hi-IN",
-          "name": "उपचारात्मक"
+          "name": "स्वास्थ्य लाभ"
         },
         {
           "lang": "th-TH",
-          "name": "การรักษา"
+          "name": "การฟื้นตัว"
         },
         {
           "lang": "tr-TR",
-          "name": "iyileştirme"
+          "name": "İyileşme"
         },
         {
           "lang": "pt-BR",
-          "name": "cura"
+          "name": "Cura"
         },
         {
           "lang": "de-DE",
@@ -8090,11 +8126,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "penyembuhan"
+          "name": "Penyembuhan"
         },
         {
           "lang": "fr-FR",
-          "name": "guérison"
+          "name": "Guérison"
         }
       ]
     },
@@ -8105,43 +8141,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "идет поиск"
+          "name": "Поиск"
         },
         {
           "lang": "vi-VN",
-          "name": "tìm kiếm"
+          "name": "Sự tìm kiếm"
         },
         {
           "lang": "zh-CN",
-          "name": "寻找"
+          "name": "搜索"
         },
         {
           "lang": "hi-IN",
-          "name": "खोज रहे हैं"
+          "name": "खोज"
         },
         {
           "lang": "th-TH",
-          "name": "กำลังค้นหา"
+          "name": "การค้นหา"
         },
         {
           "lang": "tr-TR",
-          "name": "arama"
+          "name": "Arama"
         },
         {
           "lang": "pt-BR",
-          "name": "pesquisando"
+          "name": "Busca"
         },
         {
           "lang": "de-DE",
-          "name": "suchen"
+          "name": "Suche"
         },
         {
           "lang": "id-ID",
-          "name": "mencari"
+          "name": "Pencarian"
         },
         {
           "lang": "fr-FR",
-          "name": "recherche"
+          "name": "Recherche"
         }
       ]
     },
@@ -8246,15 +8282,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "экономия"
+          "name": "Экономия"
         },
         {
           "lang": "vi-VN",
-          "name": "tiết kiệm"
+          "name": "Sự tiết kiệm"
         },
         {
           "lang": "zh-CN",
-          "name": "保存"
+          "name": "节省"
         },
         {
           "lang": "hi-IN",
@@ -8262,27 +8298,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "ประหยัด"
+          "name": "การประหยัด"
         },
         {
           "lang": "tr-TR",
-          "name": "tasarruf"
+          "name": "Tasarruf"
         },
         {
           "lang": "pt-BR",
-          "name": "salvando"
+          "name": "Economia"
         },
         {
           "lang": "de-DE",
-          "name": "sparen"
+          "name": "Sparen"
         },
         {
           "lang": "id-ID",
-          "name": "penghematan"
+          "name": "Penghematan"
         },
         {
           "lang": "fr-FR",
-          "name": "économie"
+          "name": "Économie"
         }
       ]
     },
@@ -8293,7 +8329,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "звоню"
+          "name": "Телефонный звонок"
         },
         {
           "lang": "vi-VN",
@@ -8321,7 +8357,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Berufung"
+          "name": "Anruf"
         },
         {
           "lang": "id-ID",
@@ -8438,27 +8474,27 @@
         },
         {
           "lang": "vi-VN",
-          "name": "chạm vào"
+          "name": "Cảm động"
         },
         {
           "lang": "zh-CN",
-          "name": "接触"
+          "name": "感人的"
         },
         {
           "lang": "hi-IN",
-          "name": "छू"
+          "name": "मार्मिक"
         },
         {
           "lang": "th-TH",
-          "name": "สัมผัส"
+          "name": "ซาบซึ้ง"
         },
         {
           "lang": "tr-TR",
-          "name": "dokunmak"
+          "name": "Dokunaklı"
         },
         {
           "lang": "pt-BR",
-          "name": "tocando"
+          "name": "Comovente"
         },
         {
           "lang": "de-DE",
@@ -8466,7 +8502,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "sentuhan"
+          "name": "Mengharukan"
         },
         {
           "lang": "fr-FR",
@@ -8481,11 +8517,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "падение"
+          "name": "Падение"
         },
         {
           "lang": "vi-VN",
-          "name": "rơi xuống"
+          "name": "Sự rơi"
         },
         {
           "lang": "zh-CN",
@@ -8497,27 +8533,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "ล้ม"
+          "name": "การตก"
         },
         {
           "lang": "tr-TR",
-          "name": "Düşmek"
+          "name": "Düşme"
         },
         {
           "lang": "pt-BR",
-          "name": "caindo"
+          "name": "Queda"
         },
         {
           "lang": "de-DE",
-          "name": "fallen"
+          "name": "Fallen"
         },
         {
           "lang": "id-ID",
-          "name": "jatuh"
+          "name": "Jatuh"
         },
         {
           "lang": "fr-FR",
-          "name": "chute"
+          "name": "Chute"
         }
       ]
     },
@@ -8528,11 +8564,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "рост"
+          "name": "Подъём"
         },
         {
           "lang": "vi-VN",
-          "name": "tăng lên"
+          "name": "Sự đi lên"
         },
         {
           "lang": "zh-CN",
@@ -8540,31 +8576,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बढ़ रहा है"
+          "name": "उठान"
         },
         {
           "lang": "th-TH",
-          "name": "เพิ่มขึ้น"
+          "name": "การเพิ่มขึ้น"
         },
         {
           "lang": "tr-TR",
-          "name": "yükselen"
+          "name": "Yükseliş"
         },
         {
           "lang": "pt-BR",
-          "name": "ascendente"
+          "name": "Ascensão"
         },
         {
           "lang": "de-DE",
-          "name": "Aufstand"
+          "name": "Anstieg"
         },
         {
           "lang": "id-ID",
-          "name": "kenaikan"
+          "name": "Kenaikan"
         },
         {
           "lang": "fr-FR",
-          "name": "soulèvement"
+          "name": "Montée"
         }
       ]
     }
