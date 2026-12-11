@@ -10,7 +10,43 @@
   "Translations": [
     {
       "lang": "ru-RU",
-      "name": "test"
+      "name": "Общие фразы из песен"
+    },
+    {
+      "lang": "vi-VN",
+      "name": "Cụm từ phổ biến trong bài hát"
+    },
+    {
+      "lang": "zh-CN",
+      "name": "歌曲常用短语"
+    },
+    {
+      "lang": "hi-IN",
+      "name": "गीतों के सामान्य वाक्यांश"
+    },
+    {
+      "lang": "th-TH",
+      "name": "วลีทั่วไปในเพลง"
+    },
+    {
+      "lang": "tr-TR",
+      "name": "Şarkılarda sık kullanılan ifadeler"
+    },
+    {
+      "lang": "pt-BR",
+      "name": "Frases comuns em canções"
+    },
+    {
+      "lang": "de-DE",
+      "name": "Häufige Wendungen in Liedern"
+    },
+    {
+      "lang": "id-ID",
+      "name": "Frasa umum dalam lagu"
+    },
+    {
+      "lang": "fr-FR",
+      "name": "Expressions courantes dans les chansons"
     }
   ],
   "items": [
@@ -158,7 +194,7 @@
     {
       "id": 3,
       "name": "take my hand",
-      "transcription": "",
+      "transcription": "[teɪk maɪ hænd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -205,11 +241,11 @@
     {
       "id": 4,
       "name": "hold me close",
-      "transcription": "",
+      "transcription": "[hoʊld mi kloʊs]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "держи меня ближе"
+          "name": "Прижми меня к себе"
         },
         {
           "lang": "vi-VN",
@@ -229,11 +265,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "beni yakın tut"
+          "name": "Bana sıkıca sarıl"
         },
         {
           "lang": "pt-BR",
-          "name": "me segure perto"
+          "name": "Abrace-me bem forte"
         },
         {
           "lang": "de-DE",
@@ -245,7 +281,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "tiens-moi près"
+          "name": "Serre-moi contre toi"
         }
       ]
     },
@@ -346,7 +382,7 @@
     {
       "id": 7,
       "name": "I miss you",
-      "transcription": "",
+      "transcription": "[aɪ mɪs ju]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -393,7 +429,7 @@
     {
       "id": 8,
       "name": "stay with me",
-      "transcription": "",
+      "transcription": "[steɪ wɪð mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -433,14 +469,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Restez avec moi"
+          "name": "Reste avec moi"
         }
       ]
     },
     {
       "id": 9,
       "name": "wait for me",
-      "transcription": "",
+      "transcription": "[weɪt fər mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -480,14 +516,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "attendez-moi"
+          "name": "Attends-moi"
         }
       ]
     },
     {
       "id": 10,
       "name": "come back home",
-      "transcription": "",
+      "transcription": "[kʌm bæk hoʊm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -558,7 +594,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "benimle kaçmak"
+          "name": "Benimle kaç"
         },
         {
           "lang": "pt-BR",
@@ -574,14 +610,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "fuyez avec moi"
+          "name": "Enfuis-toi avec moi"
         }
       ]
     },
     {
       "id": 12,
       "name": "I’ll be there",
-      "transcription": "",
+      "transcription": "[aɪl bi ðɛr]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -628,7 +664,7 @@
     {
       "id": 13,
       "name": "you and I",
-      "transcription": "",
+      "transcription": "[ju ænd aɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -644,7 +680,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हम तुम"
+          "name": "तुम और मैं"
         },
         {
           "lang": "th-TH",
@@ -668,14 +704,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "vous et moi"
+          "name": "Toi et moi"
         }
       ]
     },
     {
       "id": 14,
       "name": "one more time",
-      "transcription": "",
+      "transcription": "[wʌn mɔr taɪm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -707,7 +743,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "ein Mal noch"
+          "name": "Noch einmal"
         },
         {
           "lang": "id-ID",
@@ -722,7 +758,7 @@
     {
       "id": 15,
       "name": "in your eyes",
-      "transcription": "",
+      "transcription": "[ɪn jər aɪz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -769,7 +805,7 @@
     {
       "id": 16,
       "name": "in my heart",
-      "transcription": "",
+      "transcription": "[ɪn maɪ hɑrt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -785,7 +821,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मन ही मन"
+          "name": "मेरे दिल में"
         },
         {
           "lang": "th-TH",
@@ -809,14 +845,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "dans mon coeur"
+          "name": "dans mon cœur"
         }
       ]
     },
     {
       "id": 17,
       "name": "deep inside",
-      "transcription": "",
+      "transcription": "[diːp ɪnˈsaɪd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -863,7 +899,7 @@
     {
       "id": 18,
       "name": "all I need",
-      "transcription": "",
+      "transcription": "[ɔl aɪ niːd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -879,7 +915,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मुझे सभी की ज़रूरत है"
+          "name": "वह सब जिसकी मुझे ज़रूरत है"
         },
         {
           "lang": "th-TH",
@@ -910,7 +946,7 @@
     {
       "id": 19,
       "name": "all I want",
-      "transcription": "",
+      "transcription": "[ɔl aɪ wɑnt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -926,7 +962,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मैं जो चाहता हूँ"
+          "name": "वह सब जो मैं चाहता हूँ"
         },
         {
           "lang": "th-TH",
@@ -957,7 +993,7 @@
     {
       "id": 20,
       "name": "can’t let go",
-      "transcription": "",
+      "transcription": "[kænt lɛt ɡoʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1004,7 +1040,7 @@
     {
       "id": 21,
       "name": "never let go",
-      "transcription": "",
+      "transcription": "[ˈnɛvər lɛt ɡoʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1024,7 +1060,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ไม่เคยปล่อยไป"
+          "name": "อย่าปล่อยมือเด็ดขาด"
         },
         {
           "lang": "tr-TR",
@@ -1044,14 +1080,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "ne jamais lâcher prise"
+          "name": "Ne lâche jamais prise"
         }
       ]
     },
     {
       "id": 22,
       "name": "let it be",
-      "transcription": "",
+      "transcription": "[lɛt ɪt bi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1075,7 +1111,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "bırak olsun"
+          "name": "Bırak öyle kalsın"
         },
         {
           "lang": "pt-BR",
@@ -1098,7 +1134,7 @@
     {
       "id": 23,
       "name": "let it go",
-      "transcription": "",
+      "transcription": "[lɛt ɪt ɡoʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1130,7 +1166,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "lassen Sie es gehen"
+          "name": "Lass los"
         },
         {
           "lang": "id-ID",
@@ -1145,7 +1181,7 @@
     {
       "id": 24,
       "name": "set me free",
-      "transcription": "",
+      "transcription": "[sɛt mi friː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1177,7 +1213,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "lass mich frei"
+          "name": "Lass mich frei"
         },
         {
           "lang": "id-ID",
@@ -1192,7 +1228,7 @@
     {
       "id": 25,
       "name": "set you free",
-      "transcription": "",
+      "transcription": "[sɛt ju friː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1208,7 +1244,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "तुम आज़ाद हो"
+          "name": "तुम्हें आज़ाद करना"
         },
         {
           "lang": "th-TH",
@@ -1216,7 +1252,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "seni özgür bırak"
+          "name": "Seni özgür bırakmak"
         },
         {
           "lang": "pt-BR",
@@ -1224,7 +1260,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "lass dich frei"
+          "name": "Dich befreien"
         },
         {
           "lang": "id-ID",
@@ -1239,7 +1275,7 @@
     {
       "id": 26,
       "name": "it’s not over",
-      "transcription": "",
+      "transcription": "[ɪts nɑt ˈoʊvər]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1259,7 +1295,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "มันไม่จบ"
+          "name": "มันยังไม่จบ"
         },
         {
           "lang": "tr-TR",
@@ -1286,7 +1322,7 @@
     {
       "id": 27,
       "name": "time will tell",
-      "transcription": "",
+      "transcription": "[taɪm wɪl tɛl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1333,7 +1369,7 @@
     {
       "id": 28,
       "name": "love me forever",
-      "transcription": "",
+      "transcription": "[lʌv mi fərˈɛvər]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1380,7 +1416,7 @@
     {
       "id": 29,
       "name": "lost in time",
-      "transcription": "",
+      "transcription": "[lɔst ɪn taɪm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1396,11 +1432,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कुछ ही देर में समाप्त हो जाना"
+          "name": "समय में खोया हुआ"
         },
         {
           "lang": "th-TH",
-          "name": "หายไปตามเวลา"
+          "name": "หลงอยู่ในกาลเวลา"
         },
         {
           "lang": "tr-TR",
@@ -1427,7 +1463,7 @@
     {
       "id": 30,
       "name": "lost without you",
-      "transcription": "",
+      "transcription": "[lɔst wɪˈðaʊt ju]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1439,7 +1475,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "失去了你"
+          "name": "没有你我迷失了"
         },
         {
           "lang": "hi-IN",
@@ -1474,7 +1510,7 @@
     {
       "id": 31,
       "name": "I can’t breathe",
-      "transcription": "",
+      "transcription": "[aɪ kænt briːð]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1568,7 +1604,7 @@
     {
       "id": 33,
       "name": "you’re my everything",
-      "transcription": "",
+      "transcription": "[jʊr maɪ ˈɛvriθɪŋ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1592,7 +1628,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "sen benim herşeyimsin"
+          "name": "Sen benim her şeyimsin"
         },
         {
           "lang": "pt-BR",
@@ -1615,7 +1651,7 @@
     {
       "id": 34,
       "name": "hold on tight",
-      "transcription": "",
+      "transcription": "[hoʊld ɑn taɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1662,54 +1698,54 @@
     {
       "id": 35,
       "name": "make it right",
-      "transcription": "",
+      "transcription": "[meɪk ɪt raɪt]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "сделай это правильно"
+          "name": "Исправь это"
         },
         {
           "lang": "vi-VN",
-          "name": "làm cho nó đúng"
+          "name": "Hãy sửa cho đúng"
         },
         {
           "lang": "zh-CN",
-          "name": "做对"
+          "name": "纠正它"
         },
         {
           "lang": "hi-IN",
-          "name": "इसे सही करें"
+          "name": "इसे ठीक करो"
         },
         {
           "lang": "th-TH",
-          "name": "ทำให้ถูกต้อง"
+          "name": "แก้ไขให้ถูกต้อง"
         },
         {
           "lang": "tr-TR",
-          "name": "doğru yap"
+          "name": "Bunu düzelt"
         },
         {
           "lang": "pt-BR",
-          "name": "faça certo"
+          "name": "Conserte isso"
         },
         {
           "lang": "de-DE",
-          "name": "mach es richtig"
+          "name": "Bring das in Ordnung"
         },
         {
           "lang": "id-ID",
-          "name": "melakukannya dengan benar"
+          "name": "Perbaiki itu"
         },
         {
           "lang": "fr-FR",
-          "name": "faire les choses correctement"
+          "name": "Arrange ça"
         }
       ]
     },
     {
       "id": 36,
       "name": "make me yours",
-      "transcription": "",
+      "transcription": "[meɪk mi jʊrz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1768,7 +1804,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "给我一个标志"
+          "name": "给我一个信号"
         },
         {
           "lang": "hi-IN",
@@ -1776,7 +1812,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ให้ฉันสัญญาณ"
+          "name": "ส่งสัญญาณให้ฉันหน่อย"
         },
         {
           "lang": "tr-TR",
@@ -1796,14 +1832,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "fais moi un signe"
+          "name": "Fais-moi un signe"
         }
       ]
     },
     {
       "id": 38,
       "name": "show me love",
-      "transcription": "",
+      "transcription": "[ʃoʊ mi lʌv]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1897,7 +1933,7 @@
     {
       "id": 40,
       "name": "keep me warm",
-      "transcription": "",
+      "transcription": "[kiːp mi wɔrm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1944,11 +1980,11 @@
     {
       "id": 41,
       "name": "take me higher",
-      "transcription": "",
+      "transcription": "[teɪk mi ˈhaɪər]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "возьми меня выше"
+          "name": "Подними меня выше"
         },
         {
           "lang": "vi-VN",
@@ -1960,7 +1996,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अधिक उँचाइ पर मुझे ले चलो"
+          "name": "मुझे और ऊपर ले चलो"
         },
         {
           "lang": "th-TH",
@@ -1991,7 +2027,7 @@
     {
       "id": 42,
       "name": "take it slow",
-      "transcription": "",
+      "transcription": "[teɪk ɪt sloʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2007,7 +2043,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "धीमी गति से ले"
+          "name": "जल्दबाज़ी मत करो"
         },
         {
           "lang": "th-TH",
@@ -2038,7 +2074,7 @@
     {
       "id": 43,
       "name": "turn back time",
-      "transcription": "",
+      "transcription": "[tɜrn bæk taɪm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2085,7 +2121,7 @@
     {
       "id": 44,
       "name": "bring me back",
-      "transcription": "",
+      "transcription": "[brɪŋ mi bæk]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2132,7 +2168,7 @@
     {
       "id": 45,
       "name": "wake me up",
-      "transcription": "",
+      "transcription": "[weɪk mi ʌp]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2179,7 +2215,7 @@
     {
       "id": 46,
       "name": "dream of you",
-      "transcription": "",
+      "transcription": "[driːm əv ju]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2195,7 +2231,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "आप का सपना"
+          "name": "तुम्हारे सपने देखना"
         },
         {
           "lang": "th-TH",
@@ -2226,7 +2262,7 @@
     {
       "id": 47,
       "name": "I’m still here",
-      "transcription": "",
+      "transcription": "[aɪm stɪl hɪr]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2273,7 +2309,7 @@
     {
       "id": 48,
       "name": "I’ll never forget",
-      "transcription": "",
+      "transcription": "[aɪl ˈnɛvər fərˈɡɛt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2320,7 +2356,7 @@
     {
       "id": 49,
       "name": "I’ll find you",
-      "transcription": "",
+      "transcription": "[aɪl faɪnd ju]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2414,7 +2450,7 @@
     {
       "id": 51,
       "name": "we belong together",
-      "transcription": "",
+      "transcription": "[wi bɪˈlɔŋ təˈɡɛðər]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2426,11 +2462,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "我们属于在一起"
+          "name": "我们注定要在一起"
         },
         {
           "lang": "hi-IN",
-          "name": "हम एक साथ हैं"
+          "name": "हम एक-दूसरे के लिए बने हैं"
         },
         {
           "lang": "th-TH",
@@ -2450,11 +2486,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "kita milik bersama"
+          "name": "Kita ditakdirkan bersama"
         },
         {
           "lang": "fr-FR",
-          "name": "nous sommes ensemble"
+          "name": "Nous sommes faits l’un pour l’autre"
         }
       ]
     },
@@ -2508,7 +2544,7 @@
     {
       "id": 53,
       "name": "nothing else matters",
-      "transcription": "",
+      "transcription": "[ˈnʌθɪŋ ɛls ˈmætərz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2532,7 +2568,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Nothing Else Matters"
+          "name": "Başka hiçbir şeyin önemi yok"
         },
         {
           "lang": "pt-BR",
@@ -2555,7 +2591,7 @@
     {
       "id": 54,
       "name": "no more tears",
-      "transcription": "",
+      "transcription": "[noʊ mɔr tɪrz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2602,7 +2638,7 @@
     {
       "id": 55,
       "name": "through the night",
-      "transcription": "",
+      "transcription": "[θru ðə naɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2649,7 +2685,7 @@
     {
       "id": 56,
       "name": "under the stars",
-      "transcription": "",
+      "transcription": "[ˈʌndər ðə stɑrz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2696,11 +2732,11 @@
     {
       "id": 57,
       "name": "into the light",
-      "transcription": "",
+      "transcription": "[ˈɪntu ðə laɪt]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "в свет"
+          "name": "К свету"
         },
         {
           "lang": "vi-VN",
@@ -2743,7 +2779,7 @@
     {
       "id": 58,
       "name": "in the dark",
-      "transcription": "",
+      "transcription": "[ɪn ðə dɑrk]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2790,7 +2826,7 @@
     {
       "id": 59,
       "name": "from the start",
-      "transcription": "",
+      "transcription": "[frəm ðə stɑrt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2837,7 +2873,7 @@
     {
       "id": 60,
       "name": "till the end",
-      "transcription": "",
+      "transcription": "[tɪl ði ɛnd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2884,7 +2920,7 @@
     {
       "id": 61,
       "name": "till the morning",
-      "transcription": "",
+      "transcription": "[tɪl ðə ˈmɔrnɪŋ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2931,7 +2967,7 @@
     {
       "id": 62,
       "name": "every day",
-      "transcription": "",
+      "transcription": "[ˈɛvri deɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2978,7 +3014,7 @@
     {
       "id": 63,
       "name": "every night",
-      "transcription": "",
+      "transcription": "[ˈɛvri naɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3018,7 +3054,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "tous les soirs"
+          "name": "Chaque nuit"
         }
       ]
     },
@@ -3041,7 +3077,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "पहली बार के लिए"
+          "name": "पहली बार"
         },
         {
           "lang": "th-TH",
@@ -3072,7 +3108,7 @@
     {
       "id": 65,
       "name": "for you",
-      "transcription": "",
+      "transcription": "[fər ju]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3119,7 +3155,7 @@
     {
       "id": 66,
       "name": "without you",
-      "transcription": "",
+      "transcription": "[wɪˈðaʊt ju]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3166,7 +3202,7 @@
     {
       "id": 67,
       "name": "all around me",
-      "transcription": "",
+      "transcription": "[ɔl əˈraʊnd mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3213,7 +3249,7 @@
     {
       "id": 68,
       "name": "inside my mind",
-      "transcription": "",
+      "transcription": "[ɪnˈsaɪd maɪ maɪnd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3260,11 +3296,11 @@
     {
       "id": 69,
       "name": "in your arms",
-      "transcription": "",
+      "transcription": "[ɪn jər ɑrmz]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "в твоих руках"
+          "name": "В твоих объятиях"
         },
         {
           "lang": "vi-VN",
@@ -3276,7 +3312,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "तुम्हारे बाहों में"
+          "name": "तुम्हारी बाँहों में"
         },
         {
           "lang": "th-TH",
@@ -3307,7 +3343,7 @@
     {
       "id": 70,
       "name": "in your dreams",
-      "transcription": "",
+      "transcription": "[ɪn jər driːmz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3354,7 +3390,7 @@
     {
       "id": 71,
       "name": "close your eyes",
-      "transcription": "",
+      "transcription": "[kloʊz jər aɪz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3401,7 +3437,7 @@
     {
       "id": 72,
       "name": "open your heart",
-      "transcription": "",
+      "transcription": "[ˈoʊpən jər hɑrt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3417,7 +3453,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "दिल खुलकर"
+          "name": "अपना दिल खोलो"
         },
         {
           "lang": "th-TH",
@@ -3441,14 +3477,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "ouvre ton coeur"
+          "name": "Ouvre ton cœur"
         }
       ]
     },
     {
       "id": 73,
       "name": "listen to me",
-      "transcription": "",
+      "transcription": "[ˈlɪsən tə mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3480,7 +3516,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "hört mir zu"
+          "name": "Hör mir zu"
         },
         {
           "lang": "id-ID",
@@ -3488,14 +3524,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "écoutez-moi"
+          "name": "Écoute-moi"
         }
       ]
     },
     {
       "id": 74,
       "name": "say my name",
-      "transcription": "",
+      "transcription": "[seɪ maɪ neɪm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3542,7 +3578,7 @@
     {
       "id": 75,
       "name": "call my name",
-      "transcription": "",
+      "transcription": "[kɔl maɪ neɪm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3589,11 +3625,11 @@
     {
       "id": 76,
       "name": "hear my voice",
-      "transcription": "",
+      "transcription": "[hɪr maɪ vɔɪs]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "услышать мой голос"
+          "name": "Услышь мой голос"
         },
         {
           "lang": "vi-VN",
@@ -3625,7 +3661,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "mendengar suaraku"
+          "name": "Dengarkan suaraku"
         },
         {
           "lang": "fr-FR",
@@ -3636,7 +3672,7 @@
     {
       "id": 77,
       "name": "touch my soul",
-      "transcription": "",
+      "transcription": "[tʌtʃ maɪ soʊl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3652,7 +3688,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मेरी आत्मा को गई"
+          "name": "मेरी आत्मा को छू लो"
         },
         {
           "lang": "th-TH",
@@ -3672,7 +3708,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "menyentuh jiwaku"
+          "name": "Sentuh jiwaku"
         },
         {
           "lang": "fr-FR",
@@ -3683,11 +3719,11 @@
     {
       "id": 78,
       "name": "feel the fire",
-      "transcription": "",
+      "transcription": "[fiːl ðə faɪər]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "чувствовать огонь"
+          "name": "Почувствуй огонь"
         },
         {
           "lang": "vi-VN",
@@ -3723,18 +3759,18 @@
         },
         {
           "lang": "fr-FR",
-          "name": "sentir le feu"
+          "name": "Sens le feu"
         }
       ]
     },
     {
       "id": 79,
       "name": "feel the beat",
-      "transcription": "",
+      "transcription": "[fiːl ðə biːt]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "чувствовать ритм"
+          "name": "Почувствуй ритм"
         },
         {
           "lang": "vi-VN",
@@ -3746,7 +3782,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हार महसूस करना"
+          "name": "ताल महसूस करो"
         },
         {
           "lang": "th-TH",
@@ -3770,18 +3806,18 @@
         },
         {
           "lang": "fr-FR",
-          "name": "sentir le rythme"
+          "name": "Sens le rythme"
         }
       ]
     },
     {
       "id": 80,
       "name": "feel the same",
-      "transcription": "",
+      "transcription": "[fiːl ðə seɪm]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "чувствую то же самое"
+          "name": "Чувствовать то же самое"
         },
         {
           "lang": "vi-VN",
@@ -3793,7 +3829,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "ऐसा ही महसूस कर रहा हूं # ऐसा ही महसूस करो"
+          "name": "वैसा ही महसूस करना"
         },
         {
           "lang": "th-TH",
@@ -3801,15 +3837,15 @@
         },
         {
           "lang": "tr-TR",
-          "name": "aynısını hissediyorum"
+          "name": "Aynı şeyi hissetmek"
         },
         {
           "lang": "pt-BR",
-          "name": "sinta o mesmo"
+          "name": "Sentir o mesmo"
         },
         {
           "lang": "de-DE",
-          "name": "fühle das Gleiche"
+          "name": "Das Gleiche fühlen"
         },
         {
           "lang": "id-ID",
@@ -3824,7 +3860,7 @@
     {
       "id": 81,
       "name": "follow your heart",
-      "transcription": "",
+      "transcription": "[ˈfɑloʊ jər hɑrt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3871,11 +3907,11 @@
     {
       "id": 82,
       "name": "follow the light",
-      "transcription": "",
+      "transcription": "[ˈfɑloʊ ðə laɪt]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "следовать за светом"
+          "name": "Следуй за светом"
         },
         {
           "lang": "vi-VN",
@@ -3911,14 +3947,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "suivre la lumière"
+          "name": "Suis la lumière"
         }
       ]
     },
     {
       "id": 83,
       "name": "find your way",
-      "transcription": "",
+      "transcription": "[faɪnd jər weɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3965,7 +4001,7 @@
     {
       "id": 84,
       "name": "find me there",
-      "transcription": "",
+      "transcription": "[faɪnd mi ðɛr]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4012,7 +4048,7 @@
     {
       "id": 85,
       "name": "run to me",
-      "transcription": "",
+      "transcription": "[rʌn tə mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4106,7 +4142,7 @@
     {
       "id": 87,
       "name": "walk away",
-      "transcription": "",
+      "transcription": "[wɔk əˈweɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4130,15 +4166,15 @@
         },
         {
           "lang": "tr-TR",
-          "name": "uzaklaş"
+          "name": "Uzaklaşmak"
         },
         {
           "lang": "pt-BR",
-          "name": "vá embora"
+          "name": "Ir embora"
         },
         {
           "lang": "de-DE",
-          "name": "geh weg"
+          "name": "Weggehen"
         },
         {
           "lang": "id-ID",
@@ -4153,7 +4189,7 @@
     {
       "id": 88,
       "name": "don’t look back",
-      "transcription": "",
+      "transcription": "[doʊnt lʊk bæk]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4294,7 +4330,7 @@
     {
       "id": 91,
       "name": "I’ll be fine",
-      "transcription": "",
+      "transcription": "[aɪl bi faɪn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4310,7 +4346,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मैं ठीक हूं"
+          "name": "मैं ठीक रहूँगा"
         },
         {
           "lang": "th-TH",
@@ -4326,7 +4362,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Mir geht es gut"
+          "name": "Mir wird es gut gehen"
         },
         {
           "lang": "id-ID",
@@ -4341,7 +4377,7 @@
     {
       "id": 92,
       "name": "I’ll be waiting",
-      "transcription": "",
+      "transcription": "[aɪl bi ˈweɪtɪŋ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4388,7 +4424,7 @@
     {
       "id": 93,
       "name": "I’ll be gone",
-      "transcription": "",
+      "transcription": "[aɪl bi ɡɔn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4400,7 +4436,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "我会消失"
+          "name": "我将离开"
         },
         {
           "lang": "hi-IN",
@@ -4498,7 +4534,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "में तुम्हें हमेशा प्यार करता हूँ"
+          "name": "मैं तुम्हें हमेशा प्यार करूँगा"
         },
         {
           "lang": "th-TH",
@@ -4529,7 +4565,7 @@
     {
       "id": 96,
       "name": "I’ll remember you",
-      "transcription": "",
+      "transcription": "[aɪl rɪˈmɛmbər ju]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4545,7 +4581,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "तुम मुझे याद रहोगे"
+          "name": "मैं तुम्हें याद रखूँगा"
         },
         {
           "lang": "th-TH",
@@ -4576,7 +4612,7 @@
     {
       "id": 97,
       "name": "you’re the one",
-      "transcription": "",
+      "transcription": "[jʊr ðə wʌn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4592,11 +4628,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "आप एक ही हो"
+          "name": "तुम ही वह हो"
         },
         {
           "lang": "th-TH",
-          "name": "คุณคือคนหนึ่ง"
+          "name": "คุณคือคนที่ใช่"
         },
         {
           "lang": "tr-TR",
@@ -4616,14 +4652,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "tu es celui-là"
+          "name": "C’est toi, l’unique"
         }
       ]
     },
     {
       "id": 98,
       "name": "you’re my angel",
-      "transcription": "",
+      "transcription": "[jʊr maɪ ˈeɪndʒəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4670,7 +4706,7 @@
     {
       "id": 99,
       "name": "you’re my reason",
-      "transcription": "",
+      "transcription": "[jʊr maɪ ˈriːzən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4717,7 +4753,7 @@
     {
       "id": 100,
       "name": "you’re my light",
-      "transcription": "",
+      "transcription": "[jʊr maɪ laɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4764,7 +4800,7 @@
     {
       "id": 101,
       "name": "you’re my home",
-      "transcription": "",
+      "transcription": "[jʊr maɪ hoʊm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4811,7 +4847,7 @@
     {
       "id": 102,
       "name": "you’re my world",
-      "transcription": "",
+      "transcription": "[jʊr maɪ wɜrld]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4905,7 +4941,7 @@
     {
       "id": 104,
       "name": "never say never",
-      "transcription": "",
+      "transcription": "[ˈnɛvər seɪ ˈnɛvər]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4921,15 +4957,15 @@
         },
         {
           "lang": "hi-IN",
-          "name": "नेवर से नेवर"
+          "name": "कभी मत कहो कि कभी नहीं"
         },
         {
           "lang": "th-TH",
-          "name": "ไม่เคยพูดว่าไม่เคย"
+          "name": "อย่าพูดว่าไม่มีวัน"
         },
         {
           "lang": "tr-TR",
-          "name": "asla asla Deme"
+          "name": "Asla, asla deme"
         },
         {
           "lang": "pt-BR",
@@ -4952,7 +4988,7 @@
     {
       "id": 105,
       "name": "don’t say goodbye",
-      "transcription": "",
+      "transcription": "[doʊnt seɪ ɡʊdˈbaɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4984,7 +5020,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "verabschieden Sie sich nicht"
+          "name": "Sag nicht Lebewohl"
         },
         {
           "lang": "id-ID",
@@ -5046,7 +5082,7 @@
     {
       "id": 107,
       "name": "say it again",
-      "transcription": "",
+      "transcription": "[seɪ ɪt əˈɡɛn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5093,7 +5129,7 @@
     {
       "id": 108,
       "name": "tell me why",
-      "transcription": "",
+      "transcription": "[tɛl mi waɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5140,7 +5176,7 @@
     {
       "id": 109,
       "name": "tell me now",
-      "transcription": "",
+      "transcription": "[tɛl mi naʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5234,7 +5270,7 @@
     {
       "id": 111,
       "name": "promise me",
-      "transcription": "",
+      "transcription": "[ˈprɑmɪs mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5281,7 +5317,7 @@
     {
       "id": 112,
       "name": "stay the same",
-      "transcription": "",
+      "transcription": "[steɪ ðə seɪm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5328,7 +5364,7 @@
     {
       "id": 113,
       "name": "make a wish",
-      "transcription": "",
+      "transcription": "[meɪk ə wɪʃ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5336,7 +5372,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "thực hiện một điều ước"
+          "name": "Ước một điều"
         },
         {
           "lang": "zh-CN",
@@ -5364,7 +5400,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "membuat keinginan"
+          "name": "Mengucapkan permohonan"
         },
         {
           "lang": "fr-FR",
@@ -5375,7 +5411,7 @@
     {
       "id": 114,
       "name": "make me believe",
-      "transcription": "",
+      "transcription": "[meɪk mi bɪˈliːv]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5391,7 +5427,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मुझ पर विश्वास करें"
+          "name": "मुझे विश्वास दिलाओ"
         },
         {
           "lang": "th-TH",
@@ -5430,19 +5466,19 @@
         },
         {
           "lang": "vi-VN",
-          "name": "lấy hơi thở của tôi đi"
+          "name": "Làm tôi nghẹt thở vì xúc động"
         },
         {
           "lang": "zh-CN",
-          "name": "让我屏住呼吸"
+          "name": "让我惊艳得无法呼吸"
         },
         {
           "lang": "hi-IN",
-          "name": "मेरी तो जान ही ले ली"
+          "name": "मुझे मंत्रमुग्ध कर देना"
         },
         {
           "lang": "th-TH",
-          "name": "เอาลมหายใจของฉันออกไป"
+          "name": "ทำให้ฉันตะลึงจนแทบลืมหายใจ"
         },
         {
           "lang": "tr-TR",
@@ -5454,22 +5490,22 @@
         },
         {
           "lang": "de-DE",
-          "name": "nimm mir den Atem"
+          "name": "Mir den Atem rauben"
         },
         {
           "lang": "id-ID",
-          "name": "mengambil nafasku"
+          "name": "Membuatku terpukau hingga kehilangan napas"
         },
         {
           "lang": "fr-FR",
-          "name": "me coupe le souffle"
+          "name": "Me couper le souffle"
         }
       ]
     },
     {
       "id": 116,
       "name": "dance with me",
-      "transcription": "",
+      "transcription": "[dæns wɪð mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5516,7 +5552,7 @@
     {
       "id": 117,
       "name": "sing with me",
-      "transcription": "",
+      "transcription": "[sɪŋ wɪð mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5563,7 +5599,7 @@
     {
       "id": 118,
       "name": "fly with me",
-      "transcription": "",
+      "transcription": "[flaɪ wɪð mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5610,11 +5646,11 @@
     {
       "id": 119,
       "name": "cry with me",
-      "transcription": "",
+      "transcription": "[kraɪ wɪð mi]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "плакать со мной"
+          "name": "Поплачь со мной"
         },
         {
           "lang": "vi-VN",
@@ -5657,7 +5693,7 @@
     {
       "id": 120,
       "name": "smile for me",
-      "transcription": "",
+      "transcription": "[smaɪl fər mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5704,7 +5740,7 @@
     {
       "id": 121,
       "name": "wait and see",
-      "transcription": "",
+      "transcription": "[weɪt ænd siː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5736,7 +5772,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "abwarten und sehen"
+          "name": "Warte ab und sieh selbst"
         },
         {
           "lang": "id-ID",
@@ -5744,7 +5780,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "attentisme"
+          "name": "Attends et tu verras"
         }
       ]
     },
@@ -5798,7 +5834,7 @@
     {
       "id": 123,
       "name": "keep the faith",
-      "transcription": "",
+      "transcription": "[kiːp ðə feɪθ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5845,7 +5881,7 @@
     {
       "id": 124,
       "name": "break my heart",
-      "transcription": "",
+      "transcription": "[breɪk maɪ hɑrt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5861,7 +5897,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मेरा दिल तोड़ा"
+          "name": "मेरा दिल तोड़ दो"
         },
         {
           "lang": "th-TH",
@@ -5873,7 +5909,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "quebrar meu coração"
+          "name": "Quebre meu coração"
         },
         {
           "lang": "de-DE",
@@ -5892,7 +5928,7 @@
     {
       "id": 125,
       "name": "heal my soul",
-      "transcription": "",
+      "transcription": "[hiːl maɪ soʊl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5986,7 +6022,7 @@
     {
       "id": 127,
       "name": "we’ll be alright",
-      "transcription": "",
+      "transcription": "[wiːl bi ɔlˈraɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6002,7 +6038,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "ठीक हो जाएगा"
+          "name": "हम ठीक रहेंगे"
         },
         {
           "lang": "th-TH",
@@ -6080,7 +6116,7 @@
     {
       "id": 129,
       "name": "nothing lasts forever",
-      "transcription": "",
+      "transcription": "[ˈnʌθɪŋ læsts fərˈɛvər]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6127,7 +6163,7 @@
     {
       "id": 130,
       "name": "everything has changed",
-      "transcription": "",
+      "transcription": "[ˈɛvriθɪŋ hæz tʃeɪndʒd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6378,7 +6414,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हम यह महसूस कर सकते हैं"
+          "name": "मैं इसे महसूस कर सकता हूँ"
         },
         {
           "lang": "th-TH",
@@ -6409,7 +6445,7 @@
     {
       "id": 136,
       "name": "I can’t stop",
-      "transcription": "",
+      "transcription": "[aɪ kænt stɑp]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6464,7 +6500,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Tôi không thể giúp được"
+          "name": "Tôi không thể cưỡng lại được"
         },
         {
           "lang": "zh-CN",
@@ -6476,11 +6512,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "ฉันไม่สามารถช่วยได้"
+          "name": "ฉันห้ามตัวเองไม่ได้"
         },
         {
           "lang": "tr-TR",
-          "name": "yardım edemem"
+          "name": "Elimde değil"
         },
         {
           "lang": "pt-BR",
@@ -6566,7 +6602,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अब आप और हम हैं"
+          "name": "यह तुम और मैं हैं"
         },
         {
           "lang": "th-TH",
@@ -6582,7 +6618,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Es sind du und ich"
+          "name": "Du und ich sind es"
         },
         {
           "lang": "id-ID",
@@ -6597,7 +6633,7 @@
     {
       "id": 140,
       "name": "it’s my life",
-      "transcription": "",
+      "transcription": "[ɪts maɪ laɪf]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6613,7 +6649,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "इट्स माई लाइफ"
+          "name": "यह मेरी ज़िंदगी है"
         },
         {
           "lang": "th-TH",
@@ -6644,7 +6680,7 @@
     {
       "id": 141,
       "name": "this is love",
-      "transcription": "",
+      "transcription": "[ðɪs ɪz lʌv]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6691,7 +6727,7 @@
     {
       "id": 142,
       "name": "this is real",
-      "transcription": "",
+      "transcription": "[ðɪs ɪz riːəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6738,7 +6774,7 @@
     {
       "id": 143,
       "name": "this is forever",
-      "transcription": "",
+      "transcription": "[ðɪs ɪz fərˈɛvər]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6883,7 +6919,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Я называю твое имя"
+          "name": "Я зову тебя по имени"
         },
         {
           "lang": "vi-VN",
@@ -6903,7 +6939,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Adını sesleniyorum"
+          "name": "Adını haykırıyorum"
         },
         {
           "lang": "pt-BR",
@@ -7036,7 +7072,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मैं आप की सोच रहा हूँ"
+          "name": "मैं तुम्हारे बारे में सोच रहा हूँ"
         },
         {
           "lang": "th-TH",
@@ -7067,7 +7103,7 @@
     {
       "id": 150,
       "name": "I’m yours",
-      "transcription": "",
+      "transcription": "[aɪm jʊrz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7114,7 +7150,7 @@
     {
       "id": 151,
       "name": "I’m alive",
-      "transcription": "",
+      "transcription": "[aɪm əˈlaɪv]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7161,7 +7197,7 @@
     {
       "id": 152,
       "name": "I’m sorry",
-      "transcription": "",
+      "transcription": "[aɪm ˈsɑri]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7208,7 +7244,7 @@
     {
       "id": 153,
       "name": "I forgive you",
-      "transcription": "",
+      "transcription": "[aɪ fərˈɡɪv ju]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7236,7 +7272,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "eu perdôo você"
+          "name": "Eu perdoo você"
         },
         {
           "lang": "de-DE",
@@ -7248,7 +7284,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "je vous pardonne"
+          "name": "Je te pardonne"
         }
       ]
     },
@@ -7326,7 +7362,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "bana nasıl sevileceğini öğret"
+          "name": "Bana sevmeyi öğret"
         },
         {
           "lang": "pt-BR",
@@ -7349,7 +7385,7 @@
     {
       "id": 156,
       "name": "help me believe",
-      "transcription": "",
+      "transcription": "[hɛlp mi bɪˈliːv]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7443,7 +7479,7 @@
     {
       "id": 158,
       "name": "trust in me",
-      "transcription": "",
+      "transcription": "[trʌst ɪn mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7459,7 +7495,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मुझ में विश्वास"
+          "name": "मुझ पर भरोसा करो"
         },
         {
           "lang": "th-TH",
@@ -7490,11 +7526,11 @@
     {
       "id": 159,
       "name": "stay forever",
-      "transcription": "",
+      "transcription": "[steɪ fərˈɛvər]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "остаться навсегда"
+          "name": "Останься навсегда"
         },
         {
           "lang": "vi-VN",
@@ -7537,7 +7573,7 @@
     {
       "id": 160,
       "name": "stay tonight",
-      "transcription": "",
+      "transcription": "[steɪ təˈnaɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7584,7 +7620,7 @@
     {
       "id": 161,
       "name": "come with me",
-      "transcription": "",
+      "transcription": "[kʌm wɪð mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7631,7 +7667,7 @@
     {
       "id": 162,
       "name": "go with me",
-      "transcription": "",
+      "transcription": "[ɡoʊ wɪð mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7655,7 +7691,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "benimle gel"
+          "name": "Benimle git"
         },
         {
           "lang": "pt-BR",
@@ -7678,7 +7714,7 @@
     {
       "id": 163,
       "name": "fly away",
-      "transcription": "",
+      "transcription": "[flaɪ əˈweɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7694,7 +7730,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "उड़ जाओ"
+          "name": "उड़ जाना"
         },
         {
           "lang": "th-TH",
@@ -7714,7 +7750,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "terbang"
+          "name": "Terbang pergi"
         },
         {
           "lang": "fr-FR",
@@ -7725,7 +7761,7 @@
     {
       "id": 164,
       "name": "run away",
-      "transcription": "",
+      "transcription": "[rʌn əˈweɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7741,7 +7777,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "भाग जाओ"
+          "name": "भाग जाना"
         },
         {
           "lang": "th-TH",
@@ -7765,14 +7801,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "fuyez"
+          "name": "S’enfuir"
         }
       ]
     },
     {
       "id": 165,
       "name": "hold my hand",
-      "transcription": "",
+      "transcription": "[hoʊld maɪ hænd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7788,7 +7824,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मेरे हाथ पकड़ें"
+          "name": "मेरा हाथ पकड़ो"
         },
         {
           "lang": "th-TH",
@@ -7819,7 +7855,7 @@
     {
       "id": 166,
       "name": "give me love",
-      "transcription": "",
+      "transcription": "[ɡɪv mi lʌv]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7859,14 +7895,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Donnez-moi l'amour"
+          "name": "Donne-moi de l’amour"
         }
       ]
     },
     {
       "id": 167,
       "name": "give me time",
-      "transcription": "",
+      "transcription": "[ɡɪv mi taɪm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7913,7 +7949,7 @@
     {
       "id": 168,
       "name": "give me strength",
-      "transcription": "",
+      "transcription": "[ɡɪv mi strɛŋθ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7960,7 +7996,7 @@
     {
       "id": 169,
       "name": "take my love",
-      "transcription": "",
+      "transcription": "[teɪk maɪ lʌv]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8007,7 +8043,7 @@
     {
       "id": 170,
       "name": "take my heart",
-      "transcription": "",
+      "transcription": "[teɪk maɪ hɑrt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8054,7 +8090,7 @@
     {
       "id": 171,
       "name": "keep me here",
-      "transcription": "",
+      "transcription": "[kiːp mi hɪr]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8109,7 +8145,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "mang tôi đến với cuộc sống"
+          "name": "Đưa tôi trở lại cuộc sống"
         },
         {
           "lang": "zh-CN",
@@ -8117,11 +8153,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मुझे जीवन से जोड़ो"
+          "name": "मुझे फिर से जीवन दो"
         },
         {
           "lang": "th-TH",
-          "name": "นำฉันไปสู่ชีวิต"
+          "name": "ทำให้ฉันกลับมามีชีวิตอีกครั้ง"
         },
         {
           "lang": "tr-TR",
@@ -8129,7 +8165,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "traga-me para a vida"
+          "name": "Traga-me de volta à vida"
         },
         {
           "lang": "de-DE",
@@ -8141,7 +8177,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "amène-moi à la vie"
+          "name": "Ramène-moi à la vie"
         }
       ]
     },
@@ -8195,7 +8231,7 @@
     {
       "id": 174,
       "name": "turn the page",
-      "transcription": "",
+      "transcription": "[tɜrn ðə peɪdʒ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8242,7 +8278,7 @@
     {
       "id": 175,
       "name": "start again",
-      "transcription": "",
+      "transcription": "[stɑrt əˈɡɛn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8289,7 +8325,7 @@
     {
       "id": 176,
       "name": "let’s begin",
-      "transcription": "",
+      "transcription": "[lɛts bɪˈɡɪn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8336,7 +8372,7 @@
     {
       "id": 177,
       "name": "we can try",
-      "transcription": "",
+      "transcription": "[wi kæn traɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8383,7 +8419,7 @@
     {
       "id": 178,
       "name": "we can fly",
-      "transcription": "",
+      "transcription": "[wi kæn flaɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8434,7 +8470,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы можем сделать это"
+          "name": "Мы справимся"
         },
         {
           "lang": "vi-VN",
@@ -8446,7 +8482,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हम उसे बना सकते हैं"
+          "name": "हम यह कर सकते हैं"
         },
         {
           "lang": "th-TH",
@@ -8524,7 +8560,7 @@
     {
       "id": 181,
       "name": "don’t give up",
-      "transcription": "",
+      "transcription": "[doʊnt ɡɪv ʌp]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8571,7 +8607,7 @@
     {
       "id": 182,
       "name": "don’t forget me",
-      "transcription": "",
+      "transcription": "[doʊnt fərˈɡɛt mi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8618,11 +8654,11 @@
     {
       "id": 183,
       "name": "remember me",
-      "transcription": "",
+      "transcription": "[rɪˈmɛmbər mi]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "запомнить меня"
+          "name": "Помни меня"
         },
         {
           "lang": "vi-VN",
@@ -8630,7 +8666,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "记住账号"
+          "name": "记住我"
         },
         {
           "lang": "hi-IN",
@@ -8665,7 +8701,7 @@
     {
       "id": 184,
       "name": "remember this love",
-      "transcription": "",
+      "transcription": "[rɪˈmɛmbər ðɪs lʌv]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8681,7 +8717,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "इस प्यार को याद रखें"
+          "name": "इस प्यार को याद रखो"
         },
         {
           "lang": "th-TH",
@@ -8806,7 +8842,7 @@
     {
       "id": 187,
       "name": "nothing but love",
-      "transcription": "",
+      "transcription": "[ˈnʌθɪŋ bət lʌv]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8822,7 +8858,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कुछ भी नहीं लेकिन प्यार"
+          "name": "प्यार के सिवा कुछ नहीं"
         },
         {
           "lang": "th-TH",
