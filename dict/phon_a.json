@@ -172,11 +172,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मगरमच्छ"
+          "name": "ऐलिगेटर"
         },
         {
           "lang": "th-TH",
-          "name": "จระเข้"
+          "name": "แอลลิเกเตอร์"
         },
         {
           "lang": "tr-TR",
@@ -464,11 +464,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Chuột"
+          "name": "Chuột cống"
         },
         {
           "lang": "zh-CN",
-          "name": "老鼠"
+          "name": "大鼠"
         },
         {
           "lang": "hi-IN",
@@ -626,7 +626,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ตะเกียง"
+          "name": "โคมไฟ"
         },
         {
           "lang": "tr-TR",
@@ -660,7 +660,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Марка"
+          "name": "Почтовая марка"
         },
         {
           "lang": "vi-VN",
@@ -672,7 +672,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "स्टाम्प"
+          "name": "डाक टिकट"
         },
         {
           "lang": "th-TH",
@@ -680,7 +680,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Pul"
+          "name": "Posta pulu"
         },
         {
           "lang": "pt-BR",
@@ -696,7 +696,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Timbre"
+          "name": "Timbre-poste"
         }
       ]
     }

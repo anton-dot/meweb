@@ -318,7 +318,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "楼梯"
+          "name": "一级台阶"
         },
         {
           "lang": "hi-IN",
@@ -330,7 +330,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Merdiven"
+          "name": "Merdiven basamağı"
         },
         {
           "lang": "pt-BR",
@@ -522,7 +522,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "साझा"
+          "name": "साझा करना"
         },
         {
           "lang": "th-TH",
@@ -626,7 +626,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "สี่เหลี่ยม"
+          "name": "สี่เหลี่ยมจัตุรัส"
         },
         {
           "lang": "tr-TR",
@@ -680,7 +680,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Bakmak"
+          "name": "Gözünü dikmek"
         },
         {
           "lang": "pt-BR",
@@ -880,7 +880,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Giyinmek"
+          "name": "Giymek"
         },
         {
           "lang": "pt-BR",

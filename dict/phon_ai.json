@@ -422,7 +422,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "प्रतीक्षा"
+          "name": "प्रतीक्षा करना"
         },
         {
           "lang": "th-TH",
@@ -430,7 +430,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Bekle"
+          "name": "Beklemek"
         },
         {
           "lang": "pt-BR",
@@ -442,7 +442,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Tunggu"
+          "name": "Menunggu"
         },
         {
           "lang": "fr-FR",
@@ -522,7 +522,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मिट्टी"
+          "name": "चिकनी मिट्टी"
         },
         {
           "lang": "th-TH",
@@ -622,7 +622,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "खेल"
+          "name": "खेलना"
         },
         {
           "lang": "th-TH",
@@ -630,7 +630,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Oyna"
+          "name": "Oynamak"
         },
         {
           "lang": "pt-BR",
@@ -692,7 +692,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Katakan"
+          "name": "Mengatakan"
         },
         {
           "lang": "fr-FR",
@@ -1372,7 +1372,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "शिकार"
+          "name": "शिकार बना जानवर"
         },
         {
           "lang": "th-TH",
@@ -1426,7 +1426,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "สำรวจ"
+          "name": "การสำรวจ"
         },
         {
           "lang": "tr-TR",
@@ -1560,43 +1560,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Ломать"
+          "name": "Перемена"
         },
         {
           "lang": "vi-VN",
-          "name": "Phá vỡ"
+          "name": "Giờ giải lao"
         },
         {
           "lang": "zh-CN",
-          "name": "打破"
+          "name": "课间休息"
         },
         {
           "lang": "hi-IN",
-          "name": "तोड़ना"
+          "name": "अवकाश"
         },
         {
           "lang": "th-TH",
-          "name": "ทำลาย"
+          "name": "เวลาพัก"
         },
         {
           "lang": "tr-TR",
-          "name": "Kırmak"
+          "name": "Teneffüs"
         },
         {
           "lang": "pt-BR",
-          "name": "Quebrar"
+          "name": "Recreio"
         },
         {
           "lang": "de-DE",
-          "name": "Brechen"
+          "name": "Pause"
         },
         {
           "lang": "id-ID",
-          "name": "Mematahkan"
+          "name": "Waktu istirahat"
         },
         {
           "lang": "fr-FR",
-          "name": "Casser"
+          "name": "Récréation"
         }
       ]
     },
@@ -1610,7 +1610,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Великий"
+          "name": "Отличный"
         },
         {
           "lang": "vi-VN",
@@ -1618,11 +1618,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "伟大的"
+          "name": "很棒的"
         },
         {
           "lang": "hi-IN",
-          "name": "महान"
+          "name": "शानदार"
         },
         {
           "lang": "th-TH",
