@@ -119,7 +119,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "vụng về"
+          "name": "khó xử"
         },
         {
           "lang": "zh-CN",
@@ -127,11 +127,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अजीब"
+          "name": "असहज"
         },
         {
           "lang": "th-TH",
-          "name": "งุ่มง่าม"
+          "name": "น่าอึดอัด"
         },
         {
           "lang": "tr-TR",
@@ -393,7 +393,7 @@
     {
       "id": 8,
       "name": "ugh",
-      "transcription": "[ˈəɡ]",
+      "transcription": "[ʌɡ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -401,15 +401,15 @@
         },
         {
           "lang": "vi-VN",
-          "name": "ugh"
+          "name": "ôi chao"
         },
         {
           "lang": "zh-CN",
-          "name": "啊"
+          "name": "呃"
         },
         {
           "lang": "hi-IN",
-          "name": "ऊ"
+          "name": "छी"
         },
         {
           "lang": "th-TH",
@@ -429,7 +429,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "ya"
+          "name": "ih"
         },
         {
           "lang": "fr-FR",
@@ -444,23 +444,23 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "штраф"
+          "name": "нормально"
         },
         {
           "lang": "vi-VN",
-          "name": "khỏe"
+          "name": "ổn"
         },
         {
           "lang": "zh-CN",
-          "name": "美好的"
+          "name": "没问题"
         },
         {
           "lang": "hi-IN",
-          "name": "अच्छा"
+          "name": "ठीक है"
         },
         {
           "lang": "th-TH",
-          "name": "ดี"
+          "name": "โอเค"
         },
         {
           "lang": "tr-TR",
@@ -468,19 +468,19 @@
         },
         {
           "lang": "pt-BR",
-          "name": "multar"
+          "name": "tudo bem"
         },
         {
           "lang": "de-DE",
-          "name": "Bußgeld"
+          "name": "in Ordnung"
         },
         {
           "lang": "id-ID",
-          "name": "Bagus"
+          "name": "baik-baik saja"
         },
         {
           "lang": "fr-FR",
-          "name": "bien"
+          "name": "ça va"
         }
       ]
     },
@@ -570,7 +570,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Besar"
+          "name": "hebat"
         },
         {
           "lang": "fr-FR",
@@ -726,11 +726,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "веселый"
+          "name": "уморительный"
         },
         {
           "lang": "vi-VN",
-          "name": "vui vẻ"
+          "name": "buồn cười không chịu nổi"
         },
         {
           "lang": "zh-CN",
@@ -738,7 +738,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "आनंददायक"
+          "name": "बेहद मज़ेदार"
         },
         {
           "lang": "th-TH",
@@ -750,7 +750,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "divertido"
+          "name": "hilário"
         },
         {
           "lang": "de-DE",
@@ -824,23 +824,23 @@
         },
         {
           "lang": "vi-VN",
-          "name": "mát mẻ"
+          "name": "ngầu"
         },
         {
           "lang": "zh-CN",
-          "name": "凉爽的"
+          "name": "很酷"
         },
         {
           "lang": "hi-IN",
-          "name": "ठंडा"
+          "name": "बढ़िया"
         },
         {
           "lang": "th-TH",
-          "name": "เย็น"
+          "name": "เจ๋ง"
         },
         {
           "lang": "tr-TR",
-          "name": "Serin"
+          "name": "havalı"
         },
         {
           "lang": "pt-BR",
@@ -848,11 +848,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "Cool"
+          "name": "cool"
         },
         {
           "lang": "id-ID",
-          "name": "Dingin"
+          "name": "keren"
         },
         {
           "lang": "fr-FR",
@@ -961,19 +961,19 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "увечный"
+          "name": "отстойный"
         },
         {
           "lang": "vi-VN",
-          "name": "khập khiễng"
+          "name": "chán"
         },
         {
           "lang": "zh-CN",
-          "name": "瘸"
+          "name": "烂透了"
         },
         {
           "lang": "hi-IN",
-          "name": "झूठा"
+          "name": "बेकार"
         },
         {
           "lang": "th-TH",
@@ -981,7 +981,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "sakatlamak"
+          "name": "berbat"
         },
         {
           "lang": "pt-BR",
@@ -993,11 +993,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "cacat"
+          "name": "payah"
         },
         {
           "lang": "fr-FR",
-          "name": "boiteux"
+          "name": "nul"
         }
       ]
     },
@@ -1008,7 +1008,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "случайность"
+          "name": "случайный"
         },
         {
           "lang": "vi-VN",
@@ -1243,27 +1243,27 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "внутренняя шутка"
+          "name": "шутка для своих"
         },
         {
           "lang": "vi-VN",
-          "name": "trò đùa bên trong"
+          "name": "trò đùa nội bộ"
         },
         {
           "lang": "zh-CN",
-          "name": "内部笑话"
+          "name": "只有圈内人懂的笑话"
         },
         {
           "lang": "hi-IN",
-          "name": "अंदर का जोक"
+          "name": "आपसी मज़ाक"
         },
         {
           "lang": "th-TH",
-          "name": "เรื่องตลกภายใน"
+          "name": "มุกที่รู้กันเฉพาะกลุ่ม"
         },
         {
           "lang": "tr-TR",
-          "name": "şakanın içinde"
+          "name": "grup içi şaka"
         },
         {
           "lang": "pt-BR",
@@ -1275,11 +1275,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "lelucon dalam"
+          "name": "lelucon internal"
         },
         {
           "lang": "fr-FR",
-          "name": "blague intérieure"
+          "name": "blague entre initiés"
         }
       ]
     },
@@ -1337,7 +1337,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "не получится"
+          "name": "ни за что"
         },
         {
           "lang": "vi-VN",
@@ -1431,7 +1431,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "расслабляться"
+          "name": "расслабься"
         },
         {
           "lang": "vi-VN",
@@ -1443,7 +1443,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मज़े करें"
+          "name": "शांत हो जाओ"
         },
         {
           "lang": "th-TH",
@@ -1455,7 +1455,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "relaxar"
+          "name": "relaxe"
         },
         {
           "lang": "de-DE",
@@ -1467,7 +1467,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "se détendre"
+          "name": "détends-toi"
         }
       ]
     },
@@ -1486,23 +1486,23 @@
         },
         {
           "lang": "zh-CN",
-          "name": "挂出"
+          "name": "一起消磨时间"
         },
         {
           "lang": "hi-IN",
-          "name": "लटकाना"
+          "name": "साथ समय बिताना"
         },
         {
           "lang": "th-TH",
-          "name": "ออกไปเที่ยว"
+          "name": "ออกไปเที่ยวด้วยกัน"
         },
         {
           "lang": "tr-TR",
-          "name": "oyalanmak"
+          "name": "takılmak"
         },
         {
           "lang": "pt-BR",
-          "name": "passar tempo junto"
+          "name": "passar tempo juntos"
         },
         {
           "lang": "de-DE",
@@ -1514,7 +1514,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "traîner"
+          "name": "traîner ensemble"
         }
       ]
     },
@@ -1572,43 +1572,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "облегчиться"
+          "name": "не будь таким серьёзным"
         },
         {
           "lang": "vi-VN",
-          "name": "sáng lên"
+          "name": "thoải mái lên"
         },
         {
           "lang": "zh-CN",
-          "name": "减轻"
+          "name": "别那么严肃"
         },
         {
           "lang": "hi-IN",
-          "name": "हल्का होना"
+          "name": "इतने गंभीर मत बनो"
         },
         {
           "lang": "th-TH",
-          "name": "เบาขึ้น"
+          "name": "อย่าเครียดนัก"
         },
         {
           "lang": "tr-TR",
-          "name": "hafifletmek"
+          "name": "biraz rahat ol"
         },
         {
           "lang": "pt-BR",
-          "name": "iluminar"
+          "name": "relaxe um pouco"
         },
         {
           "lang": "de-DE",
-          "name": "aufhellen"
+          "name": "sei nicht so ernst"
         },
         {
           "lang": "id-ID",
-          "name": "meringankan"
+          "name": "santai sedikit"
         },
         {
           "lang": "fr-FR",
-          "name": "alléger"
+          "name": "détends-toi un peu"
         }
       ]
     },
@@ -1619,7 +1619,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "не принимайте близко к сердцу"
+          "name": "расслабься"
         },
         {
           "lang": "vi-VN",
@@ -1631,15 +1631,15 @@
         },
         {
           "lang": "hi-IN",
-          "name": "आराम से लो"
+          "name": "आराम से रहो"
         },
         {
           "lang": "th-TH",
-          "name": "ใจเย็นๆ นะ"
+          "name": "ใจเย็น ๆ"
         },
         {
           "lang": "tr-TR",
-          "name": "boşver"
+          "name": "rahat ol"
         },
         {
           "lang": "pt-BR",
@@ -1647,7 +1647,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "nehmen Sie es einfach"
+          "name": "immer mit der Ruhe"
         },
         {
           "lang": "id-ID",
@@ -1655,7 +1655,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Allez-y doucement"
+          "name": "détends-toi"
         }
       ]
     },
@@ -1760,7 +1760,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мой плохой"
+          "name": "мой косяк"
         },
         {
           "lang": "vi-VN",
@@ -1772,11 +1772,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मेरा बुरा"
+          "name": "मेरी गलती"
         },
         {
           "lang": "th-TH",
-          "name": "แย่ของฉัน"
+          "name": "ความผิดของฉัน"
         },
         {
           "lang": "tr-TR",
@@ -1784,15 +1784,15 @@
         },
         {
           "lang": "pt-BR",
-          "name": "meu erro"
+          "name": "foi mal"
         },
         {
           "lang": "de-DE",
-          "name": "mein schlechtes"
+          "name": "mein Fehler"
         },
         {
           "lang": "id-ID",
-          "name": "keburukanku"
+          "name": "salahku"
         },
         {
           "lang": "fr-FR",
@@ -1878,7 +1878,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "na verdade"
+          "name": "não exatamente"
         },
         {
           "lang": "de-DE",
@@ -1897,7 +1897,7 @@
     {
       "id": 40,
       "name": "kind of",
-      "transcription": "[kaɪnd]",
+      "transcription": "[kaɪnd əv]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1905,7 +1905,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "loại"
+          "name": "kiểu như"
         },
         {
           "lang": "zh-CN",
@@ -1913,11 +1913,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "एक प्रकार का"
+          "name": "कुछ हद तक"
         },
         {
           "lang": "th-TH",
-          "name": "ชนิดของ"
+          "name": "ค่อนข้าง"
         },
         {
           "lang": "tr-TR",
@@ -1925,11 +1925,11 @@
         },
         {
           "lang": "pt-BR",
-          "name": "tipo de"
+          "name": "meio que"
         },
         {
           "lang": "de-DE",
-          "name": "So'ne Art"
+          "name": "irgendwie"
         },
         {
           "lang": "id-ID",
@@ -1937,18 +1937,18 @@
         },
         {
           "lang": "fr-FR",
-          "name": "type de"
+          "name": "un peu"
         }
       ]
     },
     {
       "id": 41,
       "name": "sort of",
-      "transcription": "[sɔːrt]",
+      "transcription": "[sɔːt əv]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "своего рода"
+          "name": "вроде того"
         },
         {
           "lang": "vi-VN",
@@ -1956,15 +1956,15 @@
         },
         {
           "lang": "zh-CN",
-          "name": "有点"
+          "name": "有点儿"
         },
         {
           "lang": "hi-IN",
-          "name": "की तरह"
+          "name": "कुछ हद तक"
         },
         {
           "lang": "th-TH",
-          "name": "เรียงลำดับของ"
+          "name": "ประมาณนั้น"
         },
         {
           "lang": "tr-TR",
@@ -1976,7 +1976,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Irgendwie"
+          "name": "irgendwie"
         },
         {
           "lang": "id-ID",
@@ -1984,14 +1984,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "sorte de"
+          "name": "plus ou moins"
         }
       ]
     },
     {
       "id": 42,
       "name": "kinda weird",
-      "transcription": "[ wɪrd]",
+      "transcription": "[ˈkaɪndə wɪəd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2101,7 +2101,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बहुत अच्छा"
+          "name": "काफ़ी अच्छा"
         },
         {
           "lang": "th-TH",
@@ -2113,7 +2113,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "muito bom"
+          "name": "bem razoável"
         },
         {
           "lang": "de-DE",
@@ -2125,7 +2125,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "très bon"
+          "name": "plutôt bien"
         }
       ]
     },
@@ -2195,7 +2195,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "वास्तव में अजीब"
+          "name": "वाकई मज़ेदार"
         },
         {
           "lang": "th-TH",
@@ -2418,43 +2418,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "справиться с этим"
+          "name": "смирись с этим"
         },
         {
           "lang": "vi-VN",
-          "name": "đối phó với nó"
+          "name": "chấp nhận đi"
         },
         {
           "lang": "zh-CN",
-          "name": "处理它"
+          "name": "接受现实吧"
         },
         {
           "lang": "hi-IN",
-          "name": "हालत से समझौता करो"
+          "name": "इसे स्वीकार करो"
         },
         {
           "lang": "th-TH",
-          "name": "จัดการกับมัน"
+          "name": "ยอมรับมันซะ"
         },
         {
           "lang": "tr-TR",
-          "name": "bununla ilgilen"
+          "name": "bunu kabullen"
         },
         {
           "lang": "pt-BR",
-          "name": "lidar com isso"
+          "name": "aceite isso"
         },
         {
           "lang": "de-DE",
-          "name": "damit umgehen"
+          "name": "find dich damit ab"
         },
         {
           "lang": "id-ID",
-          "name": "menghadapinya"
+          "name": "terima saja"
         },
         {
           "lang": "fr-FR",
-          "name": "traiter avec ça"
+          "name": "fais avec"
         }
       ]
     },
@@ -2497,11 +2497,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "pindah"
+          "name": "lanjutkan hidup"
         },
         {
           "lang": "fr-FR",
-          "name": "passez"
+          "name": "passe à autre chose"
         }
       ]
     },
@@ -2540,7 +2540,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "lassen Sie es gehen"
+          "name": "lass es los"
         },
         {
           "lang": "id-ID",
@@ -2555,47 +2555,47 @@
     {
       "id": 54,
       "name": "you wish",
-      "transcription": "[wɪʃ]",
+      "transcription": "[juː wɪʃ]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ты хочешь"
+          "name": "мечтай дальше"
         },
         {
           "lang": "vi-VN",
-          "name": "bạn ước"
+          "name": "cứ mơ đi"
         },
         {
           "lang": "zh-CN",
-          "name": "你希望"
+          "name": "想得美"
         },
         {
           "lang": "hi-IN",
-          "name": "आप चाहें"
+          "name": "सपने देखते रहो"
         },
         {
           "lang": "th-TH",
-          "name": "คุณต้องการ"
+          "name": "ฝันไปเถอะ"
         },
         {
           "lang": "tr-TR",
-          "name": "dilersin"
+          "name": "ancak hayal edersin"
         },
         {
           "lang": "pt-BR",
-          "name": "você deseja"
+          "name": "até parece"
         },
         {
           "lang": "de-DE",
-          "name": "du wünschst"
+          "name": "träum weiter"
         },
         {
           "lang": "id-ID",
-          "name": "kamu berharap"
+          "name": "mimpi saja"
         },
         {
           "lang": "fr-FR",
-          "name": "tu souhaites"
+          "name": "tu peux toujours rêver"
         }
       ]
     },
@@ -2606,15 +2606,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мечтать о"
+          "name": "мечтай дальше"
         },
         {
           "lang": "vi-VN",
-          "name": "mơ về"
+          "name": "cứ mơ đi"
         },
         {
           "lang": "zh-CN",
-          "name": "梦想在"
+          "name": "做梦去吧"
         },
         {
           "lang": "hi-IN",
@@ -2622,34 +2622,34 @@
         },
         {
           "lang": "th-TH",
-          "name": "ฝันต่อไป"
+          "name": "ฝันไปเถอะ"
         },
         {
           "lang": "tr-TR",
-          "name": "hayal etmek"
+          "name": "hayal kurmaya devam et"
         },
         {
           "lang": "pt-BR",
-          "name": "sonhe"
+          "name": "continue sonhando"
         },
         {
           "lang": "de-DE",
-          "name": "Träume weiter"
+          "name": "träum weiter"
         },
         {
           "lang": "id-ID",
-          "name": "bermimpi"
+          "name": "mimpi saja"
         },
         {
           "lang": "fr-FR",
-          "name": "rêver sur"
+          "name": "rêve toujours"
         }
       ]
     },
     {
       "id": 56,
       "name": "as if",
-      "transcription": "[ɪf]",
+      "transcription": "[æz ɪf]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2685,7 +2685,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "seolah olah"
+          "name": "seolah-olah"
         },
         {
           "lang": "fr-FR",
@@ -2700,43 +2700,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "да, верно"
+          "name": "ну да, конечно"
         },
         {
           "lang": "vi-VN",
-          "name": "ừ đúng rồi"
+          "name": "ừ, phải rồi"
         },
         {
           "lang": "zh-CN",
-          "name": "是的，对"
+          "name": "呵呵，当然了"
         },
         {
           "lang": "hi-IN",
-          "name": "हाँ ठीक है"
+          "name": "हाँ हाँ, ज़रूर"
         },
         {
           "lang": "th-TH",
-          "name": "ใช่แล้ว"
+          "name": "จ้า เชื่อเลย"
         },
         {
           "lang": "tr-TR",
-          "name": "evet doğru"
+          "name": "he he, tabii"
         },
         {
           "lang": "pt-BR",
-          "name": "sim, certo"
+          "name": "aham, sei"
         },
         {
           "lang": "de-DE",
-          "name": "ja richtig"
+          "name": "ja, klar doch"
         },
         {
           "lang": "id-ID",
-          "name": "ya benar"
+          "name": "iya, tentu saja"
         },
         {
           "lang": "fr-FR",
-          "name": "ouais, c'est vrai"
+          "name": "ouais, c'est ça"
         }
       ]
     },
@@ -2747,7 +2747,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Бьюсь об заклад,"
+          "name": "держу пари"
         },
         {
           "lang": "vi-VN",
@@ -2841,7 +2841,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Угадай, что"
+          "name": "угадай что!"
         },
         {
           "lang": "vi-VN",
@@ -2857,7 +2857,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เดาอะไร"
+          "name": "ลองเดาสิ"
         },
         {
           "lang": "tr-TR",
@@ -2869,7 +2869,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "erraten Sie, was"
+          "name": "rate mal"
         },
         {
           "lang": "id-ID",
@@ -2877,7 +2877,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "devinez quoi"
+          "name": "devine quoi"
         }
       ]
     },
@@ -2935,43 +2935,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "приходи еще раз"
+          "name": "что, прости?"
         },
         {
           "lang": "vi-VN",
-          "name": "đến lần nữa"
+          "name": "bạn nói gì cơ?"
         },
         {
           "lang": "zh-CN",
-          "name": "再来一次"
+          "name": "你说什么？"
         },
         {
           "lang": "hi-IN",
-          "name": "फिर से आओ"
+          "name": "क्या कहा?"
         },
         {
           "lang": "th-TH",
-          "name": "มาอีกครั้ง"
+          "name": "ว่าอะไรนะ?"
         },
         {
           "lang": "tr-TR",
-          "name": "tekrar gel"
+          "name": "ne dedin?"
         },
         {
           "lang": "pt-BR",
-          "name": "venha de novo"
+          "name": "como é?"
         },
         {
           "lang": "de-DE",
-          "name": "komm wieder"
+          "name": "wie bitte?"
         },
         {
           "lang": "id-ID",
-          "name": "datang lagi"
+          "name": "apa tadi?"
         },
         {
           "lang": "fr-FR",
-          "name": "reviens"
+          "name": "comment ?"
         }
       ]
     },
@@ -3076,7 +3076,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "достаточно близко"
+          "name": "достаточно похоже"
         },
         {
           "lang": "vi-VN",
@@ -3170,7 +3170,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "все, что работает"
+          "name": "лишь бы работало"
         },
         {
           "lang": "vi-VN",
@@ -3217,43 +3217,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "то же самое"
+          "name": "у меня так же"
         },
         {
           "lang": "vi-VN",
-          "name": "tương tự ở đây"
+          "name": "tôi cũng vậy"
         },
         {
           "lang": "zh-CN",
-          "name": "同样在这里"
+          "name": "我也是"
         },
         {
           "lang": "hi-IN",
-          "name": "यहाँ भी ऐसा ही"
+          "name": "मेरे साथ भी ऐसा ही है"
         },
         {
           "lang": "th-TH",
-          "name": "ตรงนี้ก็เหมือนกัน"
+          "name": "ฉันก็เหมือนกัน"
         },
         {
           "lang": "tr-TR",
-          "name": "Aynı şekilde"
+          "name": "ben de"
         },
         {
           "lang": "pt-BR",
-          "name": "mesmo aqui"
+          "name": "eu também"
         },
         {
           "lang": "de-DE",
-          "name": "Ebenfalls"
+          "name": "bei mir auch"
         },
         {
           "lang": "id-ID",
-          "name": "sama di sini"
+          "name": "aku juga"
         },
         {
           "lang": "fr-FR",
-          "name": "pareil ici"
+          "name": "moi aussi"
         }
       ]
     },
@@ -3268,27 +3268,27 @@
         },
         {
           "lang": "vi-VN",
-          "name": "không có manh mối"
+          "name": "không biết gì cả"
         },
         {
           "lang": "zh-CN",
-          "name": "没有线索"
+          "name": "完全不知道"
         },
         {
           "lang": "hi-IN",
-          "name": "कोई सुराग नहीं"
+          "name": "मुझे ज़रा भी अंदाज़ा नहीं"
         },
         {
           "lang": "th-TH",
-          "name": "ไม่มีเบาะแส"
+          "name": "ไม่รู้เลย"
         },
         {
           "lang": "tr-TR",
-          "name": "ipucu yok"
+          "name": "hiçbir fikrim yok"
         },
         {
           "lang": "pt-BR",
-          "name": "nenhuma pista"
+          "name": "não faço ideia"
         },
         {
           "lang": "de-DE",
@@ -3327,7 +3327,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ไม่มีความคิด"
+          "name": "ไม่รู้เลย"
         },
         {
           "lang": "tr-TR",
@@ -3354,7 +3354,7 @@
     {
       "id": 71,
       "name": "you know",
-      "transcription": "[nəʊ]",
+      "transcription": "[juː nəʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3401,7 +3401,7 @@
     {
       "id": 72,
       "name": "you know what",
-      "transcription": "[nəʊ wʌt]",
+      "transcription": "[juː nəʊ wɒt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3429,7 +3429,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Você sabe o que"
+          "name": "sabe de uma coisa?"
         },
         {
           "lang": "de-DE",
@@ -3437,7 +3437,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kamu tahu apa"
+          "name": "tahu nggak?"
         },
         {
           "lang": "fr-FR",
@@ -3448,7 +3448,7 @@
     {
       "id": 73,
       "name": "you know right",
-      "transcription": "[nəʊ raɪt]",
+      "transcription": "[juː nəʊ raɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3495,11 +3495,11 @@
     {
       "id": 74,
       "name": "you kidding",
-      "transcription": "[ˈkɪdɪŋ]",
+      "transcription": "[juː ˈkɪdɪŋ]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ты шутишь"
+          "name": "ты шутишь?"
         },
         {
           "lang": "vi-VN",
@@ -3542,11 +3542,11 @@
     {
       "id": 75,
       "name": "you serious",
-      "transcription": "[ˈsɪrɪəs]",
+      "transcription": "[juː ˈsɪəriəs]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ты серьезно"
+          "name": "ты серьёзно?"
         },
         {
           "lang": "vi-VN",
@@ -3558,7 +3558,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "आप गंभीर है"
+          "name": "सच कह रहे हो?"
         },
         {
           "lang": "th-TH",
@@ -3703,7 +3703,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ฉันเห็น"
+          "name": "เข้าใจแล้ว"
         },
         {
           "lang": "tr-TR",
@@ -3711,7 +3711,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Eu vejo"
+          "name": "entendi"
         },
         {
           "lang": "de-DE",
@@ -3777,7 +3777,7 @@
     {
       "id": 80,
       "name": "I told you",
-      "transcription": "[aɪ təʊld]",
+      "transcription": "[aɪ təʊld juː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3793,7 +3793,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बताया तो"
+          "name": "मैंने तुम्हें बताया था"
         },
         {
           "lang": "th-TH",
@@ -3824,11 +3824,11 @@
     {
       "id": 81,
       "name": "I told you so",
-      "transcription": "[aɪ təʊld səʊ]",
+      "transcription": "[aɪ təʊld juː səʊ]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "я тебе так говорил"
+          "name": "я же говорил!"
         },
         {
           "lang": "vi-VN",
@@ -3852,11 +3852,11 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Eu te disse isso"
+          "name": "eu avisei"
         },
         {
           "lang": "de-DE",
-          "name": "Ich habe es dir gesagt"
+          "name": "ich hab's dir doch gesagt"
         },
         {
           "lang": "id-ID",
@@ -3864,7 +3864,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Je te l'ai dit"
+          "name": "je te l'avais bien dit"
         }
       ]
     },
@@ -3887,11 +3887,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मैं जानता था कि"
+          "name": "मुझे यह पता था"
         },
         {
           "lang": "th-TH",
-          "name": "ฉันรู้ว่า"
+          "name": "ฉันรู้อยู่แล้ว"
         },
         {
           "lang": "tr-TR",
@@ -3911,7 +3911,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Je savais que"
+          "name": "je le savais"
         }
       ]
     },
@@ -4028,7 +4028,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "ऐसा ही हो"
+          "name": "उम्मीद है ऐसा ही हो"
         },
         {
           "lang": "th-TH",
@@ -4345,7 +4345,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "даже не"
+          "name": "даже не начинай"
         },
         {
           "lang": "vi-VN",
@@ -4674,7 +4674,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "брось это"
+          "name": "оставь эту тему"
         },
         {
           "lang": "vi-VN",
@@ -4682,7 +4682,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "放下它"
+          "name": "别再提了"
         },
         {
           "lang": "hi-IN",
@@ -4702,7 +4702,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Lass es fallen"
+          "name": "lass das Thema"
         },
         {
           "lang": "id-ID",
@@ -4721,23 +4721,23 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "вырежьте это"
+          "name": "прекрати"
         },
         {
           "lang": "vi-VN",
-          "name": "cắt nó ra"
+          "name": "thôi đi"
         },
         {
           "lang": "zh-CN",
-          "name": "把它剪掉"
+          "name": "别闹了"
         },
         {
           "lang": "hi-IN",
-          "name": "इसे काट दें"
+          "name": "बस करो"
         },
         {
           "lang": "th-TH",
-          "name": "ตัดมันออก"
+          "name": "หยุดได้แล้ว"
         },
         {
           "lang": "tr-TR",
@@ -4745,19 +4745,19 @@
         },
         {
           "lang": "pt-BR",
-          "name": "corte isso"
+          "name": "pare com isso"
         },
         {
           "lang": "de-DE",
-          "name": "schneide es aus"
+          "name": "hör auf damit"
         },
         {
           "lang": "id-ID",
-          "name": "hentikan itu"
+          "name": "hentikan"
         },
         {
           "lang": "fr-FR",
-          "name": "découpe-le"
+          "name": "arrête ça"
         }
       ]
     },
@@ -4858,11 +4858,11 @@
     {
       "id": 103,
       "name": "be quiet",
-      "transcription": "[ˈkwaɪət]",
+      "transcription": "[biː ˈkwaɪət]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "будь спокоен"
+          "name": "потише"
         },
         {
           "lang": "vi-VN",
@@ -4952,7 +4952,7 @@
     {
       "id": 105,
       "name": "go for it",
-      "transcription": "[ɡəʊ ɪt]",
+      "transcription": "[ɡəʊ fər ɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4968,11 +4968,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "इसका लाभ उठाएं"
+          "name": "कर डालो"
         },
         {
           "lang": "th-TH",
-          "name": "ไปหามัน"
+          "name": "ลองเลย"
         },
         {
           "lang": "tr-TR",
@@ -5050,43 +5050,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "теряться"
+          "name": "отвали"
         },
         {
           "lang": "vi-VN",
-          "name": "bị lạc"
+          "name": "biến đi"
         },
         {
           "lang": "zh-CN",
-          "name": "迷路"
+          "name": "滚开"
         },
         {
           "lang": "hi-IN",
-          "name": "भाड़ में जाओ"
+          "name": "दफ़ा हो जाओ"
         },
         {
           "lang": "th-TH",
-          "name": "หลงทาง"
+          "name": "ไปให้พ้น"
         },
         {
           "lang": "tr-TR",
-          "name": "kaybolmak"
+          "name": "defol"
         },
         {
           "lang": "pt-BR",
-          "name": "se perder"
+          "name": "cai fora"
         },
         {
           "lang": "de-DE",
-          "name": "Hau ab"
+          "name": "hau ab"
         },
         {
           "lang": "id-ID",
-          "name": "Enyah"
+          "name": "enyah"
         },
         {
           "lang": "fr-FR",
-          "name": "Aller se faire cuire un œuf"
+          "name": "dégage"
         }
       ]
     },
@@ -5097,23 +5097,23 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "стать реальным"
+          "name": "будь реалистом"
         },
         {
           "lang": "vi-VN",
-          "name": "trở thành sự thật"
+          "name": "thực tế chút đi"
         },
         {
           "lang": "zh-CN",
-          "name": "变得真实"
+          "name": "现实一点吧"
         },
         {
           "lang": "hi-IN",
-          "name": "असली लें"
+          "name": "हकीकत समझो"
         },
         {
           "lang": "th-TH",
-          "name": "ได้รับจริง"
+          "name": "อยู่กับความจริงหน่อย"
         },
         {
           "lang": "tr-TR",
@@ -5125,15 +5125,15 @@
         },
         {
           "lang": "de-DE",
-          "name": "werde real"
+          "name": "sei realistisch"
         },
         {
           "lang": "id-ID",
-          "name": "menjadi nyata"
+          "name": "yang realistis saja"
         },
         {
           "lang": "fr-FR",
-          "name": "devenir réel"
+          "name": "sois réaliste"
         }
       ]
     },
@@ -5191,7 +5191,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Убирайся"
+          "name": "убирайся"
         },
         {
           "lang": "vi-VN",
@@ -5227,7 +5227,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "sortir"
+          "name": "sors d'ici"
         }
       ]
     },
@@ -5352,7 +5352,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "çıkmak"
+          "name": "büyümek"
         },
         {
           "lang": "pt-BR",
@@ -5426,7 +5426,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "замедлять"
+          "name": "сбавь темп"
         },
         {
           "lang": "vi-VN",
@@ -5477,7 +5477,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "sự trở lại"
+          "name": "quay lại"
         },
         {
           "lang": "zh-CN",
@@ -5614,11 +5614,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "приезжать"
+          "name": "заходи в гости"
         },
         {
           "lang": "vi-VN",
-          "name": "đi qua"
+          "name": "ghé chơi"
         },
         {
           "lang": "zh-CN",
@@ -5630,11 +5630,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "มามากกว่า"
+          "name": "แวะมาหา"
         },
         {
           "lang": "tr-TR",
-          "name": "gel"
+          "name": "uğra"
         },
         {
           "lang": "pt-BR",
@@ -5650,7 +5650,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "viens"
+          "name": "passe me voir"
         }
       ]
     },
@@ -5849,7 +5849,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "не унывать"
+          "name": "не унывай"
         },
         {
           "lang": "vi-VN",
@@ -5865,7 +5865,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เชียร์ขึ้น"
+          "name": "ร่าเริงหน่อย"
         },
         {
           "lang": "tr-TR",
@@ -5873,7 +5873,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "alegrar"
+          "name": "anime-se"
         },
         {
           "lang": "de-DE",
@@ -5885,7 +5885,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "remonter le moral"
+          "name": "remonte-toi le moral"
         }
       ]
     },
@@ -5896,11 +5896,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "высматривать"
+          "name": "осторожно"
         },
         {
           "lang": "vi-VN",
-          "name": "nhìn ra ngoài"
+          "name": "coi chừng"
         },
         {
           "lang": "zh-CN",
@@ -5908,7 +5908,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बाहर देखो"
+          "name": "सावधान"
         },
         {
           "lang": "th-TH",
@@ -5920,7 +5920,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "olhe"
+          "name": "cuidado"
         },
         {
           "lang": "de-DE",
@@ -5998,11 +5998,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "不挂断"
+          "name": "等一下"
         },
         {
           "lang": "hi-IN",
-          "name": "डटे रहो"
+          "name": "ज़रा रुको"
         },
         {
           "lang": "th-TH",
@@ -6010,7 +6010,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "hatta beklemek"
+          "name": "bir dakika bekle"
         },
         {
           "lang": "pt-BR",
@@ -6026,7 +6026,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "accrochez-vous"
+          "name": "attends"
         }
       ]
     },
@@ -6041,7 +6041,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "giữ lấy"
+          "name": "chờ đã"
         },
         {
           "lang": "zh-CN",
@@ -6049,7 +6049,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "पकड़ना"
+          "name": "ज़रा रुको"
         },
         {
           "lang": "th-TH",
@@ -6057,15 +6057,15 @@
         },
         {
           "lang": "tr-TR",
-          "name": "devam etmek"
+          "name": "bekle"
         },
         {
           "lang": "pt-BR",
-          "name": "aguentar"
+          "name": "espere"
         },
         {
           "lang": "de-DE",
-          "name": "festhalten"
+          "name": "warte mal"
         },
         {
           "lang": "id-ID",
@@ -6073,7 +6073,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "attendez"
+          "name": "attends"
         }
       ]
     },
@@ -6206,7 +6206,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "versuche es mehr"
+          "name": "streng dich mehr an"
         },
         {
           "lang": "id-ID",
@@ -6214,7 +6214,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "essaie plus fort"
+          "name": "fais plus d'efforts"
         }
       ]
     },
@@ -6382,11 +6382,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "หา"
+          "name": "ค้นหาให้รู้"
         },
         {
           "lang": "tr-TR",
-          "name": "anlamak"
+          "name": "öğrenmek"
         },
         {
           "lang": "pt-BR",
@@ -6413,7 +6413,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "расслабляться"
+          "name": "расслабься"
         },
         {
           "lang": "vi-VN",
@@ -6425,7 +6425,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मज़े करें"
+          "name": "शांत हो जाओ"
         },
         {
           "lang": "th-TH",
@@ -6437,7 +6437,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "relaxar"
+          "name": "relaxe"
         },
         {
           "lang": "de-DE",
@@ -6449,7 +6449,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "se détendre"
+          "name": "détends-toi"
         }
       ]
     },
@@ -6460,43 +6460,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "выйти из зоны"
+          "name": "отключиться от происходящего"
         },
         {
           "lang": "vi-VN",
-          "name": "khoanh vùng"
+          "name": "lơ đãng"
         },
         {
           "lang": "zh-CN",
-          "name": "区域外"
+          "name": "走神"
         },
         {
           "lang": "hi-IN",
-          "name": "बाहरी क्षेत्र"
+          "name": "ध्यान भटक जाना"
         },
         {
           "lang": "th-TH",
-          "name": "โซนออก"
+          "name": "เหม่อลอย"
         },
         {
           "lang": "tr-TR",
-          "name": "bölge dışına çıkmak"
+          "name": "dalıp gitmek"
         },
         {
           "lang": "pt-BR",
-          "name": "zona fora"
+          "name": "ficar desligado"
         },
         {
           "lang": "de-DE",
-          "name": "Zone aus"
+          "name": "abschalten"
         },
         {
           "lang": "id-ID",
-          "name": "keluar zona"
+          "name": "melamun"
         },
         {
           "lang": "fr-FR",
-          "name": "zone hors"
+          "name": "décrocher"
         }
       ]
     },
@@ -6507,43 +6507,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "пространство вне"
+          "name": "витать в облаках"
         },
         {
           "lang": "vi-VN",
-          "name": "không gian ra"
+          "name": "đờ người ra"
         },
         {
           "lang": "zh-CN",
-          "name": "空间"
+          "name": "发呆"
         },
         {
           "lang": "hi-IN",
-          "name": "अंतर छोड़ना"
+          "name": "ख़यालों में खो जाना"
         },
         {
           "lang": "th-TH",
-          "name": "เว้นวรรค"
+          "name": "เหม่อลอย"
         },
         {
           "lang": "tr-TR",
-          "name": "boşluk"
+          "name": "dalgınlaşmak"
         },
         {
           "lang": "pt-BR",
-          "name": "espaçar"
+          "name": "ficar no mundo da lua"
         },
         {
           "lang": "de-DE",
-          "name": "Raum aus"
+          "name": "gedankenverloren sein"
         },
         {
           "lang": "id-ID",
-          "name": "ruang keluar"
+          "name": "melamun"
         },
         {
           "lang": "fr-FR",
-          "name": "espacer"
+          "name": "être dans la lune"
         }
       ]
     },
@@ -6554,7 +6554,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "взбеситься"
+          "name": "запаниковать"
         },
         {
           "lang": "vi-VN",
@@ -6570,7 +6570,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ประหลาด"
+          "name": "ตื่นตระหนก"
         },
         {
           "lang": "tr-TR",
@@ -6601,27 +6601,27 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "вывернуться"
+          "name": "психануть"
         },
         {
           "lang": "vi-VN",
-          "name": "lật ra"
+          "name": "nổi điên"
         },
         {
           "lang": "zh-CN",
-          "name": "翻出来"
+          "name": "突然失控"
         },
         {
           "lang": "hi-IN",
-          "name": "पागल हो जाना"
+          "name": "आपे से बाहर हो जाना"
         },
         {
           "lang": "th-TH",
-          "name": "พลิกออก"
+          "name": "สติแตก"
         },
         {
           "lang": "tr-TR",
-          "name": "dışarı çevirmek"
+          "name": "çıldırmak"
         },
         {
           "lang": "pt-BR",
@@ -6633,11 +6633,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "membalik keluar"
+          "name": "kalap"
         },
         {
           "lang": "fr-FR",
-          "name": "se retourner"
+          "name": "péter les plombs"
         }
       ]
     },
@@ -6711,7 +6711,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "สกรูขึ้น"
+          "name": "ทำพลาด"
         },
         {
           "lang": "tr-TR",
@@ -6856,7 +6856,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "çıkmak"
+          "name": "büyümek"
         },
         {
           "lang": "pt-BR",
@@ -6883,11 +6883,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "вырвать"
+          "name": "вырвать (тошнота)"
         },
         {
           "lang": "vi-VN",
-          "name": "ném lên"
+          "name": "nôn"
         },
         {
           "lang": "zh-CN",
@@ -6895,11 +6895,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "फेंकना"
+          "name": "उल्टी करना"
         },
         {
           "lang": "th-TH",
-          "name": "แหวะ"
+          "name": "อาเจียน"
         },
         {
           "lang": "tr-TR",
@@ -6911,7 +6911,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "kotzen"
+          "name": "sich übergeben"
         },
         {
           "lang": "id-ID",
@@ -6962,11 +6962,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "pindah"
+          "name": "lanjutkan hidup"
         },
         {
           "lang": "fr-FR",
-          "name": "passez"
+          "name": "passe à autre chose"
         }
       ]
     },
@@ -6985,11 +6985,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "拆散"
+          "name": "分手"
         },
         {
           "lang": "hi-IN",
-          "name": "टूटना"
+          "name": "रिश्ता तोड़ना"
         },
         {
           "lang": "th-TH",
@@ -7005,11 +7005,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "beenden"
+          "name": "sich trennen"
         },
         {
           "lang": "id-ID",
-          "name": "bubar"
+          "name": "putus hubungan"
         },
         {
           "lang": "fr-FR",
@@ -7024,43 +7024,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "составить"
+          "name": "помириться"
         },
         {
           "lang": "vi-VN",
-          "name": "trang điểm"
+          "name": "làm hòa"
         },
         {
           "lang": "zh-CN",
-          "name": "化妆品"
+          "name": "和好"
         },
         {
           "lang": "hi-IN",
-          "name": "पूरा करना"
+          "name": "सुलह करना"
         },
         {
           "lang": "th-TH",
-          "name": "แต่งหน้า"
+          "name": "คืนดีกัน"
         },
         {
           "lang": "tr-TR",
-          "name": "makyaj yapmak"
+          "name": "barışmak"
         },
         {
           "lang": "pt-BR",
-          "name": "inventar"
+          "name": "fazer as pazes"
         },
         {
           "lang": "de-DE",
-          "name": "bilden"
+          "name": "sich versöhnen"
         },
         {
           "lang": "id-ID",
-          "name": "menyusun"
+          "name": "berdamai"
         },
         {
           "lang": "fr-FR",
-          "name": "se maquiller"
+          "name": "se réconcilier"
         }
       ]
     },
@@ -7107,7 +7107,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "installation"
+          "name": "configurer"
         }
       ]
     },
@@ -7142,7 +7142,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "espera"
+          "name": "apoiar"
         },
         {
           "lang": "de-DE",
@@ -7150,11 +7150,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "bersiap"
+          "name": "mendukung"
         },
         {
           "lang": "fr-FR",
-          "name": "attendre"
+          "name": "soutenir"
         }
       ]
     },
@@ -7173,23 +7173,23 @@
         },
         {
           "lang": "zh-CN",
-          "name": "挂出"
+          "name": "一起消磨时间"
         },
         {
           "lang": "hi-IN",
-          "name": "लटकाना"
+          "name": "साथ समय बिताना"
         },
         {
           "lang": "th-TH",
-          "name": "ออกไปเที่ยว"
+          "name": "ออกไปเที่ยวด้วยกัน"
         },
         {
           "lang": "tr-TR",
-          "name": "oyalanmak"
+          "name": "takılmak"
         },
         {
           "lang": "pt-BR",
-          "name": "passar tempo junto"
+          "name": "passar tempo juntos"
         },
         {
           "lang": "de-DE",
@@ -7201,7 +7201,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "traîner"
+          "name": "traîner ensemble"
         }
       ]
     },
@@ -7259,15 +7259,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "оставайся внутри"
+          "name": "остаться дома"
         },
         {
           "lang": "vi-VN",
-          "name": "ở lại"
+          "name": "ở nhà"
         },
         {
           "lang": "zh-CN",
-          "name": "留在"
+          "name": "待在家里"
         },
         {
           "lang": "hi-IN",
@@ -7275,7 +7275,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "อยู่ใน"
+          "name": "อยู่บ้าน"
         },
         {
           "lang": "tr-TR",
@@ -7283,7 +7283,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "fique em"
+          "name": "ficar em casa"
         },
         {
           "lang": "de-DE",
@@ -7291,11 +7291,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "tinggal di"
+          "name": "tetap di rumah"
         },
         {
           "lang": "fr-FR",
-          "name": "rester dans"
+          "name": "rester chez soi"
         }
       ]
     },
@@ -7447,11 +7447,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "возьми кофе"
+          "name": "выпить кофе"
         },
         {
           "lang": "vi-VN",
-          "name": "lấy cà phê"
+          "name": "đi uống cà phê"
         },
         {
           "lang": "zh-CN",
@@ -7459,15 +7459,15 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कॉफ़ी ले लो"
+          "name": "कॉफ़ी पी लेना"
         },
         {
           "lang": "th-TH",
-          "name": "หยิบกาแฟ"
+          "name": "ไปดื่มกาแฟ"
         },
         {
           "lang": "tr-TR",
-          "name": "kahve al"
+          "name": "kahve içmek"
         },
         {
           "lang": "pt-BR",
@@ -7506,7 +7506,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "दिन का भोजन पाएं"
+          "name": "दोपहर का खाना खाना"
         },
         {
           "lang": "th-TH",
@@ -7526,7 +7526,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "mendapatkan makan siang"
+          "name": "makan siang"
         },
         {
           "lang": "fr-FR",
@@ -7537,7 +7537,7 @@
     {
       "id": 160,
       "name": "have fun",
-      "transcription": "[fʌn]",
+      "transcription": "[hæv fʌn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7584,7 +7584,7 @@
     {
       "id": 161,
       "name": "be nice",
-      "transcription": "[naɪs]",
+      "transcription": "[biː naɪs]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7600,7 +7600,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अच्छा होगा"
+          "name": "अच्छे से पेश आओ"
         },
         {
           "lang": "th-TH",
@@ -7631,7 +7631,7 @@
     {
       "id": 162,
       "name": "be yourself",
-      "transcription": "[jɔːrˈself]",
+      "transcription": "[biː jɔːˈself]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7678,7 +7678,7 @@
     {
       "id": 163,
       "name": "be careful",
-      "transcription": "[ˈkerfl]",
+      "transcription": "[biː ˈkeəfəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7702,7 +7702,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "dikkat olmak"
+          "name": "dikkatli ol"
         },
         {
           "lang": "pt-BR",
@@ -7725,11 +7725,11 @@
     {
       "id": 164,
       "name": "be honest",
-      "transcription": "[ˈɑːnɪst]",
+      "transcription": "[biː ˈɒnɪst]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "быть честным"
+          "name": "будь честным"
         },
         {
           "lang": "vi-VN",
@@ -7776,7 +7776,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "заботиться"
+          "name": "береги себя"
         },
         {
           "lang": "vi-VN",
@@ -7796,11 +7796,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Dikkatli ol"
+          "name": "kendine iyi bak"
         },
         {
           "lang": "pt-BR",
-          "name": "tomar cuidado"
+          "name": "cuide-se"
         },
         {
           "lang": "de-DE",
@@ -7870,7 +7870,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "играй хорошо"
+          "name": "веди себя дружелюбно"
         },
         {
           "lang": "vi-VN",
@@ -7878,7 +7878,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "玩得好"
+          "name": "友好相处"
         },
         {
           "lang": "hi-IN",
@@ -7886,7 +7886,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เล่นได้ดี"
+          "name": "ทำตัวดี ๆ"
         },
         {
           "lang": "tr-TR",
@@ -7894,7 +7894,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "jogue bem"
+          "name": "seja amigável"
         },
         {
           "lang": "de-DE",
@@ -7906,7 +7906,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "jouer gentiment"
+          "name": "sois sympa"
         }
       ]
     },
@@ -7964,11 +7964,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "валять дурака"
+          "name": "прикидываться дурачком"
         },
         {
           "lang": "vi-VN",
-          "name": "chơi ngu"
+          "name": "giả ngu"
         },
         {
           "lang": "zh-CN",
@@ -7976,15 +7976,15 @@
         },
         {
           "lang": "hi-IN",
-          "name": "चालाकी से खेलो"
+          "name": "अनजान बनने का नाटक करना"
         },
         {
           "lang": "th-TH",
-          "name": "เล่นเป็นใบ้"
+          "name": "แกล้งโง่"
         },
         {
           "lang": "tr-TR",
-          "name": "aptalı oynamak"
+          "name": "aptal numarası yapmak"
         },
         {
           "lang": "pt-BR",
@@ -7992,11 +7992,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "dumm spielen"
+          "name": "sich dumm stellen"
         },
         {
           "lang": "id-ID",
-          "name": "bermain bodoh"
+          "name": "pura-pura bodoh"
         },
         {
           "lang": "fr-FR",
@@ -8011,43 +8011,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "играй круто"
+          "name": "вести себя непринуждённо"
         },
         {
           "lang": "vi-VN",
-          "name": "chơi ngầu"
+          "name": "tỏ ra bình thản"
         },
         {
           "lang": "zh-CN",
-          "name": "玩酷"
+          "name": "装作若无其事"
         },
         {
           "lang": "hi-IN",
-          "name": "अच्छा खेलो"
+          "name": "शांत दिखने की कोशिश करना"
         },
         {
           "lang": "th-TH",
-          "name": "เล่นเจ๋งๆ"
+          "name": "ทำเป็นใจเย็น"
         },
         {
           "lang": "tr-TR",
-          "name": "sakin ol"
+          "name": "rahat görünmek"
         },
         {
           "lang": "pt-BR",
-          "name": "jogar com calma"
+          "name": "agir com naturalidade"
         },
         {
           "lang": "de-DE",
-          "name": "spiel cool"
+          "name": "cool bleiben"
         },
         {
           "lang": "id-ID",
-          "name": "bermain keren"
+          "name": "bersikap santai"
         },
         {
           "lang": "fr-FR",
-          "name": "jouer cool"
+          "name": "rester cool"
         }
       ]
     },
@@ -8199,11 +8199,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "сильно смеяться"
+          "name": "хохотать"
         },
         {
           "lang": "vi-VN",
-          "name": "cười thật tươi"
+          "name": "cười ngặt nghẽo"
         },
         {
           "lang": "zh-CN",
@@ -8387,43 +8387,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "обними это"
+          "name": "помириться, обнявшись"
         },
         {
           "lang": "vi-VN",
-          "name": "ôm nó ra"
+          "name": "ôm nhau làm hòa"
         },
         {
           "lang": "zh-CN",
-          "name": "拥抱它"
+          "name": "拥抱和解"
         },
         {
           "lang": "hi-IN",
-          "name": "इसे गले लगाओ"
+          "name": "गले मिलकर सुलह करना"
         },
         {
           "lang": "th-TH",
-          "name": "กอดมันออกมา"
+          "name": "กอดกันคืนดี"
         },
         {
           "lang": "tr-TR",
-          "name": "sarıl ona"
+          "name": "sarılıp barışmak"
         },
         {
           "lang": "pt-BR",
-          "name": "abrace"
+          "name": "fazer as pazes com um abraço"
         },
         {
           "lang": "de-DE",
-          "name": "Umarme es"
+          "name": "sich umarmen und versöhnen"
         },
         {
           "lang": "id-ID",
-          "name": "peluklah"
+          "name": "berdamai dengan berpelukan"
         },
         {
           "lang": "fr-FR",
-          "name": "serre-le dans mes bras"
+          "name": "se réconcilier en s'enlaçant"
         }
       ]
     },
@@ -8442,7 +8442,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "高五"
+          "name": "击掌"
         },
         {
           "lang": "hi-IN",
@@ -8450,7 +8450,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "สูงห้า"
+          "name": "แปะมือ"
         },
         {
           "lang": "tr-TR",
@@ -8481,11 +8481,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "удар кулаком"
+          "name": "приветствие кулаками"
         },
         {
           "lang": "vi-VN",
-          "name": "cú đấm"
+          "name": "chạm nắm đấm"
         },
         {
           "lang": "zh-CN",
@@ -8493,38 +8493,38 @@
         },
         {
           "lang": "hi-IN",
-          "name": "पहली टक्कर"
+          "name": "मुट्ठियाँ टकराकर अभिवादन"
         },
         {
           "lang": "th-TH",
-          "name": "ชนกำปั้น"
+          "name": "ชนกำปั้นทักทาย"
         },
         {
           "lang": "tr-TR",
-          "name": "yumruk çarpmak"
+          "name": "yumruk tokuşturma"
         },
         {
           "lang": "pt-BR",
-          "name": "soco"
+          "name": "cumprimento de punhos"
         },
         {
           "lang": "de-DE",
-          "name": "Fauststoß"
+          "name": "Faustgruß"
         },
         {
           "lang": "id-ID",
-          "name": "benjolan tinju"
+          "name": "salam kepalan tangan"
         },
         {
           "lang": "fr-FR",
-          "name": "coup de poing"
+          "name": "salut du poing"
         }
       ]
     },
     {
       "id": 181,
       "name": "you win",
-      "transcription": "[wɪn]",
+      "transcription": "[juː wɪn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8571,7 +8571,7 @@
     {
       "id": 182,
       "name": "you lose",
-      "transcription": "[luːz]",
+      "transcription": "[juː luːz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8618,101 +8618,101 @@
     {
       "id": 183,
       "name": "you got this",
-      "transcription": "[ɡɑːt ðɪs]",
+      "transcription": "[juː ɡɒt ðɪs]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ты получил это"
+          "name": "ты справишься"
         },
         {
           "lang": "vi-VN",
-          "name": "bạn có cái này"
+          "name": "bạn làm được mà"
         },
         {
           "lang": "zh-CN",
-          "name": "你得到了这个"
+          "name": "你能行"
         },
         {
           "lang": "hi-IN",
-          "name": "आपको यह मिला"
+          "name": "तुम कर सकते हो"
         },
         {
           "lang": "th-TH",
-          "name": "คุณได้รับสิ่งนี้"
+          "name": "คุณทำได้"
         },
         {
           "lang": "tr-TR",
-          "name": "bunu aldın"
+          "name": "başarabilirsin"
         },
         {
           "lang": "pt-BR",
-          "name": "você conseguiu isso"
+          "name": "você consegue"
         },
         {
           "lang": "de-DE",
-          "name": "Du hast das verstanden"
+          "name": "du schaffst das"
         },
         {
           "lang": "id-ID",
-          "name": "kamu dapat ini"
+          "name": "kamu pasti bisa"
         },
         {
           "lang": "fr-FR",
-          "name": "tu as ça"
+          "name": "tu vas y arriver"
         }
       ]
     },
     {
       "id": 184,
       "name": "you wish",
-      "transcription": "[wɪʃ]",
+      "transcription": "[juː wɪʃ]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ты хочешь"
+          "name": "мечтай дальше"
         },
         {
           "lang": "vi-VN",
-          "name": "bạn ước"
+          "name": "cứ mơ đi"
         },
         {
           "lang": "zh-CN",
-          "name": "你希望"
+          "name": "想得美"
         },
         {
           "lang": "hi-IN",
-          "name": "आप चाहें"
+          "name": "सपने देखते रहो"
         },
         {
           "lang": "th-TH",
-          "name": "คุณต้องการ"
+          "name": "ฝันไปเถอะ"
         },
         {
           "lang": "tr-TR",
-          "name": "dilersin"
+          "name": "ancak hayal edersin"
         },
         {
           "lang": "pt-BR",
-          "name": "você deseja"
+          "name": "até parece"
         },
         {
           "lang": "de-DE",
-          "name": "du wünschst"
+          "name": "träum weiter"
         },
         {
           "lang": "id-ID",
-          "name": "kamu berharap"
+          "name": "mimpi saja"
         },
         {
           "lang": "fr-FR",
-          "name": "tu souhaites"
+          "name": "tu peux toujours rêver"
         }
       ]
     },
     {
       "id": 185,
       "name": "you okay",
-      "transcription": "[ˌəʊˈkeɪ]",
+      "transcription": "[juː əʊˈkeɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8759,7 +8759,7 @@
     {
       "id": 186,
       "name": "you fine",
-      "transcription": "[faɪn]",
+      "transcription": "[juː faɪn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8806,7 +8806,7 @@
     {
       "id": 187,
       "name": "you hungry",
-      "transcription": "[ˈhʌŋɡrɪ]",
+      "transcription": "[juː ˈhʌŋɡri]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8853,7 +8853,7 @@
     {
       "id": 188,
       "name": "you ready",
-      "transcription": "[ˈredɪ]",
+      "transcription": "[juː ˈredi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8900,11 +8900,11 @@
     {
       "id": 189,
       "name": "you serious",
-      "transcription": "[ˈsɪrɪəs]",
+      "transcription": "[juː ˈsɪəriəs]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ты серьезно"
+          "name": "ты серьёзно?"
         },
         {
           "lang": "vi-VN",
@@ -8916,7 +8916,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "आप गंभीर है"
+          "name": "सच कह रहे हो?"
         },
         {
           "lang": "th-TH",
@@ -8947,7 +8947,7 @@
     {
       "id": 190,
       "name": "you happy",
-      "transcription": "[ˈhæpɪ]",
+      "transcription": "[juː ˈhæpi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8979,7 +8979,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "du Glückliche"
+          "name": "bist du glücklich?"
         },
         {
           "lang": "id-ID",
@@ -8994,7 +8994,7 @@
     {
       "id": 191,
       "name": "you done",
-      "transcription": "[dʌn]",
+      "transcription": "[juː dʌn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9034,14 +9034,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "tu as fait"
+          "name": "tu as fini"
         }
       ]
     },
     {
       "id": 192,
       "name": "you finished",
-      "transcription": "[ˈfɪnɪʃt]",
+      "transcription": "[juː ˈfɪnɪʃt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9088,7 +9088,7 @@
     {
       "id": 193,
       "name": "you tired",
-      "transcription": "[ˈtaɪərd]",
+      "transcription": "[juː ˈtaɪəd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9135,7 +9135,7 @@
     {
       "id": 194,
       "name": "you bored",
-      "transcription": "[bɔːrd]",
+      "transcription": "[juː bɔːd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9151,7 +9151,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "तुमने उबा दिया"
+          "name": "तुम ऊब गए हो"
         },
         {
           "lang": "th-TH",
@@ -9182,7 +9182,7 @@
     {
       "id": 195,
       "name": "you crazy",
-      "transcription": "[ˈkreɪzɪ]",
+      "transcription": "[juː ˈkreɪzi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9229,7 +9229,7 @@
     {
       "id": 196,
       "name": "you funny",
-      "transcription": "[ˈfʌnɪ]",
+      "transcription": "[juː ˈfʌni]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9276,7 +9276,7 @@
     {
       "id": 197,
       "name": "you weird",
-      "transcription": "[wɪrd]",
+      "transcription": "[juː wɪəd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9323,7 +9323,7 @@
     {
       "id": 198,
       "name": "you cute",
-      "transcription": "[kjuːt]",
+      "transcription": "[juː kjuːt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9370,7 +9370,7 @@
     {
       "id": 199,
       "name": "you smart",
-      "transcription": "[smɑːrt]",
+      "transcription": "[juː smɑːt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9417,7 +9417,7 @@
     {
       "id": 200,
       "name": "you late",
-      "transcription": "[leɪt]",
+      "transcription": "[juː leɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9464,7 +9464,7 @@
     {
       "id": 201,
       "name": "you mean",
-      "transcription": "[miːn]",
+      "transcription": "[juː miːn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9496,7 +9496,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "was meinen Sie"
+          "name": "du meinst"
         },
         {
           "lang": "id-ID",
@@ -9511,7 +9511,7 @@
     {
       "id": 202,
       "name": "you nice",
-      "transcription": "[naɪs]",
+      "transcription": "[juː naɪs]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9558,7 +9558,7 @@
     {
       "id": 203,
       "name": "you right",
-      "transcription": "[raɪt]",
+      "transcription": "[juː raɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9605,7 +9605,7 @@
     {
       "id": 204,
       "name": "you wrong",
-      "transcription": "[rɔːŋ]",
+      "transcription": "[juː rɒŋ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9848,27 +9848,27 @@
         },
         {
           "lang": "vi-VN",
-          "name": "không có manh mối"
+          "name": "không biết gì cả"
         },
         {
           "lang": "zh-CN",
-          "name": "没有线索"
+          "name": "完全不知道"
         },
         {
           "lang": "hi-IN",
-          "name": "कोई सुराग नहीं"
+          "name": "मुझे ज़रा भी अंदाज़ा नहीं"
         },
         {
           "lang": "th-TH",
-          "name": "ไม่มีเบาะแส"
+          "name": "ไม่รู้เลย"
         },
         {
           "lang": "tr-TR",
-          "name": "ipucu yok"
+          "name": "hiçbir fikrim yok"
         },
         {
           "lang": "pt-BR",
-          "name": "nenhuma pista"
+          "name": "não faço ideia"
         },
         {
           "lang": "de-DE",
@@ -10028,7 +10028,7 @@
     {
       "id": 213,
       "name": "your turn",
-      "transcription": "[tɜːrn]",
+      "transcription": "[jɔː tɜːn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10122,7 +10122,7 @@
     {
       "id": 215,
       "name": "your fault",
-      "transcription": "[fɔːlt]",
+      "transcription": "[jɔː fɔːlt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10173,7 +10173,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мой плохой"
+          "name": "мой косяк"
         },
         {
           "lang": "vi-VN",
@@ -10185,11 +10185,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मेरा बुरा"
+          "name": "मेरी गलती"
         },
         {
           "lang": "th-TH",
-          "name": "แย่ของฉัน"
+          "name": "ความผิดของฉัน"
         },
         {
           "lang": "tr-TR",
@@ -10197,15 +10197,15 @@
         },
         {
           "lang": "pt-BR",
-          "name": "meu erro"
+          "name": "foi mal"
         },
         {
           "lang": "de-DE",
-          "name": "mein schlechtes"
+          "name": "mein Fehler"
         },
         {
           "lang": "id-ID",
-          "name": "keburukanku"
+          "name": "salahku"
         },
         {
           "lang": "fr-FR",
@@ -10267,15 +10267,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "хороший"
+          "name": "хорошая шутка!"
         },
         {
           "lang": "vi-VN",
-          "name": "cái tốt"
+          "name": "hay đấy!"
         },
         {
           "lang": "zh-CN",
-          "name": "好一个"
+          "name": "这个笑话不错"
         },
         {
           "lang": "hi-IN",
@@ -10295,7 +10295,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "gut"
+          "name": "guter Witz!"
         },
         {
           "lang": "id-ID",
@@ -10303,7 +10303,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "bon"
+          "name": "bien trouvé !"
         }
       ]
     },
@@ -10318,7 +10318,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "cố gắng nhé"
+          "name": "cố gắng khá đấy"
         },
         {
           "lang": "zh-CN",
@@ -10330,7 +10330,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เยี่ยมมาก"
+          "name": "พยายามได้ดี"
         },
         {
           "lang": "tr-TR",
@@ -10455,7 +10455,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "все в порядке"
+          "name": "ладно, как угодно"
         },
         {
           "lang": "vi-VN",
@@ -10549,43 +10549,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "та же разница"
+          "name": "один чёрт"
         },
         {
           "lang": "vi-VN",
-          "name": "sự khác biệt giống nhau"
+          "name": "cũng như nhau thôi"
         },
         {
           "lang": "zh-CN",
-          "name": "相同的区别"
+          "name": "反正都一样"
         },
         {
           "lang": "hi-IN",
-          "name": "एक ही अंतर"
+          "name": "एक ही बात है"
         },
         {
           "lang": "th-TH",
-          "name": "ความแตกต่างเดียวกัน"
+          "name": "ก็เหมือนกันนั่นแหละ"
         },
         {
           "lang": "tr-TR",
-          "name": "aynı fark"
+          "name": "aynı şey işte"
         },
         {
           "lang": "pt-BR",
-          "name": "mesma diferença"
+          "name": "dá no mesmo"
         },
         {
           "lang": "de-DE",
-          "name": "gleicher Unterschied"
+          "name": "kommt aufs Gleiche raus"
         },
         {
           "lang": "id-ID",
-          "name": "perbedaan yang sama"
+          "name": "sama saja"
         },
         {
           "lang": "fr-FR",
-          "name": "même différence"
+          "name": "ça revient au même"
         }
       ]
     },
@@ -10686,7 +10686,7 @@
     {
       "id": 227,
       "name": "that’s fine",
-      "transcription": "[faɪn]",
+      "transcription": "[ðæts faɪn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10733,7 +10733,7 @@
     {
       "id": 228,
       "name": "that’s cool",
-      "transcription": "[kuːl]",
+      "transcription": "[ðæts kuːl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10780,7 +10780,7 @@
     {
       "id": 229,
       "name": "that’s funny",
-      "transcription": "[ˈfʌnɪ]",
+      "transcription": "[ðæts ˈfʌni]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10827,7 +10827,7 @@
     {
       "id": 230,
       "name": "that’s weird",
-      "transcription": "[wɪrd]",
+      "transcription": "[ðæts wɪəd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10874,7 +10874,7 @@
     {
       "id": 231,
       "name": "that’s enough",
-      "transcription": "[ɪˈnʌf]",
+      "transcription": "[ðæts ɪˈnʌf]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10921,7 +10921,7 @@
     {
       "id": 232,
       "name": "that’s right",
-      "transcription": "[raɪt]",
+      "transcription": "[ðæts raɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10968,7 +10968,7 @@
     {
       "id": 233,
       "name": "that’s wrong",
-      "transcription": "[rɔːŋ]",
+      "transcription": "[ðæts rɒŋ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -11015,7 +11015,7 @@
     {
       "id": 234,
       "name": "that’s it",
-      "transcription": "[ɪt]",
+      "transcription": "[ðæts ɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -11062,7 +11062,7 @@
     {
       "id": 235,
       "name": "that’s all",
-      "transcription": "[ɔːl]",
+      "transcription": "[ðæts ɔːl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -11442,7 +11442,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "чувствует себя хорошо"
+          "name": "приятное ощущение"
         },
         {
           "lang": "vi-VN",
@@ -11489,7 +11489,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "чувствует себя неправильно"
+          "name": "что-то не так"
         },
         {
           "lang": "vi-VN",
@@ -11525,7 +11525,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "se sent mal"
+          "name": "ça ne semble pas juste"
         }
       ]
     },
@@ -11536,7 +11536,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "чувствует себя странно"
+          "name": "странное ощущение"
         },
         {
           "lang": "vi-VN",
@@ -11822,7 +11822,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "cố gắng nhé"
+          "name": "cố gắng khá đấy"
         },
         {
           "lang": "zh-CN",
@@ -11834,7 +11834,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เยี่ยมมาก"
+          "name": "พยายามได้ดี"
         },
         {
           "lang": "tr-TR",
@@ -11995,7 +11995,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "chance chanceuse"
+          "name": "bonne réponse par chance"
         }
       ]
     },
@@ -12049,15 +12049,15 @@
     {
       "id": 256,
       "name": "close call",
-      "transcription": "[kloʊz kɔːl]",
+      "transcription": "[kləʊs kɔːl]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "близкий вызов"
+          "name": "чуть не случилась беда"
         },
         {
           "lang": "vi-VN",
-          "name": "kết thúc cuộc gọi"
+          "name": "suýt gặp nguy hiểm"
         },
         {
           "lang": "zh-CN",
@@ -12065,31 +12065,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "करीबी भुलावा"
+          "name": "बाल-बाल बचना"
         },
         {
           "lang": "th-TH",
-          "name": "ปิดการโทร"
+          "name": "เกือบเกิดเรื่องแล้ว"
         },
         {
           "lang": "tr-TR",
-          "name": "çağrıyı kapat"
+          "name": "ucuz atlatmak"
         },
         {
           "lang": "pt-BR",
-          "name": "chamada fechada"
+          "name": "por pouco"
         },
         {
           "lang": "de-DE",
-          "name": "enger Anruf"
+          "name": "knappe Sache"
         },
         {
           "lang": "id-ID",
-          "name": "panggilan dekat"
+          "name": "nyaris celaka"
         },
         {
           "lang": "fr-FR",
-          "name": "appel rapproché"
+          "name": "on l'a échappé belle"
         }
       ]
     },
@@ -12143,15 +12143,15 @@
     {
       "id": 258,
       "name": "almost there",
-      "transcription": "[ˈɔːlməʊst]",
+      "transcription": "[ˈɔːlməʊst ðeə]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "почти там"
+          "name": "почти у цели"
         },
         {
           "lang": "vi-VN",
-          "name": "gần như ở đó"
+          "name": "sắp đến rồi"
         },
         {
           "lang": "zh-CN",
@@ -12159,7 +12159,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "वहाँ लगभग"
+          "name": "बस पहुँचने वाले हैं"
         },
         {
           "lang": "th-TH",
@@ -12335,15 +12335,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "хороший момент"
+          "name": "хорошее замечание"
         },
         {
           "lang": "vi-VN",
-          "name": "điểm tốt"
+          "name": "nhận xét hay"
         },
         {
           "lang": "zh-CN",
-          "name": "好点"
+          "name": "说得有道理"
         },
         {
           "lang": "hi-IN",
@@ -12351,7 +12351,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "จุดที่ดี"
+          "name": "เป็นประเด็นที่ดี"
         },
         {
           "lang": "tr-TR",
@@ -12386,11 +12386,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "điểm công bằng"
+          "name": "nhận xét hợp lý"
         },
         {
           "lang": "zh-CN",
-          "name": "公平点"
+          "name": "说得有道理"
         },
         {
           "lang": "hi-IN",
@@ -12398,7 +12398,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "จุดยุติธรรม"
+          "name": "เป็นประเด็นที่สมเหตุสมผล"
         },
         {
           "lang": "tr-TR",
@@ -12429,7 +12429,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "какой угодно чувак"
+          "name": "как скажешь, чувак"
         },
         {
           "lang": "vi-VN",
@@ -12441,7 +12441,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जो भी लड़का"
+          "name": "जो भी हो, यार"
         },
         {
           "lang": "th-TH",
@@ -12476,7 +12476,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "все, что работает"
+          "name": "лишь бы работало"
         },
         {
           "lang": "vi-VN",
@@ -12672,7 +12672,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "长话短说"
+          "name": "说来话长"
         },
         {
           "lang": "hi-IN",
@@ -12809,7 +12809,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "cuộc sống hack"
+          "name": "mẹo vặt cuộc sống"
         },
         {
           "lang": "zh-CN",
@@ -12817,7 +12817,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जीवन खराब होना"
+          "name": "ज़िंदगी आसान बनाने की तरकीब"
         },
         {
           "lang": "th-TH",
@@ -12837,7 +12837,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "peretasan hidup"
+          "name": "kiat praktis"
         },
         {
           "lang": "fr-FR",
@@ -12899,11 +12899,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "плохие вибрации"
+          "name": "плохое предчувствие"
         },
         {
           "lang": "vi-VN",
-          "name": "rung cảm xấu"
+          "name": "cảm giác không hay"
         },
         {
           "lang": "zh-CN",
@@ -12911,7 +12911,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बुरी सिहरन"
+          "name": "बुरा एहसास"
         },
         {
           "lang": "th-TH",
@@ -12946,7 +12946,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "странные вибрации"
+          "name": "странное ощущение"
         },
         {
           "lang": "vi-VN",
@@ -12954,11 +12954,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "奇怪的共鸣"
+          "name": "奇怪的感觉"
         },
         {
           "lang": "hi-IN",
-          "name": "अजीब तरंगें"
+          "name": "अजीब एहसास"
         },
         {
           "lang": "th-TH",
@@ -12993,15 +12993,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "королева драмы"
+          "name": "любитель устраивать драму"
         },
         {
           "lang": "vi-VN",
-          "name": "nữ hoàng phim truyền hình"
+          "name": "người hay làm quá"
         },
         {
           "lang": "zh-CN",
-          "name": "戏剧女王"
+          "name": "爱小题大做的人"
         },
         {
           "lang": "hi-IN",
@@ -13040,7 +13040,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "классный клоун"
+          "name": "классный шутник"
         },
         {
           "lang": "vi-VN",
@@ -13052,7 +13052,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "वर्ग जोकर"
+          "name": "कक्षा का मसखरा"
         },
         {
           "lang": "th-TH",
@@ -13158,7 +13158,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "legal amigo"
+          "name": "amigo legal"
         },
         {
           "lang": "de-DE",
@@ -13170,7 +13170,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "cool ami"
+          "name": "ami sympa"
         }
       ]
     },
@@ -13416,7 +13416,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "праздничный торт"
+          "name": "торт на день рождения"
         },
         {
           "lang": "vi-VN",
@@ -13604,7 +13604,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ночь кино"
+          "name": "вечер кино"
         },
         {
           "lang": "vi-VN",
@@ -13651,7 +13651,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ночь игры"
+          "name": "вечер игр"
         },
         {
           "lang": "vi-VN",
@@ -13757,7 +13757,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जरुरत का समय"
+          "name": "बारिश का दिन"
         },
         {
           "lang": "th-TH",
@@ -13839,7 +13839,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "добрый день"
+          "name": "хороший день"
         },
         {
           "lang": "vi-VN",
@@ -13847,7 +13847,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "再会"
+          "name": "美好的一天"
         },
         {
           "lang": "hi-IN",
@@ -13871,7 +13871,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "selamat tinggal"
+          "name": "hari yang baik"
         },
         {
           "lang": "fr-FR",
@@ -14184,7 +14184,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "นอนไม่หลับ"
+          "name": "นอนตื่นสาย"
         },
         {
           "lang": "tr-TR",
@@ -14356,43 +14356,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "так и сделано"
+          "name": "с меня хватит"
         },
         {
           "lang": "vi-VN",
-          "name": "thế là xong"
+          "name": "tôi chịu hết nổi rồi"
         },
         {
           "lang": "zh-CN",
-          "name": "就这样完成了"
+          "name": "我受够了"
         },
         {
           "lang": "hi-IN",
-          "name": "तो किया"
+          "name": "बस, अब और नहीं"
         },
         {
           "lang": "th-TH",
-          "name": "เสร็จแล้ว"
+          "name": "พอแล้ว ไม่ไหวแล้ว"
         },
         {
           "lang": "tr-TR",
-          "name": "yani bitti"
+          "name": "artık bıktım"
         },
         {
           "lang": "pt-BR",
-          "name": "então feito"
+          "name": "já chega para mim"
         },
         {
           "lang": "de-DE",
-          "name": "also fertig"
+          "name": "ich hab genug"
         },
         {
           "lang": "id-ID",
-          "name": "sudah selesai"
+          "name": "aku sudah muak"
         },
         {
           "lang": "fr-FR",
-          "name": "c'est fait"
+          "name": "j'en ai marre"
         }
       ]
     },
@@ -14815,14 +14815,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "des sourires bizarres"
+          "name": "sourit bizarrement"
         }
       ]
     },
     {
       "id": 315,
       "name": "thinks out loud",
-      "transcription": "[ˈθɪŋks aʊt laʊd]",
+      "transcription": "[θɪŋks aʊt laʊd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -14858,7 +14858,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "berpikir keras"
+          "name": "berpikir dengan suara keras"
         },
         {
           "lang": "fr-FR",
@@ -14869,7 +14869,7 @@
     {
       "id": 316,
       "name": "goes crazy",
-      "transcription": "[ ˈkreɪzɪ]",
+      "transcription": "[ɡəʊz ˈkreɪzi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -14932,11 +14932,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बाहर शैतान"
+          "name": "घबरा जाता है"
         },
         {
           "lang": "th-TH",
-          "name": "ประหลาดมาก"
+          "name": "ตื่นตระหนก"
         },
         {
           "lang": "tr-TR",
@@ -14967,43 +14967,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "теряет это"
+          "name": "выходит из себя"
         },
         {
           "lang": "vi-VN",
-          "name": "mất nó"
+          "name": "mất bình tĩnh"
         },
         {
           "lang": "zh-CN",
-          "name": "失去它"
+          "name": "失去控制"
         },
         {
           "lang": "hi-IN",
-          "name": "इसे खो देता है"
+          "name": "आपे से बाहर हो जाता है"
         },
         {
           "lang": "th-TH",
-          "name": "สูญเสียมัน"
+          "name": "ควบคุมอารมณ์ไม่อยู่"
         },
         {
           "lang": "tr-TR",
-          "name": "onu kaybeder"
+          "name": "kontrolünü kaybediyor"
         },
         {
           "lang": "pt-BR",
-          "name": "perde"
+          "name": "perde a cabeça"
         },
         {
           "lang": "de-DE",
-          "name": "verliert es"
+          "name": "rastet aus"
         },
         {
           "lang": "id-ID",
-          "name": "kehilangan itu"
+          "name": "kehilangan kendali"
         },
         {
           "lang": "fr-FR",
-          "name": "le perd"
+          "name": "perd son sang-froid"
         }
       ]
     },
@@ -15030,7 +15030,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "หยดมัน"
+          "name": "ทำมันตก"
         },
         {
           "lang": "tr-TR",
@@ -15175,7 +15175,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "unut onu"
+          "name": "onu unutuyor"
         },
         {
           "lang": "pt-BR",
@@ -15257,7 +15257,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "错过一切"
+          "name": "想念一切"
         },
         {
           "lang": "hi-IN",
@@ -15285,7 +15285,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "tout manque"
+          "name": "tout lui manque"
         }
       ]
     },
@@ -15308,7 +15308,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "इसे प्यार करता हूँ"
+          "name": "उसे यह बहुत पसंद है"
         },
         {
           "lang": "th-TH",
@@ -15332,7 +15332,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "j'adore ça"
+          "name": "adore ça"
         }
       ]
     },
@@ -15516,7 +15516,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "mendapat apa-apa"
+          "name": "tidak mendapat apa-apa"
         },
         {
           "lang": "fr-FR",
@@ -15719,7 +15719,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "полностью потерян"
+          "name": "совсем растерян"
         },
         {
           "lang": "vi-VN",
@@ -15860,43 +15860,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "эмоционально сделано"
+          "name": "эмоционально вымотан"
         },
         {
           "lang": "vi-VN",
-          "name": "cảm xúc xong"
+          "name": "kiệt sức về cảm xúc"
         },
         {
           "lang": "zh-CN",
-          "name": "情绪化地完成"
+          "name": "情绪上已经精疲力竭"
         },
         {
           "lang": "hi-IN",
-          "name": "भावनात्मक रूप से किया गया"
+          "name": "भावनात्मक रूप से थका हुआ"
         },
         {
           "lang": "th-TH",
-          "name": "ทำได้ตามอารมณ์"
+          "name": "เหนื่อยล้าทางอารมณ์"
         },
         {
           "lang": "tr-TR",
-          "name": "duygusal olarak yapıldı"
+          "name": "duygusal olarak tükenmiş"
         },
         {
           "lang": "pt-BR",
-          "name": "feito emocionalmente"
+          "name": "emocionalmente esgotado"
         },
         {
           "lang": "de-DE",
-          "name": "emotional gemacht"
+          "name": "emotional erschöpft"
         },
         {
           "lang": "id-ID",
-          "name": "dilakukan secara emosional"
+          "name": "lelah secara emosional"
         },
         {
           "lang": "fr-FR",
-          "name": "fait émotionnellement"
+          "name": "épuisé émotionnellement"
         }
       ]
     },
@@ -15986,7 +15986,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "sengaja lucu"
+          "name": "lucu tanpa sengaja"
         },
         {
           "lang": "fr-FR",
@@ -16013,7 +16013,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जानबूझकर गूंगा"
+          "name": "जानबूझकर बेवकूफ़ बनना"
         },
         {
           "lang": "th-TH",
@@ -16295,7 +16295,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बहुत अजीब बात है"
+          "name": "बहुत मज़ेदार"
         },
         {
           "lang": "th-TH",
@@ -16561,7 +16561,7 @@
     {
       "id": 352,
       "name": "at work",
-      "transcription": "[wɜːrk]",
+      "transcription": "[ət wɜːk]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -16608,7 +16608,7 @@
     {
       "id": 353,
       "name": "at home",
-      "transcription": "[hoʊm]",
+      "transcription": "[ət həʊm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -16655,7 +16655,7 @@
     {
       "id": 354,
       "name": "at school",
-      "transcription": "[skuːl]",
+      "transcription": "[ət skuːl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -16930,7 +16930,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "en congé"
+          "name": "hors service"
         }
       ]
     },
@@ -17501,7 +17501,7 @@
     {
       "id": 372,
       "name": "kind of funny",
-      "transcription": "[kaɪnd ˈfʌnɪ]",
+      "transcription": "[kaɪnd əv ˈfʌni]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -17517,7 +17517,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अजीब तरह का"
+          "name": "थोड़ा मज़ेदार"
         },
         {
           "lang": "th-TH",
@@ -17548,7 +17548,7 @@
     {
       "id": 373,
       "name": "sort of fine",
-      "transcription": "[sɔːrt faɪn]",
+      "transcription": "[sɔːt əv faɪn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -17693,7 +17693,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "серьезно странно"
+          "name": "реально странно"
         },
         {
           "lang": "vi-VN",
@@ -18022,15 +18022,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "не снова"
+          "name": "ну только не снова"
         },
         {
           "lang": "vi-VN",
-          "name": "không một lần nữa"
+          "name": "lại nữa à"
         },
         {
           "lang": "zh-CN",
-          "name": "不会再有"
+          "name": "怎么又来"
         },
         {
           "lang": "hi-IN",
@@ -18058,7 +18058,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "pas encore"
+          "name": "pas encore une fois"
         }
       ]
     },
@@ -18093,7 +18093,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "na verdade"
+          "name": "não exatamente"
         },
         {
           "lang": "de-DE",
@@ -18347,7 +18347,7 @@
     {
       "id": 390,
       "name": "fine by me",
-      "transcription": "[faɪn baɪ]",
+      "transcription": "[faɪn baɪ miː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -18367,7 +18367,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "สบายดีโดยฉัน"
+          "name": "ฉันโอเคด้วย"
         },
         {
           "lang": "tr-TR",
@@ -18383,7 +18383,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "baik-baik saja olehku"
+          "name": "aku setuju"
         },
         {
           "lang": "fr-FR",
@@ -18394,11 +18394,11 @@
     {
       "id": 391,
       "name": "good for you",
-      "transcription": "[ɡʊd]",
+      "transcription": "[ɡʊd fə juː]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "повезло тебе"
+          "name": "молодец!"
         },
         {
           "lang": "vi-VN",
@@ -18410,7 +18410,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "तुम्हारे के लिए अच्छा है"
+          "name": "तुम्हारे लिए अच्छा है"
         },
         {
           "lang": "th-TH",
@@ -18434,14 +18434,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Bien pour vous"
+          "name": "tant mieux pour toi"
         }
       ]
     },
     {
       "id": 392,
       "name": "lucky for me",
-      "transcription": "[ˈlʌkɪ]",
+      "transcription": "[ˈlʌki fə miː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -18457,7 +18457,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मेरे लिए भाग्यशाली"
+          "name": "मेरी किस्मत अच्छी है"
         },
         {
           "lang": "th-TH",
@@ -18481,14 +18481,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "chanceux pour moi"
+          "name": "heureusement pour moi"
         }
       ]
     },
     {
       "id": 393,
       "name": "fun for everyone",
-      "transcription": "[fʌn ˈevrɪwʌn]",
+      "transcription": "[fʌn fər ˈevriwʌn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -18535,7 +18535,7 @@
     {
       "id": 394,
       "name": "nice and easy",
-      "transcription": "[naɪs ˈiːzɪ]",
+      "transcription": "[naɪs ənd ˈiːzi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -18582,35 +18582,35 @@
     {
       "id": 395,
       "name": "short and sweet",
-      "transcription": "[ʃɔːrt swiːt]",
+      "transcription": "[ʃɔːt ənd swiːt]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "короткий и сладкий"
+          "name": "кратко и по делу"
         },
         {
           "lang": "vi-VN",
-          "name": "ngắn và ngọt ngào"
+          "name": "ngắn gọn và súc tích"
         },
         {
           "lang": "zh-CN",
-          "name": "简短而甜蜜"
+          "name": "简短扼要"
         },
         {
           "lang": "hi-IN",
-          "name": "छोटा और मीठा"
+          "name": "संक्षिप्त और सारगर्भित"
         },
         {
           "lang": "th-TH",
-          "name": "สั้นและหวาน"
+          "name": "สั้นกระชับได้ใจความ"
         },
         {
           "lang": "tr-TR",
-          "name": "kısa ve tatlı"
+          "name": "kısa ve öz"
         },
         {
           "lang": "pt-BR",
-          "name": "curto e doce"
+          "name": "curto e direto"
         },
         {
           "lang": "de-DE",
@@ -18618,18 +18618,18 @@
         },
         {
           "lang": "id-ID",
-          "name": "pendek dan manis"
+          "name": "singkat dan padat"
         },
         {
           "lang": "fr-FR",
-          "name": "court et doux"
+          "name": "court et concis"
         }
       ]
     },
     {
       "id": 396,
       "name": "sweet and simple",
-      "transcription": "[swiːt ˈsɪmpl]",
+      "transcription": "[swiːt ənd ˈsɪmpəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -18676,54 +18676,54 @@
     {
       "id": 397,
       "name": "done and dusted",
-      "transcription": "[dʌn ˈdʌstɪd]",
+      "transcription": "[dʌn ənd ˈdʌstɪd]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "сделано и вычищено"
+          "name": "дело сделано"
         },
         {
           "lang": "vi-VN",
-          "name": "xong và phủi bụi"
+          "name": "xong xuôi cả rồi"
         },
         {
           "lang": "zh-CN",
-          "name": "完成并除尘"
+          "name": "彻底完成了"
         },
         {
           "lang": "hi-IN",
-          "name": "किया और धूल भरा"
+          "name": "काम पूरी तरह हो गया"
         },
         {
           "lang": "th-TH",
-          "name": "เสร็จแล้วก็ปัดฝุ่น"
+          "name": "เสร็จเรียบร้อยแล้ว"
         },
         {
           "lang": "tr-TR",
-          "name": "yapıldı ve tozlandı"
+          "name": "iş tamamen bitti"
         },
         {
           "lang": "pt-BR",
-          "name": "feito e espanado"
+          "name": "tudo resolvido"
         },
         {
           "lang": "de-DE",
-          "name": "fertig und abgestaubt"
+          "name": "alles erledigt"
         },
         {
           "lang": "id-ID",
-          "name": "selesai dan dibersihkan"
+          "name": "sudah beres"
         },
         {
           "lang": "fr-FR",
-          "name": "fait et dépoussiéré"
+          "name": "c'est réglé"
         }
       ]
     },
     {
       "id": 398,
       "name": "clear and simple",
-      "transcription": "[klɪr ˈsɪmpl]",
+      "transcription": "[klɪər ənd ˈsɪmpəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -18770,7 +18770,7 @@
     {
       "id": 399,
       "name": "slow and steady",
-      "transcription": "[sləʊ ˈstedɪ]",
+      "transcription": "[sləʊ ənd ˈstedi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -18817,7 +18817,7 @@
     {
       "id": 400,
       "name": "loud and proud",
-      "transcription": "[laʊd praʊd]",
+      "transcription": "[laʊd ənd praʊd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -18864,7 +18864,7 @@
     {
       "id": 401,
       "name": "tall and proud",
-      "transcription": "[tɔːl praʊd]",
+      "transcription": "[tɔːl ənd praʊd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -18911,7 +18911,7 @@
     {
       "id": 402,
       "name": "safe and sound",
-      "transcription": "[seɪf saʊnd]",
+      "transcription": "[seɪf ənd saʊnd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -18919,7 +18919,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "an toàn và âm thanh"
+          "name": "bình an vô sự"
         },
         {
           "lang": "zh-CN",
@@ -18927,27 +18927,27 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सही - सलामत"
+          "name": "सही-सलामत"
         },
         {
           "lang": "th-TH",
-          "name": "ปลอดภัยและเสียง"
+          "name": "ปลอดภัยไร้บาดเจ็บ"
         },
         {
           "lang": "tr-TR",
-          "name": "güvenli ve sağlam"
+          "name": "sağ salim"
         },
         {
           "lang": "pt-BR",
-          "name": "sãos e salvos"
+          "name": "são e salvo"
         },
         {
           "lang": "de-DE",
-          "name": "sicher und gesund"
+          "name": "heil und unversehrt"
         },
         {
           "lang": "id-ID",
-          "name": "segar bugar"
+          "name": "selamat tanpa cedera"
         },
         {
           "lang": "fr-FR",
@@ -18958,7 +18958,7 @@
     {
       "id": 403,
       "name": "alive and well",
-      "transcription": "[əˈlaɪv wel]",
+      "transcription": "[əˈlaɪv ənd wel]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19052,11 +19052,11 @@
     {
       "id": 405,
       "name": "here we go",
-      "transcription": "[hɪr ɡəʊ]",
+      "transcription": "[hɪə wiː ɡəʊ]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "вот так"
+          "name": "ну, поехали"
         },
         {
           "lang": "vi-VN",
@@ -19099,7 +19099,7 @@
     {
       "id": 406,
       "name": "let’s go",
-      "transcription": "[ɡəʊ]",
+      "transcription": "[lets ɡəʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19115,7 +19115,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "चल दर"
+          "name": "चलो"
         },
         {
           "lang": "th-TH",
@@ -19146,7 +19146,7 @@
     {
       "id": 407,
       "name": "we’re late",
-      "transcription": "[leɪt]",
+      "transcription": "[wɪə leɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19193,7 +19193,7 @@
     {
       "id": 408,
       "name": "we’re good",
-      "transcription": "[ɡʊd]",
+      "transcription": "[wɪə ɡʊd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19209,7 +19209,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "वे अच्छे थे"
+          "name": "हम ठीक हैं"
         },
         {
           "lang": "th-TH",
@@ -19233,14 +19233,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "nous sommes bons"
+          "name": "tout va bien pour nous"
         }
       ]
     },
     {
       "id": 409,
       "name": "we’re done",
-      "transcription": "[dʌn]",
+      "transcription": "[wɪə dʌn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19256,7 +19256,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "किए गए"
+          "name": "हमारा काम हो गया"
         },
         {
           "lang": "th-TH",
@@ -19287,7 +19287,7 @@
     {
       "id": 410,
       "name": "we’re lost",
-      "transcription": "[lɔːst]",
+      "transcription": "[wɪə lɒst]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19334,7 +19334,7 @@
     {
       "id": 411,
       "name": "we’re doomed",
-      "transcription": "[ˈduːmd]",
+      "transcription": "[wɪə duːmd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19342,11 +19342,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "chúng ta sắp phải chịu số phận"
+          "name": "chúng ta tiêu rồi"
         },
         {
           "lang": "zh-CN",
-          "name": "我们注定了"
+          "name": "我们完蛋了"
         },
         {
           "lang": "hi-IN",
@@ -19370,7 +19370,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kita ditakdirkan"
+          "name": "kita tamat"
         },
         {
           "lang": "fr-FR",
@@ -19381,7 +19381,7 @@
     {
       "id": 412,
       "name": "we’re fine",
-      "transcription": "[faɪn]",
+      "transcription": "[wɪə faɪn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19428,7 +19428,7 @@
     {
       "id": 413,
       "name": "we’re okay",
-      "transcription": "[ˌəʊˈkeɪ]",
+      "transcription": "[wɪər əʊˈkeɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19475,7 +19475,7 @@
     {
       "id": 414,
       "name": "we’re home",
-      "transcription": "[hoʊm]",
+      "transcription": "[wɪə həʊm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19511,7 +19511,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kita pulang"
+          "name": "kita sudah di rumah"
         },
         {
           "lang": "fr-FR",
@@ -19522,7 +19522,7 @@
     {
       "id": 415,
       "name": "we’re friends",
-      "transcription": "[frendz]",
+      "transcription": "[wɪə frendz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19569,7 +19569,7 @@
     {
       "id": 416,
       "name": "we’re leaving",
-      "transcription": "[ˈliːvɪŋ]",
+      "transcription": "[wɪə ˈliːvɪŋ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19585,7 +19585,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जा रहे थे"
+          "name": "हम जा रहे हैं"
         },
         {
           "lang": "th-TH",
@@ -19616,7 +19616,7 @@
     {
       "id": 417,
       "name": "we’re serious",
-      "transcription": "[ˈsɪrɪəs]",
+      "transcription": "[wɪə ˈsɪəriəs]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19663,7 +19663,7 @@
     {
       "id": 418,
       "name": "we’re kidding",
-      "transcription": "[ˈkɪdɪŋ]",
+      "transcription": "[wɪə ˈkɪdɪŋ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19710,7 +19710,7 @@
     {
       "id": 419,
       "name": "we’re joking",
-      "transcription": "[ˈdʒəʊkɪŋ]",
+      "transcription": "[wɪə ˈdʒəʊkɪŋ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19757,7 +19757,7 @@
     {
       "id": 420,
       "name": "we’re trying",
-      "transcription": "[ˈtraɪɪŋ]",
+      "transcription": "[wɪə ˈtraɪɪŋ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19804,7 +19804,7 @@
     {
       "id": 421,
       "name": "we’re happy",
-      "transcription": "[ˈhæpɪ]",
+      "transcription": "[wɪə ˈhæpi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19851,7 +19851,7 @@
     {
       "id": 422,
       "name": "we’re crazy",
-      "transcription": "[ˈkreɪzɪ]",
+      "transcription": "[wɪə ˈkreɪzi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19898,7 +19898,7 @@
     {
       "id": 423,
       "name": "we’re in trouble",
-      "transcription": "[ɪn ˈtrʌbl]",
+      "transcription": "[wɪər ɪn ˈtrʌbəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19914,7 +19914,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "परेशानी में थे"
+          "name": "हम मुसीबत में हैं"
         },
         {
           "lang": "th-TH",
@@ -19945,7 +19945,7 @@
     {
       "id": 424,
       "name": "we’re out of coffee",
-      "transcription": "[aʊt ˈkɔːfɪ]",
+      "transcription": "[wɪər aʊt əv ˈkɒfi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19961,7 +19961,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हम कॉफी से बाहर हैं"
+          "name": "हमारी कॉफ़ी ख़त्म हो गई है"
         },
         {
           "lang": "th-TH",
