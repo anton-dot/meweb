@@ -78,7 +78,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Bóng tối",
+          "name": "Cái bóng",
           "nameA": ""
         },
         {
@@ -317,52 +317,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Делиться",
+          "name": "Доля",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Chia sẻ",
+          "name": "Phần",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "分享",
+          "name": "份额",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "साझा करना",
+          "name": "हिस्सा",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "แบ่งปัน",
+          "name": "ส่วนแบ่ง",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Paylaşmak",
+          "name": "Pay",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Compartilhar",
+          "name": "Parcela",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Teilen",
+          "name": "Anteil",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Berbagi",
+          "name": "Bagian",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Partager",
+          "name": "Part",
           "nameA": ""
         }
       ]
@@ -779,7 +779,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Regal",
+          "name": "Regalbrett",
           "nameA": ""
         },
         {
@@ -866,17 +866,17 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Сиять",
+          "name": "Блеск",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Tỏa sáng",
+          "name": "Ánh sáng lấp lánh",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "闪耀",
+          "name": "光泽",
           "nameA": ""
         },
         {
@@ -886,32 +886,32 @@
         },
         {
           "lang": "th-TH",
-          "name": "ส่องแสง",
+          "name": "ความแวววาว",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Parlamak",
+          "name": "Parlaklık",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Brilhar",
+          "name": "Brilho",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Scheinen",
+          "name": "Glanz",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Bersinar",
+          "name": "Kilau",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Briller",
+          "name": "Éclat",
           "nameA": ""
         }
       ]
@@ -1354,52 +1354,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Кричать",
+          "name": "Крик",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "La hét",
+          "name": "Tiếng hét",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "喊叫",
+          "name": "喊叫声",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "चिल्लाना",
+          "name": "चीख",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ตะโกน",
+          "name": "เสียงตะโกน",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Bağırmak",
+          "name": "Bağırış",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Gritar",
+          "name": "Grito",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Schreien",
+          "name": "Schrei",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Berteriak",
+          "name": "Teriakan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Crier",
+          "name": "Cri",
           "nameA": ""
         }
       ]
@@ -1415,52 +1415,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Показывать",
+          "name": "Шоу",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Cho thấy",
+          "name": "Buổi biểu diễn",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "展示",
+          "name": "表演",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "दिखाना",
+          "name": "शो",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "แสดง",
+          "name": "การแสดง",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Göstermek",
+          "name": "Gösteri",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Mostrar",
+          "name": "Espetáculo",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Zeigen",
+          "name": "Show",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Menunjukkan",
+          "name": "Pertunjukan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Montrer",
+          "name": "Spectacle",
           "nameA": ""
         }
       ]
@@ -1750,7 +1750,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Candelabro",
+          "name": "Lustre",
           "nameA": ""
         },
         {
@@ -1877,7 +1877,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Koch",
+          "name": "Küchenchef",
           "nameA": ""
         },
         {
@@ -1979,7 +1979,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "ढलान",
+          "name": "ढलानदार नाली",
           "nameA": ""
         },
         {
@@ -2828,7 +2828,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "忏悔",
+          "name": "坦白",
           "nameA": ""
         },
         {

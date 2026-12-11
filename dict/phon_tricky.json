@@ -637,7 +637,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सकता है",
+          "name": "सकता था",
           "nameA": ""
         },
         {
@@ -647,7 +647,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Yapabilir",
+          "name": "Yapabilirdi",
           "nameA": ""
         },
         {
@@ -1074,7 +1074,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Için",
+          "name": "-e / -a",
           "nameA": ""
         },
         {
@@ -1542,7 +1542,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Chúng tôi",
+          "name": "Của chúng tôi",
           "nameA": ""
         },
         {
@@ -1577,7 +1577,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Kami",
+          "name": "Milik kami",
           "nameA": ""
         },
         {
@@ -1857,17 +1857,17 @@
         },
         {
           "lang": "hi-IN",
-          "name": "(निश्चित लेख)",
+          "name": "निश्चित उपपद",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "(บทความที่แน่นอน)",
+          "name": "คำนำหน้านามแบบชี้เฉพาะ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "(belirli makale)",
+          "name": "Belirli tanımlık",
           "nameA": ""
         },
         {
@@ -1882,7 +1882,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "(artikel pasti)",
+          "name": "Kata sandang tentu",
           "nameA": ""
         },
         {
@@ -1994,7 +1994,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Seu",
+          "name": "Deles / Delas",
           "nameA": ""
         },
         {
@@ -2004,7 +2004,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Mereka",
+          "name": "Milik mereka",
           "nameA": ""
         },
         {
@@ -2077,7 +2077,7 @@
     },
     {
       "id": 0,
-      "name": "january",
+      "name": "January",
       "transcription": "[ˈdʒænjuˌɛri]",
       "nameA": "",
       "image": "",
@@ -2138,7 +2138,7 @@
     },
     {
       "id": 0,
-      "name": "february",
+      "name": "February",
       "transcription": "[ˈfɛbruˌɛri]",
       "nameA": "",
       "image": "",
@@ -2199,7 +2199,7 @@
     },
     {
       "id": 0,
-      "name": "march",
+      "name": "March",
       "transcription": "[mɑrtʃ]",
       "nameA": "",
       "image": "",
@@ -2260,7 +2260,7 @@
     },
     {
       "id": 0,
-      "name": "april",
+      "name": "April",
       "transcription": "[ˈeɪprəl]",
       "nameA": "",
       "image": "",
@@ -2321,7 +2321,7 @@
     },
     {
       "id": 0,
-      "name": "may",
+      "name": "May",
       "transcription": "[meɪ]",
       "nameA": "",
       "image": "",
@@ -2382,7 +2382,7 @@
     },
     {
       "id": 0,
-      "name": "june",
+      "name": "June",
       "transcription": "[dʒuːn]",
       "nameA": "",
       "image": "",
@@ -2443,7 +2443,7 @@
     },
     {
       "id": 0,
-      "name": "july",
+      "name": "July",
       "transcription": "[dʒʊˈlaɪ]",
       "nameA": "",
       "image": "",
@@ -2504,7 +2504,7 @@
     },
     {
       "id": 0,
-      "name": "august",
+      "name": "August",
       "transcription": "[ˈɔːɡəst]",
       "nameA": "",
       "image": "",
@@ -2565,7 +2565,7 @@
     },
     {
       "id": 0,
-      "name": "september",
+      "name": "September",
       "transcription": "[sɛpˈtɛmbɚ]",
       "nameA": "",
       "image": "",
@@ -2626,7 +2626,7 @@
     },
     {
       "id": 0,
-      "name": "october",
+      "name": "October",
       "transcription": "[ɑkˈtoʊbɚ]",
       "nameA": "",
       "image": "",
@@ -2687,7 +2687,7 @@
     },
     {
       "id": 0,
-      "name": "november",
+      "name": "November",
       "transcription": "[noʊˈvɛmbɚ]",
       "nameA": "",
       "image": "",
@@ -2748,7 +2748,7 @@
     },
     {
       "id": 0,
-      "name": "december",
+      "name": "December",
       "transcription": "[dɪˈsɛmbɚ]",
       "nameA": "",
       "image": "",
@@ -2992,7 +2992,7 @@
     },
     {
       "id": 0,
-      "name": "monday",
+      "name": "Monday",
       "transcription": "[ˈmʌndeɪ]",
       "nameA": "",
       "image": "",
@@ -3053,7 +3053,7 @@
     },
     {
       "id": 0,
-      "name": "tuesday",
+      "name": "Tuesday",
       "transcription": "[ˈtuːzdeɪ]",
       "nameA": "",
       "image": "",
@@ -3114,7 +3114,7 @@
     },
     {
       "id": 0,
-      "name": "wednesday",
+      "name": "Wednesday",
       "transcription": "[ˈwɛnzdeɪ]",
       "nameA": "",
       "image": "",
@@ -3175,7 +3175,7 @@
     },
     {
       "id": 0,
-      "name": "thursday",
+      "name": "Thursday",
       "transcription": "[ˈθɝzdeɪ]",
       "nameA": "",
       "image": "",
@@ -3236,7 +3236,7 @@
     },
     {
       "id": 0,
-      "name": "friday",
+      "name": "Friday",
       "transcription": "[ˈfraɪdeɪ]",
       "nameA": "",
       "image": "",
@@ -3297,7 +3297,7 @@
     },
     {
       "id": 0,
-      "name": "saturday",
+      "name": "Saturday",
       "transcription": "[ˈsætɚdeɪ]",
       "nameA": "",
       "image": "",
@@ -3358,7 +3358,7 @@
     },
     {
       "id": 0,
-      "name": "sunday",
+      "name": "Sunday",
       "transcription": "[ˈsʌndeɪ]",
       "nameA": "",
       "image": "",
@@ -3977,37 +3977,37 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Звонок",
+          "name": "Телефонный звонок",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Gọi",
+          "name": "Cuộc gọi",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "呼叫",
+          "name": "电话",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "कॉल",
+          "name": "फ़ोन कॉल",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "โทร",
+          "name": "การโทร",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Aramak",
+          "name": "Telefon araması",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Chamada",
+          "name": "Ligação telefônica",
           "nameA": ""
         },
         {
@@ -4017,12 +4017,12 @@
         },
         {
           "lang": "id-ID",
-          "name": "Panggilan",
+          "name": "Panggilan telepon",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Appel",
+          "name": "Appel téléphonique",
           "nameA": ""
         }
       ]
@@ -6417,12 +6417,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Любить",
+          "name": "Любовь",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Yêu",
+          "name": "Tình yêu",
           "nameA": ""
         },
         {
@@ -6432,37 +6432,37 @@
         },
         {
           "lang": "hi-IN",
-          "name": "प्यार करना",
+          "name": "प्यार",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "รัก",
+          "name": "ความรัก",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Sevmek",
+          "name": "Sevgi",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Amar",
+          "name": "Amor",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Lieben",
+          "name": "Liebe",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Mencintai",
+          "name": "Cinta",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Aimer",
+          "name": "Amour",
           "nameA": ""
         }
       ]

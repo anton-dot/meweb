@@ -134,37 +134,37 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Хихикать",
+          "name": "Хихиканье",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Cười khúc khích",
+          "name": "Tiếng cười khúc khích",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "咯咯笑",
+          "name": "咯咯笑声",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "खिलखिलाना",
+          "name": "खिलखिलाहट",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "หัวเราะคิกคัก",
+          "name": "เสียงหัวเราะคิกคัก",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Kıkırdamak",
+          "name": "Kıkırdama",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Dar risadinha",
+          "name": "Risadinha",
           "nameA": ""
         },
         {
@@ -174,12 +174,12 @@
         },
         {
           "lang": "id-ID",
-          "name": "Terkikik",
+          "name": "Kikikan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Glousser",
+          "name": "Petit rire",
           "nameA": ""
         }
       ]
@@ -500,12 +500,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Путешествовать",
+          "name": "Путешествие",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Du lịch",
+          "name": "Chuyến đi",
           "nameA": ""
         },
         {
@@ -515,37 +515,37 @@
         },
         {
           "lang": "hi-IN",
-          "name": "यात्रा करना",
+          "name": "यात्रा",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "เดินทาง",
+          "name": "การเดินทาง",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Seyahat etmek",
+          "name": "Seyahat",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Viajar",
+          "name": "Viagem",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Reisen",
+          "name": "Reise",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Bepergian",
+          "name": "Perjalanan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Voyager",
+          "name": "Voyage",
           "nameA": ""
         }
       ]
@@ -784,7 +784,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Kelopak",
+          "name": "Mahkota bunga",
           "nameA": ""
         },
         {
@@ -805,7 +805,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Ископаемое",
+          "name": "Окаменелость",
           "nameA": ""
         },
         {

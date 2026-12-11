@@ -444,7 +444,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Phóng to",
+          "name": "Sự phóng to",
           "nameA": ""
         },
         {
@@ -479,7 +479,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Perbesar",
+          "name": "Pembesaran",
           "nameA": ""
         },
         {
@@ -1308,7 +1308,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हवा",
+          "name": "हल्की हवा",
           "nameA": ""
         },
         {
@@ -1415,37 +1415,37 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Чихнуть",
+          "name": "Чих",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Hắt hơi",
+          "name": "Cái hắt hơi",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "打喷嚏",
+          "name": "喷嚏",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "छींकना",
+          "name": "छींक",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "จาม",
+          "name": "การจาม",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Hapşırmak",
+          "name": "Hapşırık",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Espirrar",
+          "name": "Espirro",
           "nameA": ""
         },
         {
@@ -1460,7 +1460,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Éternuer",
+          "name": "Éternuement",
           "nameA": ""
         }
       ]
@@ -1476,52 +1476,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Хрипеть",
+          "name": "Хрип",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Thở khò khè",
+          "name": "Tiếng thở khò khè",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "喘息",
+          "name": "喘鸣",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "घरघराहट के साथ साँस लेना",
+          "name": "घरघराहट",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "หายใจมีเสียงหวีด",
+          "name": "เสียงหายใจหวีด",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Hırıltılı nefes almak",
+          "name": "Hırıltı",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Respirar com chiado",
+          "name": "Chiado",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Keuchen",
+          "name": "Atemgeräusch",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Bernapas dengan mengi",
+          "name": "Mengi",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Respirer en sifflant",
+          "name": "Sifflement respiratoire",
           "nameA": ""
         }
       ]

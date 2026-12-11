@@ -73,52 +73,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Гореть",
+          "name": "Ожог",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Cháy",
+          "name": "Vết bỏng",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "燃烧",
+          "name": "烧伤",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "जलना",
+          "name": "जलने का घाव",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ไหม้",
+          "name": "แผลไหม้",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Yanmak",
+          "name": "Yanık",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Queimar",
+          "name": "Queimadura",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Brennen",
+          "name": "Verbrennung",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Membakar",
+          "name": "Luka bakar",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Brûler",
+          "name": "Brûlure",
           "nameA": ""
         }
       ]
@@ -139,27 +139,27 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Xoăn",
+          "name": "Lọn tóc xoăn",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "卷曲",
+          "name": "卷发",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "घुंघराला",
+          "name": "बालों की लट",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ม้วน",
+          "name": "ปอยผมหยิก",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Kıvrım",
+          "name": "Saç buklesi",
           "nameA": ""
         },
         {
@@ -174,7 +174,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Ikai",
+          "name": "Ikal",
           "nameA": ""
         },
         {
@@ -286,7 +286,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Bolsa",
+          "name": "Carteira",
           "nameA": ""
         },
         {
@@ -317,17 +317,17 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Поворачивать",
+          "name": "Поворот",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Quay",
+          "name": "Chỗ rẽ",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "转动",
+          "name": "转弯",
           "nameA": ""
         },
         {
@@ -337,32 +337,32 @@
         },
         {
           "lang": "th-TH",
-          "name": "เลี้ยว",
+          "name": "ทางเลี้ยว",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Dönmek",
+          "name": "Dönüş",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Virar",
+          "name": "Curva",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Drehen",
+          "name": "Wendung",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Berputar",
+          "name": "Belokan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Tourner",
+          "name": "Virage",
           "nameA": ""
         }
       ]
@@ -662,7 +662,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Trotoar",
+          "name": "Tepi trotoar",
           "nameA": ""
         },
         {
@@ -1847,7 +1847,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Làm việc",
+          "name": "Công việc",
           "nameA": ""
         },
         {
@@ -1862,12 +1862,12 @@
         },
         {
           "lang": "th-TH",
-          "name": "ทำงาน",
+          "name": "งาน",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Çalışmak",
+          "name": "İş",
           "nameA": ""
         },
         {
@@ -1882,7 +1882,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Bekerja",
+          "name": "Pekerjaan",
           "nameA": ""
         },
         {

@@ -1013,7 +1013,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Boyunca",
+          "name": "İçinden",
           "nameA": ""
         },
         {
@@ -1211,7 +1211,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Petir",
+          "name": "Guntur",
           "nameA": ""
         },
         {
@@ -1308,7 +1308,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "स्नान",
+          "name": "बाथटब",
           "nameA": ""
         },
         {
@@ -1318,27 +1318,27 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Banyo",
+          "name": "Küvet",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Banho",
+          "name": "Banheira",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Bad",
+          "name": "Badewanne",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Mandi",
+          "name": "Bak mandi",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Bain",
+          "name": "Baignoire",
           "nameA": ""
         }
       ]

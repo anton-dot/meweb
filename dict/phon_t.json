@@ -683,12 +683,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Марка",
+          "name": "Почтовая марка",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Tem",
+          "name": "Tem bưu chính",
           "nameA": ""
         },
         {
@@ -698,7 +698,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "टिकट",
+          "name": "डाक टिकट",
           "nameA": ""
         },
         {
@@ -708,12 +708,12 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Pul",
+          "name": "Posta pulu",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Selos",
+          "name": "Selo",
           "nameA": ""
         },
         {
@@ -723,12 +723,12 @@
         },
         {
           "lang": "id-ID",
-          "name": "Prasangko",
+          "name": "Perangko",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Timbre",
+          "name": "Timbre-poste",
           "nameA": ""
         }
       ]
@@ -805,7 +805,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Масло",
+          "name": "Сливочное масло",
           "nameA": ""
         },
         {

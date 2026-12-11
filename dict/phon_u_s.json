@@ -242,7 +242,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Haut",
+          "name": "Vers le haut",
           "nameA": ""
         }
       ],
@@ -299,7 +299,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Bawang bombay",
+          "name": "Bawang bombai",
           "nameA": ""
         },
         {
@@ -321,52 +321,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Касаться",
+          "name": "Прикосновение",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Chạm",
+          "name": "Sự chạm vào",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "触摸",
+          "name": "触碰",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "छूना",
+          "name": "स्पर्श",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "สัมผัส",
+          "name": "การสัมผัส",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Dokunmak",
+          "name": "Dokunuş",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Tocar",
+          "name": "Toque",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Berühren",
+          "name": "Berührung",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Sentuh",
+          "name": "Sentuhan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Toucher",
+          "name": "Contact",
           "nameA": ""
         }
       ],

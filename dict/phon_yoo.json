@@ -200,7 +200,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Ngũ cốc",
+          "name": "Ngũ cốc muesli",
           "nameA": ""
         },
         {
@@ -256,12 +256,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Спасать",
+          "name": "Спасение",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Giải cứu",
+          "name": "Sự giải cứu",
           "nameA": ""
         },
         {
@@ -271,37 +271,37 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बचाना",
+          "name": "बचाव",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ช่วยเหลือ",
+          "name": "การช่วยเหลือ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Kurtarmak",
+          "name": "Kurtarma",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Resgatar",
+          "name": "Resgate",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Retten",
+          "name": "Rettung",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Menyelamatkan",
+          "name": "Penyelamatan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Sauver",
+          "name": "Sauvetage",
           "nameA": ""
         }
       ]
@@ -369,7 +369,7 @@
     },
     {
       "id": 0,
-      "name": "tuesday",
+      "name": "Tuesday",
       "transcription": "[ˈtjuːzdeɪ]",
       "nameA": "",
       "image": " ",
@@ -515,7 +515,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "भेड़",
+          "name": "मादा भेड़",
           "nameA": ""
         },
         {
@@ -845,7 +845,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Salamander",
+          "name": "Salamander air",
           "nameA": ""
         },
         {
@@ -881,7 +881,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "छुटकारा",
+          "name": "उफ़",
           "nameA": ""
         },
         {
@@ -1760,7 +1760,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Lagu",
+          "name": "Melodi",
           "nameA": ""
         },
         {
@@ -1933,7 +1933,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Briga",
+          "name": "Rivalidade",
           "nameA": ""
         },
         {

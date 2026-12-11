@@ -195,17 +195,17 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Зевать",
+          "name": "Зевок",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Ngáp",
+          "name": "Cái ngáp",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "打哈欠",
+          "name": "哈欠",
           "nameA": ""
         },
         {
@@ -215,17 +215,17 @@
         },
         {
           "lang": "th-TH",
-          "name": "หาว",
+          "name": "การหาว",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Esnemek",
+          "name": "Esneme",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Bocejar",
+          "name": "Bocejo",
           "nameA": ""
         },
         {
@@ -235,12 +235,12 @@
         },
         {
           "lang": "id-ID",
-          "name": "Menguap",
+          "name": "Kuapan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Bâiller",
+          "name": "Bâillement",
           "nameA": ""
         }
       ]
@@ -256,52 +256,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Кричать",
+          "name": "Крик",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "La hét",
+          "name": "Tiếng hét",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "大喊",
+          "name": "喊叫声",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "चिल्लाना",
+          "name": "चीख",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ตะโกน",
+          "name": "เสียงตะโกน",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Bağırmak",
+          "name": "Bağırış",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Gritar",
+          "name": "Grito",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Schreien",
+          "name": "Schrei",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Berteriak",
+          "name": "Teriakan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Crier",
+          "name": "Cri",
           "nameA": ""
         }
       ]
@@ -454,7 +454,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कल",
+          "name": "बीता हुआ कल",
           "nameA": ""
         },
         {
@@ -500,7 +500,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Еще",
+          "name": "Ещё не",
           "nameA": ""
         },
         {
@@ -510,32 +510,32 @@
         },
         {
           "lang": "zh-CN",
-          "name": "还",
+          "name": "还没",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "अभी तक",
+          "name": "अभी तक नहीं",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ยัง",
+          "name": "ยังไม่",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Henüz",
+          "name": "Henüz değil",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Ainda",
+          "name": "Ainda não",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Noch",
+          "name": "Noch nicht",
           "nameA": ""
         },
         {
@@ -545,7 +545,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Encore",
+          "name": "Pas encore",
           "nameA": ""
         }
       ]
