@@ -256,32 +256,32 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Неуверенный",
+          "name": "Неуверенный в себе",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Không an toàn",
+          "name": "Thiếu tự tin",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "不安全的",
+          "name": "缺乏自信的",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "असुरक्षित",
+          "name": "आत्मविश्वासहीन",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ไม่ปลอดภัย",
+          "name": "ไม่มั่นใจ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Güvensiz",
+          "name": "Kendine güvenmeyen",
           "nameA": ""
         },
         {
@@ -291,17 +291,17 @@
         },
         {
           "lang": "de-DE",
-          "name": "Unsicher",
+          "name": "Selbstunsicher",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Tidak aman",
+          "name": "Tidak percaya diri",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Incertain",
+          "name": "Peu sûr de soi",
           "nameA": ""
         }
       ]

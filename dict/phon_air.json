@@ -510,43 +510,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Делиться"
+          "name": "Доля"
         },
         {
           "lang": "vi-VN",
-          "name": "Chia sẻ"
+          "name": "Phần"
         },
         {
           "lang": "zh-CN",
-          "name": "分享"
+          "name": "份额"
         },
         {
           "lang": "hi-IN",
-          "name": "साझा करना"
+          "name": "हिस्सा"
         },
         {
           "lang": "th-TH",
-          "name": "แบ่งปัน"
+          "name": "ส่วนแบ่ง"
         },
         {
           "lang": "tr-TR",
-          "name": "Paylaşmak"
+          "name": "Pay"
         },
         {
           "lang": "pt-BR",
-          "name": "Compartilhar"
+          "name": "Parcela"
         },
         {
           "lang": "de-DE",
-          "name": "Teilen"
+          "name": "Anteil"
         },
         {
           "lang": "id-ID",
-          "name": "Berbagi"
+          "name": "Bagian"
         },
         {
           "lang": "fr-FR",
-          "name": "Partager"
+          "name": "Part"
         }
       ]
     },
@@ -884,7 +884,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Vestir"
+          "name": "Usar"
         },
         {
           "lang": "de-DE",

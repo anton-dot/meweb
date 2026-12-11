@@ -154,7 +154,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Квалифицировать"
+          "name": "Соответствовать требованиям"
         },
         {
           "lang": "vi-VN",
@@ -162,11 +162,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "取得资格"
+          "name": "符合资格"
         },
         {
           "lang": "hi-IN",
-          "name": "योग्य बनाना"
+          "name": "योग्य होना"
         },
         {
           "lang": "th-TH",
@@ -174,15 +174,15 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Nitelik kazanmak"
+          "name": "Yeterli olmak"
         },
         {
           "lang": "pt-BR",
-          "name": "Qualificar"
+          "name": "Estar qualificado"
         },
         {
           "lang": "de-DE",
-          "name": "Qualifizieren"
+          "name": "Sich qualifizieren"
         },
         {
           "lang": "id-ID",
@@ -190,7 +190,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Qualifier"
+          "name": "Se qualifier"
         }
       ]
     },

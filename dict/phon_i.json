@@ -1003,7 +1003,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "गुबरैला",
+          "name": "लेडीबर्ड",
           "nameA": ""
         },
         {
@@ -1598,7 +1598,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Инструмент",
+          "name": "Музыкальный инструмент",
           "nameA": ""
         },
         {
@@ -1633,17 +1633,17 @@
         },
         {
           "lang": "de-DE",
-          "name": "Instrument",
+          "name": "Musikinstrument",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Instrumen",
+          "name": "Alat musik",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Instrument",
+          "name": "Instrument de musique",
           "nameA": ""
         }
       ]
@@ -1735,7 +1735,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "आविष्कार",
+          "name": "आविष्कार करना",
           "nameA": ""
         },
         {
@@ -1760,7 +1760,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Menemukan",
+          "name": "Menciptakan",
           "nameA": ""
         },
         {

@@ -154,43 +154,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Смешивать"
+          "name": "Смесь"
         },
         {
           "lang": "vi-VN",
-          "name": "Trộn"
+          "name": "Hỗn hợp"
         },
         {
           "lang": "zh-CN",
-          "name": "混合"
+          "name": "混合物"
         },
         {
           "lang": "hi-IN",
-          "name": "मिलाना"
+          "name": "मिश्रण"
         },
         {
           "lang": "th-TH",
-          "name": "ผสม"
+          "name": "ส่วนผสม"
         },
         {
           "lang": "tr-TR",
-          "name": "Karıştırmak"
+          "name": "Karışım"
         },
         {
           "lang": "pt-BR",
-          "name": "Misturar"
+          "name": "Mistura"
         },
         {
           "lang": "de-DE",
-          "name": "Mischen"
+          "name": "Mischung"
         },
         {
           "lang": "id-ID",
-          "name": "Campur"
+          "name": "Campuran"
         },
         {
           "lang": "fr-FR",
-          "name": "Mélanger"
+          "name": "Mélange"
         }
       ]
     },
@@ -230,7 +230,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Entspannen"
+          "name": "Sich entspannen"
         },
         {
           "lang": "id-ID",
@@ -454,7 +454,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कुंडलित"
+          "name": "सर्पिल"
         },
         {
           "lang": "th-TH",

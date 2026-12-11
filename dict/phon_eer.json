@@ -627,7 +627,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Đồng nghiệp",
+          "name": "Người cùng trang lứa",
           "nameA": ""
         },
         {
@@ -637,12 +637,12 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सहकर्मी",
+          "name": "हमउम्र",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "เพื่อน",
+          "name": "คนวัยเดียวกัน",
           "nameA": ""
         },
         {
@@ -652,22 +652,22 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Colega",
+          "name": "Pessoa da mesma idade",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Kollege",
+          "name": "Gleichaltriger",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Rekan",
+          "name": "Teman sebaya",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Pair",
+          "name": "Personne du même âge",
           "nameA": ""
         }
       ]

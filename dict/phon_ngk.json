@@ -78,12 +78,12 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Nhấp nháy",
+          "name": "Chớp mắt",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "闪烁",
+          "name": "眨眼",
           "nameA": ""
         },
         {
@@ -93,7 +93,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "กระพริบ",
+          "name": "กะพริบตา",
           "nameA": ""
         },
         {
@@ -118,7 +118,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Cligner",
+          "name": "Cligner des yeux",
           "nameA": ""
         }
       ]
