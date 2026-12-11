@@ -116,11 +116,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "रात के बीच में"
+          "name": "आधी रात में"
         },
         {
           "lang": "th-TH",
-          "name": "ในตอนกลางคืน"
+          "name": "กลางดึก"
         },
         {
           "lang": "tr-TR",
@@ -198,7 +198,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "медленно пью виски"
+          "name": "медленно пить виски"
         },
         {
           "lang": "vi-VN",
@@ -527,7 +527,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "танцую с моей тенью"
+          "name": "танцевать со своей тенью"
         },
         {
           "lang": "vi-VN",
@@ -547,7 +547,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "gölgemle dans ediyorum"
+          "name": "gölgemle dans etmek"
         },
         {
           "lang": "pt-BR",
@@ -555,7 +555,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Tanze mit meinem Schatten"
+          "name": "mit meinem Schatten tanzen"
         },
         {
           "lang": "id-ID",
@@ -578,7 +578,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "hát lên trăng"
+          "name": "hát cho mặt trăng"
         },
         {
           "lang": "zh-CN",
@@ -621,7 +621,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "плачу звездам"
+          "name": "плакать, обращаясь к звёздам"
         },
         {
           "lang": "vi-VN",
@@ -641,7 +641,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "yıldızlara ağlıyorum"
+          "name": "yıldızlara ağlamak"
         },
         {
           "lang": "pt-BR",
@@ -649,7 +649,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Weinen zu den Sternen"
+          "name": "zu den Sternen weinen"
         },
         {
           "lang": "id-ID",
@@ -790,7 +790,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Bring mich zurück in die Zeit"
+          "name": "Bring mich in die Vergangenheit zurück"
         },
         {
           "lang": "id-ID",
@@ -798,7 +798,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "ramène-moi dans le temps"
+          "name": "ramène-moi dans le passé"
         }
       ]
     },
@@ -1142,7 +1142,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "khi âm nhạc nhạt dần"
+          "name": "khi tiếng nhạc nhỏ dần"
         },
         {
           "lang": "zh-CN",
@@ -1150,7 +1150,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जब संगीत फीका पड़ जाता है"
+          "name": "जब संगीत धीरे-धीरे थम जाता है"
         },
         {
           "lang": "th-TH",
@@ -1158,7 +1158,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "müzik azaldığında"
+          "name": "müziğin sesi azaldığında"
         },
         {
           "lang": "pt-BR",
@@ -1287,7 +1287,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "我还是觉得"
+          "name": "我仍然感觉得到"
         },
         {
           "lang": "hi-IN",
@@ -1424,7 +1424,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "tối nay anh nhớ em"
+          "name": "tối nay tôi nhớ bạn"
         },
         {
           "lang": "zh-CN",
@@ -1467,7 +1467,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Я скучаю по твоему прикосновению"
+          "name": "Я скучаю по твоим прикосновениям"
         },
         {
           "lang": "vi-VN",
@@ -1620,7 +1620,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "तुम मेरे दिल मे हमेशा से हो"
+          "name": "तुम हमेशा मेरे दिल में हो"
         },
         {
           "lang": "th-TH",
@@ -1644,7 +1644,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "tu es toujours dans mon coeur"
+          "name": "tu es toujours dans mon cœur"
         }
       ]
     },
@@ -1659,7 +1659,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "em là bài hát anh không thể quên"
+          "name": "bạn là bài hát tôi không thể quên"
         },
         {
           "lang": "zh-CN",
@@ -1753,7 +1753,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "em là nỗi đau ngọt ngào nhất của anh"
+          "name": "bạn là nỗi đau ngọt ngào nhất của tôi"
         },
         {
           "lang": "zh-CN",
@@ -1761,7 +1761,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "तुम मेरा सबसे प्यारा दर्द हो"
+          "name": "तुम मेरा सबसे मीठा दर्द हो"
         },
         {
           "lang": "th-TH",
@@ -1898,7 +1898,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "你是我唯一的一个"
+          "name": "你是我的唯一"
         },
         {
           "lang": "hi-IN",
@@ -2133,7 +2133,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "再过一会儿"
+          "name": "再多一会儿"
         },
         {
           "lang": "hi-IN",
@@ -2157,7 +2157,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "sebentar lagi"
+          "name": "sebentar lagi saja"
         },
         {
           "lang": "fr-FR",
@@ -2227,7 +2227,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "只剩下一首曲子"
+          "name": "再来一首曲子"
         },
         {
           "lang": "hi-IN",
@@ -2337,7 +2337,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "o tempo pára esta noite"
+          "name": "o tempo para esta noite"
         },
         {
           "lang": "de-DE",
@@ -2415,7 +2415,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "一切都没有改变"
+          "name": "一切永远不会改变"
         },
         {
           "lang": "hi-IN",
@@ -2454,7 +2454,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "все исчезает"
+          "name": "всё постепенно исчезает"
         },
         {
           "lang": "vi-VN",
@@ -2466,7 +2466,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सब कुछ फीका पड़ जाता है"
+          "name": "सब कुछ धीरे-धीरे मिट जाता है"
         },
         {
           "lang": "th-TH",
@@ -2772,7 +2772,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "le rythme de mon coeur"
+          "name": "le rythme de mon cœur"
         }
       ]
     },
@@ -2971,11 +2971,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Погрузиться в музыку"
+          "name": "погружённый в музыку"
         },
         {
           "lang": "vi-VN",
-          "name": "lạc lối trong âm nhạc"
+          "name": "đắm chìm trong âm nhạc"
         },
         {
           "lang": "zh-CN",
@@ -2991,7 +2991,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "müzikte kaybolmak"
+          "name": "müziğe dalmış"
         },
         {
           "lang": "pt-BR",
@@ -3018,11 +3018,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Полностью погрузиться в момент"
+          "name": "погружённый в этот момент"
         },
         {
           "lang": "vi-VN",
-          "name": "lạc mất trong khoảnh khắc"
+          "name": "đắm chìm trong khoảnh khắc"
         },
         {
           "lang": "zh-CN",
@@ -3038,7 +3038,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Anın içinde kaybolmak"
+          "name": "ana dalmış"
         },
         {
           "lang": "pt-BR",
@@ -3065,7 +3065,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "потерялся в твоих глазах"
+          "name": "утонувший в твоих глазах"
         },
         {
           "lang": "vi-VN",
@@ -3081,11 +3081,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "หายไปในสายตาของคุณ"
+          "name": "หลงอยู่ในดวงตาของคุณ"
         },
         {
           "lang": "tr-TR",
-          "name": "gözlerinde kaybolmak"
+          "name": "gözlerinde kaybolmuş"
         },
         {
           "lang": "pt-BR",
@@ -3097,7 +3097,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "hilang di matamu"
+          "name": "terhanyut dalam tatapanmu"
         },
         {
           "lang": "fr-FR",
@@ -3163,7 +3163,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "bị hỏng nhưng còn sống"
+          "name": "tan vỡ nhưng vẫn sống"
         },
         {
           "lang": "zh-CN",
@@ -3187,11 +3187,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "kaputt, aber lebendig"
+          "name": "gebrochen, aber lebendig"
         },
         {
           "lang": "id-ID",
-          "name": "rusak tapi hidup"
+          "name": "hancur tapi masih hidup"
         },
         {
           "lang": "fr-FR",
@@ -3218,7 +3218,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "थका हुआ हूं लेकिन मुस्कुरा रहा हूं"
+          "name": "थका हुआ, लेकिन मुस्कुराता हुआ"
         },
         {
           "lang": "th-TH",
@@ -3414,7 +3414,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "sınırdaki aşk"
+          "name": "uçurumun kenarında aşk"
         },
         {
           "lang": "pt-BR",
@@ -3594,7 +3594,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मुझे पकड़ कर रखो"
+          "name": "मुझे अपने करीब रखो"
         },
         {
           "lang": "th-TH",
@@ -3817,7 +3817,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "отвези меня туда"
+          "name": "отведи меня туда"
         },
         {
           "lang": "vi-VN",
@@ -3864,7 +3864,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "верни меня обратно"
+          "name": "верни меня назад"
         },
         {
           "lang": "vi-VN",
@@ -3915,19 +3915,19 @@
         },
         {
           "lang": "vi-VN",
-          "name": "nhớ thời gian"
+          "name": "nhớ lại thời ấy"
         },
         {
           "lang": "zh-CN",
-          "name": "记住时间"
+          "name": "回想那段时光"
         },
         {
           "lang": "hi-IN",
-          "name": "समय याद करें"
+          "name": "वह समय याद करो"
         },
         {
           "lang": "th-TH",
-          "name": "จำเวลาได้"
+          "name": "นึกถึงช่วงเวลานั้น"
         },
         {
           "lang": "tr-TR",
@@ -3974,7 +3974,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "จำเสียงได้"
+          "name": "จำเสียงนั้นไว้"
         },
         {
           "lang": "tr-TR",
@@ -4170,7 +4170,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "não deixe ir"
+          "name": "não solte"
         },
         {
           "lang": "de-DE",
@@ -4342,7 +4342,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "雨下"
+          "name": "在雨中"
         },
         {
           "lang": "hi-IN",
@@ -4362,7 +4362,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "unter dem Regen"
+          "name": "im Regen"
         },
         {
           "lang": "id-ID",
@@ -4440,7 +4440,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "छिपा हुआ अर्थ"
+          "name": "पंक्तियों के बीच"
         },
         {
           "lang": "th-TH",
@@ -4632,7 +4632,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ณ ยามราตรี"
+          "name": "ณ ขอบราตรี"
         },
         {
           "lang": "tr-TR",
@@ -5274,7 +5274,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "в память о старых временах"
+          "name": "ради старых добрых времён"
         },
         {
           "lang": "vi-VN",
@@ -5415,11 +5415,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "со временем"
+          "name": "с течением времени"
         },
         {
           "lang": "vi-VN",
-          "name": "thời gian trôi qua"
+          "name": "khi thời gian trôi qua"
         },
         {
           "lang": "zh-CN",
@@ -5443,7 +5443,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "wie die Zeit vergeht"
+          "name": "während die Zeit vergeht"
         },
         {
           "lang": "id-ID",
@@ -5470,7 +5470,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "夜幕降临"
+          "name": "当夜幕降临时"
         },
         {
           "lang": "hi-IN",
@@ -5709,7 +5709,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मेरी आवाज़ फीकी पड़ रही है"
+          "name": "मेरी आवाज़ धीमी पड़ रही है"
         },
         {
           "lang": "th-TH",
@@ -5725,11 +5725,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "meine Stimme verblasst"
+          "name": "meine Stimme wird leiser"
         },
         {
           "lang": "id-ID",
-          "name": "suaraku memudar"
+          "name": "suaraku semakin lirih"
         },
         {
           "lang": "fr-FR",
@@ -6128,11 +6128,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "某个时间的某个地方"
+          "name": "在时间中的某处"
         },
         {
           "lang": "hi-IN",
-          "name": "कभी, कहीं"
+          "name": "समय में कहीं"
         },
         {
           "lang": "th-TH",
@@ -6218,7 +6218,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "cho đến khi bình minh đến"
+          "name": "cho đến khi trời sáng"
         },
         {
           "lang": "zh-CN",
@@ -6261,11 +6261,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "пока запись не закончится"
+          "name": "пока пластинка не доиграет"
         },
         {
           "lang": "vi-VN",
-          "name": "cho đến khi bản ghi kết thúc"
+          "name": "cho đến khi đĩa nhạc phát xong"
         },
         {
           "lang": "zh-CN",
@@ -6277,11 +6277,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "จนกว่าบันทึกจะสิ้นสุดลง"
+          "name": "จนกว่าแผ่นเสียงจะเล่นจบ"
         },
         {
           "lang": "tr-TR",
-          "name": "kayıt bitene kadar"
+          "name": "plak bitene kadar"
         },
         {
           "lang": "pt-BR",
@@ -6293,7 +6293,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "sampai rekamannya berakhir"
+          "name": "sampai piringan hitam selesai diputar"
         },
         {
           "lang": "fr-FR",
@@ -6355,7 +6355,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "навсегда сегодня вечером"
+          "name": "этой ночью — навсегда"
         },
         {
           "lang": "vi-VN",
