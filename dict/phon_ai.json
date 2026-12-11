@@ -560,7 +560,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Цветной карандаш"
+          "name": "Восковой мелок"
         },
         {
           "lang": "vi-VN",
@@ -576,11 +576,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "ดินสอสี"
+          "name": "สีเทียน"
         },
         {
           "lang": "tr-TR",
-          "name": "Pastel"
+          "name": "Pastel boya"
         },
         {
           "lang": "pt-BR",
@@ -588,7 +588,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Buntstift"
+          "name": "Wachsmalstift"
         },
         {
           "lang": "id-ID",
@@ -596,7 +596,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Crayon"
+          "name": "Crayon de cire"
         }
       ]
     },
@@ -814,7 +814,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Hạt dẻ"
+          "name": "Quả sồi"
         },
         {
           "lang": "zh-CN",
@@ -822,7 +822,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बांज का फल"
+          "name": "बलूत का फल"
         },
         {
           "lang": "th-TH",

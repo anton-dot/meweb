@@ -510,7 +510,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Доля"
+          "name": "Делиться"
         },
         {
           "lang": "vi-VN",
@@ -660,7 +660,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Пристальный взгляд"
+          "name": "Пристально смотреть"
         },
         {
           "lang": "vi-VN",
@@ -810,43 +810,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Слеза"
+          "name": "Разрыв"
         },
         {
           "lang": "vi-VN",
-          "name": "Nước mắt"
+          "name": "Vết rách"
         },
         {
           "lang": "zh-CN",
-          "name": "眼泪"
+          "name": "裂口"
         },
         {
           "lang": "hi-IN",
-          "name": "आंसू"
+          "name": "फटन"
         },
         {
           "lang": "th-TH",
-          "name": "น้ำตา"
+          "name": "รอยฉีก"
         },
         {
           "lang": "tr-TR",
-          "name": "Gözyaşı"
+          "name": "Yırtık"
         },
         {
           "lang": "pt-BR",
-          "name": "Lágrima"
+          "name": "Rasgo"
         },
         {
           "lang": "de-DE",
-          "name": "Träne"
+          "name": "Riss"
         },
         {
           "lang": "id-ID",
-          "name": "Air mata"
+          "name": "Sobekan"
         },
         {
           "lang": "fr-FR",
-          "name": "Larme"
+          "name": "Déchirure"
         }
       ]
     },

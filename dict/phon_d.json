@@ -3046,7 +3046,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Flague",
+          "name": "Flaque",
           "nameA": ""
         }
       ]
@@ -3107,7 +3107,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Joué",
+          "name": "A joué",
           "nameA": ""
         }
       ]
@@ -3168,7 +3168,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Plu",
+          "name": "Il a plu",
           "nameA": ""
         }
       ]
@@ -3219,7 +3219,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Bleib",
+          "name": "Blieb",
           "nameA": ""
         },
         {
@@ -3229,7 +3229,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Resté",
+          "name": "Est resté",
           "nameA": ""
         }
       ]

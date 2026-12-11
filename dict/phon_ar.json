@@ -460,7 +460,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Кино"
+          "name": "Кинотеатр"
         },
         {
           "lang": "vi-VN",
@@ -610,7 +610,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Скорее"
+          "name": "Довольно"
         },
         {
           "lang": "vi-VN",
@@ -622,7 +622,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बल्कि"
+          "name": "काफ़ी"
         },
         {
           "lang": "th-TH",
@@ -646,7 +646,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Plutôt"
+          "name": "Assez"
         }
       ]
     },
