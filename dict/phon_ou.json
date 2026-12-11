@@ -622,7 +622,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Найденный",
+          "name": "Нашёл",
           "nameA": ""
         },
         {
@@ -647,27 +647,27 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Bulundu",
+          "name": "Buldu",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Encontrado",
+          "name": "Encontrou",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Gefunden",
+          "name": "Fand",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Ditemukan",
+          "name": "Menemukan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Trouvé",
+          "name": "A trouvé",
           "nameA": ""
         }
       ]

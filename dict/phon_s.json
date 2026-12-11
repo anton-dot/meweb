@@ -772,7 +772,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "दबाएं"
+          "name": "दबाना"
         },
         {
           "lang": "th-TH",
@@ -780,7 +780,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Basın"
+          "name": "Basmak"
         },
         {
           "lang": "pt-BR",
@@ -810,31 +810,31 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Промах"
+          "name": "Промахиваться"
         },
         {
           "lang": "vi-VN",
-          "name": "Trượt"
+          "name": "Đánh trượt"
         },
         {
           "lang": "zh-CN",
-          "name": "错过"
+          "name": "没击中"
         },
         {
           "lang": "hi-IN",
-          "name": "चूक"
+          "name": "निशाना चूकना"
         },
         {
           "lang": "th-TH",
-          "name": "พลาด"
+          "name": "พลาดเป้า"
         },
         {
           "lang": "tr-TR",
-          "name": "Kaçırmak"
+          "name": "Iskalamak"
         },
         {
           "lang": "pt-BR",
-          "name": "Errar"
+          "name": "Errar o alvo"
         },
         {
           "lang": "de-DE",
@@ -846,7 +846,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Manquer"
+          "name": "Rater la cible"
         }
       ]
     },
@@ -914,7 +914,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Lối đi"
+          "name": "Giấy thông hành"
         },
         {
           "lang": "zh-CN",
@@ -926,7 +926,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ผ่าน"
+          "name": "บัตรผ่าน"
         },
         {
           "lang": "tr-TR",
@@ -942,11 +942,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "Lolos"
+          "name": "Kartu izin masuk"
         },
         {
           "lang": "fr-FR",
-          "name": "Passer"
+          "name": "Laissez-passer"
         }
       ]
     },
@@ -2010,7 +2010,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "замок"
+          "name": "Замок"
         },
         {
           "lang": "vi-VN",

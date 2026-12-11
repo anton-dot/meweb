@@ -683,12 +683,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Лист",
+          "name": "Простыня",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Tờ",
+          "name": "Ga trải giường",
           "nameA": ""
         },
         {
@@ -703,7 +703,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "แผ่น",
+          "name": "ผ้าปูที่นอน",
           "nameA": ""
         },
         {
@@ -718,17 +718,17 @@
         },
         {
           "lang": "de-DE",
-          "name": "Blatt",
+          "name": "Bettlaken",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Lembar",
+          "name": "Seprai",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Feuille",
+          "name": "Drap",
           "nameA": ""
         }
       ]

@@ -637,7 +637,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "पुआल",
+          "name": "पीने की नली",
           "nameA": ""
         },
         {
@@ -647,7 +647,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Kamış",
+          "name": "Pipet",
           "nameA": ""
         },
         {
@@ -1003,7 +1003,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "खड़खड़",
+          "name": "झुनझुना",
           "nameA": ""
         },
         {
@@ -1049,52 +1049,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "упавший",
+          "name": "Уронил",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Rơi",
+          "name": "Đã làm rơi",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "掉落",
+          "name": "掉落了（使物品掉下）",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "गिरा",
+          "name": "गिरा दिया",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ตก",
+          "name": "ทำตก",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Düştü",
+          "name": "Düşürdü",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Caiu",
+          "name": "Derrubou",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Gefallen",
+          "name": "Ließ fallen",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Jatuh",
+          "name": "Menjatuhkan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Tombé",
+          "name": "A laissé tomber",
           "nameA": ""
         }
       ]
@@ -1110,42 +1110,42 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Выгнанный",
+          "name": "Ударил ногой",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Đá",
+          "name": "Đã đá",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "踢",
+          "name": "踢了",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "किक",
+          "name": "लात मारी",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "เตะ",
+          "name": "เตะแล้ว",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Tekme",
+          "name": "Tekme attı",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Chutado",
+          "name": "Chutou",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Gestoßen",
+          "name": "Trat",
           "nameA": ""
         },
         {
@@ -1155,7 +1155,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Frappé",
+          "name": "A donné un coup de pied",
           "nameA": ""
         }
       ]
@@ -1186,7 +1186,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कूद",
+          "name": "कूदा",
           "nameA": ""
         },
         {
@@ -1206,7 +1206,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Gesprungen",
+          "name": "Sprang",
           "nameA": ""
         },
         {
@@ -1216,7 +1216,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Sauté",
+          "name": "A sauté",
           "nameA": ""
         }
       ]
@@ -1232,7 +1232,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Остановленный",
+          "name": "Остановился",
           "nameA": ""
         },
         {
@@ -1267,7 +1267,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Gestoppt",
+          "name": "Hielt an",
           "nameA": ""
         },
         {
@@ -1277,7 +1277,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Arrêté",
+          "name": "S’est arrêté",
           "nameA": ""
         }
       ]

@@ -1501,7 +1501,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Are",
+          "name": "Olmak (çoğul / you biçimi)",
           "nameA": ""
         },
         {
@@ -3489,7 +3489,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Попытка",
+          "name": "Пробовать",
           "nameA": ""
         },
         {
@@ -3504,7 +3504,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कोशिश",
+          "name": "कोशिश करना",
           "nameA": ""
         },
         {
@@ -3550,7 +3550,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Плач",
+          "name": "Плакать",
           "nameA": ""
         },
         {
@@ -4099,7 +4099,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Взгляд",
+          "name": "Смотреть",
           "nameA": ""
         },
         {
@@ -4114,7 +4114,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "देखो",
+          "name": "देखना",
           "nameA": ""
         },
         {
@@ -5481,7 +5481,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Anda",
+          "name": "Milik Anda",
           "nameA": ""
         },
         {
@@ -6417,7 +6417,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Любовь",
+          "name": "Любить",
           "nameA": ""
         },
         {
@@ -6432,7 +6432,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "प्यार",
+          "name": "प्यार करना",
           "nameA": ""
         },
         {
@@ -6457,7 +6457,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Cinta",
+          "name": "Mencintai",
           "nameA": ""
         },
         {
