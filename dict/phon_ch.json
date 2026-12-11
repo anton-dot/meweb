@@ -360,7 +360,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Заряд"
+          "name": "Заряжать"
         },
         {
           "lang": "vi-VN",
@@ -372,7 +372,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "चार्ज"
+          "name": "चार्ज करना"
         },
         {
           "lang": "th-TH",
@@ -380,7 +380,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Şarj"
+          "name": "Şarj etmek"
         },
         {
           "lang": "pt-BR",
@@ -410,7 +410,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Погоня"
+          "name": "Преследовать"
         },
         {
           "lang": "vi-VN",
@@ -610,7 +610,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Аплодисменты"
+          "name": "Подбадривать"
         },
         {
           "lang": "vi-VN",
@@ -622,7 +622,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जयकार"
+          "name": "हौसला बढ़ाना"
         },
         {
           "lang": "th-TH",
@@ -630,23 +630,23 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Tezahürat"
+          "name": "Tezahürat yapmak"
         },
         {
           "lang": "pt-BR",
-          "name": "Aplaudir"
+          "name": "Incentivar"
         },
         {
           "lang": "de-DE",
-          "name": "Jubeln"
+          "name": "Anfeuern"
         },
         {
           "lang": "id-ID",
-          "name": "Bersorak"
+          "name": "Menyemangati"
         },
         {
           "lang": "fr-FR",
-          "name": "Acclamer"
+          "name": "Encourager"
         }
       ]
     },
@@ -672,7 +672,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "पनीर"
+          "name": "चीज़"
         },
         {
           "lang": "th-TH",
@@ -714,7 +714,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Anh đào"
+          "name": "Quả anh đào"
         },
         {
           "lang": "zh-CN",
@@ -1542,7 +1542,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Palka"
+          "name": "Pintu palka"
         },
         {
           "lang": "fr-FR",
@@ -1588,7 +1588,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Platz"
+          "name": "Sportplatz"
         },
         {
           "lang": "id-ID",
@@ -1596,7 +1596,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Terrain"
+          "name": "Terrain de sport"
         }
       ]
     },
@@ -1646,7 +1646,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Point"
+          "name": "Point de couture"
         }
       ]
     },
@@ -1922,7 +1922,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "साहसिक"
+          "name": "रोमांचक अनुभव"
         },
         {
           "lang": "th-TH",

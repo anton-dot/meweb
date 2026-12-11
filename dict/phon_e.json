@@ -581,7 +581,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "จบ",
+          "name": "จุดสิ้นสุด",
           "nameA": ""
         },
         {
@@ -881,7 +881,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "प्रवेश",
+          "name": "प्रवेश करना",
           "nameA": ""
         },
         {
@@ -1252,7 +1252,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "แน่นอน",
+          "name": "แม่นยำ",
           "nameA": ""
         },
         {
@@ -1613,7 +1613,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "उम्मीद",
+          "name": "उम्मीद करना",
           "nameA": ""
         },
         {
@@ -1857,7 +1857,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "खोजना",
+          "name": "अन्वेषण करना",
           "nameA": ""
         },
         {
@@ -2391,37 +2391,37 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Вместо",
+          "name": "Вместо этого",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Thay vì",
+          "name": "Thay vào đó",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "代替",
+          "name": "而是",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "बजाय",
+          "name": "इसके बजाय",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "แทน",
+          "name": "แทนที่จะทำเช่นนั้น",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Yerine",
+          "name": "Bunun yerine",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Em vez de",
+          "name": "Em vez disso",
           "nameA": ""
         },
         {
@@ -2436,7 +2436,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Au lieu de",
+          "name": "À la place",
           "nameA": ""
         }
       ]

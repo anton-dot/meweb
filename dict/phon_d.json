@@ -210,7 +210,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "नृत्य",
+          "name": "नाचना",
           "nameA": ""
         },
         {
@@ -393,7 +393,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अंधेरा",
+          "name": "अँधेरा",
           "nameA": ""
         },
         {
@@ -942,7 +942,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "नष्ट",
+          "name": "नष्ट करना",
           "nameA": ""
         },
         {
@@ -1552,7 +1552,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "गायब",
+          "name": "गायब होना",
           "nameA": ""
         },
         {
@@ -1613,7 +1613,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "खोज",
+          "name": "खोज करना",
           "nameA": ""
         },
         {
@@ -1659,7 +1659,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Маскировка",
+          "name": "Маскироваться",
           "nameA": ""
         },
         {
@@ -1674,7 +1674,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "भेष",
+          "name": "भेष बदलना",
           "nameA": ""
         },
         {
@@ -1689,12 +1689,12 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Disfarce",
+          "name": "Disfarçar-se",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Verkleidung",
+          "name": "Sich verkleiden",
           "nameA": ""
         },
         {
@@ -1704,7 +1704,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Déguisement",
+          "name": "Se déguiser",
           "nameA": ""
         }
       ]
@@ -1730,7 +1730,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "盘子",
+          "name": "菜肴",
           "nameA": ""
         },
         {
@@ -1740,12 +1740,12 @@
         },
         {
           "lang": "th-TH",
-          "name": "จาน",
+          "name": "อาหารหนึ่งจาน",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Tabak",
+          "name": "Yemek",
           "nameA": ""
         },
         {
@@ -1796,7 +1796,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "डुबकी",
+          "name": "गोता लगाना",
           "nameA": ""
         },
         {
@@ -1857,7 +1857,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "विभाजित",
+          "name": "बाँटना",
           "nameA": ""
         },
         {
@@ -1994,7 +1994,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Doutor",
+          "name": "Médico",
           "nameA": ""
         },
         {
@@ -3067,12 +3067,12 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Chơi",
+          "name": "Đã chơi",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "玩",
+          "name": "玩了",
           "nameA": ""
         },
         {
@@ -3189,12 +3189,12 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Ở lại",
+          "name": "Đã ở lại",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "停留",
+          "name": "留下了",
           "nameA": ""
         },
         {

@@ -60,7 +60,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Ребенок"
+          "name": "Малыш"
         },
         {
           "lang": "vi-VN",
@@ -72,7 +72,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बच्चा"
+          "name": "शिशु"
         },
         {
           "lang": "th-TH",
@@ -374,23 +374,23 @@
         },
         {
           "lang": "zh-CN",
-          "name": "嗡嗡声"
+          "name": "嗡嗡作响"
         },
         {
           "lang": "hi-IN",
-          "name": "भिनभिनाहट"
+          "name": "भिनभिनाना"
         },
         {
           "lang": "th-TH",
-          "name": "เสียงหึ่ง"
+          "name": "ส่งเสียงหึ่ง"
         },
         {
           "lang": "tr-TR",
-          "name": "Vızıltı"
+          "name": "Vızıldamak"
         },
         {
           "lang": "pt-BR",
-          "name": "Zumbido"
+          "name": "Zumbir"
         },
         {
           "lang": "de-DE",
@@ -496,7 +496,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Hase"
+          "name": "Kaninchen"
         },
         {
           "lang": "id-ID",

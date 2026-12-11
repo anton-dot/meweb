@@ -110,7 +110,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Ребенок"
+          "name": "Малыш"
         },
         {
           "lang": "vi-VN",
@@ -122,7 +122,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बच्चा"
+          "name": "शिशु"
         },
         {
           "lang": "th-TH",
@@ -560,7 +560,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Группа"
+          "name": "Музыкальная группа"
         },
         {
           "lang": "vi-VN",
@@ -580,7 +580,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Grup"
+          "name": "Müzik grubu"
         },
         {
           "lang": "pt-BR",
@@ -596,7 +596,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Groupe"
+          "name": "Groupe de musique"
         }
       ]
     },
@@ -922,7 +922,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "स्नान"
+          "name": "बाथटब"
         },
         {
           "lang": "th-TH",
@@ -930,7 +930,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Banyo"
+          "name": "Küvet"
         },
         {
           "lang": "pt-BR",
@@ -938,7 +938,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Bad"
+          "name": "Badewanne"
         },
         {
           "lang": "id-ID",
@@ -946,7 +946,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Bain"
+          "name": "Baignoire"
         }
       ]
     },
@@ -1480,7 +1480,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Böcek"
+          "name": "Kın kanatlı böcek"
         },
         {
           "lang": "pt-BR",
@@ -1496,7 +1496,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Scarabée"
+          "name": "Coléoptère"
         }
       ]
     },
@@ -1568,7 +1568,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "行为"
+          "name": "表现"
         },
         {
           "lang": "hi-IN",
@@ -1742,7 +1742,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Milik"
+          "name": "Menjadi milik"
         },
         {
           "lang": "fr-FR",
@@ -1892,7 +1892,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Membungkuk"
+          "name": "Membengkokkan"
         },
         {
           "lang": "fr-FR",
@@ -1938,7 +1938,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Beste"
+          "name": "Am besten"
         },
         {
           "lang": "id-ID",
@@ -1946,7 +1946,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Meilleur"
+          "name": "Le meilleur"
         }
       ]
     },
@@ -2684,7 +2684,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Cego"
+          "name": "Sem fio"
         },
         {
           "lang": "de-DE",
@@ -2818,19 +2818,19 @@
         },
         {
           "lang": "zh-CN",
-          "name": "煮沸"
+          "name": "沸腾"
         },
         {
           "lang": "hi-IN",
-          "name": "उबालना"
+          "name": "उबलना"
         },
         {
           "lang": "th-TH",
-          "name": "ต้ม"
+          "name": "เดือด"
         },
         {
           "lang": "tr-TR",
-          "name": "Kaynatmak"
+          "name": "Kaynamak"
         },
         {
           "lang": "pt-BR",
@@ -3130,7 +3130,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Doğmak"
+          "name": "Doğmuş"
         },
         {
           "lang": "pt-BR",
@@ -3188,7 +3188,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Ausleihen (sich)"
+          "name": "Sich etwas ausleihen"
         },
         {
           "lang": "id-ID",
@@ -3310,7 +3310,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Прыгать"
+          "name": "Отскакивать"
         },
         {
           "lang": "vi-VN",
@@ -3330,19 +3330,19 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Zıplamak"
+          "name": "Sekmek"
         },
         {
           "lang": "pt-BR",
-          "name": "Saltar"
+          "name": "Quicar"
         },
         {
           "lang": "de-DE",
-          "name": "Springen"
+          "name": "Abprallen"
         },
         {
           "lang": "id-ID",
-          "name": "Melambung"
+          "name": "Memantul"
         },
         {
           "lang": "fr-FR",
@@ -4114,7 +4114,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Tờ rơi"
+          "name": "Tập sách nhỏ"
         },
         {
           "lang": "zh-CN",
@@ -4438,11 +4438,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "Bulle"
+          "name": "Stier"
         },
         {
           "lang": "id-ID",
-          "name": "Banteng"
+          "name": "Sapi jantan"
         },
         {
           "lang": "fr-FR",
@@ -4480,7 +4480,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Çarpmak"
+          "name": "Çarpma"
         },
         {
           "lang": "pt-BR",
@@ -4760,7 +4760,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Масло"
+          "name": "Сливочное масло"
         },
         {
           "lang": "vi-VN",
@@ -4918,23 +4918,23 @@
         },
         {
           "lang": "zh-CN",
-          "name": "嗡嗡声"
+          "name": "嗡嗡作响"
         },
         {
           "lang": "hi-IN",
-          "name": "भिनभिनाहट"
+          "name": "भिनभिनाना"
         },
         {
           "lang": "th-TH",
-          "name": "เสียงหึ่ง"
+          "name": "ส่งเสียงหึ่ง"
         },
         {
           "lang": "tr-TR",
-          "name": "Vızıltı"
+          "name": "Vızıldamak"
         },
         {
           "lang": "pt-BR",
-          "name": "Zumbido"
+          "name": "Zumbir"
         },
         {
           "lang": "de-DE",
@@ -5388,7 +5388,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Hase"
+          "name": "Kaninchen"
         },
         {
           "lang": "id-ID",
@@ -5514,7 +5514,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Nguệch ngoạc"
+          "name": "Viết nguệch ngoạc"
         },
         {
           "lang": "zh-CN",
@@ -5522,7 +5522,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कर्कश लिखना"
+          "name": "आड़ा-तिरछा लिखना"
         },
         {
           "lang": "th-TH",
@@ -5542,7 +5542,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Coret-coret"
+          "name": "Mencoret-coret"
         },
         {
           "lang": "fr-FR",
