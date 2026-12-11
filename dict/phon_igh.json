@@ -149,7 +149,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "लड़ाई",
+          "name": "लड़ना",
           "nameA": ""
         },
         {
@@ -159,7 +159,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Dövüş",
+          "name": "Dövüşmek",
           "nameA": ""
         },
         {
@@ -1247,7 +1247,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कोशिश",
+          "name": "कोशिश करना",
           "nameA": ""
         },
         {
@@ -1359,7 +1359,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Nói dối",
+          "name": "Lời nói dối",
           "nameA": ""
         },
         {
@@ -1374,7 +1374,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "โกหก",
+          "name": "คำโกหก",
           "nameA": ""
         },
         {
@@ -1394,7 +1394,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Berbohong",
+          "name": "Kebohongan",
           "nameA": ""
         },
         {
@@ -2269,7 +2269,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Мой",
+          "name": "Мой (самостоятельное местоимение)",
           "nameA": ""
         },
         {
@@ -2304,17 +2304,17 @@
         },
         {
           "lang": "de-DE",
-          "name": "Mein",
+          "name": "Meins",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Saya",
+          "name": "Milik saya",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Mien",
+          "name": "Le mien",
           "nameA": ""
         }
       ]

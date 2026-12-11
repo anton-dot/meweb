@@ -378,17 +378,17 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Лист",
+          "name": "Простыня",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Tờ giấy",
+          "name": "Ga trải giường",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "纸张",
+          "name": "床单",
           "nameA": ""
         },
         {
@@ -398,32 +398,32 @@
         },
         {
           "lang": "th-TH",
-          "name": "แผ่น",
+          "name": "ผ้าปูที่นอน",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Sayfa",
+          "name": "Çarşaf",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Folha",
+          "name": "Lençol",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Blatt",
+          "name": "Bettlaken",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Lembar",
+          "name": "Seprai",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Feuille",
+          "name": "Drap",
           "nameA": ""
         }
       ]

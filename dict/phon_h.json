@@ -1781,7 +1781,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Удар",
+          "name": "Ударять",
           "nameA": ""
         },
         {
@@ -2233,7 +2233,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Tırnak",
+          "name": "Toynak",
           "nameA": ""
         },
         {
@@ -2248,7 +2248,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Kuku",
+          "name": "Kuku hewan berkuku belah",
           "nameA": ""
         },
         {
@@ -2940,7 +2940,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Охота",
+          "name": "Охотиться",
           "nameA": ""
         },
         {
@@ -2955,7 +2955,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "शिकार",
+          "name": "शिकार करना",
           "nameA": ""
         },
         {

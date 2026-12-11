@@ -1964,12 +1964,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Охрана",
+          "name": "Охранник",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Bảo vệ",
+          "name": "Nhân viên bảo vệ",
           "nameA": ""
         },
         {
@@ -2025,7 +2025,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Догадка",
+          "name": "Угадывать",
           "nameA": ""
         },
         {
@@ -2040,7 +2040,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अनुमान",
+          "name": "अनुमान लगाना",
           "nameA": ""
         },
         {
@@ -2050,7 +2050,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Tahmin",
+          "name": "Tahmin etmek",
           "nameA": ""
         },
         {

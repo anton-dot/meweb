@@ -3977,22 +3977,22 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Двоюродный брат/сестра",
+          "name": "Двоюродный брат / сестра",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Anh em họ",
+          "name": "Anh chị em họ",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "堂/表兄弟/姐妹",
+          "name": "堂表兄弟姐妹",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "चचेरा भाई/बहन",
+          "name": "चचेरा / ममेरा / फुफेरा / मौसेरा भाई या बहन",
           "nameA": ""
         },
         {
@@ -4007,8 +4007,20 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Primo/Pr",
+          "name": "Primo / prima",
           "nameA": ""
+        },
+        {
+          "lang": "de-DE",
+          "name": "Cousin / Cousine"
+        },
+        {
+          "lang": "id-ID",
+          "name": "Sepupu"
+        },
+        {
+          "lang": "fr-FR",
+          "name": "Cousin / cousine"
         }
       ]
     }

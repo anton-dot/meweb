@@ -682,7 +682,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Смех"
+          "name": "Смеяться"
         },
         {
           "lang": "vi-VN",
@@ -694,7 +694,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हँसी"
+          "name": "हँसना"
         },
         {
           "lang": "th-TH",
@@ -1690,7 +1690,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Заклинание"
+          "name": "Произносить по буквам"
         },
         {
           "lang": "vi-VN",
@@ -1702,7 +1702,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "वर्तनी"
+          "name": "अक्षर बताना"
         },
         {
           "lang": "th-TH",
@@ -1710,7 +1710,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Büyü"
+          "name": "Harf harf söylemek"
         },
         {
           "lang": "pt-BR",

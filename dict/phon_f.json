@@ -683,7 +683,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Жир",
+          "name": "Толстый",
           "nameA": ""
         },
         {
@@ -693,7 +693,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "脂肪",
+          "name": "胖的",
           "nameA": ""
         },
         {
@@ -4831,7 +4831,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Смех",
+          "name": "Смеяться",
           "nameA": ""
         },
         {
@@ -4846,7 +4846,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हँसी",
+          "name": "हँसना",
           "nameA": ""
         },
         {
