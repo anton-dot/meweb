@@ -6,7 +6,7 @@
   "isByWords": false,
   "isForAdult": false,
   "separator": "",
-  "numWords": 111,
+  "numWords": 110,
   "Translations": [
     {
       "lang": "ru-RU",
@@ -1347,56 +1347,6 @@
         {
           "lang": "fr-FR",
           "name": "Beau"
-        }
-      ]
-    },
-    {
-      "id": 0,
-      "name": "bed",
-      "transcription": "[bɛd]",
-      "nameA": "",
-      "image": "/img/dict/home/bed.png",
-      "bg": "transparent",
-      "translates": [
-        {
-          "lang": "ru-RU",
-          "name": "Кровать"
-        },
-        {
-          "lang": "vi-VN",
-          "name": "Giường"
-        },
-        {
-          "lang": "zh-CN",
-          "name": "床"
-        },
-        {
-          "lang": "hi-IN",
-          "name": "बिस्तर"
-        },
-        {
-          "lang": "th-TH",
-          "name": "เตียง"
-        },
-        {
-          "lang": "tr-TR",
-          "name": "Yatak"
-        },
-        {
-          "lang": "pt-BR",
-          "name": "Cama"
-        },
-        {
-          "lang": "de-DE",
-          "name": "Bett"
-        },
-        {
-          "lang": "id-ID",
-          "name": "Tempat tidur"
-        },
-        {
-          "lang": "fr-FR",
-          "name": "Lit"
         }
       ]
     },
@@ -2803,7 +2753,7 @@
     {
       "id": 0,
       "name": "body",
-      "transcription": "[ˈbɑdi]",
+      "transcription": "[ˈbɑːdi]",
       "nameA": "",
       "image": "/img/dict/body/body.png",
       "bg": "transparent",
@@ -3760,43 +3710,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Ломать"
+          "name": "Перемена"
         },
         {
           "lang": "vi-VN",
-          "name": "Phá vỡ"
+          "name": "Giờ giải lao"
         },
         {
           "lang": "zh-CN",
-          "name": "打破"
+          "name": "课间休息"
         },
         {
           "lang": "hi-IN",
-          "name": "तोड़ना"
+          "name": "अवकाश"
         },
         {
           "lang": "th-TH",
-          "name": "ทำลาย"
+          "name": "เวลาพัก"
         },
         {
           "lang": "tr-TR",
-          "name": "Kırmak"
+          "name": "Teneffüs"
         },
         {
           "lang": "pt-BR",
-          "name": "Quebrar"
+          "name": "Recreio"
         },
         {
           "lang": "de-DE",
-          "name": "Brechen"
+          "name": "Pause"
         },
         {
           "lang": "id-ID",
-          "name": "Memecahkan"
+          "name": "Waktu istirahat"
         },
         {
           "lang": "fr-FR",
-          "name": "Casser"
+          "name": "Récréation"
         }
       ]
     },

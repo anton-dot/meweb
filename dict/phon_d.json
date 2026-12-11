@@ -988,52 +988,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Алмаз",
+          "name": "Ромб",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Kim cương",
+          "name": "Hình thoi",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "钻石",
+          "name": "菱形",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "हीरा",
+          "name": "समचतुर्भुज",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "เพชร",
+          "name": "รูปสี่เหลี่ยมขนมเปียกปูน",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Elmas",
+          "name": "Eşkenar dörtgen",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Diamante",
+          "name": "Losango",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Diamant",
+          "name": "Raute",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Berlian",
+          "name": "Belah ketupat",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Diamant",
+          "name": "Losange",
           "nameA": ""
         }
       ]

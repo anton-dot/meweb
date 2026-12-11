@@ -980,7 +980,7 @@
     {
       "id": 0,
       "name": "Rattle",
-      "transcription": "[ˈrætl]",
+      "transcription": "[ˈrætəl]",
       "nameA": "",
       "image": "/img/dict/home/rattle.png",
       "bg": "transparent",
@@ -1041,7 +1041,7 @@
     {
       "id": 0,
       "name": "Dropped",
-      "transcription": "[ˈdrɑːpt]",
+      "transcription": "[drɒpt]",
       "nameA": "",
       "image": " ",
       "bg": "transparent",
@@ -1102,7 +1102,7 @@
     {
       "id": 0,
       "name": "Kicked",
-      "transcription": "[ˈkɪkt]",
+      "transcription": "[kɪkt]",
       "nameA": "",
       "image": " ",
       "bg": "transparent",
