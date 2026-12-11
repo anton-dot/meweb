@@ -115,19 +115,19 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "сделай снимок сейчас"
+          "name": "сейчас твой шанс выстрелить"
         },
         {
           "lang": "vi-VN",
-          "name": "chụp ngay bây giờ"
+          "name": "bắn ngay bây giờ"
         },
         {
           "lang": "zh-CN",
-          "name": "现在就拍吧"
+          "name": "现在就开枪"
         },
         {
           "lang": "hi-IN",
-          "name": "अब शॉट ले लो"
+          "name": "अब गोली चलाओ"
         },
         {
           "lang": "th-TH",
@@ -139,7 +139,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "tire a foto agora"
+          "name": "atire agora"
         },
         {
           "lang": "de-DE",
@@ -147,11 +147,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "ambil gambar sekarang"
+          "name": "tembak sekarang"
         },
         {
           "lang": "fr-FR",
-          "name": "prends la photo maintenant"
+          "name": "tire maintenant"
         }
       ]
     },
@@ -350,11 +350,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "держи глаза открытыми"
+          "name": "будь начеку"
         },
         {
           "lang": "vi-VN",
-          "name": "giữ cho đôi mắt của bạn mở"
+          "name": "hãy cảnh giác"
         },
         {
           "lang": "zh-CN",
@@ -362,7 +362,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अपनी आँखें खुली रखें"
+          "name": "सतर्क रहो"
         },
         {
           "lang": "th-TH",
@@ -382,7 +382,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "buka matamu"
+          "name": "tetap waspada"
         },
         {
           "lang": "fr-FR",
@@ -397,7 +397,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "береги свою спину там"
+          "name": "будь там осторожен"
         },
         {
           "lang": "vi-VN",
@@ -409,7 +409,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "वहाँ अपनी पीठ देखो"
+          "name": "वहाँ सावधान रहो"
         },
         {
           "lang": "th-TH",
@@ -429,7 +429,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "awasi punggungmu di luar sana"
+          "name": "berhati-hatilah di luar sana"
         },
         {
           "lang": "fr-FR",
@@ -452,7 +452,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "我们现在需要搬家"
+          "name": "我们现在得行动了"
         },
         {
           "lang": "hi-IN",
@@ -460,7 +460,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เราต้องย้ายตอนนี้"
+          "name": "เราต้องไปเดี๋ยวนี้"
         },
         {
           "lang": "tr-TR",
@@ -472,11 +472,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "wir müssen jetzt umziehen"
+          "name": "wir müssen jetzt los"
         },
         {
           "lang": "id-ID",
-          "name": "kita harus pindah sekarang"
+          "name": "kita harus bergerak sekarang"
         },
         {
           "lang": "fr-FR",
@@ -491,7 +491,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "держать свою позицию"
+          "name": "держи свою позицию"
         },
         {
           "lang": "vi-VN",
@@ -726,7 +726,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ты идешь без меня"
+          "name": "иди без меня"
         },
         {
           "lang": "vi-VN",
@@ -734,7 +734,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "你不带我走"
+          "name": "你自己走吧"
         },
         {
           "lang": "hi-IN",
@@ -746,7 +746,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "bensiz gidiyorsun"
+          "name": "bensiz git"
         },
         {
           "lang": "pt-BR",
@@ -754,7 +754,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "du gehst ohne mich"
+          "name": "geh ohne mich"
         },
         {
           "lang": "id-ID",
@@ -762,7 +762,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "tu pars sans moi"
+          "name": "pars sans moi"
         }
       ]
     },
@@ -828,7 +828,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "他们来自双方"
+          "name": "他们从两边过来了"
         },
         {
           "lang": "hi-IN",
@@ -836,7 +836,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "พวกเขามาจากทั้งสองฝ่าย"
+          "name": "พวกเขากำลังมาจากทั้งสองด้าน"
         },
         {
           "lang": "tr-TR",
@@ -914,7 +914,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "оставаться в строю"
+          "name": "оставайся в строю"
         },
         {
           "lang": "vi-VN",
@@ -930,11 +930,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "อยู่ในรูปแบบ"
+          "name": "รักษารูปขบวนไว้"
         },
         {
           "lang": "tr-TR",
-          "name": "formda kalmak"
+          "name": "düzeni koru"
         },
         {
           "lang": "pt-BR",
@@ -950,7 +950,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "rester en formation"
+          "name": "reste en formation"
         }
       ]
     },
@@ -1149,7 +1149,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "держать двигатель работающим"
+          "name": "не глуши двигатель"
         },
         {
           "lang": "vi-VN",
@@ -1173,7 +1173,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "manter o motor funcionando"
+          "name": "mantenha o motor ligado"
         },
         {
           "lang": "de-DE",
@@ -1181,11 +1181,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "menjaga mesin tetap hidup"
+          "name": "biarkan mesin tetap menyala"
         },
         {
           "lang": "fr-FR",
-          "name": "garder le moteur en marche"
+          "name": "laisse tourner le moteur"
         }
       ]
     },
@@ -1196,7 +1196,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "у нас заканчивается время"
+          "name": "у нас мало времени"
         },
         {
           "lang": "vi-VN",
@@ -1302,7 +1302,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हम आज नहीं मर रहे हैं"
+          "name": "हम आज नहीं मरेंगे"
         },
         {
           "lang": "th-TH",
@@ -1314,7 +1314,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "não estamos morrendo hoje"
+          "name": "não vamos morrer hoje"
         },
         {
           "lang": "de-DE",
@@ -1322,7 +1322,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kita tidak sekarat hari ini"
+          "name": "kita tidak akan mati hari ini"
         },
         {
           "lang": "fr-FR",
@@ -1478,11 +1478,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "он не уходит"
+          "name": "ему не уйти"
         },
         {
           "lang": "vi-VN",
-          "name": "anh ấy sẽ không rời xa"
+          "name": "hắn sẽ không thoát được"
         },
         {
           "lang": "zh-CN",
@@ -1490,7 +1490,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "वह दूर नहीं जा रहा है"
+          "name": "वह बचकर नहीं जाएगा"
         },
         {
           "lang": "th-TH",
@@ -1498,11 +1498,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "o uzaklaşmıyor"
+          "name": "kaçıp kurtulamayacak"
         },
         {
           "lang": "pt-BR",
-          "name": "ele não está fugindo"
+          "name": "ele não vai escapar"
         },
         {
           "lang": "de-DE",
@@ -1514,7 +1514,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "il ne s'enfuit pas"
+          "name": "il ne va pas s'en tirer"
         }
       ]
     },
@@ -1737,7 +1737,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "temos que encontrar cobertura"
+          "name": "temos que encontrar abrigo"
         },
         {
           "lang": "de-DE",
@@ -1749,7 +1749,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "nous devons trouver une couverture"
+          "name": "nous devons trouver un abri"
         }
       ]
     },
@@ -1807,7 +1807,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ты берешь правую сторону"
+          "name": "ты — справа"
         },
         {
           "lang": "vi-VN",
@@ -1843,7 +1843,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "tu prends le bon côté"
+          "name": "prends le côté droit"
         }
       ]
     },
@@ -1901,7 +1901,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "пакет в безопасности"
+          "name": "груз в безопасности"
         },
         {
           "lang": "vi-VN",
@@ -1995,7 +1995,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "миссия выполнена, хорошая работа"
+          "name": "задание выполнено, отлично сработано"
         },
         {
           "lang": "vi-VN",
@@ -2054,19 +2054,19 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हम आधार पर वापस चर्चा करेंगे"
+          "name": "हम अड्डे पर लौटकर समीक्षा करेंगे"
         },
         {
           "lang": "th-TH",
-          "name": "เราจะซักถามกลับไปที่ฐาน"
+          "name": "เราจะกลับไปสรุปภารกิจที่ฐาน"
         },
         {
           "lang": "tr-TR",
-          "name": "üssünde tekrar bilgi alacağız"
+          "name": "üste dönünce değerlendirme yapacağız"
         },
         {
           "lang": "pt-BR",
-          "name": "vamos interrogar na base"
+          "name": "vamos fazer uma avaliação na base"
         },
         {
           "lang": "de-DE",
@@ -2230,7 +2230,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "теперь наш единственный шанс"
+          "name": "сейчас наш единственный шанс"
         },
         {
           "lang": "vi-VN",
@@ -2277,15 +2277,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "не пропусти этот кадр"
+          "name": "не упусти этот шанс"
         },
         {
           "lang": "vi-VN",
-          "name": "đừng bỏ lỡ cảnh quay này"
+          "name": "đừng bỏ lỡ cơ hội này"
         },
         {
           "lang": "zh-CN",
-          "name": "不要错过这个镜头"
+          "name": "别错过这个机会"
         },
         {
           "lang": "hi-IN",
@@ -2301,7 +2301,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "não perca esta foto"
+          "name": "não perca esta oportunidade"
         },
         {
           "lang": "de-DE",
@@ -2313,7 +2313,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "ne manquez pas cette photo"
+          "name": "ne rate pas cette occasion"
         }
       ]
     },
@@ -2575,7 +2575,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "สะพานกำลังจะพัง"
+          "name": "สะพานกำลังจะระเบิด"
         },
         {
           "lang": "tr-TR",
@@ -2587,7 +2587,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "die Brücke wird sprengen"
+          "name": "die Brücke wird explodieren"
         },
         {
           "lang": "id-ID",
@@ -2747,43 +2747,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы были скомпрометированы"
+          "name": "нас раскрыли"
         },
         {
           "lang": "vi-VN",
-          "name": "chúng tôi đã bị xâm phạm"
+          "name": "chúng ta đã bị lộ"
         },
         {
           "lang": "zh-CN",
-          "name": "我们受到了损害"
+          "name": "我们暴露了"
         },
         {
           "lang": "hi-IN",
-          "name": "हमसे समझौता किया गया है"
+          "name": "हमारा भेद खुल गया है"
         },
         {
           "lang": "th-TH",
-          "name": "เราถูกบุกรุก"
+          "name": "เราถูกเปิดโปงแล้ว"
         },
         {
           "lang": "tr-TR",
-          "name": "tehlikeye atıldık"
+          "name": "deşifre olduk"
         },
         {
           "lang": "pt-BR",
-          "name": "nós fomos comprometidos"
+          "name": "fomos descobertos"
         },
         {
           "lang": "de-DE",
-          "name": "wir wurden kompromittiert"
+          "name": "wir sind aufgeflogen"
         },
         {
           "lang": "id-ID",
-          "name": "kita telah dikompromikan"
+          "name": "kita sudah ketahuan"
         },
         {
           "lang": "fr-FR",
-          "name": "nous avons été compromis"
+          "name": "nous sommes démasqués"
         }
       ]
     },
@@ -2904,7 +2904,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "มีคนบอกเคล็ดลับพวกเขา"
+          "name": "มีคนแจ้งข่าวให้พวกเขารู้"
         },
         {
           "lang": "tr-TR",
@@ -2982,11 +2982,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "что-то кажется неправильным"
+          "name": "что-то не так"
         },
         {
           "lang": "vi-VN",
-          "name": "có điều gì đó cảm thấy không ổn"
+          "name": "có gì đó không ổn"
         },
         {
           "lang": "zh-CN",
@@ -3123,19 +3123,19 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Я не потеряю еще один"
+          "name": "я больше никого не потеряю"
         },
         {
           "lang": "vi-VN",
-          "name": "Tôi sẽ không mất một cái khác"
+          "name": "tôi sẽ không mất thêm một người nào nữa"
         },
         {
           "lang": "zh-CN",
-          "name": "我不会再失去一个"
+          "name": "我不会再失去任何一个人"
         },
         {
           "lang": "hi-IN",
-          "name": "मैं दूसरा नहीं खो रहा हूँ"
+          "name": "मैं किसी और को नहीं खोऊँगा"
         },
         {
           "lang": "th-TH",
@@ -3155,11 +3155,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "Saya tidak akan kehilangan satu sama lain"
+          "name": "aku tidak akan kehilangan seorang pun lagi"
         },
         {
           "lang": "fr-FR",
-          "name": "Je n'en perds pas un autre"
+          "name": "je ne perdrai personne d'autre"
         }
       ]
     },
@@ -3170,7 +3170,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы зашли слишком далеко для этого"
+          "name": "мы слишком далеко зашли, чтобы всё бросить"
         },
         {
           "lang": "vi-VN",
@@ -3323,7 +3323,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जाओ, मैं पकड़ लूंगा"
+          "name": "जाओ, मैं तुम तक पहुँच जाऊँगा"
         },
         {
           "lang": "th-TH",
@@ -3347,7 +3347,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "allez, je vais me rattraper"
+          "name": "va, je te rejoindrai"
         }
       ]
     },
@@ -3452,27 +3452,27 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы справимся с этим вместе"
+          "name": "мы выберемся отсюда вместе"
         },
         {
           "lang": "vi-VN",
-          "name": "chúng ta sẽ cùng nhau giải quyết"
+          "name": "chúng ta sẽ cùng nhau thoát ra"
         },
         {
           "lang": "zh-CN",
-          "name": "我们会一起解决的"
+          "name": "我们会一起脱身"
         },
         {
           "lang": "hi-IN",
-          "name": "हम इसे एक साथ बनाएंगे"
+          "name": "हम साथ बाहर निकलेंगे"
         },
         {
           "lang": "th-TH",
-          "name": "เราจะทำมันออกมาด้วยกัน"
+          "name": "เราจะออกไปด้วยกัน"
         },
         {
           "lang": "tr-TR",
-          "name": "bunu birlikte başaracağız"
+          "name": "buradan birlikte çıkacağız"
         },
         {
           "lang": "pt-BR",
@@ -3480,15 +3480,15 @@
         },
         {
           "lang": "de-DE",
-          "name": "Wir werden es gemeinsam schaffen"
+          "name": "wir kommen hier gemeinsam raus"
         },
         {
           "lang": "id-ID",
-          "name": "kita akan berhasil bersama"
+          "name": "kita akan keluar bersama"
         },
         {
           "lang": "fr-FR",
-          "name": "nous y arriverons ensemble"
+          "name": "nous sortirons d'ici ensemble"
         }
       ]
     },
@@ -3499,11 +3499,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "держись, останься со мной"
+          "name": "держись, не отключайся"
         },
         {
           "lang": "vi-VN",
-          "name": "ở yên đó, ở lại với tôi"
+          "name": "cố lên, ở lại với tôi"
         },
         {
           "lang": "zh-CN",
@@ -3511,15 +3511,15 @@
         },
         {
           "lang": "hi-IN",
-          "name": "वहीं रुको, मेरे साथ रहो"
+          "name": "हिम्मत रखो, मेरे साथ रहो"
         },
         {
           "lang": "th-TH",
-          "name": "อยู่ในนั้น อยู่กับฉัน"
+          "name": "อดทนไว้ อยู่กับฉัน"
         },
         {
           "lang": "tr-TR",
-          "name": "orada kal, benimle kal"
+          "name": "dayan, benimle kal"
         },
         {
           "lang": "pt-BR",
@@ -3558,7 +3558,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "तुम आज नहीं मर रहे हो"
+          "name": "तुम आज नहीं मरोगे"
         },
         {
           "lang": "th-TH",
@@ -3570,7 +3570,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "você não está morrendo hoje"
+          "name": "você não vai morrer hoje"
         },
         {
           "lang": "de-DE",
@@ -3578,7 +3578,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kamu tidak sekarat hari ini"
+          "name": "kamu tidak akan mati hari ini"
         },
         {
           "lang": "fr-FR",
@@ -3593,43 +3593,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "у меня есть твоя шестерка"
+          "name": "я прикрою тебя"
         },
         {
           "lang": "vi-VN",
-          "name": "Tôi có sáu của bạn"
+          "name": "tôi sẽ bảo vệ bạn"
         },
         {
           "lang": "zh-CN",
-          "name": "我有你的六个"
+          "name": "我会保护你"
         },
         {
           "lang": "hi-IN",
-          "name": "मुझे आपका छक्का मिल गया है"
+          "name": "मैं तुम्हारी रक्षा करूँगा"
         },
         {
           "lang": "th-TH",
-          "name": "ฉันมีหกของคุณ"
+          "name": "ฉันจะคอยปกป้องคุณ"
         },
         {
           "lang": "tr-TR",
-          "name": "Senin altın bende"
+          "name": "arkanı kolluyorum"
         },
         {
           "lang": "pt-BR",
-          "name": "Eu tenho seus seis"
+          "name": "eu te protejo"
         },
         {
           "lang": "de-DE",
-          "name": "Ich habe deine sechs"
+          "name": "ich halte dir den Rücken frei"
         },
         {
           "lang": "id-ID",
-          "name": "Aku punya enam milikmu"
+          "name": "aku akan menjagamu"
         },
         {
           "lang": "fr-FR",
-          "name": "J'ai tes six"
+          "name": "je te couvre"
         }
       ]
     },
@@ -3734,7 +3734,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы можем преодолеть это"
+          "name": "мы сможем перебраться на другую сторону"
         },
         {
           "lang": "vi-VN",
@@ -3742,7 +3742,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "我们可以渡过难关"
+          "name": "我们能过去"
         },
         {
           "lang": "hi-IN",
@@ -3750,7 +3750,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เราผ่านมันไปได้"
+          "name": "เราข้ามไปได้"
         },
         {
           "lang": "tr-TR",
@@ -3781,7 +3781,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "прыгай сейчас, не стесняйся"
+          "name": "прыгай сейчас, не колеблись"
         },
         {
           "lang": "vi-VN",
@@ -3828,11 +3828,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "возьми меня за руку, ты у меня есть"
+          "name": "хватай мою руку, я тебя держу"
         },
         {
           "lang": "vi-VN",
-          "name": "nắm lấy tay tôi, tôi có bạn"
+          "name": "nắm lấy tay tôi, tôi giữ được bạn rồi"
         },
         {
           "lang": "zh-CN",
@@ -3840,11 +3840,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मेरा हाथ पकड़ो, मैंने तुम्हें पा लिया है"
+          "name": "मेरा हाथ पकड़ो, मैंने तुम्हें थाम लिया है"
         },
         {
           "lang": "th-TH",
-          "name": "จับมือฉันไว้ ฉันมีเธอแล้ว"
+          "name": "จับมือฉันไว้ ฉันจับคุณไว้แล้ว"
         },
         {
           "lang": "tr-TR",
@@ -3852,7 +3852,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "pegue minha mão, eu tenho você"
+          "name": "pegue minha mão, eu estou te segurando"
         },
         {
           "lang": "de-DE",
@@ -3860,18 +3860,18 @@
         },
         {
           "lang": "id-ID",
-          "name": "genggam tanganku, aku punya kamu"
+          "name": "genggam tanganku, aku memegangmu"
         },
         {
           "lang": "fr-FR",
-          "name": "prends ma main, je t'ai"
+          "name": "prends ma main, je te tiens"
         }
       ]
     },
     {
       "id": 82,
       "name": "don’t let go",
-      "transcription": "",
+      "transcription": "[dəʊnt let ɡəʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3899,7 +3899,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "não deixe ir"
+          "name": "não solte"
         },
         {
           "lang": "de-DE",
@@ -4016,7 +4016,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "карта говорит, что это здесь"
+          "name": "судя по карте, это здесь"
         },
         {
           "lang": "vi-VN",
@@ -4122,7 +4122,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "यह जगह मुझे रोमांचित कर देती है"
+          "name": "इस जगह से मेरे रोंगटे खड़े हो जाते हैं"
         },
         {
           "lang": "th-TH",
@@ -4486,7 +4486,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "легенда была правдой в конце концов"
+          "name": "легенда всё-таки оказалась правдой"
         },
         {
           "lang": "vi-VN",
@@ -4627,11 +4627,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "они опередили нас в этом"
+          "name": "они нас опередили"
         },
         {
           "lang": "vi-VN",
-          "name": "họ đã đánh bại chúng tôi về điều đó"
+          "name": "họ đã đến trước chúng ta"
         },
         {
           "lang": "zh-CN",
@@ -4639,19 +4639,19 @@
         },
         {
           "lang": "hi-IN",
-          "name": "उन्होंने हमें इसके लिए पीटा"
+          "name": "वे हमसे पहले पहुँच गए"
         },
         {
           "lang": "th-TH",
-          "name": "พวกเขาทุบตีเรา"
+          "name": "พวกเขาชิงตัดหน้าเราไปแล้ว"
         },
         {
           "lang": "tr-TR",
-          "name": "bizi bu konuda yendiler"
+          "name": "bizden önce davrandılar"
         },
         {
           "lang": "pt-BR",
-          "name": "eles nos venceram"
+          "name": "eles chegaram antes de nós"
         },
         {
           "lang": "de-DE",
@@ -4659,7 +4659,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "mereka mengalahkan kita dalam hal itu"
+          "name": "mereka mendahului kita"
         },
         {
           "lang": "fr-FR",
@@ -4674,7 +4674,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы опоздали, оно прошло"
+          "name": "мы опоздали, его уже нет"
         },
         {
           "lang": "vi-VN",
@@ -4698,7 +4698,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "chegamos tarde demais, acabou"
+          "name": "chegamos tarde demais, desapareceu"
         },
         {
           "lang": "de-DE",
@@ -4710,7 +4710,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "nous sommes trop tard, c'est parti"
+          "name": "nous arrivons trop tard, il n'est plus là"
         }
       ]
     },
@@ -4815,7 +4815,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "должен быть выход"
+          "name": "должен быть какой-то выход"
         },
         {
           "lang": "vi-VN",
@@ -5086,7 +5086,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "le plafond tombe !"
+          "name": "le plafond s'effondre !"
         }
       ]
     },
@@ -5105,7 +5105,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "趁为时已晚之前跳起来"
+          "name": "趁还来得及，快跳"
         },
         {
           "lang": "hi-IN",
@@ -5191,7 +5191,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Я не могу держать это дольше"
+          "name": "я больше не смогу долго это удерживать"
         },
         {
           "lang": "vi-VN",
@@ -5285,7 +5285,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "нам нужно найти поверхность"
+          "name": "нам нужно выбраться на поверхность"
         },
         {
           "lang": "vi-VN",
@@ -5379,7 +5379,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы сделали это, мы живы"
+          "name": "мы справились, мы живы"
         },
         {
           "lang": "vi-VN",
@@ -5391,11 +5391,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हमने इसे बनाया, हम जीवित हैं"
+          "name": "हम बच गए, हम ज़िंदा हैं"
         },
         {
           "lang": "th-TH",
-          "name": "เราสร้างมันขึ้นมา เรายังมีชีวิตอยู่"
+          "name": "เรารอดแล้ว เรายังมีชีวิตอยู่"
         },
         {
           "lang": "tr-TR",
@@ -5473,43 +5473,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "это было слишком близко"
+          "name": "чуть не погибли"
         },
         {
           "lang": "vi-VN",
-          "name": "nó quá gần"
+          "name": "suýt nữa thì nguy to"
         },
         {
           "lang": "zh-CN",
-          "name": "太近了"
+          "name": "好险"
         },
         {
           "lang": "hi-IN",
-          "name": "वह बहुत करीब था"
+          "name": "बाल-बाल बचे"
         },
         {
           "lang": "th-TH",
-          "name": "นั่นใกล้เกินไป"
+          "name": "เกือบไปแล้ว"
         },
         {
           "lang": "tr-TR",
-          "name": "bu çok yakındı"
+          "name": "ucuz atlattık"
         },
         {
           "lang": "pt-BR",
-          "name": "isso estava muito perto"
+          "name": "essa foi por pouco"
         },
         {
           "lang": "de-DE",
-          "name": "das war zu nah"
+          "name": "das war knapp"
         },
         {
           "lang": "id-ID",
-          "name": "itu terlalu dekat"
+          "name": "nyaris saja"
         },
         {
           "lang": "fr-FR",
-          "name": "c'était trop proche"
+          "name": "on l'a échappé belle"
         }
       ]
     },
@@ -5520,7 +5520,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "напомни мне никогда больше не подписываться на тебя"
+          "name": "напомни мне больше никогда не ходить за тобой"
         },
         {
           "lang": "vi-VN",
@@ -5528,7 +5528,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "提醒我永远不要再关注你"
+          "name": "提醒我以后再也别跟着你"
         },
         {
           "lang": "hi-IN",
@@ -5759,23 +5759,23 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Tôi đang làm điều này khi tôi đi"
+          "name": "tôi đang ứng biến"
         },
         {
           "lang": "zh-CN",
-          "name": "我边走边编造这个"
+          "name": "我是在随机应变"
         },
         {
           "lang": "hi-IN",
-          "name": "मैं जाते-जाते इसे बना रहा हूँ"
+          "name": "मैं मौके पर ही सब सोच रहा हूँ"
         },
         {
           "lang": "th-TH",
-          "name": "ฉันกำลังสร้างสิ่งนี้ขึ้นมาในขณะที่ฉันไป"
+          "name": "ฉันกำลังด้นสด"
         },
         {
           "lang": "tr-TR",
-          "name": "Bunu giderken uyduruyorum"
+          "name": "doğaçlama yapıyorum"
         },
         {
           "lang": "pt-BR",
@@ -5783,11 +5783,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "Ich erfinde das im Laufe der Zeit"
+          "name": "ich improvisiere"
         },
         {
           "lang": "id-ID",
-          "name": "Aku mengada-ada sambil jalan"
+          "name": "aku berimprovisasi"
         },
         {
           "lang": "fr-FR",
@@ -5849,7 +5849,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "это не то, ради чего я подписался"
+          "name": "я не на это соглашался"
         },
         {
           "lang": "vi-VN",
@@ -5943,7 +5943,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "это один из способов войти"
+          "name": "вот это эффектное появление"
         },
         {
           "lang": "vi-VN",
@@ -5951,7 +5951,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "这是进入的一种方式"
+          "name": "这出场方式可真特别"
         },
         {
           "lang": "hi-IN",
@@ -5979,7 +5979,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "c'est une façon de faire une entrée"
+          "name": "quelle entrée remarquée"
         }
       ]
     },
@@ -6131,43 +6131,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "куплю следующий раунд"
+          "name": "следующий раунд угощаю я"
         },
         {
           "lang": "vi-VN",
-          "name": "Tôi sẽ mua đợt tiếp theo"
+          "name": "chầu tiếp theo tôi mời"
         },
         {
           "lang": "zh-CN",
-          "name": "我会购买下一轮"
+          "name": "下一轮我请客"
         },
         {
           "lang": "hi-IN",
-          "name": "मैं अगला राउंड खरीदूंगा"
+          "name": "अगले दौर के पेय मेरी तरफ़ से"
         },
         {
           "lang": "th-TH",
-          "name": "จะซื้อรอบต่อไปครับ"
+          "name": "เครื่องดื่มรอบหน้าฉันเลี้ยง"
         },
         {
           "lang": "tr-TR",
-          "name": "Bir sonraki turu satın alacağım"
+          "name": "bir sonraki içkiler benden"
         },
         {
           "lang": "pt-BR",
-          "name": "Vou comprar a próxima rodada"
+          "name": "a próxima rodada é por minha conta"
         },
         {
           "lang": "de-DE",
-          "name": "Ich werde die nächste Runde kaufen"
+          "name": "die nächste Runde geht auf mich"
         },
         {
           "lang": "id-ID",
-          "name": "Saya akan membeli putaran berikutnya"
+          "name": "minuman berikutnya aku yang traktir"
         },
         {
           "lang": "fr-FR",
-          "name": "J'achèterai le prochain tour"
+          "name": "la prochaine tournée est pour moi"
         }
       ]
     },
@@ -6178,7 +6178,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "нам еще есть над чем работать"
+          "name": "у нас ещё есть дело"
         },
         {
           "lang": "vi-VN",
@@ -6237,7 +6237,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "यहाँ से बाहर हो जाओ"
+          "name": "चलो यहाँ से निकलें"
         },
         {
           "lang": "th-TH",
@@ -6284,7 +6284,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सभी लोग ट्रक में वापस आ गए"
+          "name": "सब लोग ट्रक में वापस जाओ"
         },
         {
           "lang": "th-TH",
@@ -6319,7 +6319,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "двигаться, двигаться, двигаться!"
+          "name": "быстрее, быстрее, быстрее!"
         },
         {
           "lang": "vi-VN",
@@ -6335,7 +6335,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ย้ายย้ายย้าย!"
+          "name": "เร็วเข้า เร็วเข้า เร็วเข้า!"
         },
         {
           "lang": "tr-TR",
@@ -6378,11 +6378,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "वे तेजी से बंद हो रहे हैं"
+          "name": "वे तेज़ी से करीब आ रहे हैं"
         },
         {
           "lang": "th-TH",
-          "name": "พวกเขากำลังปิดตัวลงอย่างรวดเร็ว"
+          "name": "พวกเขากำลังเข้ามาใกล้อย่างรวดเร็ว"
         },
         {
           "lang": "tr-TR",
@@ -7024,43 +7024,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "это было слишком близко"
+          "name": "едва не погибли"
         },
         {
           "lang": "vi-VN",
-          "name": "nó đã quá gần"
+          "name": "suýt nữa thì nguy to"
         },
         {
           "lang": "zh-CN",
-          "name": "太近了"
+          "name": "实在太险了"
         },
         {
           "lang": "hi-IN",
-          "name": "वह बहुत करीब था"
+          "name": "बहुत मुश्किल से बचे"
         },
         {
           "lang": "th-TH",
-          "name": "นั่นมันใกล้เกินไป"
+          "name": "เกือบไม่รอดแล้ว"
         },
         {
           "lang": "tr-TR",
-          "name": "bu çok yakındı"
+          "name": "çok ucuz atlattık"
         },
         {
           "lang": "pt-BR",
-          "name": "isso foi muito perto"
+          "name": "essa foi por muito pouco"
         },
         {
           "lang": "de-DE",
-          "name": "das war viel zu nah"
+          "name": "das war viel zu knapp"
         },
         {
           "lang": "id-ID",
-          "name": "itu terlalu dekat"
+          "name": "hampir saja celaka"
         },
         {
           "lang": "fr-FR",
-          "name": "c'était beaucoup trop proche"
+          "name": "on l'a vraiment échappé belle"
         }
       ]
     },
@@ -7114,7 +7114,7 @@
     {
       "id": 151,
       "name": "for now, maybe",
-      "transcription": "",
+      "transcription": "[fə naʊ ˈmeɪbi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7447,7 +7447,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "не сентиментально надо мной сейчас"
+          "name": "только не раскисай сейчас"
         },
         {
           "lang": "vi-VN",
@@ -7475,7 +7475,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Sei mir gegenüber jetzt nicht sentimental"
+          "name": "werd jetzt bloß nicht sentimental"
         },
         {
           "lang": "id-ID",
@@ -7483,7 +7483,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "ne sois pas sentimental envers moi maintenant"
+          "name": "ne deviens pas sentimental maintenant"
         }
       ]
     },
@@ -7537,7 +7537,7 @@
     {
       "id": 160,
       "name": "every damn day",
-      "transcription": "",
+      "transcription": "[ˈevri dæm deɪ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7553,11 +7553,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "एव्री दमन डे"
+          "name": "हर कमबख़्त दिन"
         },
         {
           "lang": "th-TH",
-          "name": "ทุกๆ วัน"
+          "name": "ทุกวันบ้า ๆ นั่น"
         },
         {
           "lang": "tr-TR",
@@ -7573,7 +7573,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "setiap hari"
+          "name": "setiap hari sialan"
         },
         {
           "lang": "fr-FR",
@@ -8011,11 +8011,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "это наконец-то закончилось, на данный момент"
+          "name": "наконец-то всё кончено — пока что"
         },
         {
           "lang": "vi-VN",
-          "name": "cuối cùng thì nó cũng đã kết thúc rồi"
+          "name": "cuối cùng cũng kết thúc, ít nhất là lúc này"
         },
         {
           "lang": "zh-CN",
@@ -8152,7 +8152,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "увидимся на следующем"
+          "name": "до следующей встречи"
         },
         {
           "lang": "vi-VN",
@@ -8188,7 +8188,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "on se verra au prochain"
+          "name": "à la prochaine"
         }
       ]
     },
@@ -8246,43 +8246,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы живем ради спешки"
+          "name": "мы живём ради адреналина"
         },
         {
           "lang": "vi-VN",
-          "name": "chúng ta sống vì sự vội vàng"
+          "name": "chúng ta sống vì cảm giác phấn khích"
         },
         {
           "lang": "zh-CN",
-          "name": "我们为匆忙而生"
+          "name": "我们为刺激而活"
         },
         {
           "lang": "hi-IN",
-          "name": "हम भीड़ के लिए जीते हैं"
+          "name": "हम रोमांच के लिए जीते हैं"
         },
         {
           "lang": "th-TH",
-          "name": "เรามีชีวิตอยู่เพื่อความเร่งรีบ"
+          "name": "เรามีชีวิตอยู่เพื่อความตื่นเต้น"
         },
         {
           "lang": "tr-TR",
-          "name": "acele için yaşıyoruz"
+          "name": "adrenalin için yaşıyoruz"
         },
         {
           "lang": "pt-BR",
-          "name": "vivemos para a pressa"
+          "name": "vivemos pela adrenalina"
         },
         {
           "lang": "de-DE",
-          "name": "Wir leben für den Ansturm"
+          "name": "wir leben für den Nervenkitzel"
         },
         {
           "lang": "id-ID",
-          "name": "kita hidup untuk terburu-buru"
+          "name": "kita hidup demi sensasi mendebarkan"
         },
         {
           "lang": "fr-FR",
-          "name": "nous vivons pour le rush"
+          "name": "nous vivons pour l'adrénaline"
         }
       ]
     },
@@ -8391,7 +8391,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "chúng tôi đi đến nơi chúng tôi cần"
+          "name": "chúng tôi đến những nơi cần chúng tôi"
         },
         {
           "lang": "zh-CN",
@@ -8403,7 +8403,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เราไปในที่ที่เราต้องการ"
+          "name": "เราไปในที่ที่ต้องการเรา"
         },
         {
           "lang": "tr-TR",
@@ -8419,11 +8419,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "kita pergi ke tempat yang kita butuhkan"
+          "name": "kita pergi ke tempat kita dibutuhkan"
         },
         {
           "lang": "fr-FR",
-          "name": "nous allons là où nous avons besoin"
+          "name": "nous allons là où l'on a besoin de nous"
         }
       ]
     },
@@ -8642,7 +8642,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "kazanmış olabiliriz ama ne pahasına olursa olsun"
+          "name": "kazanmış olabiliriz ama ne pahasına?"
         },
         {
           "lang": "pt-BR",
@@ -8716,7 +8716,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы снова ссоримся завтра"
+          "name": "завтра мы снова будем сражаться"
         },
         {
           "lang": "vi-VN",
@@ -8736,7 +8736,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "yarın yine kavga edeceğiz"
+          "name": "yarın yine savaşacağız"
         },
         {
           "lang": "pt-BR",
@@ -8853,7 +8853,7 @@
     {
       "id": 188,
       "name": "always ready",
-      "transcription": "",
+      "transcription": "[ˈɔːlweɪz ˈredi]",
       "translates": [
         {
           "lang": "ru-RU",
