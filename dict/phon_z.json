@@ -317,7 +317,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Молния",
+          "name": "Застёжка-молния",
           "nameA": ""
         },
         {
@@ -1430,7 +1430,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "छींक",
+          "name": "छींकना",
           "nameA": ""
         },
         {
@@ -1491,7 +1491,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "घरघराहट",
+          "name": "घरघराहट के साथ साँस लेना",
           "nameA": ""
         },
         {
@@ -1501,12 +1501,12 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Hırıltı",
+          "name": "Hırıltılı nefes almak",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Chiado",
+          "name": "Respirar com chiado",
           "nameA": ""
         },
         {
@@ -1516,12 +1516,12 @@
         },
         {
           "lang": "id-ID",
-          "name": "Mengi",
+          "name": "Bernapas dengan mengi",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Sifflement",
+          "name": "Respirer en sifflant",
           "nameA": ""
         }
       ]

@@ -256,7 +256,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Спасение",
+          "name": "Спасать",
           "nameA": ""
         },
         {
@@ -271,7 +271,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बचाव",
+          "name": "बचाना",
           "nameA": ""
         },
         {
@@ -286,12 +286,12 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Resgate",
+          "name": "Resgatar",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Rettung",
+          "name": "Retten",
           "nameA": ""
         },
         {
@@ -301,7 +301,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Sauvetage",
+          "name": "Sauver",
           "nameA": ""
         }
       ]
@@ -967,7 +967,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Rebus",
+          "name": "Semur",
           "nameA": ""
         },
         {
@@ -1796,7 +1796,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "उपयोग",
+          "name": "उपयोग करना",
           "nameA": ""
         },
         {

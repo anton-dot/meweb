@@ -383,7 +383,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Áo vest",
+          "name": "Áo ghi lê",
           "nameA": ""
         },
         {
@@ -1049,7 +1049,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Служить",
+          "name": "Обслуживать",
           "nameA": ""
         },
         {
@@ -1064,7 +1064,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सेवा",
+          "name": "सेवा करना",
           "nameA": ""
         },
         {
@@ -1171,7 +1171,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Печь",
+          "name": "Кухонная плита",
           "nameA": ""
         },
         {
@@ -1216,7 +1216,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Poêle",
+          "name": "Cuisinière",
           "nameA": ""
         }
       ]

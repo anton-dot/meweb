@@ -122,11 +122,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "निश्चितवाचक"
+          "name": "निश्चित उपपद"
         },
         {
           "lang": "th-TH",
-          "name": "คำนำหน้านาม"
+          "name": "คำนำหน้านามแบบชี้เฉพาะ"
         },
         {
           "lang": "tr-TR",
@@ -142,7 +142,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Kata sandang"
+          "name": "Kata sandang tentu"
         },
         {
           "lang": "fr-FR",

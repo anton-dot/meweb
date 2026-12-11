@@ -1232,7 +1232,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Жаждущий",
+          "name": "Испытывающий жажду",
           "nameA": ""
         },
         {
@@ -1262,7 +1262,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Sede",
+          "name": "Com sede",
           "nameA": ""
         },
         {
@@ -1598,7 +1598,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Учить",
+          "name": "Учиться, изучать",
           "nameA": ""
         },
         {

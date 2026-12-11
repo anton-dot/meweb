@@ -88,7 +88,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "धन्यवाद",
+          "name": "धन्यवाद देना",
           "nameA": ""
         },
         {
@@ -98,7 +98,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Teşekkür",
+          "name": "Teşekkür etmek",
           "nameA": ""
         },
         {
@@ -561,7 +561,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Жаждущий",
+          "name": "Испытывающий жажду",
           "nameA": ""
         },
         {
@@ -591,7 +591,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Sede",
+          "name": "Com sede",
           "nameA": ""
         },
         {
@@ -1476,7 +1476,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Моль",
+          "name": "Ночная бабочка",
           "nameA": ""
         },
         {
