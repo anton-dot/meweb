@@ -1860,43 +1860,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Касаться"
+          "name": "Прикосновение"
         },
         {
           "lang": "vi-VN",
-          "name": "Chạm"
+          "name": "Sự chạm vào"
         },
         {
           "lang": "zh-CN",
-          "name": "触摸"
+          "name": "触碰"
         },
         {
           "lang": "hi-IN",
-          "name": "छूना"
+          "name": "स्पर्श"
         },
         {
           "lang": "th-TH",
-          "name": "สัมผัส"
+          "name": "การสัมผัส"
         },
         {
           "lang": "tr-TR",
-          "name": "Dokunmak"
+          "name": "Dokunuş"
         },
         {
           "lang": "pt-BR",
-          "name": "Tocar"
+          "name": "Toque"
         },
         {
           "lang": "de-DE",
-          "name": "Berühren"
+          "name": "Berührung"
         },
         {
           "lang": "id-ID",
-          "name": "Menyentuh"
+          "name": "Sentuhan"
         },
         {
           "lang": "fr-FR",
-          "name": "Toucher"
+          "name": "Contact"
         }
       ]
     },

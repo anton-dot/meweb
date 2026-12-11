@@ -805,47 +805,47 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Солома",
+          "name": "Трубочка для питья",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Rơm",
+          "name": "Ống hút",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "稻草",
+          "name": "吸管",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "तिनका",
+          "name": "पीने की नली",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ฟาง",
+          "name": "หลอดดูด",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Saman",
+          "name": "Pipet",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Palha",
+          "name": "Canudo",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Stroh",
+          "name": "Strohhalm",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Jerami",
+          "name": "Sedotan",
           "nameA": ""
         },
         {
@@ -1964,17 +1964,17 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Рев",
+          "name": "Рёв",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Gầm",
+          "name": "Tiếng gầm",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "咆哮",
+          "name": "咆哮声",
           "nameA": ""
         },
         {
@@ -1984,7 +1984,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "คำราม",
+          "name": "เสียงคำราม",
           "nameA": ""
         },
         {
@@ -2004,12 +2004,12 @@
         },
         {
           "lang": "id-ID",
-          "name": "Mengaum",
+          "name": "Raungan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Rugir",
+          "name": "Rugissement",
           "nameA": ""
         }
       ]

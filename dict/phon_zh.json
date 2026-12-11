@@ -134,52 +134,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Измерять",
+          "name": "Мера",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Đo",
+          "name": "Biện pháp",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "测量",
+          "name": "措施",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "मापना",
+          "name": "उपाय",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "วัด",
+          "name": "มาตรการ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Ölçmek",
+          "name": "Önlem",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Medir",
+          "name": "Medida",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Messen",
+          "name": "Maßnahme",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Mengukur",
+          "name": "Tindakan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Mesurer",
+          "name": "Mesure",
           "nameA": ""
         }
       ]

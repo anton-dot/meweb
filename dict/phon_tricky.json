@@ -3489,12 +3489,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Пробовать",
+          "name": "Попытка",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Thử",
+          "name": "Lần thử",
           "nameA": ""
         },
         {
@@ -3504,37 +3504,37 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कोशिश करना",
+          "name": "कोशिश",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ลอง",
+          "name": "ความพยายาม",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Denemek",
+          "name": "Deneme",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Tentar",
+          "name": "Tentativa",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Versuchen",
+          "name": "Versuch",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Mencoba",
+          "name": "Percobaan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Essayer",
+          "name": "Tentative",
           "nameA": ""
         }
       ]

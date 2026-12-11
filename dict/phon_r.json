@@ -214,7 +214,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Đài phát thanh"
+          "name": "Máy thu thanh"
         },
         {
           "lang": "zh-CN",
@@ -764,7 +764,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Ghi âm"
+          "name": "Bản ghi âm"
         },
         {
           "lang": "zh-CN",
@@ -1110,11 +1110,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Ремонтировать"
+          "name": "Ремонт"
         },
         {
           "lang": "vi-VN",
-          "name": "Sửa chữa"
+          "name": "Sự sửa chữa"
         },
         {
           "lang": "zh-CN",
@@ -1122,31 +1122,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मरम्मत करना"
+          "name": "मरम्मत"
         },
         {
           "lang": "th-TH",
-          "name": "ซ่อมแซม"
+          "name": "การซ่อมแซม"
         },
         {
           "lang": "tr-TR",
-          "name": "Tamir etmek"
+          "name": "Tamir"
         },
         {
           "lang": "pt-BR",
-          "name": "Reparar"
+          "name": "Conserto"
         },
         {
           "lang": "de-DE",
-          "name": "Reparieren"
+          "name": "Reparatur"
         },
         {
           "lang": "id-ID",
-          "name": "Memperbaiki"
+          "name": "Perbaikan"
         },
         {
           "lang": "fr-FR",
-          "name": "Réparer"
+          "name": "Réparation"
         }
       ]
     },
@@ -1160,43 +1160,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Ответить"
+          "name": "Ответ"
         },
         {
           "lang": "vi-VN",
-          "name": "Trả lời"
+          "name": "Lời đáp"
         },
         {
           "lang": "zh-CN",
-          "name": "回复"
+          "name": "答复"
         },
         {
           "lang": "hi-IN",
-          "name": "जवाब देना"
+          "name": "जवाब"
         },
         {
           "lang": "th-TH",
-          "name": "ตอบ"
+          "name": "คำตอบ"
         },
         {
           "lang": "tr-TR",
-          "name": "Yanıtlamak"
+          "name": "Yanıt"
         },
         {
           "lang": "pt-BR",
-          "name": "Responder"
+          "name": "Resposta"
         },
         {
           "lang": "de-DE",
-          "name": "Antworten"
+          "name": "Antwort"
         },
         {
           "lang": "id-ID",
-          "name": "Membalas"
+          "name": "Balasan"
         },
         {
           "lang": "fr-FR",
-          "name": "Répondre"
+          "name": "Réponse"
         }
       ]
     },
@@ -1210,11 +1210,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Спасать"
+          "name": "Спасение"
         },
         {
           "lang": "vi-VN",
-          "name": "Giải cứu"
+          "name": "Sự giải cứu"
         },
         {
           "lang": "zh-CN",
@@ -1226,27 +1226,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "ช่วยเหลือ"
+          "name": "การช่วยเหลือ"
         },
         {
           "lang": "tr-TR",
-          "name": "Kurtarmak"
+          "name": "Kurtarma"
         },
         {
           "lang": "pt-BR",
-          "name": "Resgatar"
+          "name": "Resgate"
         },
         {
           "lang": "de-DE",
-          "name": "Retten"
+          "name": "Rettung"
         },
         {
           "lang": "id-ID",
-          "name": "Menyelamatkan"
+          "name": "Penyelamatan"
         },
         {
           "lang": "fr-FR",
-          "name": "Sauver"
+          "name": "Sauvetage"
         }
       ]
     },
@@ -1280,7 +1280,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Dinlenmek"
+          "name": "Dinlenme"
         },
         {
           "lang": "pt-BR",
@@ -1310,11 +1310,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Возвращаться"
+          "name": "Возвращение"
         },
         {
           "lang": "vi-VN",
-          "name": "Trở lại"
+          "name": "Sự trở về"
         },
         {
           "lang": "zh-CN",
@@ -1322,31 +1322,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "लौटना"
+          "name": "वापसी"
         },
         {
           "lang": "th-TH",
-          "name": "กลับ"
+          "name": "การกลับมา"
         },
         {
           "lang": "tr-TR",
-          "name": "Dönmek"
+          "name": "Dönüş"
         },
         {
           "lang": "pt-BR",
-          "name": "Retornar"
+          "name": "Retorno"
         },
         {
           "lang": "de-DE",
-          "name": "Zurückkehren"
+          "name": "Rückkehr"
         },
         {
           "lang": "id-ID",
-          "name": "Kembali"
+          "name": "Kepulangan"
         },
         {
           "lang": "fr-FR",
-          "name": "Retourner"
+          "name": "Retour"
         }
       ]
     },
@@ -1610,15 +1610,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Ездить"
+          "name": "Поездка"
         },
         {
           "lang": "vi-VN",
-          "name": "Đi xe"
+          "name": "Chuyến đi"
         },
         {
           "lang": "zh-CN",
-          "name": "骑"
+          "name": "乘车旅行"
         },
         {
           "lang": "hi-IN",
@@ -1626,27 +1626,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "ขี่"
+          "name": "การเดินทางโดยรถ"
         },
         {
           "lang": "tr-TR",
-          "name": "Binmek"
+          "name": "Yolculuk"
         },
         {
           "lang": "pt-BR",
-          "name": "Andar"
+          "name": "Passeio"
         },
         {
           "lang": "de-DE",
-          "name": "Fahren"
+          "name": "Fahrt"
         },
         {
           "lang": "id-ID",
-          "name": "Mengendarai"
+          "name": "Perjalanan"
         },
         {
           "lang": "fr-FR",
-          "name": "Rouler"
+          "name": "Trajet"
         }
       ]
     },
@@ -1910,15 +1910,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Рев"
+          "name": "Рёв"
         },
         {
           "lang": "vi-VN",
-          "name": "Gầm"
+          "name": "Tiếng gầm"
         },
         {
           "lang": "zh-CN",
-          "name": "咆哮"
+          "name": "咆哮声"
         },
         {
           "lang": "hi-IN",
@@ -1926,11 +1926,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "คำราม"
+          "name": "เสียงคำราม"
         },
         {
           "lang": "tr-TR",
-          "name": "Kükremek"
+          "name": "Kükreme"
         },
         {
           "lang": "pt-BR",
@@ -1942,11 +1942,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "Mengaum"
+          "name": "Raungan"
         },
         {
           "lang": "fr-FR",
-          "name": "Rugir"
+          "name": "Rugissement"
         }
       ]
     },
@@ -2422,7 +2422,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कठोर"
+          "name": "खुरदरा"
         },
         {
           "lang": "th-TH",

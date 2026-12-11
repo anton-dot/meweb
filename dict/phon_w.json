@@ -469,7 +469,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Desperdício",
+          "name": "Resíduos",
           "nameA": ""
         },
         {
@@ -500,12 +500,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Часы",
+          "name": "Наручные часы",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Đồng hồ",
+          "name": "Đồng hồ đeo tay",
           "nameA": ""
         },
         {
@@ -515,27 +515,27 @@
         },
         {
           "lang": "hi-IN",
-          "name": "घड़ी",
+          "name": "कलाई घड़ी",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "นาฬิกา",
+          "name": "นาฬิกาข้อมือ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Saat",
+          "name": "Kol saati",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Relógio",
+          "name": "Relógio de pulso",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Uhr",
+          "name": "Armbanduhr",
           "nameA": ""
         },
         {
@@ -2924,7 +2924,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Pingouin",
+          "name": "Manchot",
           "nameA": ""
         }
       ]

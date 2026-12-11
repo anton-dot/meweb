@@ -683,47 +683,47 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Стекло",
+          "name": "Стакан",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Kính",
+          "name": "Ly uống nước",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "玻璃",
+          "name": "玻璃杯",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "कांच",
+          "name": "गिलास",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "แก้ว",
+          "name": "แก้วน้ำ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Cam",
+          "name": "Bardak",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Vidro",
+          "name": "Copo",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Glas",
+          "name": "Trinkglas",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Kaca",
+          "name": "Gelas",
           "nameA": ""
         },
         {
@@ -1476,7 +1476,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Великий",
+          "name": "Отличный",
           "nameA": ""
         },
         {
@@ -1486,12 +1486,12 @@
         },
         {
           "lang": "zh-CN",
-          "name": "伟大的",
+          "name": "很棒的",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "महान",
+          "name": "शानदार",
           "nameA": ""
         },
         {
