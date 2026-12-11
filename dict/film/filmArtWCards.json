@@ -131,7 +131,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "หน่วยความจำ"
+          "name": "ความทรงจำ"
         },
         {
           "lang": "tr-TR",
@@ -166,11 +166,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "mơ"
+          "name": "ước mơ"
         },
         {
           "lang": "zh-CN",
-          "name": "梦"
+          "name": "梦想"
         },
         {
           "lang": "hi-IN",
@@ -178,15 +178,15 @@
         },
         {
           "lang": "th-TH",
-          "name": "ฝัน"
+          "name": "ความฝัน"
         },
         {
           "lang": "tr-TR",
-          "name": "rüya"
+          "name": "hayal"
         },
         {
           "lang": "pt-BR",
-          "name": "sonhar"
+          "name": "sonho"
         },
         {
           "lang": "de-DE",
@@ -194,7 +194,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "mimpi"
+          "name": "impian"
         },
         {
           "lang": "fr-FR",
@@ -307,7 +307,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "bóng tối"
+          "name": "cái bóng"
         },
         {
           "lang": "zh-CN",
@@ -382,7 +382,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "lampu"
+          "name": "cahaya"
         },
         {
           "lang": "fr-FR",
@@ -542,11 +542,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "tro cốt"
+          "name": "tro"
         },
         {
           "lang": "zh-CN",
-          "name": "骨灰"
+          "name": "灰烬"
         },
         {
           "lang": "hi-IN",
@@ -601,7 +601,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ก้อง"
+          "name": "เสียงสะท้อน"
         },
         {
           "lang": "tr-TR",
@@ -636,11 +636,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Vô hiệu"
+          "name": "khoảng không"
         },
         {
           "lang": "zh-CN",
-          "name": "空白"
+          "name": "虚空"
         },
         {
           "lang": "hi-IN",
@@ -648,11 +648,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "โมฆะ"
+          "name": "ความว่างเปล่า"
         },
         {
           "lang": "tr-TR",
-          "name": "geçersiz"
+          "name": "boşluk"
         },
         {
           "lang": "pt-BR",
@@ -679,7 +679,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "тишина"
+          "name": "неподвижность"
         },
         {
           "lang": "vi-VN",
@@ -687,11 +687,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "寂静"
+          "name": "静止"
         },
         {
           "lang": "hi-IN",
-          "name": "शांति"
+          "name": "स्थिरता"
         },
         {
           "lang": "th-TH",
@@ -699,7 +699,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "sessizlik"
+          "name": "durgunluk"
         },
         {
           "lang": "pt-BR",
@@ -707,7 +707,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Stille"
+          "name": "Reglosigkeit"
         },
         {
           "lang": "id-ID",
@@ -777,11 +777,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "sự phản xạ"
+          "name": "hình ảnh phản chiếu"
         },
         {
           "lang": "zh-CN",
-          "name": "反射"
+          "name": "倒影"
         },
         {
           "lang": "hi-IN",
@@ -793,11 +793,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "refleks"
+          "name": "yansıma"
         },
         {
           "lang": "pt-BR",
-          "name": "reflexão"
+          "name": "reflexo"
         },
         {
           "lang": "de-DE",
@@ -809,7 +809,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "réflexion"
+          "name": "reflet"
         }
       ]
     },
@@ -899,11 +899,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "menghadapi"
+          "name": "wajah"
         },
         {
           "lang": "fr-FR",
-          "name": "affronter"
+          "name": "visage"
         }
       ]
     },
@@ -957,11 +957,11 @@
     {
       "id": 20,
       "name": "tears",
-      "transcription": "[tɛəz]",
+      "transcription": "[tɪəz]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "разрыдаться"
+          "name": "слёзы"
         },
         {
           "lang": "vi-VN",
@@ -981,7 +981,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "göz yaşları"
+          "name": "gözyaşları"
         },
         {
           "lang": "pt-BR",
@@ -1028,7 +1028,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "gülümsemek"
+          "name": "gülümseme"
         },
         {
           "lang": "pt-BR",
@@ -1036,7 +1036,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "lächeln"
+          "name": "Lächeln"
         },
         {
           "lang": "id-ID",
@@ -1290,7 +1290,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "речной"
+          "name": "река"
         },
         {
           "lang": "vi-VN",
@@ -1345,7 +1345,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "支撑"
+          "name": "岸边"
         },
         {
           "lang": "hi-IN",
@@ -1619,11 +1619,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "домашний"
+          "name": "дом"
         },
         {
           "lang": "vi-VN",
-          "name": "trang chủ"
+          "name": "mái nhà"
         },
         {
           "lang": "zh-CN",
@@ -1647,7 +1647,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "heim"
+          "name": "Heim"
         },
         {
           "lang": "id-ID",
@@ -1815,15 +1815,15 @@
         },
         {
           "lang": "zh-CN",
-          "name": "临界点"
+          "name": "门槛"
         },
         {
           "lang": "hi-IN",
-          "name": "सीमा"
+          "name": "दहलीज़"
         },
         {
           "lang": "th-TH",
-          "name": "เกณฑ์"
+          "name": "ธรณีประตู"
         },
         {
           "lang": "tr-TR",
@@ -1831,7 +1831,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "limite"
+          "name": "soleira"
         },
         {
           "lang": "de-DE",
@@ -1909,7 +1909,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "场地"
+          "name": "田野"
         },
         {
           "lang": "hi-IN",
@@ -1917,11 +1917,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "สนาม"
+          "name": "ทุ่งนา"
         },
         {
           "lang": "tr-TR",
-          "name": "alan"
+          "name": "tarla"
         },
         {
           "lang": "pt-BR",
@@ -1933,7 +1933,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "bidang"
+          "name": "ladang"
         },
         {
           "lang": "fr-FR",
@@ -2140,7 +2140,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "ngôi sao"
+          "name": "những ngôi sao"
         },
         {
           "lang": "zh-CN",
@@ -2168,7 +2168,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "bintang"
+          "name": "bintang-bintang"
         },
         {
           "lang": "fr-FR",
@@ -2258,7 +2258,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Dämmerung"
+          "name": "Morgendämmerung"
         },
         {
           "lang": "id-ID",
@@ -2320,7 +2320,7 @@
     {
       "id": 49,
       "name": "horizon",
-      "transcription": "[həˈraɪzn]",
+      "transcription": "[həˈraɪzən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2379,11 +2379,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "无穷大"
+          "name": "无限"
         },
         {
           "lang": "hi-IN",
-          "name": "अनंत"
+          "name": "अनंतता"
         },
         {
           "lang": "th-TH",
@@ -2477,7 +2477,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अंतरिक्ष"
+          "name": "स्थान"
         },
         {
           "lang": "th-TH",
@@ -2485,7 +2485,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "uzay"
+          "name": "mekân"
         },
         {
           "lang": "pt-BR",
@@ -2497,7 +2497,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "ruang angkasa"
+          "name": "ruang"
         },
         {
           "lang": "fr-FR",
@@ -2512,7 +2512,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "серьезность"
+          "name": "гравитация"
         },
         {
           "lang": "vi-VN",
@@ -2606,11 +2606,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "остальное"
+          "name": "отдых"
         },
         {
           "lang": "vi-VN",
-          "name": "nghỉ ngơi"
+          "name": "sự nghỉ ngơi"
         },
         {
           "lang": "zh-CN",
@@ -2622,19 +2622,19 @@
         },
         {
           "lang": "th-TH",
-          "name": "พักผ่อน"
+          "name": "การพักผ่อน"
         },
         {
           "lang": "tr-TR",
-          "name": "dinlenmek"
+          "name": "dinlenme"
         },
         {
           "lang": "pt-BR",
-          "name": "descansar"
+          "name": "descanso"
         },
         {
           "lang": "de-DE",
-          "name": "ausruhen"
+          "name": "Ruhe"
         },
         {
           "lang": "id-ID",
@@ -2657,7 +2657,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "THĂNG BẰNG"
+          "name": "sự cân bằng"
         },
         {
           "lang": "zh-CN",
@@ -2700,7 +2700,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "бардак"
+          "name": "хаос"
         },
         {
           "lang": "vi-VN",
@@ -2751,23 +2751,23 @@
         },
         {
           "lang": "vi-VN",
-          "name": "đặt hàng"
+          "name": "trật tự"
         },
         {
           "lang": "zh-CN",
-          "name": "命令"
+          "name": "秩序"
         },
         {
           "lang": "hi-IN",
-          "name": "आदेश"
+          "name": "व्यवस्था"
         },
         {
           "lang": "th-TH",
-          "name": "คำสั่ง"
+          "name": "ระเบียบ"
         },
         {
           "lang": "tr-TR",
-          "name": "emir"
+          "name": "düzen"
         },
         {
           "lang": "pt-BR",
@@ -2775,22 +2775,22 @@
         },
         {
           "lang": "de-DE",
-          "name": "Befehl"
+          "name": "Ordnung"
         },
         {
           "lang": "id-ID",
-          "name": "memesan"
+          "name": "ketertiban"
         },
         {
           "lang": "fr-FR",
-          "name": "commande"
+          "name": "ordre"
         }
       ]
     },
     {
       "id": 59,
       "name": "circle",
-      "transcription": "[sɜːkl]",
+      "transcription": "[ˈsɜːkəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2861,7 +2861,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "astar"
+          "name": "çizgi"
         },
         {
           "lang": "pt-BR",
@@ -2877,7 +2877,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "doubler"
+          "name": "ligne"
         }
       ]
     },
@@ -2982,7 +2982,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "след памяти"
+          "name": "след в памяти"
         },
         {
           "lang": "vi-VN",
@@ -2998,7 +2998,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ติดตามความทรงจำ"
+          "name": "ร่องรอยความทรงจำ"
         },
         {
           "lang": "tr-TR",
@@ -3006,7 +3006,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "rastreamento de memória"
+          "name": "traço de memória"
         },
         {
           "lang": "de-DE",
@@ -3080,7 +3080,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "mất thời gian"
+          "name": "thời gian đã mất"
         },
         {
           "lang": "zh-CN",
@@ -3088,7 +3088,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "समय बीता गया"
+          "name": "खोया हुआ समय"
         },
         {
           "lang": "th-TH",
@@ -3307,7 +3307,7 @@
     {
       "id": 70,
       "name": "light and shadow",
-      "transcription": "[laɪt ˈʃædəʊ]",
+      "transcription": "[laɪt ənd ˈʃædəʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3315,7 +3315,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "ánh sáng và bóng tối"
+          "name": "ánh sáng và bóng đổ"
         },
         {
           "lang": "zh-CN",
@@ -3354,11 +3354,11 @@
     {
       "id": 71,
       "name": "black and white",
-      "transcription": "[blæk waɪt]",
+      "transcription": "[blæk ənd waɪt]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "черно-белый"
+          "name": "чёрное и белое"
         },
         {
           "lang": "vi-VN",
@@ -3887,11 +3887,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "धूंधली प्रकाश"
+          "name": "मंद पड़ती रोशनी"
         },
         {
           "lang": "th-TH",
-          "name": "แสงซีดจาง"
+          "name": "แสงที่ค่อย ๆ เลือนหาย"
         },
         {
           "lang": "tr-TR",
@@ -3899,7 +3899,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "luz fraca"
+          "name": "luz que se apaga"
         },
         {
           "lang": "de-DE",
@@ -3926,7 +3926,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "khoảnh khắc đông lạnh"
+          "name": "khoảnh khắc ngưng đọng"
         },
         {
           "lang": "zh-CN",
@@ -3938,7 +3938,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ช่วงเวลาที่แช่แข็ง"
+          "name": "ช่วงเวลาที่หยุดนิ่ง"
         },
         {
           "lang": "tr-TR",
@@ -3965,7 +3965,7 @@
     {
       "id": 84,
       "name": "soft voice",
-      "transcription": "[sɔːft vɔɪs]",
+      "transcription": "[sɒft vɔɪs]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4110,7 +4110,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Стоячая вода"
+          "name": "неподвижная вода"
         },
         {
           "lang": "vi-VN",
@@ -4118,7 +4118,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "死水"
+          "name": "静水"
         },
         {
           "lang": "hi-IN",
@@ -4134,7 +4134,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "ainda água"
+          "name": "água parada"
         },
         {
           "lang": "de-DE",
@@ -4142,11 +4142,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "masih air"
+          "name": "air tenang"
         },
         {
           "lang": "fr-FR",
-          "name": "eau plate"
+          "name": "eau immobile"
         }
       ]
     },
@@ -4200,7 +4200,7 @@
     {
       "id": 89,
       "name": "falling leaf",
-      "transcription": "[ˈfɑːlɪŋ liːf]",
+      "transcription": "[ˈfɔːlɪŋ liːf]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4349,7 +4349,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "điểm biến mất"
+          "name": "điểm tụ"
         },
         {
           "lang": "zh-CN",
@@ -4361,7 +4361,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "จุดที่หายไป"
+          "name": "จุดรวมสายตา"
         },
         {
           "lang": "tr-TR",
@@ -4377,7 +4377,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "titik hilang"
+          "name": "titik lenyap"
         },
         {
           "lang": "fr-FR",
@@ -4443,7 +4443,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "tiếng ồn thấp"
+          "name": "tiếng ù trầm"
         },
         {
           "lang": "zh-CN",
@@ -4455,7 +4455,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ครวญเพลงต่ำ"
+          "name": "เสียงหึ่งต่ำ"
         },
         {
           "lang": "tr-TR",
@@ -4533,11 +4533,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "открытая рука"
+          "name": "раскрытая ладонь"
         },
         {
           "lang": "vi-VN",
-          "name": "mở rộng bàn tay"
+          "name": "bàn tay mở"
         },
         {
           "lang": "zh-CN",
@@ -4553,7 +4553,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "el açmak"
+          "name": "açık el"
         },
         {
           "lang": "pt-BR",
@@ -4584,7 +4584,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "nhắm mắt lại"
+          "name": "đôi mắt nhắm"
         },
         {
           "lang": "zh-CN",
@@ -4596,7 +4596,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ปิดตา"
+          "name": "ดวงตาที่ปิด"
         },
         {
           "lang": "tr-TR",
@@ -4639,7 +4639,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मानव हृद्य"
+          "name": "मानव हृदय"
         },
         {
           "lang": "th-TH",
@@ -4659,11 +4659,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "hati manusia"
+          "name": "jantung manusia"
         },
         {
           "lang": "fr-FR",
-          "name": "coeur humain"
+          "name": "cœur humain"
         }
       ]
     },
@@ -5093,7 +5093,7 @@
     {
       "id": 108,
       "name": "soft light",
-      "transcription": "[sɔːft laɪt]",
+      "transcription": "[sɒft laɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5125,7 +5125,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "weiches licht"
+          "name": "weiches Licht"
         },
         {
           "lang": "id-ID",
@@ -5156,7 +5156,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "पीला आकाश"
+          "name": "फीका आकाश"
         },
         {
           "lang": "th-TH",
@@ -5227,7 +5227,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "pénombre"
+          "name": "lumière tamisée"
         }
       ]
     },
@@ -5242,11 +5242,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "trường trống"
+          "name": "cánh đồng trống"
         },
         {
           "lang": "zh-CN",
-          "name": "空场"
+          "name": "空旷的田野"
         },
         {
           "lang": "hi-IN",
@@ -5254,11 +5254,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "สนามว่าง"
+          "name": "ทุ่งโล่ง"
         },
         {
           "lang": "tr-TR",
-          "name": "boş alan"
+          "name": "boş tarla"
         },
         {
           "lang": "pt-BR",
@@ -5270,7 +5270,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "bidang kosong"
+          "name": "ladang kosong"
         },
         {
           "lang": "fr-FR",
@@ -5379,11 +5379,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "холодная волна"
+          "name": "волна холода"
         },
         {
           "lang": "vi-VN",
-          "name": "sóng lạnh"
+          "name": "đợt rét"
         },
         {
           "lang": "zh-CN",
@@ -5516,11 +5516,11 @@
     {
       "id": 117,
       "name": "soft breath",
-      "transcription": "[sɔːft breθ]",
+      "transcription": "[sɒft breθ]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мягкое дыхание"
+          "name": "лёгкое дыхание"
         },
         {
           "lang": "vi-VN",
@@ -5583,7 +5583,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ขั้นตอนที่เงียบสงบ"
+          "name": "ฝีเท้าเงียบ ๆ"
         },
         {
           "lang": "tr-TR",
@@ -5599,11 +5599,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "langkah tenang"
+          "name": "langkah pelan"
         },
         {
           "lang": "fr-FR",
-          "name": "étapes tranquilles"
+          "name": "pas silencieux"
         }
       ]
     },
@@ -5751,7 +5751,7 @@
     {
       "id": 122,
       "name": "soft echo",
-      "transcription": "[sɔːft ˈekəʊ]",
+      "transcription": "[sɒft ˈekəʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5806,7 +5806,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "thì thầm thấp"
+          "name": "tiếng thì thầm khe khẽ"
         },
         {
           "lang": "zh-CN",
@@ -5838,7 +5838,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "murmure bas"
+          "name": "murmure discret"
         }
       ]
     },
@@ -5994,7 +5994,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "giấc mơ lạc lối"
+          "name": "ước mơ đã mất"
         },
         {
           "lang": "zh-CN",
@@ -6268,7 +6268,7 @@
     {
       "id": 133,
       "name": "falling snow",
-      "transcription": "[ˈfɑːlɪŋ snəʊ]",
+      "transcription": "[ˈfɔːlɪŋ snəʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6308,7 +6308,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "chute de neige"
+          "name": "neige qui tombe"
         }
       ]
     },
@@ -6323,11 +6323,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "trái đất nứt"
+          "name": "đất nứt nẻ"
         },
         {
           "lang": "zh-CN",
-          "name": "破裂的地球"
+          "name": "龟裂的土地"
         },
         {
           "lang": "hi-IN",
@@ -6351,7 +6351,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "bumi yang retak"
+          "name": "tanah retak"
         },
         {
           "lang": "fr-FR",
@@ -6366,7 +6366,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "сухая река"
+          "name": "пересохшая река"
         },
         {
           "lang": "vi-VN",
@@ -6703,7 +6703,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "褪色的日子"
+          "name": "渐逝的一天"
         },
         {
           "lang": "hi-IN",
@@ -6711,7 +6711,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "วันที่ซีดจาง"
+          "name": "วันที่กำลังสิ้นสุด"
         },
         {
           "lang": "tr-TR",
@@ -6801,7 +6801,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "चिपकू मर्द"
+          "name": "उजली रात"
         },
         {
           "lang": "th-TH",
@@ -6825,7 +6825,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "nuit blanche"
+          "name": "nuit polaire claire"
         }
       ]
     },
@@ -6930,7 +6930,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "потерянная душа"
+          "name": "заблудшая душа"
         },
         {
           "lang": "vi-VN",
@@ -6938,15 +6938,15 @@
         },
         {
           "lang": "zh-CN",
-          "name": "失去灵魂"
+          "name": "迷失的灵魂"
         },
         {
           "lang": "hi-IN",
-          "name": "खोया हुवा आत्मा"
+          "name": "भटकी हुई आत्मा"
         },
         {
           "lang": "th-TH",
-          "name": "วิญญาณที่หายไป"
+          "name": "วิญญาณที่หลงทาง"
         },
         {
           "lang": "tr-TR",
@@ -6962,7 +6962,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "jiwa yang hilang"
+          "name": "jiwa yang tersesat"
         },
         {
           "lang": "fr-FR",
@@ -7060,7 +7060,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "coeur solitaire"
+          "name": "cœur solitaire"
         }
       ]
     },
@@ -7165,7 +7165,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "внутренний мир"
+          "name": "внутренний покой"
         },
         {
           "lang": "vi-VN",
@@ -7483,7 +7483,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "lente décroissance"
+          "name": "lente dégradation"
         }
       ]
     },
@@ -7494,15 +7494,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "нежное падение"
+          "name": "плавное падение"
         },
         {
           "lang": "vi-VN",
-          "name": "mùa thu nhẹ nhàng"
+          "name": "sự rơi nhẹ nhàng"
         },
         {
           "lang": "zh-CN",
-          "name": "温柔的秋天"
+          "name": "轻柔的坠落"
         },
         {
           "lang": "hi-IN",
@@ -7522,11 +7522,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "sanfter Herbst"
+          "name": "sanfter Fall"
         },
         {
           "lang": "id-ID",
-          "name": "musim gugur yang lembut"
+          "name": "jatuh perlahan"
         },
         {
           "lang": "fr-FR",
@@ -7537,7 +7537,7 @@
     {
       "id": 160,
       "name": "soft horizon",
-      "transcription": "[sɔːft həˈraɪzn]",
+      "transcription": "[sɒft həˈraɪzən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7631,7 +7631,7 @@
     {
       "id": 162,
       "name": "moment of truth",
-      "transcription": "[ˈməʊmənt truːθ]",
+      "transcription": "[ˈməʊmənt əv truːθ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7671,7 +7671,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "minute de vérité"
+          "name": "moment de vérité"
         }
       ]
     },
@@ -7682,11 +7682,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "внутреннее отражение"
+          "name": "внутреннее размышление"
         },
         {
           "lang": "vi-VN",
-          "name": "sự phản chiếu nội tâm"
+          "name": "sự suy ngẫm nội tâm"
         },
         {
           "lang": "zh-CN",
@@ -7694,15 +7694,15 @@
         },
         {
           "lang": "hi-IN",
-          "name": "आंतरिक प्रतिबिंब"
+          "name": "आत्मचिंतन"
         },
         {
           "lang": "th-TH",
-          "name": "การสะท้อนภายใน"
+          "name": "การใคร่ครวญภายใน"
         },
         {
           "lang": "tr-TR",
-          "name": "iç yansıma"
+          "name": "içsel düşünme"
         },
         {
           "lang": "pt-BR",
@@ -7780,7 +7780,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "lặng lẽ tuyệt vọng"
+          "name": "nỗi tuyệt vọng thầm lặng"
         },
         {
           "lang": "zh-CN",
@@ -7886,7 +7886,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "หายใจหนัก"
+          "name": "ลมหายใจหนัก"
         },
         {
           "lang": "tr-TR",
@@ -7964,7 +7964,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "умирающее пламя"
+          "name": "угасающее пламя"
         },
         {
           "lang": "vi-VN",
@@ -7996,7 +7996,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "nyala api yang sekarat"
+          "name": "nyala api yang hampir padam"
         },
         {
           "lang": "fr-FR",
@@ -8011,15 +8011,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "потерял веру"
+          "name": "утраченная вера"
         },
         {
           "lang": "vi-VN",
-          "name": "mất niềm tin"
+          "name": "niềm tin đã mất"
         },
         {
           "lang": "zh-CN",
-          "name": "失去信心"
+          "name": "失去的信念"
         },
         {
           "lang": "hi-IN",
@@ -8039,7 +8039,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "den Glauben verloren"
+          "name": "verlorener Glaube"
         },
         {
           "lang": "id-ID",
@@ -8101,7 +8101,7 @@
     {
       "id": 172,
       "name": "forgotten god",
-      "transcription": "[fərˈɡɑːtn ɡɑːd]",
+      "transcription": "[fəˈɡɒtən ɡɒd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8301,7 +8301,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "空玻璃"
+          "name": "空杯子"
         },
         {
           "lang": "hi-IN",
@@ -8622,11 +8622,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "еще воздух"
+          "name": "неподвижный воздух"
         },
         {
           "lang": "vi-VN",
-          "name": "vẫn còn không khí"
+          "name": "không khí tĩnh lặng"
         },
         {
           "lang": "zh-CN",
@@ -8634,11 +8634,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अभी भी हवा"
+          "name": "स्थिर हवा"
         },
         {
           "lang": "th-TH",
-          "name": "ยังออกอากาศอยู่"
+          "name": "อากาศนิ่ง"
         },
         {
           "lang": "tr-TR",
@@ -8646,19 +8646,19 @@
         },
         {
           "lang": "pt-BR",
-          "name": "ainda ar"
+          "name": "ar parado"
         },
         {
           "lang": "de-DE",
-          "name": "noch Luft"
+          "name": "stille Luft"
         },
         {
           "lang": "id-ID",
-          "name": "masih udara"
+          "name": "udara tenang"
         },
         {
           "lang": "fr-FR",
-          "name": "encore de l'air"
+          "name": "air immobile"
         }
       ]
     },
@@ -9139,7 +9139,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "тихий звонок"
+          "name": "безмолвный колокол"
         },
         {
           "lang": "vi-VN",
@@ -9147,7 +9147,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "无声的钟声"
+          "name": "无声的钟"
         },
         {
           "lang": "hi-IN",
@@ -9182,11 +9182,11 @@
     {
       "id": 195,
       "name": "soft rain",
-      "transcription": "[sɔːft reɪn]",
+      "transcription": "[sɒft reɪn]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мягкий дождь"
+          "name": "лёгкий дождь"
         },
         {
           "lang": "vi-VN",
@@ -9194,7 +9194,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "软雨"
+          "name": "细雨"
         },
         {
           "lang": "hi-IN",
@@ -9374,7 +9374,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "замороженное небо"
+          "name": "застывшее небо"
         },
         {
           "lang": "vi-VN",
@@ -9515,15 +9515,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "медленная река"
+          "name": "медленно текущая река"
         },
         {
           "lang": "vi-VN",
-          "name": "sông chậm"
+          "name": "dòng sông chảy chậm"
         },
         {
           "lang": "zh-CN",
-          "name": "慢河"
+          "name": "缓缓流淌的河流"
         },
         {
           "lang": "hi-IN",
@@ -9531,7 +9531,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "แม่น้ำช้า"
+          "name": "แม่น้ำที่ไหลช้า"
         },
         {
           "lang": "tr-TR",
@@ -9551,7 +9551,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "rivière lente"
+          "name": "rivière au cours lent"
         }
       ]
     },
@@ -9605,7 +9605,7 @@
     {
       "id": 204,
       "name": "soft shadow",
-      "transcription": "[sɔːft ˈʃædəʊ]",
+      "transcription": "[sɒft ˈʃædəʊ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9942,7 +9942,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "bị mất tên"
+          "name": "cái tên đã mất"
         },
         {
           "lang": "zh-CN",
@@ -9966,7 +9966,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Namen verloren"
+          "name": "verlorener Name"
         },
         {
           "lang": "id-ID",
@@ -10420,7 +10420,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "छिपे अर्थ"
+          "name": "छिपा हुआ अर्थ"
         },
         {
           "lang": "th-TH",
@@ -10655,11 +10655,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "घहरी सोच"
+          "name": "गहरी सोच"
         },
         {
           "lang": "th-TH",
-          "name": "คิดลึก"
+          "name": "ความคิดลึกซึ้ง"
         },
         {
           "lang": "tr-TR",
@@ -10835,35 +10835,35 @@
         },
         {
           "lang": "vi-VN",
-          "name": "điều ước sắp chết"
+          "name": "ước nguyện cuối đời"
         },
         {
           "lang": "zh-CN",
-          "name": "垂死的愿望"
+          "name": "临终愿望"
         },
         {
           "lang": "hi-IN",
-          "name": "मरने की इच्छा"
+          "name": "अंतिम इच्छा"
         },
         {
           "lang": "th-TH",
-          "name": "ความปรารถนาที่จะตาย"
+          "name": "ความปรารถนาสุดท้ายก่อนตาย"
         },
         {
           "lang": "tr-TR",
-          "name": "ölme isteği"
+          "name": "son dilek"
         },
         {
           "lang": "pt-BR",
-          "name": "desejo de morrer"
+          "name": "último desejo"
         },
         {
           "lang": "de-DE",
-          "name": "sterbender Wunsch"
+          "name": "letzter Wunsch"
         },
         {
           "lang": "id-ID",
-          "name": "keinginan sekarat"
+          "name": "keinginan terakhir"
         },
         {
           "lang": "fr-FR",
@@ -10914,7 +10914,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "coeur ouvert"
+          "name": "cœur ouvert"
         }
       ]
     },
@@ -11023,11 +11023,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "thất hứa"
+          "name": "lời hứa không được giữ"
         },
         {
           "lang": "zh-CN",
-          "name": "违背诺言"
+          "name": "未兑现的承诺"
         },
         {
           "lang": "hi-IN",
@@ -11051,7 +11051,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "ingkar janji"
+          "name": "janji yang diingkari"
         },
         {
           "lang": "fr-FR",
@@ -11066,7 +11066,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "нежная память"
+          "name": "нежное воспоминание"
         },
         {
           "lang": "vi-VN",
@@ -11086,11 +11086,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "nazik hafıza"
+          "name": "tatlı anı"
         },
         {
           "lang": "pt-BR",
-          "name": "memória gentil"
+          "name": "lembrança afetuosa"
         },
         {
           "lang": "de-DE",
@@ -11113,7 +11113,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "потеряно соединение"
+          "name": "утраченная связь"
         },
         {
           "lang": "vi-VN",
@@ -11125,7 +11125,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "खोया तार"
+          "name": "टूटा हुआ संबंध"
         },
         {
           "lang": "th-TH",
@@ -11141,7 +11141,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Verbindung verloren"
+          "name": "verlorene Verbindung"
         },
         {
           "lang": "id-ID",
@@ -11156,11 +11156,11 @@
     {
       "id": 237,
       "name": "frozen tear",
-      "transcription": "[ˈfrəʊzn ter]",
+      "transcription": "[ˈfrəʊzən tɪə]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "замороженная слеза"
+          "name": "застывшая слеза"
         },
         {
           "lang": "vi-VN",
@@ -11227,7 +11227,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "kar erimesi"
+          "name": "eriyen kar"
         },
         {
           "lang": "pt-BR",
@@ -11243,7 +11243,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "fonte des neiges"
+          "name": "neige fondante"
         }
       ]
     },
@@ -11344,7 +11344,7 @@
     {
       "id": 241,
       "name": "soft color",
-      "transcription": "[sɔːft ˈkʌlər]",
+      "transcription": "[sɒft ˈkʌlə]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -11591,7 +11591,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "永恒的空间"
+          "name": "超越时间的空间"
         },
         {
           "lang": "hi-IN",
@@ -11603,7 +11603,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "zamansız uzay"
+          "name": "zamansız mekân"
         },
         {
           "lang": "pt-BR",
@@ -11615,7 +11615,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "ruang abadi"
+          "name": "ruang tanpa waktu"
         },
         {
           "lang": "fr-FR",
@@ -11756,7 +11756,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "pengembalian abadi"
+          "name": "kembalinya yang abadi"
         },
         {
           "lang": "fr-FR",
@@ -12057,7 +12057,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "mùa thu vô tận"
+          "name": "sự rơi bất tận"
         },
         {
           "lang": "zh-CN",
@@ -12069,7 +12069,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ฤดูใบไม้ร่วงไม่มีที่สิ้นสุด"
+          "name": "การตกที่ไม่มีที่สิ้นสุด"
         },
         {
           "lang": "tr-TR",
@@ -12245,7 +12245,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "chuyển gió"
+          "name": "gió đổi hướng"
         },
         {
           "lang": "zh-CN",
@@ -12257,7 +12257,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ลมพัด"
+          "name": "ลมที่เปลี่ยนทิศ"
         },
         {
           "lang": "tr-TR",
@@ -12265,7 +12265,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "mudança de vento"
+          "name": "vento mutável"
         },
         {
           "lang": "de-DE",
@@ -12273,7 +12273,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "pergeseran angin"
+          "name": "angin yang berubah arah"
         },
         {
           "lang": "fr-FR",
@@ -12343,7 +12343,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "静山"
+          "name": "宁静的山丘"
         },
         {
           "lang": "hi-IN",
@@ -12602,7 +12602,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "matahari terbenam yang lalu"
+          "name": "matahari terbenam terakhir"
         },
         {
           "lang": "fr-FR",
@@ -12801,7 +12801,7 @@
     {
       "id": 272,
       "name": "outer chaos",
-      "transcription": "[ˈaʊtər ˈkeɪɑːs]",
+      "transcription": "[ˈaʊtə ˈkeɪɒs]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -13040,43 +13040,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "еще ночь"
+          "name": "тихая ночь"
         },
         {
           "lang": "vi-VN",
-          "name": "vẫn còn đêm"
+          "name": "đêm tĩnh lặng"
         },
         {
           "lang": "zh-CN",
-          "name": "仍然是夜晚"
+          "name": "寂静的夜晚"
         },
         {
           "lang": "hi-IN",
-          "name": "अभी भी रात है"
+          "name": "शांत रात"
         },
         {
           "lang": "th-TH",
-          "name": "ยังกลางคืนอยู่"
+          "name": "ค่ำคืนอันเงียบสงบ"
         },
         {
           "lang": "tr-TR",
-          "name": "hala gece"
+          "name": "sessiz gece"
         },
         {
           "lang": "pt-BR",
-          "name": "ainda noite"
+          "name": "noite silenciosa"
         },
         {
           "lang": "de-DE",
-          "name": "immer noch Nacht"
+          "name": "stille Nacht"
         },
         {
           "lang": "id-ID",
-          "name": "masih malam"
+          "name": "malam sunyi"
         },
         {
           "lang": "fr-FR",
-          "name": "encore la nuit"
+          "name": "nuit paisible"
         }
       ]
     },
@@ -13322,7 +13322,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "потерянный путешественник"
+          "name": "заблудившийся путешественник"
         },
         {
           "lang": "vi-VN",
@@ -13338,11 +13338,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "นักเดินทางที่สูญหาย"
+          "name": "นักเดินทางที่หลงทาง"
         },
         {
           "lang": "tr-TR",
-          "name": "kayıp gezgin"
+          "name": "yolunu kaybetmiş gezgin"
         },
         {
           "lang": "pt-BR",
@@ -13354,7 +13354,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "pengembara yang hilang"
+          "name": "pengembara yang tersesat"
         },
         {
           "lang": "fr-FR",
@@ -13694,7 +13694,7 @@
     {
       "id": 291,
       "name": "soft ground",
-      "transcription": "[sɔːft ɡraʊnd]",
+      "transcription": "[sɒft ɡraʊnd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -13753,7 +13753,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "燃烧场"
+          "name": "燃烧的田野"
         },
         {
           "lang": "hi-IN",
@@ -13761,11 +13761,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "สนามเผาไหม้"
+          "name": "ทุ่งที่กำลังลุกไหม้"
         },
         {
           "lang": "tr-TR",
-          "name": "yanan alan"
+          "name": "yanan tarla"
         },
         {
           "lang": "pt-BR",
@@ -13777,7 +13777,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "lapangan yang terbakar"
+          "name": "ladang yang terbakar"
         },
         {
           "lang": "fr-FR",
@@ -13788,7 +13788,7 @@
     {
       "id": 293,
       "name": "falling star",
-      "transcription": "[ˈfɑːlɪŋ stɑːr]",
+      "transcription": "[ˈfɔːlɪŋ stɑː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -13839,7 +13839,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "замороженная рука"
+          "name": "замёрзшая рука"
         },
         {
           "lang": "vi-VN",
@@ -13890,7 +13890,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "cảm ứng lạnh"
+          "name": "cái chạm lạnh"
         },
         {
           "lang": "zh-CN",
@@ -14168,11 +14168,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "тихое отражение"
+          "name": "спокойное размышление"
         },
         {
           "lang": "vi-VN",
-          "name": "sự phản ánh yên tĩnh"
+          "name": "sự suy ngẫm tĩnh lặng"
         },
         {
           "lang": "zh-CN",
@@ -14180,15 +14180,15 @@
         },
         {
           "lang": "hi-IN",
-          "name": "शांत प्रतिबिंब"
+          "name": "शांत चिंतन"
         },
         {
           "lang": "th-TH",
-          "name": "การสะท้อนที่เงียบสงบ"
+          "name": "การใคร่ครวญอย่างสงบ"
         },
         {
           "lang": "tr-TR",
-          "name": "sessiz yansıma"
+          "name": "sessiz düşünme"
         },
         {
           "lang": "pt-BR",
@@ -14200,7 +14200,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "refleksi yang tenang"
+          "name": "perenungan yang tenang"
         },
         {
           "lang": "fr-FR",
@@ -14219,7 +14219,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "đốt cháy ánh sáng"
+          "name": "ánh sáng rực cháy"
         },
         {
           "lang": "zh-CN",
@@ -14356,7 +14356,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "потерял направление"
+          "name": "потеря направления"
         },
         {
           "lang": "vi-VN",
@@ -14368,7 +14368,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "खोई हुई दिशा"
+          "name": "दिशा का खो जाना"
         },
         {
           "lang": "th-TH",
@@ -14384,7 +14384,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "die Richtung verloren"
+          "name": "Orientierungsverlust"
         },
         {
           "lang": "id-ID",
@@ -14466,7 +14466,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ย้ายทราย"
+          "name": "ทรายที่เคลื่อนตัว"
         },
         {
           "lang": "tr-TR",
@@ -14478,7 +14478,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Sand bewegen"
+          "name": "sich bewegender Sand"
         },
         {
           "lang": "id-ID",
@@ -14509,7 +14509,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बाहरी घाव"
+          "name": "खुला घाव"
         },
         {
           "lang": "th-TH",
@@ -14791,7 +14791,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "रहस्यमयी आत्मा"
+          "name": "अँधेरा दिल"
         },
         {
           "lang": "th-TH",
@@ -14815,7 +14815,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "coeur sombre"
+          "name": "cœur sombre"
         }
       ]
     },
@@ -14834,7 +14834,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "空头支票"
+          "name": "空洞的承诺"
         },
         {
           "lang": "hi-IN",
@@ -14967,11 +14967,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "поток воздуха"
+          "name": "движущийся воздух"
         },
         {
           "lang": "vi-VN",
-          "name": "không khí chảy"
+          "name": "luồng không khí đang chuyển động"
         },
         {
           "lang": "zh-CN",
@@ -15003,7 +15003,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "air qui coule"
+          "name": "air en mouvement"
         }
       ]
     },
@@ -15018,7 +15018,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "nghỉ ngơi vĩnh viễn"
+          "name": "sự an nghỉ vĩnh hằng"
         },
         {
           "lang": "zh-CN",
@@ -15030,7 +15030,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "พักผ่อนชั่วนิรันดร์"
+          "name": "การพักสงบชั่วนิรันดร์"
         },
         {
           "lang": "tr-TR",
@@ -15057,7 +15057,7 @@
     {
       "id": 320,
       "name": "soft voice",
-      "transcription": "[sɔːft vɔɪs]",
+      "transcription": "[sɒft vɔɪs]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -15238,7 +15238,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "son silencieux"
+          "name": "son faible"
         }
       ]
     },
