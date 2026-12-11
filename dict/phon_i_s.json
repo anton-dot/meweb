@@ -498,61 +498,61 @@
     },
     {
       "id": 0,
-      "name": "ski",
-      "transcription": "[skiː]",
+      "name": "brick",
+      "transcription": "[brɪk]",
       "nameA": "",
-      "image": "/img/dict/sports/ski.png",
+      "image": "/img/dict/home/brick.png",
       "bg": "transparent",
       "nameAnswer": "",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Кататься на лыжах",
+          "name": "Кирпич",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Trượt tuyết",
+          "name": "Gạch",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "滑雪",
+          "name": "砖",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "स्की",
+          "name": "ईंट",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "สกี",
+          "name": "อิฐ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Kayak",
+          "name": "Tuğla",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Esquiar",
+          "name": "Tijolo",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Ski",
+          "name": "Ziegel",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Ski",
+          "name": "Batu bata",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Skier",
+          "name": "Brique",
           "nameA": ""
         }
       ],
