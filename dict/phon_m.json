@@ -158,7 +158,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Ảo thuật"
+          "name": "Phép thuật"
         },
         {
           "lang": "zh-CN",
@@ -278,7 +278,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Haupt"
+          "name": "Haupt-"
         },
         {
           "lang": "id-ID",
@@ -494,7 +494,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Đánh dấu"
+          "name": "Dấu"
         },
         {
           "lang": "zh-CN",
@@ -922,43 +922,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Измерять"
+          "name": "Мера"
         },
         {
           "lang": "vi-VN",
-          "name": "Đo lường"
+          "name": "Biện pháp"
         },
         {
           "lang": "zh-CN",
-          "name": "测量"
+          "name": "措施"
         },
         {
           "lang": "hi-IN",
-          "name": "मापना"
+          "name": "उपाय"
         },
         {
           "lang": "th-TH",
-          "name": "วัด"
+          "name": "มาตรการ"
         },
         {
           "lang": "tr-TR",
-          "name": "Ölçmek"
+          "name": "Önlem"
         },
         {
           "lang": "pt-BR",
-          "name": "Medir"
+          "name": "Medida"
         },
         {
           "lang": "de-DE",
-          "name": "Messen"
+          "name": "Maßnahme"
         },
         {
           "lang": "id-ID",
-          "name": "Mengukur"
+          "name": "Tindakan"
         },
         {
           "lang": "fr-FR",
-          "name": "Mesurer"
+          "name": "Mesure"
         }
       ]
     },
@@ -1046,7 +1046,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Medizin"
+          "name": "Medikament"
         },
         {
           "lang": "id-ID",
@@ -1786,43 +1786,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Смешивать"
+          "name": "Смесь"
         },
         {
           "lang": "vi-VN",
-          "name": "Trộn"
+          "name": "Hỗn hợp"
         },
         {
           "lang": "zh-CN",
-          "name": "混合"
+          "name": "混合物"
         },
         {
           "lang": "hi-IN",
-          "name": "मिलाना"
+          "name": "मिश्रण"
         },
         {
           "lang": "th-TH",
-          "name": "ผสม"
+          "name": "ส่วนผสม"
         },
         {
           "lang": "tr-TR",
-          "name": "Karıştırmak"
+          "name": "Karışım"
         },
         {
           "lang": "pt-BR",
-          "name": "Misturar"
+          "name": "Mistura"
         },
         {
           "lang": "de-DE",
-          "name": "Mischen"
+          "name": "Mischung"
         },
         {
           "lang": "id-ID",
-          "name": "Mencampur"
+          "name": "Campuran"
         },
         {
           "lang": "fr-FR",
-          "name": "Mélanger"
+          "name": "Mélange"
         }
       ]
     },
@@ -2650,11 +2650,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Двигаться"
+          "name": "Движение"
         },
         {
           "lang": "vi-VN",
-          "name": "Di chuyển"
+          "name": "Sự di chuyển"
         },
         {
           "lang": "zh-CN",
@@ -2662,37 +2662,37 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हिलना"
+          "name": "गति"
         },
         {
           "lang": "th-TH",
-          "name": "เคลื่อนไหว"
+          "name": "การเคลื่อนไหว"
         },
         {
           "lang": "tr-TR",
-          "name": "Hareket etmek"
+          "name": "Hareket"
         },
         {
           "lang": "pt-BR",
-          "name": "Mover"
+          "name": "Movimento"
         },
         {
           "lang": "de-DE",
-          "name": "Bewegen"
+          "name": "Bewegung"
         },
         {
           "lang": "id-ID",
-          "name": "Bergerak"
+          "name": "Gerakan"
         },
         {
           "lang": "fr-FR",
-          "name": "Bouger"
+          "name": "Mouvement"
         }
       ]
     },
     {
       "id": 55,
-      "name": "mr",
+      "name": "Mr",
       "transcription": "[ˈmɪstər]",
       "image": " ",
       "translates": [
@@ -2740,7 +2740,7 @@
     },
     {
       "id": 56,
-      "name": "mrs",
+      "name": "Mrs",
       "transcription": "[ˈmɪsɪz]",
       "image": " ",
       "translates": [
@@ -2850,7 +2850,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "杯子"
+          "name": "马克杯"
         },
         {
           "lang": "hi-IN",
@@ -3578,7 +3578,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "คอลัมน์"
+          "name": "เสา"
         },
         {
           "lang": "tr-TR",
@@ -3594,7 +3594,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Kolom"
+          "name": "Tiang"
         },
         {
           "lang": "fr-FR",

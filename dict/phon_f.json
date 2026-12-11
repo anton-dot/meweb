@@ -205,7 +205,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "公平",
+          "name": "集市",
           "nameA": ""
         },
         {
@@ -256,12 +256,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Падать",
+          "name": "Падение",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Ngã",
+          "name": "Cú ngã",
           "nameA": ""
         },
         {
@@ -271,27 +271,27 @@
         },
         {
           "lang": "hi-IN",
-          "name": "गिरना",
+          "name": "गिरावट",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ตก",
+          "name": "การล้ม",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Düşmek",
+          "name": "Düşüş",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Cair",
+          "name": "Queda",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Fallen",
+          "name": "Sturz",
           "nameA": ""
         },
         {
@@ -301,7 +301,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Tomber",
+          "name": "Chute",
           "nameA": ""
         }
       ]
@@ -540,7 +540,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Pertanian",
+          "name": "Peternakan",
           "nameA": ""
         },
         {
@@ -779,7 +779,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Lieblings",
+          "name": "Favorit",
           "nameA": ""
         },
         {
@@ -1298,12 +1298,12 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Đánh nhau",
+          "name": "Cuộc đánh nhau",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "打架",
+          "name": "打斗",
           "nameA": ""
         },
         {
@@ -1313,7 +1313,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ต่อสู้",
+          "name": "การต่อสู้",
           "nameA": ""
         },
         {
@@ -1323,7 +1323,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Luta",
+          "name": "Briga",
           "nameA": ""
         },
         {
@@ -1333,12 +1333,12 @@
         },
         {
           "lang": "id-ID",
-          "name": "Pertarungan",
+          "name": "Perkelahian",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Combat",
+          "name": "Bagarre",
           "nameA": ""
         }
       ]
@@ -1430,7 +1430,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "पंख",
+          "name": "मछली का पंख",
           "nameA": ""
         },
         {
@@ -2696,12 +2696,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Течь",
+          "name": "Поток",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Chảy",
+          "name": "Dòng chảy",
           "nameA": ""
         },
         {
@@ -2711,37 +2711,37 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बहना",
+          "name": "प्रवाह",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ไหล",
+          "name": "การไหล",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Akmak",
+          "name": "Akış",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Fluir",
+          "name": "Fluxo",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Fließen",
+          "name": "Fluss",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Mengalir",
+          "name": "Aliran",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Couler",
+          "name": "Flux",
           "nameA": ""
         }
       ]
@@ -3809,7 +3809,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "भ्रूभंग",
+          "name": "भौंहें चढ़ाना",
           "nameA": ""
         },
         {
@@ -3824,7 +3824,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Franzir",
+          "name": "Franzir a testa",
           "nameA": ""
         },
         {
@@ -3839,7 +3839,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Froncer",
+          "name": "Froncer les sourcils",
           "nameA": ""
         }
       ]
@@ -4602,7 +4602,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कफ",
+          "name": "आस्तीन का किनारा",
           "nameA": ""
         },
         {
@@ -4627,7 +4627,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Lengan baju",
+          "name": "Manset",
           "nameA": ""
         },
         {
@@ -4831,37 +4831,37 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Смеяться",
+          "name": "Смех",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Cười",
+          "name": "Tiếng cười",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "笑",
+          "name": "笑声",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "हँसना",
+          "name": "हँसी",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "หัวเราะ",
+          "name": "เสียงหัวเราะ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Gülmek",
+          "name": "Kahkaha",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Rir",
+          "name": "Riso",
           "nameA": ""
         },
         {
@@ -4871,7 +4871,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Tertawa",
+          "name": "Tawa",
           "nameA": ""
         },
         {

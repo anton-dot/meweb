@@ -393,7 +393,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "लटकना",
+          "name": "लटकाना",
           "nameA": ""
         },
         {
@@ -515,7 +515,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कठिन",
+          "name": "सख्त",
           "nameA": ""
         },
         {
@@ -637,7 +637,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "नफरत",
+          "name": "नफ़रत करना",
           "nameA": ""
         },
         {
@@ -647,7 +647,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Nefret",
+          "name": "Nefret etmek",
           "nameA": ""
         },
         {
@@ -1150,7 +1150,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Pagar",
+          "name": "Pagar tanaman",
           "nameA": ""
         },
         {
@@ -1857,7 +1857,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "पकड़",
+          "name": "पकड़ना",
           "nameA": ""
         },
         {
@@ -2025,7 +2025,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Пустой",
+          "name": "Полый",
           "nameA": ""
         },
         {
@@ -2050,7 +2050,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Boş",
+          "name": "İçi boş",
           "nameA": ""
         },
         {
@@ -2330,12 +2330,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Надеяться",
+          "name": "Надежда",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Hy vọng",
+          "name": "Niềm hy vọng",
           "nameA": ""
         },
         {
@@ -2350,7 +2350,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "หวัง",
+          "name": "ความหวัง",
           "nameA": ""
         },
         {
@@ -3016,7 +3016,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "जल्दी करो",
+          "name": "जल्दी करना",
           "nameA": ""
         },
         {
@@ -3026,27 +3026,27 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Acele",
+          "name": "Acele etmek",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Apresse-se",
+          "name": "Apressar-se",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Beeilen",
+          "name": "Sich beeilen",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Cepat",
+          "name": "Bergegas",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Dépêcher",
+          "name": "Se dépêcher",
           "nameA": ""
         }
       ]
@@ -3062,32 +3062,32 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Болеть",
+          "name": "Причинять боль",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Đau",
+          "name": "Làm đau",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "伤害",
+          "name": "弄疼",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "चोट",
+          "name": "दर्द पहुँचाना",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "เจ็บ",
+          "name": "ทำให้เจ็บ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Acı",
+          "name": "Acıtmak",
           "nameA": ""
         },
         {
@@ -3097,17 +3097,17 @@
         },
         {
           "lang": "de-DE",
-          "name": "Verletzen",
+          "name": "Wehtun",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Sakit",
+          "name": "Menyakiti",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Blesser",
+          "name": "Faire mal",
           "nameA": ""
         }
       ]

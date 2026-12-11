@@ -271,7 +271,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बलूत",
+          "name": "बलूत का पेड़",
           "nameA": ""
         },
         {
@@ -627,7 +627,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Sở hữu",
+          "name": "Riêng",
           "nameA": ""
         },
         {
@@ -805,52 +805,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Складывать",
+          "name": "Складка",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Gấp",
+          "name": "Nếp gấp",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "折叠",
+          "name": "褶皱",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "तह करना",
+          "name": "तह",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "พับ",
+          "name": "รอยพับ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Katlamak",
+          "name": "Kat",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Dobrar",
+          "name": "Dobra",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Falten",
+          "name": "Falte",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Melipat",
+          "name": "Lipatan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Plier",
+          "name": "Pli",
           "nameA": ""
         }
       ]
@@ -1237,7 +1237,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Hy vọng",
+          "name": "Niềm hy vọng",
           "nameA": ""
         },
         {

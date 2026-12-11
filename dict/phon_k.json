@@ -500,52 +500,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Добрый",
+          "name": "Вид, разновидность",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Tử tế",
+          "name": "Loại",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "善良",
+          "name": "种类",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "दयालु",
+          "name": "प्रकार",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ใจดี",
+          "name": "ชนิด",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Nazik",
+          "name": "Tür",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Gentil",
+          "name": "Tipo",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Freundlich",
+          "name": "Art",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Baik hati",
+          "name": "Jenis",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Gentil",
+          "name": "Type",
           "nameA": ""
         }
       ]
@@ -927,52 +927,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Звонить",
+          "name": "Телефонный звонок",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Gọi",
+          "name": "Cuộc gọi",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "打电话",
+          "name": "电话",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "कॉल",
+          "name": "फ़ोन कॉल",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "โทร",
+          "name": "การโทร",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Aramak",
+          "name": "Telefon araması",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Chamar",
+          "name": "Ligação telefônica",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Anrufen",
+          "name": "Anruf",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Menelepon",
+          "name": "Panggilan telepon",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Appeler",
+          "name": "Appel téléphonique",
           "nameA": ""
         }
       ]
@@ -1613,7 +1613,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "महल",
+          "name": "किला",
           "nameA": ""
         },
         {
@@ -2360,7 +2360,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Penhasc",
+          "name": "Penhasco",
           "nameA": ""
         },
         {
@@ -2505,7 +2505,7 @@
     {
       "id": 0,
       "name": "close",
-      "transcription": "[kloʊs]",
+      "transcription": "[kloʊz]",
       "nameA": "",
       "image": " ",
       "bg": "transparent",
@@ -3550,52 +3550,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Копировать",
+          "name": "Копия",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Sao chép",
+          "name": "Bản sao",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "复制",
+          "name": "副本",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "कॉपी",
+          "name": "प्रतिलिपि",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "คัดลอก",
+          "name": "สำเนา",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Kopyalamak",
+          "name": "Kopya",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Copiar",
+          "name": "Cópia",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Kopieren",
+          "name": "Kopie",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Menyalin",
+          "name": "Salinan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Copier",
+          "name": "Copie",
           "nameA": ""
         }
       ]
@@ -3870,7 +3870,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "गिनती",
+          "name": "गिनना",
           "nameA": ""
         },
         {

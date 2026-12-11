@@ -525,7 +525,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Pencer",
+          "name": "Pençe",
           "nameA": ""
         },
         {
@@ -657,7 +657,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Falke",
+          "name": "Habicht",
           "nameA": ""
         },
         {
@@ -667,7 +667,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Faucon",
+          "name": "Épervier",
           "nameA": ""
         }
       ]
@@ -866,37 +866,37 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Зевать",
+          "name": "Зевок",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Ngáp",
+          "name": "Cái ngáp",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "打哈欠",
+          "name": "哈欠",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "जम्हाई लेना",
+          "name": "जम्हाई",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "หาว",
+          "name": "การหาว",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Esnemek",
+          "name": "Esneme",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Bocejar",
+          "name": "Bocejo",
           "nameA": ""
         },
         {
@@ -906,12 +906,12 @@
         },
         {
           "lang": "id-ID",
-          "name": "Menguap",
+          "name": "Kuapan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Bâiller",
+          "name": "Bâillement",
           "nameA": ""
         }
       ]
@@ -1537,12 +1537,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Разговаривать",
+          "name": "Разговор",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Nói chuyện",
+          "name": "Cuộc trò chuyện",
           "nameA": ""
         },
         {
@@ -1552,37 +1552,37 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बात करना",
+          "name": "बातचीत",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "พูดคุย",
+          "name": "การสนทนา",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Konuşmak",
+          "name": "Konuşma",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Conversar",
+          "name": "Conversa",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Sprechen",
+          "name": "Gespräch",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Berbicara",
+          "name": "Percakapan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Parler",
+          "name": "Conversation",
           "nameA": ""
         }
       ]

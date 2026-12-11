@@ -164,7 +164,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Geléia",
+          "name": "Geleia",
           "nameA": ""
         },
         {
@@ -266,7 +266,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "下巴",
+          "name": "下颌",
           "nameA": ""
         },
         {
@@ -469,7 +469,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Jóia",
+          "name": "Joia",
           "nameA": ""
         },
         {
@@ -713,7 +713,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Juntar",
+          "name": "Juntar-se",
           "nameA": ""
         },
         {
@@ -988,52 +988,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Прыгать",
+          "name": "Прыжок",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Nhảy",
+          "name": "Cú nhảy",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "跳",
+          "name": "跳跃",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "कूदना",
+          "name": "छलाँग",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "กระโดด",
+          "name": "การกระโดด",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Zıplamak",
+          "name": "Sıçrayış",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Pular",
+          "name": "Salto",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Springen",
+          "name": "Sprung",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Melompat",
+          "name": "Lompatan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Sauter",
+          "name": "Saut",
           "nameA": ""
         }
       ]
@@ -1293,47 +1293,47 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Общий",
+          "name": "Генерал",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Chung",
+          "name": "Vị tướng",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "一般",
+          "name": "将军",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "सामान्य",
+          "name": "जनरल",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ทั่วไป",
+          "name": "นายพล",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Genel",
+          "name": "General",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Geral",
+          "name": "General",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Allgemein",
+          "name": "General",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Umum",
+          "name": "Jenderal",
           "nameA": ""
         },
         {
@@ -1516,7 +1516,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Pria",
+          "name": "Pria terhormat",
           "nameA": ""
         },
         {
@@ -1552,7 +1552,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "विशाल",
+          "name": "दैत्य",
           "nameA": ""
         },
         {

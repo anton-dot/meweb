@@ -364,7 +364,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Yêu tinh"
+          "name": "Chú lùn"
         },
         {
           "lang": "zh-CN",
@@ -764,7 +764,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Móng tay"
+          "name": "Đinh"
         },
         {
           "lang": "zh-CN",
@@ -1160,11 +1160,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Нуждаться"
+          "name": "Потребность"
         },
         {
           "lang": "vi-VN",
-          "name": "Cần"
+          "name": "Nhu cầu"
         },
         {
           "lang": "zh-CN",
@@ -1176,7 +1176,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ต้องการ"
+          "name": "ความต้องการ"
         },
         {
           "lang": "tr-TR",
@@ -1184,15 +1184,15 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Precisar"
+          "name": "Necessidade"
         },
         {
           "lang": "de-DE",
-          "name": "Brauchen"
+          "name": "Bedarf"
         },
         {
           "lang": "id-ID",
-          "name": "Butuh"
+          "name": "Kebutuhan"
         },
         {
           "lang": "fr-FR",
@@ -1292,7 +1292,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Keponakan"
+          "name": "Keponakan laki-laki"
         },
         {
           "lang": "fr-FR",
@@ -1326,11 +1326,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "ประสาท"
+          "name": "วิตกกังวล"
         },
         {
           "lang": "tr-TR",
-          "name": "Sinirli"
+          "name": "Gergin"
         },
         {
           "lang": "pt-BR",
@@ -1642,7 +1642,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Keponakan"
+          "name": "Keponakan perempuan"
         },
         {
           "lang": "fr-FR",
@@ -1668,11 +1668,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "睡衣"
+          "name": "睡裙"
         },
         {
           "lang": "hi-IN",
-          "name": "रात का पोशाक"
+          "name": "रात की पोशाक"
         },
         {
           "lang": "th-TH",
@@ -1872,7 +1872,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "शोरगुल"
+          "name": "शोरगुल वाला"
         },
         {
           "lang": "th-TH",
@@ -2010,15 +2010,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Заметить"
+          "name": "Уведомление"
         },
         {
           "lang": "vi-VN",
-          "name": "Chú ý"
+          "name": "Thông báo"
         },
         {
           "lang": "zh-CN",
-          "name": "注意"
+          "name": "通知"
         },
         {
           "lang": "hi-IN",
@@ -2026,27 +2026,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "สังเกต"
+          "name": "ประกาศ"
         },
         {
           "lang": "tr-TR",
-          "name": "Fark etmek"
+          "name": "Bildirim"
         },
         {
           "lang": "pt-BR",
-          "name": "Notar"
+          "name": "Aviso"
         },
         {
           "lang": "de-DE",
-          "name": "Bemerken"
+          "name": "Mitteilung"
         },
         {
           "lang": "id-ID",
-          "name": "Memperhatikan"
+          "name": "Pemberitahuan"
         },
         {
           "lang": "fr-FR",
-          "name": "Remarquer"
+          "name": "Avis"
         }
       ]
     },
@@ -2180,7 +2180,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Fındık"
+          "name": "Sert kabuklu yemiş"
         },
         {
           "lang": "pt-BR",
@@ -2260,15 +2260,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Стучать"
+          "name": "Стук"
         },
         {
           "lang": "vi-VN",
-          "name": "Gõ"
+          "name": "Tiếng gõ"
         },
         {
           "lang": "zh-CN",
-          "name": "敲"
+          "name": "敲击声"
         },
         {
           "lang": "hi-IN",
@@ -2276,15 +2276,15 @@
         },
         {
           "lang": "th-TH",
-          "name": "เคาะ"
+          "name": "เสียงเคาะ"
         },
         {
           "lang": "tr-TR",
-          "name": "Vurmak"
+          "name": "Vuruş sesi"
         },
         {
           "lang": "pt-BR",
-          "name": "Bater"
+          "name": "Batida"
         },
         {
           "lang": "de-DE",
@@ -2292,11 +2292,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "Mengetuk"
+          "name": "Ketukan"
         },
         {
           "lang": "fr-FR",
-          "name": "Frapper"
+          "name": "Coup frappé"
         }
       ]
     },

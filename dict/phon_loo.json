@@ -158,7 +158,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Nở hoa"
+          "name": "Sự nở hoa"
         },
         {
           "lang": "zh-CN",
@@ -166,27 +166,27 @@
         },
         {
           "lang": "hi-IN",
-          "name": "खिलना"
+          "name": "पुष्पन"
         },
         {
           "lang": "th-TH",
-          "name": "เบ่งบาน"
+          "name": "การเบ่งบาน"
         },
         {
           "lang": "tr-TR",
-          "name": "Çiçek açmak"
+          "name": "Çiçeklenme"
         },
         {
           "lang": "pt-BR",
-          "name": "Florescer"
+          "name": "Floração"
         },
         {
           "lang": "de-DE",
-          "name": "Blühen"
+          "name": "Blüte"
         },
         {
           "lang": "id-ID",
-          "name": "Mekar"
+          "name": "Pembungaan"
         },
         {
           "lang": "fr-FR",
@@ -778,11 +778,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Двигаться"
+          "name": "Движение"
         },
         {
           "lang": "vi-VN",
-          "name": "Di chuyển"
+          "name": "Sự di chuyển"
         },
         {
           "lang": "zh-CN",
@@ -790,31 +790,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "हिलना"
+          "name": "गति"
         },
         {
           "lang": "th-TH",
-          "name": "เคลื่อนไหว"
+          "name": "การเคลื่อนไหว"
         },
         {
           "lang": "tr-TR",
-          "name": "Hareket etmek"
+          "name": "Hareket"
         },
         {
           "lang": "pt-BR",
-          "name": "Mover"
+          "name": "Movimento"
         },
         {
           "lang": "de-DE",
-          "name": "Bewegen"
+          "name": "Bewegung"
         },
         {
           "lang": "id-ID",
-          "name": "Bergerak"
+          "name": "Gerakan"
         },
         {
           "lang": "fr-FR",
-          "name": "Bouger"
+          "name": "Mouvement"
         }
       ]
     },
@@ -1086,7 +1086,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Boyunca"
+          "name": "İçinden"
         },
         {
           "lang": "pt-BR",
@@ -1234,7 +1234,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Pára-quedas"
+          "name": "Paraquedas"
         },
         {
           "lang": "de-DE",
@@ -1334,11 +1334,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "Pflaume"
+          "name": "Trockenpflaume"
         },
         {
           "lang": "id-ID",
-          "name": "Prune"
+          "name": "Plum kering"
         },
         {
           "lang": "fr-FR",
@@ -1414,7 +1414,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "खरोंच"
+          "name": "नील"
         },
         {
           "lang": "th-TH",

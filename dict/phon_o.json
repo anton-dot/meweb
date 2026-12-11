@@ -866,52 +866,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Смотреть",
+          "name": "Наручные часы",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Xem",
+          "name": "Đồng hồ đeo tay",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "观看",
+          "name": "手表",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "देखना",
+          "name": "कलाई घड़ी",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ดู",
+          "name": "นาฬิกาข้อมือ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "İzlemek",
+          "name": "Kol saati",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Assistir",
+          "name": "Relógio de pulso",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Schauen",
+          "name": "Armbanduhr",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Menonton",
+          "name": "Jam tangan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Regarder",
+          "name": "Montre",
           "nameA": ""
         }
       ]
@@ -1049,12 +1049,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Ссориться",
+          "name": "Ссора",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Cãi nhau",
+          "name": "Cuộc cãi vã",
           "nameA": ""
         },
         {
@@ -1064,37 +1064,37 @@
         },
         {
           "lang": "hi-IN",
-          "name": "झगड़ना",
+          "name": "झगड़ा",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ทะเลาะ",
+          "name": "การทะเลาะ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Tartışmak",
+          "name": "Tartışma",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Brigar",
+          "name": "Briga",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Sich streiten",
+          "name": "Streit",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Bertengkar",
+          "name": "Pertengkaran",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Se disputer",
+          "name": "Dispute",
           "nameA": ""
         }
       ]
@@ -1115,7 +1115,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Bí đao",
+          "name": "Môn squash",
           "nameA": ""
         },
         {
@@ -1140,7 +1140,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "Abóbora",
+          "name": "Squash",
           "nameA": ""
         },
         {

@@ -134,52 +134,52 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Бороться",
+          "name": "Драка",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Chiến đấu",
+          "name": "Cuộc đánh nhau",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "战斗",
+          "name": "打斗",
           "nameA": ""
         },
         {
           "lang": "hi-IN",
-          "name": "लड़ना",
+          "name": "लड़ाई",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ต่อสู้",
+          "name": "การต่อสู้",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Dövüşmek",
+          "name": "Kavga",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Lutar",
+          "name": "Briga",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Kämpfen",
+          "name": "Kampf",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Bertarung",
+          "name": "Perkelahian",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Combattre",
+          "name": "Bagarre",
           "nameA": ""
         }
       ]
@@ -688,7 +688,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Thở dài",
+          "name": "Tiếng thở dài",
           "nameA": ""
         },
         {
@@ -703,7 +703,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ถอนหายใจ",
+          "name": "เสียงถอนหายใจ",
           "nameA": ""
         },
         {
@@ -723,7 +723,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Menghela napas",
+          "name": "Desahan",
           "nameA": ""
         },
         {
@@ -1232,12 +1232,12 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Пробовать",
+          "name": "Попытка",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Thử",
+          "name": "Lần thử",
           "nameA": ""
         },
         {
@@ -1247,37 +1247,37 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कोशिश करना",
+          "name": "कोशिश",
           "nameA": ""
         },
         {
           "lang": "th-TH",
-          "name": "ลอง",
+          "name": "ความพยายาม",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Denemek",
+          "name": "Deneme",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Tentar",
+          "name": "Tentativa",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Versuchen",
+          "name": "Versuch",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Mencoba",
+          "name": "Percobaan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Essayer",
+          "name": "Tentative",
           "nameA": ""
         }
       ]
@@ -1674,7 +1674,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "खोज",
+          "name": "ढूँढ़ना",
           "nameA": ""
         },
         {
@@ -2391,17 +2391,17 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Ездить",
+          "name": "Поездка",
           "nameA": ""
         },
         {
           "lang": "vi-VN",
-          "name": "Đi xe",
+          "name": "Chuyến đi",
           "nameA": ""
         },
         {
           "lang": "zh-CN",
-          "name": "骑",
+          "name": "乘车旅行",
           "nameA": ""
         },
         {
@@ -2411,32 +2411,32 @@
         },
         {
           "lang": "th-TH",
-          "name": "ขี่",
+          "name": "การเดินทางโดยรถ",
           "nameA": ""
         },
         {
           "lang": "tr-TR",
-          "name": "Binmek",
+          "name": "Yolculuk",
           "nameA": ""
         },
         {
           "lang": "pt-BR",
-          "name": "Andar",
+          "name": "Passeio",
           "nameA": ""
         },
         {
           "lang": "de-DE",
-          "name": "Reiten",
+          "name": "Fahrt",
           "nameA": ""
         },
         {
           "lang": "id-ID",
-          "name": "Mengendarai",
+          "name": "Perjalanan",
           "nameA": ""
         },
         {
           "lang": "fr-FR",
-          "name": "Rouler",
+          "name": "Trajet",
           "nameA": ""
         }
       ]

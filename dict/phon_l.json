@@ -442,7 +442,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Дорожка"
+          "name": "Полоса движения"
         },
         {
           "lang": "vi-VN",
@@ -450,11 +450,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "小路"
+          "name": "车道"
         },
         {
           "lang": "hi-IN",
-          "name": "गली"
+          "name": "लेन"
         },
         {
           "lang": "th-TH",
@@ -682,31 +682,31 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Смеяться"
+          "name": "Смех"
         },
         {
           "lang": "vi-VN",
-          "name": "Cười"
+          "name": "Tiếng cười"
         },
         {
           "lang": "zh-CN",
-          "name": "笑"
+          "name": "笑声"
         },
         {
           "lang": "hi-IN",
-          "name": "हँसना"
+          "name": "हँसी"
         },
         {
           "lang": "th-TH",
-          "name": "หัวเราะ"
+          "name": "เสียงหัวเราะ"
         },
         {
           "lang": "tr-TR",
-          "name": "Gülmek"
+          "name": "Kahkaha"
         },
         {
           "lang": "pt-BR",
-          "name": "Rir"
+          "name": "Riso"
         },
         {
           "lang": "de-DE",
@@ -714,7 +714,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Tertawa"
+          "name": "Tawa"
         },
         {
           "lang": "fr-FR",
@@ -1066,43 +1066,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Поднимать"
+          "name": "Лифт"
         },
         {
           "lang": "vi-VN",
-          "name": "Nâng lên"
+          "name": "Thang máy"
         },
         {
           "lang": "zh-CN",
-          "name": "举起"
+          "name": "电梯"
         },
         {
           "lang": "hi-IN",
-          "name": "उठाना"
+          "name": "लिफ्ट"
         },
         {
           "lang": "th-TH",
-          "name": "ยก"
+          "name": "ลิฟต์"
         },
         {
           "lang": "tr-TR",
-          "name": "Kaldırmak"
+          "name": "Asansör"
         },
         {
           "lang": "pt-BR",
-          "name": "Levantar"
+          "name": "Elevador"
         },
         {
           "lang": "de-DE",
-          "name": "Heben"
+          "name": "Aufzug"
         },
         {
           "lang": "id-ID",
-          "name": "Mengangkat"
+          "name": "Lift"
         },
         {
           "lang": "fr-FR",
-          "name": "Soulever"
+          "name": "Ascenseur"
         }
       ]
     },
@@ -1690,43 +1690,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Произносить по буквам"
+          "name": "Заклинание"
         },
         {
           "lang": "vi-VN",
-          "name": "Đánh vần"
+          "name": "Câu thần chú"
         },
         {
           "lang": "zh-CN",
-          "name": "拼写"
+          "name": "咒语"
         },
         {
           "lang": "hi-IN",
-          "name": "अक्षर बताना"
+          "name": "मंत्र"
         },
         {
           "lang": "th-TH",
-          "name": "สะกดคำ"
+          "name": "คาถา"
         },
         {
           "lang": "tr-TR",
-          "name": "Harf harf söylemek"
+          "name": "Büyü"
         },
         {
           "lang": "pt-BR",
-          "name": "Soletrar"
+          "name": "Feitiço"
         },
         {
           "lang": "de-DE",
-          "name": "Buchstabieren"
+          "name": "Zauberspruch"
         },
         {
           "lang": "id-ID",
-          "name": "Mengeja"
+          "name": "Mantra"
         },
         {
           "lang": "fr-FR",
-          "name": "Épeler"
+          "name": "Sortilège"
         }
       ]
     },
