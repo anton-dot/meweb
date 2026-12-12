@@ -170,7 +170,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "向导"
+          "name": "巫师"
         },
         {
           "lang": "hi-IN",
@@ -190,11 +190,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "Assistent"
+          "name": "Zauberer"
         },
         {
           "lang": "id-ID",
-          "name": "Wizard"
+          "name": "penyihir"
         },
         {
           "lang": "fr-FR",
@@ -303,7 +303,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "очаровывать"
+          "name": "накладывать чары"
         },
         {
           "lang": "vi-VN",
@@ -315,7 +315,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "एंचेंट"
+          "name": "जादू करना"
         },
         {
           "lang": "th-TH",
@@ -370,11 +370,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "küfür"
+          "name": "lanet"
         },
         {
           "lang": "pt-BR",
-          "name": "xingamento"
+          "name": "maldição"
         },
         {
           "lang": "de-DE",
@@ -382,7 +382,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "menyumpahi"
+          "name": "kutukan"
         },
         {
           "lang": "fr-FR",
@@ -393,7 +393,7 @@
     {
       "id": 8,
       "name": "potion",
-      "transcription": "[pəʊʃn]",
+      "transcription": "[ˈpəʊʃən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -401,7 +401,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Potion"
+          "name": "thuốc phép"
         },
         {
           "lang": "zh-CN",
@@ -413,7 +413,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ยา"
+          "name": "น้ำยาวิเศษ"
         },
         {
           "lang": "tr-TR",
@@ -429,7 +429,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "obat"
+          "name": "ramuan ajaib"
         },
         {
           "lang": "fr-FR",
@@ -495,11 +495,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "cuộn"
+          "name": "cuộn giấy"
         },
         {
           "lang": "zh-CN",
-          "name": "滚动"
+          "name": "卷轴"
         },
         {
           "lang": "hi-IN",
@@ -507,27 +507,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "การเลื่อน"
+          "name": "ม้วนคัมภีร์"
         },
         {
           "lang": "tr-TR",
-          "name": "taslak"
+          "name": "parşömen"
         },
         {
           "lang": "pt-BR",
-          "name": "Role"
+          "name": "pergaminho"
         },
         {
           "lang": "de-DE",
-          "name": "scrollen"
+          "name": "Schriftrolle"
         },
         {
           "lang": "id-ID",
-          "name": "menggulir"
+          "name": "gulungan naskah"
         },
         {
           "lang": "fr-FR",
-          "name": "rouleau"
+          "name": "parchemin"
         }
       ]
     },
@@ -581,7 +581,7 @@
     {
       "id": 12,
       "name": "grimoire",
-      "transcription": "[ɡriːmˈwɑːr]",
+      "transcription": "[ɡrɪmˈwɑː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -632,11 +632,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "палочка"
+          "name": "волшебная палочка"
         },
         {
           "lang": "vi-VN",
-          "name": "Đũa"
+          "name": "đũa phép"
         },
         {
           "lang": "zh-CN",
@@ -648,7 +648,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ไม้เรียว"
+          "name": "ไม้กายสิทธิ์"
         },
         {
           "lang": "tr-TR",
@@ -679,43 +679,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "персонал"
+          "name": "посох"
         },
         {
           "lang": "vi-VN",
-          "name": "nhân viên"
+          "name": "gậy phép"
         },
         {
           "lang": "zh-CN",
-          "name": "职员"
+          "name": "法杖"
         },
         {
           "lang": "hi-IN",
-          "name": "कर्मचारी"
+          "name": "जादुई दंड"
         },
         {
           "lang": "th-TH",
-          "name": "พนักงาน"
+          "name": "คทา"
         },
         {
           "lang": "tr-TR",
-          "name": "kadro"
+          "name": "asa"
         },
         {
           "lang": "pt-BR",
-          "name": "funcionários"
+          "name": "cajado"
         },
         {
           "lang": "de-DE",
-          "name": "Personal"
+          "name": "Zauberstab"
         },
         {
           "lang": "id-ID",
-          "name": "staf"
+          "name": "tongkat sihir"
         },
         {
           "lang": "fr-FR",
-          "name": "personnel"
+          "name": "bâton magique"
         }
       ]
     },
@@ -785,7 +785,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कवच"
+          "name": "ढाल"
         },
         {
           "lang": "th-TH",
@@ -852,7 +852,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "baja"
+          "name": "baju zirah"
         },
         {
           "lang": "fr-FR",
@@ -871,27 +871,27 @@
         },
         {
           "lang": "vi-VN",
-          "name": "lãnh đạo"
+          "name": "mũ giáp"
         },
         {
           "lang": "zh-CN",
-          "name": "舵"
+          "name": "头盔"
         },
         {
           "lang": "hi-IN",
-          "name": "पतला"
+          "name": "शिरस्त्राण"
         },
         {
           "lang": "th-TH",
-          "name": "หางเสือ"
+          "name": "หมวกเกราะ"
         },
         {
           "lang": "tr-TR",
-          "name": "dümen"
+          "name": "miğfer"
         },
         {
           "lang": "pt-BR",
-          "name": "leme"
+          "name": "elmo"
         },
         {
           "lang": "de-DE",
@@ -899,11 +899,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "kemudi"
+          "name": "helm"
         },
         {
           "lang": "fr-FR",
-          "name": "barre"
+          "name": "heaume"
         }
       ]
     },
@@ -1004,7 +1004,7 @@
     {
       "id": 21,
       "name": "crystal",
-      "transcription": "[krɪstl]",
+      "transcription": "[ˈkrɪstəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1102,11 +1102,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "силовой камень"
+          "name": "камень силы"
         },
         {
           "lang": "vi-VN",
-          "name": "đá quyền lực"
+          "name": "đá sức mạnh"
         },
         {
           "lang": "zh-CN",
@@ -1145,7 +1145,7 @@
     {
       "id": 24,
       "name": "portal",
-      "transcription": "[pɔːtl]",
+      "transcription": "[ˈpɔːtəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1153,15 +1153,15 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Cổng thông tin"
+          "name": "cổng dịch chuyển"
         },
         {
           "lang": "zh-CN",
-          "name": "门户网站"
+          "name": "传送门"
         },
         {
           "lang": "hi-IN",
-          "name": "बंदरगाह"
+          "name": "जादुई द्वार"
         },
         {
           "lang": "th-TH",
@@ -1196,7 +1196,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "вентиль"
+          "name": "ворота"
         },
         {
           "lang": "vi-VN",
@@ -1232,7 +1232,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "grille"
+          "name": "portail"
         }
       ]
     },
@@ -1294,11 +1294,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "kích thước"
+          "name": "chiều không gian"
         },
         {
           "lang": "zh-CN",
-          "name": "方面"
+          "name": "维度"
         },
         {
           "lang": "hi-IN",
@@ -1337,7 +1337,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "область"
+          "name": "царство"
         },
         {
           "lang": "vi-VN",
@@ -1443,7 +1443,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "साम्राज्य"
+          "name": "राज्य"
         },
         {
           "lang": "th-TH",
@@ -1510,7 +1510,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kerajaan"
+          "name": "kekaisaran"
         },
         {
           "lang": "fr-FR",
@@ -1662,7 +1662,7 @@
     {
       "id": 35,
       "name": "temple",
-      "transcription": "[templ]",
+      "transcription": "[ˈtempəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1901,7 +1901,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "речной"
+          "name": "река"
         },
         {
           "lang": "vi-VN",
@@ -1944,7 +1944,7 @@
     {
       "id": 41,
       "name": "ocean",
-      "transcription": "[əʊʃn]",
+      "transcription": "[ˈəʊʃən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1980,7 +1980,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "laut"
+          "name": "samudra"
         },
         {
           "lang": "fr-FR",
@@ -2046,7 +2046,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "ngôi sao"
+          "name": "những ngôi sao"
         },
         {
           "lang": "zh-CN",
@@ -2074,7 +2074,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "bintang"
+          "name": "bintang-bintang"
         },
         {
           "lang": "fr-FR",
@@ -2242,7 +2242,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "GALAXY"
+          "name": "आकाशगंगा"
         },
         {
           "lang": "th-TH",
@@ -2328,11 +2328,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Vô hiệu"
+          "name": "hư không"
         },
         {
           "lang": "zh-CN",
-          "name": "空白"
+          "name": "虚空"
         },
         {
           "lang": "hi-IN",
@@ -2340,11 +2340,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "โมฆะ"
+          "name": "ความว่างเปล่า"
         },
         {
           "lang": "tr-TR",
-          "name": "geçersiz"
+          "name": "boşluk"
         },
         {
           "lang": "pt-BR",
@@ -2450,7 +2450,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "lampu"
+          "name": "cahaya"
         },
         {
           "lang": "fr-FR",
@@ -2469,7 +2469,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "bóng tối"
+          "name": "cái bóng"
         },
         {
           "lang": "zh-CN",
@@ -2544,7 +2544,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "api"
+          "name": "nyala api"
         },
         {
           "lang": "fr-FR",
@@ -2704,11 +2704,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "trái đất"
+          "name": "đất"
         },
         {
           "lang": "zh-CN",
-          "name": "地球"
+          "name": "土"
         },
         {
           "lang": "hi-IN",
@@ -2716,7 +2716,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "โลก"
+          "name": "ดิน"
         },
         {
           "lang": "tr-TR",
@@ -2736,7 +2736,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "Terre"
+          "name": "terre"
         }
       ]
     },
@@ -2845,7 +2845,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "sấm sét"
+          "name": "sấm"
         },
         {
           "lang": "zh-CN",
@@ -2892,7 +2892,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Lightning"
+          "name": "tia chớp"
         },
         {
           "lang": "zh-CN",
@@ -2900,7 +2900,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बिजली चमकना"
+          "name": "बिजली की चमक"
         },
         {
           "lang": "th-TH",
@@ -2943,7 +2943,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "活力"
+          "name": "能量"
         },
         {
           "lang": "hi-IN",
@@ -2998,7 +2998,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "บังคับ"
+          "name": "แรง"
         },
         {
           "lang": "tr-TR",
@@ -3010,15 +3010,15 @@
         },
         {
           "lang": "de-DE",
-          "name": "Gewalt"
+          "name": "Kraft"
         },
         {
           "lang": "id-ID",
-          "name": "memaksa"
+          "name": "gaya"
         },
         {
           "lang": "fr-FR",
-          "name": "forcer"
+          "name": "force"
         }
       ]
     },
@@ -3033,7 +3033,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "quyền lực"
+          "name": "sức mạnh"
         },
         {
           "lang": "zh-CN",
@@ -3057,7 +3057,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Leistung"
+          "name": "Macht"
         },
         {
           "lang": "id-ID",
@@ -3315,7 +3315,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "mơ"
+          "name": "ước mơ"
         },
         {
           "lang": "zh-CN",
@@ -3327,7 +3327,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ฝัน"
+          "name": "ความฝัน"
         },
         {
           "lang": "tr-TR",
@@ -3335,7 +3335,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "sonhar"
+          "name": "sonho"
         },
         {
           "lang": "de-DE",
@@ -3370,7 +3370,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बुरा अनुभव"
+          "name": "दुःस्वप्न"
         },
         {
           "lang": "th-TH",
@@ -3405,11 +3405,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "надеяться"
+          "name": "надежда"
         },
         {
           "lang": "vi-VN",
-          "name": "mong"
+          "name": "hy vọng"
         },
         {
           "lang": "zh-CN",
@@ -3421,7 +3421,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "หวัง"
+          "name": "ความหวัง"
         },
         {
           "lang": "tr-TR",
@@ -3429,7 +3429,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "ter esperança"
+          "name": "esperança"
         },
         {
           "lang": "de-DE",
@@ -3460,7 +3460,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "害怕"
+          "name": "恐惧"
         },
         {
           "lang": "hi-IN",
@@ -3468,7 +3468,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "กลัว"
+          "name": "ความกลัว"
         },
         {
           "lang": "tr-TR",
@@ -3476,7 +3476,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "temer"
+          "name": "medo"
         },
         {
           "lang": "de-DE",
@@ -3484,7 +3484,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "takut"
+          "name": "ketakutan"
         },
         {
           "lang": "fr-FR",
@@ -3550,7 +3550,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "tôn kính"
+          "name": "danh dự"
         },
         {
           "lang": "zh-CN",
@@ -3562,7 +3562,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ให้เกียรติ"
+          "name": "เกียรติยศ"
         },
         {
           "lang": "tr-TR",
@@ -3578,7 +3578,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "menghormati"
+          "name": "kehormatan"
         },
         {
           "lang": "fr-FR",
@@ -3644,7 +3644,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "dũng cảm"
+          "name": "lòng dũng cảm"
         },
         {
           "lang": "zh-CN",
@@ -3676,7 +3676,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "valeur"
+          "name": "vaillance"
         }
       ]
     },
@@ -3887,7 +3887,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सामंत"
+          "name": "शूरवीर"
         },
         {
           "lang": "th-TH",
@@ -3973,7 +3973,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Kiểm lâm"
+          "name": "người tuần tra"
         },
         {
           "lang": "zh-CN",
@@ -3993,7 +3993,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "guarda-florestal"
+          "name": "patrulheiro"
         },
         {
           "lang": "de-DE",
@@ -4001,7 +4001,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Ranger"
+          "name": "penjaga hutan"
         },
         {
           "lang": "fr-FR",
@@ -4040,7 +4040,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "por conta própria"
+          "name": "ladino"
         },
         {
           "lang": "de-DE",
@@ -4110,7 +4110,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "опекун"
+          "name": "хранитель"
         },
         {
           "lang": "vi-VN",
@@ -4118,15 +4118,15 @@
         },
         {
           "lang": "zh-CN",
-          "name": "监护人"
+          "name": "守护者"
         },
         {
           "lang": "hi-IN",
-          "name": "अभिभावक"
+          "name": "रक्षक"
         },
         {
           "lang": "th-TH",
-          "name": "ผู้ปกครอง"
+          "name": "ผู้พิทักษ์"
         },
         {
           "lang": "tr-TR",
@@ -4142,11 +4142,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "wali"
+          "name": "penjaga"
         },
         {
           "lang": "fr-FR",
-          "name": "tuteur"
+          "name": "gardien"
         }
       ]
     },
@@ -4185,7 +4185,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Schutz"
+          "name": "Beschützer"
         },
         {
           "lang": "id-ID",
@@ -4200,7 +4200,7 @@
     {
       "id": 89,
       "name": "paladin",
-      "transcription": "[ˈpalədn]",
+      "transcription": "[ˈpælədɪn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4216,7 +4216,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "राजपूत"
+          "name": "पैलाडिन"
         },
         {
           "lang": "th-TH",
@@ -4224,7 +4224,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "şövalye"
+          "name": "paladin"
         },
         {
           "lang": "pt-BR",
@@ -4412,7 +4412,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "büyücü"
+          "name": "druid"
         },
         {
           "lang": "pt-BR",
@@ -4435,7 +4435,7 @@
     {
       "id": 94,
       "name": "necromancer",
-      "transcription": "[ˈnekrəʊmænsər]",
+      "transcription": "[ˈnekrəʊmænsə]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4459,7 +4459,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "büyücü"
+          "name": "nekromant"
         },
         {
           "lang": "pt-BR",
@@ -4471,7 +4471,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "ahli nujum"
+          "name": "ahli sihir arwah"
         },
         {
           "lang": "fr-FR",
@@ -4482,7 +4482,7 @@
     {
       "id": 95,
       "name": "summoner",
-      "transcription": "[ˈsəmənər]",
+      "transcription": "[ˈsʌmənə]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4576,7 +4576,7 @@
     {
       "id": 97,
       "name": "dragon",
-      "transcription": "[ˈdrægən]",
+      "transcription": "[ˈdræɡən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4592,7 +4592,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अजगर"
+          "name": "ड्रैगन"
         },
         {
           "lang": "th-TH",
@@ -4627,7 +4627,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "гигантский"
+          "name": "великан"
         },
         {
           "lang": "vi-VN",
@@ -4635,11 +4635,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "巨大的"
+          "name": "巨人"
         },
         {
           "lang": "hi-IN",
-          "name": "बहुत बड़ा"
+          "name": "दैत्याकार प्राणी"
         },
         {
           "lang": "th-TH",
@@ -4647,7 +4647,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "devasa"
+          "name": "dev"
         },
         {
           "lang": "pt-BR",
@@ -4686,7 +4686,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "ट्रोल करना"
+          "name": "ट्रॉल"
         },
         {
           "lang": "th-TH",
@@ -4764,7 +4764,7 @@
     {
       "id": 101,
       "name": "goblin",
-      "transcription": "[ˈɡɑːblɪn]",
+      "transcription": "[ˈɡɒblɪn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4780,11 +4780,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "भूत"
+          "name": "गॉब्लिन"
         },
         {
           "lang": "th-TH",
-          "name": "ผี"
+          "name": "ก็อบลิน"
         },
         {
           "lang": "tr-TR",
@@ -5097,43 +5097,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "древний"
+          "name": "древнее существо"
         },
         {
           "lang": "vi-VN",
-          "name": "cái cổ xưa"
+          "name": "thực thể cổ xưa"
         },
         {
           "lang": "zh-CN",
-          "name": "古代的"
+          "name": "远古存在"
         },
         {
           "lang": "hi-IN",
-          "name": "प्राचीन"
+          "name": "प्राचीन प्राणी"
         },
         {
           "lang": "th-TH",
-          "name": "อันโบราณ"
+          "name": "สิ่งมีชีวิตโบราณ"
         },
         {
           "lang": "tr-TR",
-          "name": "eski olan"
+          "name": "kadim varlık"
         },
         {
           "lang": "pt-BR",
-          "name": "antigo"
+          "name": "ser ancestral"
         },
         {
           "lang": "de-DE",
-          "name": "uralt"
+          "name": "uraltes Wesen"
         },
         {
           "lang": "id-ID",
-          "name": "yang kuno"
+          "name": "makhluk purba"
         },
         {
           "lang": "fr-FR",
-          "name": "ancien"
+          "name": "être ancien"
         }
       ]
     },
@@ -5199,15 +5199,15 @@
         },
         {
           "lang": "zh-CN",
-          "name": "选择的一个"
+          "name": "天选之人"
         },
         {
           "lang": "hi-IN",
-          "name": "एक को चुनें"
+          "name": "चुना हुआ व्यक्ति"
         },
         {
           "lang": "th-TH",
-          "name": "เลือกอันหนึ่ง"
+          "name": "ผู้ถูกเลือก"
         },
         {
           "lang": "tr-TR",
@@ -5234,7 +5234,7 @@
     {
       "id": 111,
       "name": "lost heir",
-      "transcription": "[lɔːst er]",
+      "transcription": "[lɒst eə]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5379,7 +5379,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "царевич"
+          "name": "принц"
         },
         {
           "lang": "vi-VN",
@@ -5422,11 +5422,11 @@
     {
       "id": 115,
       "name": "princess",
-      "transcription": "[prɪnˈses]",
+      "transcription": "[ˌprɪnˈses]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "княгиня"
+          "name": "принцесса"
         },
         {
           "lang": "vi-VN",
@@ -5614,39 +5614,39 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "генеральный"
+          "name": "генерал"
         },
         {
           "lang": "vi-VN",
-          "name": "tổng quan"
+          "name": "tướng quân"
         },
         {
           "lang": "zh-CN",
-          "name": "一般的"
+          "name": "将军"
         },
         {
           "lang": "hi-IN",
-          "name": "सामान्य"
+          "name": "जनरल"
         },
         {
           "lang": "th-TH",
-          "name": "ทั่วไป"
+          "name": "นายพล"
         },
         {
           "lang": "tr-TR",
-          "name": "genel"
+          "name": "general"
         },
         {
           "lang": "pt-BR",
-          "name": "em geral"
+          "name": "general"
         },
         {
           "lang": "de-DE",
-          "name": "allgemein"
+          "name": "General"
         },
         {
           "lang": "id-ID",
-          "name": "umum"
+          "name": "jenderal"
         },
         {
           "lang": "fr-FR",
@@ -5716,7 +5716,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "掌握"
+          "name": "大师"
         },
         {
           "lang": "hi-IN",
@@ -5740,7 +5740,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "menguasai"
+          "name": "ahli"
         },
         {
           "lang": "fr-FR",
@@ -6225,7 +6225,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "шалфей"
+          "name": "мудрец"
         },
         {
           "lang": "vi-VN",
@@ -6233,11 +6233,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "圣人"
+          "name": "贤者"
         },
         {
           "lang": "hi-IN",
-          "name": "समझदार"
+          "name": "ऋषि"
         },
         {
           "lang": "th-TH",
@@ -6245,7 +6245,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "adaçayı"
+          "name": "bilge"
         },
         {
           "lang": "pt-BR",
@@ -6253,11 +6253,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "Salbei"
+          "name": "Weiser"
         },
         {
           "lang": "id-ID",
-          "name": "sage"
+          "name": "orang bijak"
         },
         {
           "lang": "fr-FR",
@@ -6268,7 +6268,7 @@
     {
       "id": 133,
       "name": "seer",
-      "transcription": "[sɪr]",
+      "transcription": "[sɪə]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -6323,15 +6323,15 @@
         },
         {
           "lang": "vi-VN",
-          "name": "lời tiên tri"
+          "name": "nhà tiên tri"
         },
         {
           "lang": "zh-CN",
-          "name": "甲骨文"
+          "name": "神谕者"
         },
         {
           "lang": "hi-IN",
-          "name": "आकाशवाणी"
+          "name": "दैवज्ञ"
         },
         {
           "lang": "th-TH",
@@ -6339,7 +6339,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "kehanet"
+          "name": "kâhin"
         },
         {
           "lang": "pt-BR",
@@ -6460,27 +6460,27 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "порядок"
+          "name": "орден"
         },
         {
           "lang": "vi-VN",
-          "name": "đặt hàng"
+          "name": "hội"
         },
         {
           "lang": "zh-CN",
-          "name": "命令"
+          "name": "骑士团"
         },
         {
           "lang": "hi-IN",
-          "name": "आदेश"
+          "name": "संघ"
         },
         {
           "lang": "th-TH",
-          "name": "คำสั่ง"
+          "name": "ภาคี"
         },
         {
           "lang": "tr-TR",
-          "name": "emir"
+          "name": "tarikat"
         },
         {
           "lang": "pt-BR",
@@ -6488,15 +6488,15 @@
         },
         {
           "lang": "de-DE",
-          "name": "Befehl"
+          "name": "Orden"
         },
         {
           "lang": "id-ID",
-          "name": "memesan"
+          "name": "ordo"
         },
         {
           "lang": "fr-FR",
-          "name": "commande"
+          "name": "ordre"
         }
       ]
     },
@@ -6711,7 +6711,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "พยุหะ"
+          "name": "กองทหารลีเจียน"
         },
         {
           "lang": "tr-TR",
@@ -6809,7 +6809,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "rezistans"
+          "name": "direniş"
         },
         {
           "lang": "pt-BR",
@@ -6930,7 +6930,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "товарищество"
+          "name": "братство"
         },
         {
           "lang": "vi-VN",
@@ -6938,7 +6938,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "奖学金"
+          "name": "伙伴团体"
         },
         {
           "lang": "hi-IN",
@@ -6950,7 +6950,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "burs"
+          "name": "yoldaşlık"
         },
         {
           "lang": "pt-BR",
@@ -6973,7 +6973,7 @@
     {
       "id": 148,
       "name": "mission",
-      "transcription": "[mɪʃn]",
+      "transcription": "[ˈmɪʃən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7024,11 +7024,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "поиск"
+          "name": "квест (поиск)"
         },
         {
           "lang": "vi-VN",
-          "name": "nhiệm vụ"
+          "name": "cuộc tìm kiếm"
         },
         {
           "lang": "zh-CN",
@@ -7271,11 +7271,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "झगड़ा करना"
+          "name": "लड़ाई"
         },
         {
           "lang": "th-TH",
-          "name": "ต่อสู้"
+          "name": "การต่อสู้"
         },
         {
           "lang": "tr-TR",
@@ -7283,15 +7283,15 @@
         },
         {
           "lang": "pt-BR",
-          "name": "lutar"
+          "name": "luta"
         },
         {
           "lang": "de-DE",
-          "name": "kämpfen"
+          "name": "Kampf"
         },
         {
           "lang": "id-ID",
-          "name": "bertarung"
+          "name": "pertarungan"
         },
         {
           "lang": "fr-FR",
@@ -7451,15 +7451,15 @@
         },
         {
           "lang": "vi-VN",
-          "name": "đánh bại"
+          "name": "thất bại"
         },
         {
           "lang": "zh-CN",
-          "name": "击败"
+          "name": "失败"
         },
         {
           "lang": "hi-IN",
-          "name": "हराना"
+          "name": "पराजय"
         },
         {
           "lang": "th-TH",
@@ -7467,7 +7467,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "yenmek"
+          "name": "yenilgi"
         },
         {
           "lang": "pt-BR",
@@ -7475,11 +7475,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "Verlust"
+          "name": "Niederlage"
         },
         {
           "lang": "id-ID",
-          "name": "mengalahkan"
+          "name": "kekalahan"
         },
         {
           "lang": "fr-FR",
@@ -7545,7 +7545,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "tôn kính"
+          "name": "danh dự"
         },
         {
           "lang": "zh-CN",
@@ -7557,7 +7557,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ให้เกียรติ"
+          "name": "เกียรติยศ"
         },
         {
           "lang": "tr-TR",
@@ -7573,7 +7573,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "menghormati"
+          "name": "kehormatan"
         },
         {
           "lang": "fr-FR",
@@ -7827,11 +7827,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "nói dối"
+          "name": "lời nói dối"
         },
         {
           "lang": "zh-CN",
-          "name": "说谎"
+          "name": "谎言"
         },
         {
           "lang": "hi-IN",
@@ -7839,7 +7839,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "โกหก"
+          "name": "คำโกหก"
         },
         {
           "lang": "tr-TR",
@@ -7855,7 +7855,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "berbohong"
+          "name": "kebohongan"
         },
         {
           "lang": "fr-FR",
@@ -7882,7 +7882,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "गुप्त"
+          "name": "रहस्य"
         },
         {
           "lang": "th-TH",
@@ -7890,7 +7890,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "gizli"
+          "name": "sır"
         },
         {
           "lang": "pt-BR",
@@ -7906,14 +7906,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "secrète"
+          "name": "secret"
         }
       ]
     },
     {
       "id": 168,
       "name": "power of light",
-      "transcription": "[ˈpaʊər laɪt]",
+      "transcription": "[ˈpaʊər əv laɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7960,7 +7960,7 @@
     {
       "id": 169,
       "name": "power of dark",
-      "transcription": "[ˈpaʊər dɑːrk]",
+      "transcription": "[ˈpaʊər əv dɑːk]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8105,7 +8105,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "бардак"
+          "name": "хаос"
         },
         {
           "lang": "vi-VN",
@@ -8148,7 +8148,7 @@
     {
       "id": 173,
       "name": "evil",
-      "transcription": "[iːvl]",
+      "transcription": "[ˈiːvəl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8156,11 +8156,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "độc ác"
+          "name": "cái ác"
         },
         {
           "lang": "zh-CN",
-          "name": "邪恶的"
+          "name": "邪恶"
         },
         {
           "lang": "hi-IN",
@@ -8172,7 +8172,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "fenalık"
+          "name": "kötülük"
         },
         {
           "lang": "pt-BR",
@@ -8180,7 +8180,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "teuflisch"
+          "name": "das Böse"
         },
         {
           "lang": "id-ID",
@@ -8199,39 +8199,39 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "хороший"
+          "name": "добро"
         },
         {
           "lang": "vi-VN",
-          "name": "Tốt"
+          "name": "cái thiện"
         },
         {
           "lang": "zh-CN",
-          "name": "好的"
+          "name": "善"
         },
         {
           "lang": "hi-IN",
-          "name": "अच्छा"
+          "name": "भलाई"
         },
         {
           "lang": "th-TH",
-          "name": "ดี"
+          "name": "ความดี"
         },
         {
           "lang": "tr-TR",
-          "name": "iyi"
+          "name": "iyilik"
         },
         {
           "lang": "pt-BR",
-          "name": "bom"
+          "name": "bem"
         },
         {
           "lang": "de-DE",
-          "name": "Gut"
+          "name": "das Gute"
         },
         {
           "lang": "id-ID",
-          "name": "Bagus"
+          "name": "kebaikan"
         },
         {
           "lang": "fr-FR",
@@ -8250,7 +8250,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "quyền lực cổ xưa"
+          "name": "sức mạnh cổ xưa"
         },
         {
           "lang": "zh-CN",
@@ -8575,7 +8575,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "святой свет"
+          "name": "священный свет"
         },
         {
           "lang": "vi-VN",
@@ -8889,7 +8889,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "darah bangsawan"
+          "name": "darah kerajaan"
         },
         {
           "lang": "fr-FR",
@@ -8967,7 +8967,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ของที่ระลึกโบราณ"
+          "name": "วัตถุโบราณ"
         },
         {
           "lang": "tr-TR",
@@ -9049,7 +9049,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "vòng tròn triệu tập"
+          "name": "vòng tròn triệu hồi"
         },
         {
           "lang": "zh-CN",
@@ -9171,7 +9171,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "bidang energi"
+          "name": "medan energi"
         },
         {
           "lang": "fr-FR",
@@ -9233,15 +9233,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "открытый портал"
+          "name": "открыть портал"
         },
         {
           "lang": "vi-VN",
-          "name": "cổng mở"
+          "name": "mở cổng dịch chuyển"
         },
         {
           "lang": "zh-CN",
-          "name": "开放门户"
+          "name": "打开传送门"
         },
         {
           "lang": "hi-IN",
@@ -9265,11 +9265,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "portal terbuka"
+          "name": "membuka portal"
         },
         {
           "lang": "fr-FR",
-          "name": "portail ouvert"
+          "name": "ouvrir le portail"
         }
       ]
     },
@@ -9421,7 +9421,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "время контроля"
+          "name": "управлять временем"
         },
         {
           "lang": "vi-VN",
@@ -9433,7 +9433,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "समय पर नियंत्रण रखें"
+          "name": "समय को नियंत्रित करना"
         },
         {
           "lang": "th-TH",
@@ -9441,23 +9441,23 @@
         },
         {
           "lang": "tr-TR",
-          "name": "kontrol süresi"
+          "name": "zamanı kontrol etmek"
         },
         {
           "lang": "pt-BR",
-          "name": "tempo de controle"
+          "name": "controlar o tempo"
         },
         {
           "lang": "de-DE",
-          "name": "Kontrollzeit"
+          "name": "die Zeit kontrollieren"
         },
         {
           "lang": "id-ID",
-          "name": "waktu kontrol"
+          "name": "mengendalikan waktu"
         },
         {
           "lang": "fr-FR",
-          "name": "temps de contrôle"
+          "name": "contrôler le temps"
         }
       ]
     },
@@ -9476,7 +9476,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "穿越时空"
+          "name": "穿越时间"
         },
         {
           "lang": "hi-IN",
@@ -9558,11 +9558,11 @@
     {
       "id": 203,
       "name": "break the seal",
-      "transcription": "[breɪk siːl]",
+      "transcription": "[breɪk ðə siːl]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "сломать печать"
+          "name": "сорвать печать"
         },
         {
           "lang": "vi-VN",
@@ -9605,7 +9605,7 @@
     {
       "id": 204,
       "name": "seal the gate",
-      "transcription": "[siːl ɡeɪt]",
+      "transcription": "[siːl ðə ɡeɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9652,7 +9652,7 @@
     {
       "id": 205,
       "name": "cross the void",
-      "transcription": "[krɔːs vɔɪd]",
+      "transcription": "[krɒs ðə vɔɪd]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9699,7 +9699,7 @@
     {
       "id": 206,
       "name": "enter the realm",
-      "transcription": "[ˈentər relm]",
+      "transcription": "[ˈentə ðə relm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9735,7 +9735,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "memasuki dunia nyata"
+          "name": "memasuki alam itu"
         },
         {
           "lang": "fr-FR",
@@ -9746,7 +9746,7 @@
     {
       "id": 207,
       "name": "save the world",
-      "transcription": "[seɪv wɜːrld]",
+      "transcription": "[seɪv ðə wɜːld]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9934,7 +9934,7 @@
     {
       "id": 211,
       "name": "protect the realm",
-      "transcription": "[prəˈtekt relm]",
+      "transcription": "[prəˈtekt ðə relm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9981,7 +9981,7 @@
     {
       "id": 212,
       "name": "protect the king",
-      "transcription": "[prəˈtekt kɪŋ]",
+      "transcription": "[prəˈtekt ðə kɪŋ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10028,7 +10028,7 @@
     {
       "id": 213,
       "name": "defend the city",
-      "transcription": "[dɪˈfend ˈsɪtɪ]",
+      "transcription": "[dɪˈfend ðə ˈsɪti]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10075,7 +10075,7 @@
     {
       "id": 214,
       "name": "find the key",
-      "transcription": "[faɪnd kiː]",
+      "transcription": "[faɪnd ðə kiː]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10122,7 +10122,7 @@
     {
       "id": 215,
       "name": "find the artifact",
-      "transcription": "[faɪnd ˈɑrtɪfækt]",
+      "transcription": "[faɪnd ði ˈɑːtɪfækt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10169,7 +10169,7 @@
     {
       "id": 216,
       "name": "seek the truth",
-      "transcription": "[siːk truːθ]",
+      "transcription": "[siːk ðə truːθ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10220,7 +10220,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "исполнить судьбу"
+          "name": "исполнить своё предназначение"
         },
         {
           "lang": "vi-VN",
@@ -10263,7 +10263,7 @@
     {
       "id": 218,
       "name": "complete the mission",
-      "transcription": "[kəmˈpliːt ˈmɪʃn]",
+      "transcription": "[kəmˈpliːt ðə ˈmɪʃən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10310,7 +10310,7 @@
     {
       "id": 219,
       "name": "unite the kingdoms",
-      "transcription": "[jʊˈnaɪt ˈkɪŋdəmz]",
+      "transcription": "[juːˈnaɪt ðə ˈkɪŋdəmz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10357,7 +10357,7 @@
     {
       "id": 220,
       "name": "restore the light",
-      "transcription": "[rɪˈstɔːr laɪt]",
+      "transcription": "[rɪˈstɔː ðə laɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10459,7 +10459,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "tăng trở lại"
+          "name": "trỗi dậy lần nữa"
         },
         {
           "lang": "zh-CN",
@@ -10471,7 +10471,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เพิ่มขึ้นอีกครั้ง"
+          "name": "ลุกขึ้นอีกครั้ง"
         },
         {
           "lang": "tr-TR",
@@ -10530,7 +10530,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Heimkehr"
+          "name": "nach Hause zurückkehren"
         },
         {
           "lang": "id-ID",
@@ -10577,7 +10577,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "gewählten Weg"
+          "name": "gewählter Weg"
         },
         {
           "lang": "id-ID",
@@ -10792,11 +10792,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "堕落王国"
+          "name": "覆灭的王国"
         },
         {
           "lang": "hi-IN",
-          "name": "गिरा हुआ साम्राज्य"
+          "name": "ध्वस्त राज्य"
         },
         {
           "lang": "th-TH",
@@ -10886,7 +10886,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "旭"
+          "name": "初升的太阳"
         },
         {
           "lang": "hi-IN",
@@ -11313,7 +11313,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "खुनी शपथ"
+          "name": "रक्त की शपथ"
         },
         {
           "lang": "th-TH",
@@ -11505,7 +11505,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "พันธบัตรนิรันดร์"
+          "name": "สายสัมพันธ์นิรันดร์"
         },
         {
           "lang": "tr-TR",
@@ -11587,7 +11587,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "tinh thần hộ mệnh"
+          "name": "linh hồn hộ mệnh"
         },
         {
           "lang": "zh-CN",
@@ -11595,7 +11595,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अभिभावक भावना"
+          "name": "रक्षक आत्मा"
         },
         {
           "lang": "th-TH",
@@ -11630,7 +11630,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "потерянная душа"
+          "name": "заблудшая душа"
         },
         {
           "lang": "vi-VN",
@@ -11638,7 +11638,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "失去灵魂"
+          "name": "迷失的灵魂"
         },
         {
           "lang": "hi-IN",
@@ -11662,7 +11662,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "jiwa yang hilang"
+          "name": "jiwa yang tersesat"
         },
         {
           "lang": "fr-FR",
@@ -11767,7 +11767,7 @@
     {
       "id": 250,
       "name": "war of shadows",
-      "transcription": "[wɔːr ˈʃædəʊz]",
+      "transcription": "[wɔːr əv ˈʃædəʊz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -11955,7 +11955,7 @@
     {
       "id": 254,
       "name": "neural link",
-      "transcription": "[ˈnʊrəl lɪŋk]",
+      "transcription": "[ˈnjʊərəl lɪŋk]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -12053,7 +12053,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "чужой мир"
+          "name": "инопланетный мир"
         },
         {
           "lang": "vi-VN",
@@ -12284,7 +12284,7 @@
     {
       "id": 261,
       "name": "nanotech swarm",
-      "transcription": "",
+      "transcription": "[ˈnænəʊtek swɔːm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -12527,7 +12527,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "ổ đĩa dọc"
+          "name": "động cơ warp"
         },
         {
           "lang": "zh-CN",
@@ -12535,7 +12535,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "ताना ड्राइव"
+          "name": "वार्प इंजन"
         },
         {
           "lang": "th-TH",
@@ -12547,7 +12547,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "unidade de dobra"
+          "name": "motor de dobra"
         },
         {
           "lang": "de-DE",
@@ -12559,7 +12559,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "entraînement de distorsion"
+          "name": "moteur à distorsion"
         }
       ]
     },
@@ -12676,7 +12676,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "गहरा स्थान"
+          "name": "सुदूर अंतरिक्ष"
         },
         {
           "lang": "th-TH",
@@ -12692,11 +12692,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "tiefer Raum"
+          "name": "tiefer Weltraum"
         },
         {
           "lang": "id-ID",
-          "name": "ruang yang dalam"
+          "name": "antariksa jauh"
         },
         {
           "lang": "fr-FR",
@@ -12852,15 +12852,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "терраформировать базу"
+          "name": "база терраформирования"
         },
         {
           "lang": "vi-VN",
-          "name": "căn cứ địa hình"
+          "name": "căn cứ cải tạo hành tinh"
         },
         {
           "lang": "zh-CN",
-          "name": "地形基地"
+          "name": "地球化改造基地"
         },
         {
           "lang": "hi-IN",
@@ -12872,7 +12872,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "dünya tabanı"
+          "name": "terraformasyon üssü"
         },
         {
           "lang": "pt-BR",
@@ -12884,7 +12884,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "dasar terraform"
+          "name": "pangkalan terraformasi"
         },
         {
           "lang": "fr-FR",
@@ -12903,7 +12903,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "cuộc sống ngoài hành tinh"
+          "name": "sự sống ngoài hành tinh"
         },
         {
           "lang": "zh-CN",
@@ -12911,11 +12911,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "विदेशी जीवन"
+          "name": "परग्रही जीवन"
         },
         {
           "lang": "th-TH",
-          "name": "ชีวิตคนต่างด้าว"
+          "name": "สิ่งมีชีวิตนอกโลก"
         },
         {
           "lang": "tr-TR",
@@ -12931,7 +12931,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kehidupan asing"
+          "name": "kehidupan luar bumi"
         },
         {
           "lang": "fr-FR",
@@ -13185,7 +13185,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "lệnh không gian"
+          "name": "bộ chỉ huy không gian"
         },
         {
           "lang": "zh-CN",
@@ -13193,31 +13193,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "अंतरिक्ष आदेश"
+          "name": "अंतरिक्ष कमान"
         },
         {
           "lang": "th-TH",
-          "name": "คำสั่งพื้นที่"
+          "name": "กองบัญชาการอวกาศ"
         },
         {
           "lang": "tr-TR",
-          "name": "boşluk komutu"
+          "name": "uzay komutanlığı"
         },
         {
           "lang": "pt-BR",
-          "name": "comando de espaço"
+          "name": "comando espacial"
         },
         {
           "lang": "de-DE",
-          "name": "Leerzeichen-Befehl"
+          "name": "Weltraumkommando"
         },
         {
           "lang": "id-ID",
-          "name": "perintah luar angkasa"
+          "name": "komando antariksa"
         },
         {
           "lang": "fr-FR",
-          "name": "commande spatiale"
+          "name": "commandement spatial"
         }
       ]
     },
@@ -13271,7 +13271,7 @@
     {
       "id": 282,
       "name": "captain’s log",
-      "transcription": "[lɔːɡ]",
+      "transcription": "[ˈkæptɪnz lɒɡ]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -13322,7 +13322,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "управление миссией"
+          "name": "центр управления полётами"
         },
         {
           "lang": "vi-VN",
@@ -13330,7 +13330,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "任务控制"
+          "name": "任务控制中心"
         },
         {
           "lang": "hi-IN",
@@ -13350,7 +13350,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Missionskontrolle"
+          "name": "Missionskontrollzentrum"
         },
         {
           "lang": "id-ID",
@@ -13495,7 +13495,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "bingkai utama"
+          "name": "komputer mainframe"
         },
         {
           "lang": "fr-FR",
@@ -13553,7 +13553,7 @@
     {
       "id": 288,
       "name": "hologram",
-      "transcription": "[ˈhɑːlɡræm]",
+      "transcription": "[ˈhɒləɡræm]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -13726,7 +13726,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Parallelmaß"
+          "name": "parallele Dimension"
         },
         {
           "lang": "id-ID",
@@ -13945,11 +13945,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "ऊर्जा नाड़ी"
+          "name": "ऊर्जा स्पंदन"
         },
         {
           "lang": "th-TH",
-          "name": "ชีพจรพลังงาน"
+          "name": "พัลส์พลังงาน"
         },
         {
           "lang": "tr-TR",
@@ -14031,7 +14031,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "tăng điện"
+          "name": "đột biến điện áp"
         },
         {
           "lang": "zh-CN",
@@ -14039,7 +14039,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "शक्ति का लहर उठना"
+          "name": "वोल्टेज में अचानक वृद्धि"
         },
         {
           "lang": "th-TH",
@@ -14168,7 +14168,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "строгая изоляция"
+          "name": "блокировка объекта"
         },
         {
           "lang": "vi-VN",
@@ -14200,7 +14200,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kuncitara"
+          "name": "penguncian area"
         },
         {
           "lang": "fr-FR",
@@ -14298,7 +14298,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "télécharger"
+          "name": "téléverser"
         }
       ]
     },
@@ -14560,11 +14560,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "เตรียมเปิดตัว"
+          "name": "เตรียมปล่อยยาน"
         },
         {
           "lang": "tr-TR",
-          "name": "Lansmanı hazırlamak"
+          "name": "fırlatmayı hazırlamak"
         },
         {
           "lang": "pt-BR",
@@ -14634,47 +14634,47 @@
     {
       "id": 311,
       "name": "go for launch",
-      "transcription": "[ɡəʊ lɔːntʃ]",
+      "transcription": "[ɡəʊ fə lɔːntʃ]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "пойти на запуск"
+          "name": "запуск разрешён"
         },
         {
           "lang": "vi-VN",
-          "name": "đi ra mắt"
+          "name": "được phép phóng"
         },
         {
           "lang": "zh-CN",
-          "name": "去发射"
+          "name": "获准发射"
         },
         {
           "lang": "hi-IN",
-          "name": "लॉन्च के लिए जाएं"
+          "name": "प्रक्षेपण की अनुमति है"
         },
         {
           "lang": "th-TH",
-          "name": "ไปเปิดตัว"
+          "name": "อนุญาตให้ปล่อยยาน"
         },
         {
           "lang": "tr-TR",
-          "name": "lansmana git"
+          "name": "fırlatma onaylandı"
         },
         {
           "lang": "pt-BR",
-          "name": "vá para o lançamento"
+          "name": "lançamento autorizado"
         },
         {
           "lang": "de-DE",
-          "name": "Gehen Sie zum Start"
+          "name": "Start freigegeben"
         },
         {
           "lang": "id-ID",
-          "name": "pergi untuk peluncuran"
+          "name": "peluncuran diizinkan"
         },
         {
           "lang": "fr-FR",
-          "name": "aller au lancement"
+          "name": "lancement autorisé"
         }
       ]
     },
@@ -14779,15 +14779,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "эвакуационная станция"
+          "name": "эвакуировать станцию"
         },
         {
           "lang": "vi-VN",
-          "name": "trạm sơ tán"
+          "name": "sơ tán khỏi trạm"
         },
         {
           "lang": "zh-CN",
-          "name": "疏散站"
+          "name": "撤离空间站"
         },
         {
           "lang": "hi-IN",
@@ -14795,15 +14795,15 @@
         },
         {
           "lang": "th-TH",
-          "name": "สถานีอพยพ"
+          "name": "อพยพออกจากสถานี"
         },
         {
           "lang": "tr-TR",
-          "name": "tahliye istasyonu"
+          "name": "istasyonu tahliye etmek"
         },
         {
           "lang": "pt-BR",
-          "name": "estação de evacuação"
+          "name": "evacuar a estação"
         },
         {
           "lang": "de-DE",
@@ -14811,11 +14811,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "stasiun evakuasi"
+          "name": "mengevakuasi stasiun"
         },
         {
           "lang": "fr-FR",
-          "name": "station d'évacuation"
+          "name": "évacuer la station"
         }
       ]
     },
@@ -14826,43 +14826,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "все системы работают"
+          "name": "все системы готовы"
         },
         {
           "lang": "vi-VN",
-          "name": "tất cả các hệ thống đều hoạt động"
+          "name": "mọi hệ thống đều sẵn sàng"
         },
         {
           "lang": "zh-CN",
-          "name": "所有系统都运行"
+          "name": "所有系统准备就绪"
         },
         {
           "lang": "hi-IN",
-          "name": "सभी सिस्टम चलते हैं"
+          "name": "सभी प्रणालियाँ तैयार हैं"
         },
         {
           "lang": "th-TH",
-          "name": "ไปทุกระบบ"
+          "name": "ทุกระบบพร้อม"
         },
         {
           "lang": "tr-TR",
-          "name": "tüm sistemler gider"
+          "name": "tüm sistemler hazır"
         },
         {
           "lang": "pt-BR",
-          "name": "todos os sistemas vão"
+          "name": "todos os sistemas prontos"
         },
         {
           "lang": "de-DE",
-          "name": "Alle Systeme gehen"
+          "name": "alle Systeme bereit"
         },
         {
           "lang": "id-ID",
-          "name": "semua sistem berjalan"
+          "name": "semua sistem siap"
         },
         {
           "lang": "fr-FR",
-          "name": "tous les systèmes fonctionnent"
+          "name": "tous les systèmes sont prêts"
         }
       ]
     },
@@ -14963,7 +14963,7 @@
     {
       "id": 318,
       "name": "return to base",
-      "transcription": "[rɪˈtɜːrn beɪs]",
+      "transcription": "[rɪˈtɜːn tə beɪs]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -15014,43 +15014,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "поддерживать"
+          "name": "ожидай дальнейших указаний"
         },
         {
           "lang": "vi-VN",
-          "name": "đứng bên cạnh"
+          "name": "chờ lệnh"
         },
         {
           "lang": "zh-CN",
-          "name": "支持"
+          "name": "待命"
         },
         {
           "lang": "hi-IN",
-          "name": "समर्थन करना"
+          "name": "अगले निर्देश की प्रतीक्षा करो"
         },
         {
           "lang": "th-TH",
-          "name": "ยืนเคียงข้าง"
+          "name": "รอคำสั่ง"
         },
         {
           "lang": "tr-TR",
-          "name": "yanında olmak"
+          "name": "beklemede kal"
         },
         {
           "lang": "pt-BR",
-          "name": "espera"
+          "name": "aguarde instruções"
         },
         {
           "lang": "de-DE",
-          "name": "stehen zu"
+          "name": "bereithalten"
         },
         {
           "lang": "id-ID",
-          "name": "bersiap"
+          "name": "siaga"
         },
         {
           "lang": "fr-FR",
-          "name": "attendre"
+          "name": "reste en attente"
         }
       ]
     },
@@ -15422,7 +15422,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "melindungi ke bawah"
+          "name": "perisai nonaktif"
         },
         {
           "lang": "fr-FR",
@@ -15531,43 +15531,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "нижние щиты"
+          "name": "опустить щиты"
         },
         {
           "lang": "vi-VN",
-          "name": "lá chắn thấp hơn"
+          "name": "hạ khiên chắn"
         },
         {
           "lang": "zh-CN",
-          "name": "下护盾"
+          "name": "降下护盾"
         },
         {
           "lang": "hi-IN",
-          "name": "निचली ढालें"
+          "name": "ढालें नीचे करना"
         },
         {
           "lang": "th-TH",
-          "name": "โล่ล่าง"
+          "name": "ลดโล่ป้องกัน"
         },
         {
           "lang": "tr-TR",
-          "name": "alt kalkanlar"
+          "name": "kalkanları indirmek"
         },
         {
           "lang": "pt-BR",
-          "name": "escudos inferiores"
+          "name": "baixar os escudos"
         },
         {
           "lang": "de-DE",
-          "name": "untere Schilde"
+          "name": "Schilde senken"
         },
         {
           "lang": "id-ID",
-          "name": "perisai yang lebih rendah"
+          "name": "menurunkan perisai"
         },
         {
           "lang": "fr-FR",
-          "name": "boucliers inférieurs"
+          "name": "abaisser les boucliers"
         }
       ]
     },
@@ -15578,23 +15578,23 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "варп задействован"
+          "name": "варп-двигатель включён"
         },
         {
           "lang": "vi-VN",
-          "name": "dọc tham gia"
+          "name": "động cơ warp đã kích hoạt"
         },
         {
           "lang": "zh-CN",
-          "name": "经线接合"
+          "name": "曲速引擎已启动"
         },
         {
           "lang": "hi-IN",
-          "name": "ताना लगा हुआ"
+          "name": "वार्प इंजन सक्रिय है"
         },
         {
           "lang": "th-TH",
-          "name": "วาร์ปมีส่วนร่วม"
+          "name": "เปิดใช้วาร์ปแล้ว"
         },
         {
           "lang": "tr-TR",
@@ -15610,18 +15610,18 @@
         },
         {
           "lang": "id-ID",
-          "name": "warp bertunangan"
+          "name": "penggerak warp diaktifkan"
         },
         {
           "lang": "fr-FR",
-          "name": "chaîne engagée"
+          "name": "moteur à distorsion activé"
         }
       ]
     },
     {
       "id": 332,
       "name": "faster than light",
-      "transcription": "[ˈfæstər laɪt]",
+      "transcription": "[ˈfɑːstə ðən laɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -15672,19 +15672,19 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "приближающаяся планета"
+          "name": "приближаемся к планете"
         },
         {
           "lang": "vi-VN",
-          "name": "hành tinh tiếp cận"
+          "name": "đang tiếp cận hành tinh"
         },
         {
           "lang": "zh-CN",
-          "name": "接近的行星"
+          "name": "正在接近行星"
         },
         {
           "lang": "hi-IN",
-          "name": "निकट आ रहा ग्रह"
+          "name": "ग्रह के पास पहुँच रहे हैं"
         },
         {
           "lang": "th-TH",
@@ -15696,7 +15696,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "planeta se aproximando"
+          "name": "aproximando-se do planeta"
         },
         {
           "lang": "de-DE",
@@ -15715,7 +15715,7 @@
     {
       "id": 334,
       "name": "we’re not alone",
-      "transcription": "[nɑːt əˈləʊn]",
+      "transcription": "[wɪə nɒt əˈləʊn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -15907,11 +15907,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "открытый люк"
+          "name": "открыть люк"
         },
         {
           "lang": "vi-VN",
-          "name": "cửa sập mở"
+          "name": "mở cửa sập"
         },
         {
           "lang": "zh-CN",
@@ -15923,27 +15923,27 @@
         },
         {
           "lang": "th-TH",
-          "name": "เปิดฟัก"
+          "name": "เปิดประตูช่องทางเข้า"
         },
         {
           "lang": "tr-TR",
-          "name": "açık kapak"
+          "name": "kapağı açmak"
         },
         {
           "lang": "pt-BR",
-          "name": "escotilha aberta"
+          "name": "abrir a escotilha"
         },
         {
           "lang": "de-DE",
-          "name": "offene Luke"
+          "name": "Luke öffnen"
         },
         {
           "lang": "id-ID",
-          "name": "palka terbuka"
+          "name": "membuka palka"
         },
         {
           "lang": "fr-FR",
-          "name": "trappe ouverte"
+          "name": "ouvrir la trappe"
         }
       ]
     },
@@ -15974,11 +15974,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "mühür kapısı"
+          "name": "kapıyı mühürlemek"
         },
         {
           "lang": "pt-BR",
-          "name": "porta de vedação"
+          "name": "selar a porta"
         },
         {
           "lang": "de-DE",
@@ -15986,7 +15986,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "pintu segel"
+          "name": "menyegel pintu"
         },
         {
           "lang": "fr-FR",
@@ -16091,7 +16091,7 @@
     {
       "id": 342,
       "name": "prepare for impact",
-      "transcription": "[prɪˈper ˈɪmpækt]",
+      "transcription": "[prɪˈpeə fər ˈɪmpækt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -16099,23 +16099,23 @@
         },
         {
           "lang": "vi-VN",
-          "name": "chuẩn bị cho tác động"
+          "name": "chuẩn bị va chạm"
         },
         {
           "lang": "zh-CN",
-          "name": "为影响做好准备"
+          "name": "做好撞击准备"
         },
         {
           "lang": "hi-IN",
-          "name": "प्रभाव के लिए तैयार रहें"
+          "name": "टक्कर के लिए तैयार रहो"
         },
         {
           "lang": "th-TH",
-          "name": "เตรียมรับผลกระทบ"
+          "name": "เตรียมรับแรงกระแทก"
         },
         {
           "lang": "tr-TR",
-          "name": "etki için hazırlanın"
+          "name": "çarpışmaya hazırlan"
         },
         {
           "lang": "pt-BR",
@@ -16127,7 +16127,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "bersiap menghadapi dampak"
+          "name": "bersiap menghadapi benturan"
         },
         {
           "lang": "fr-FR",
@@ -16205,7 +16205,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "รั้งตัวเอง"
+          "name": "เตรียมตัวให้พร้อม"
         },
         {
           "lang": "tr-TR",
@@ -16291,7 +16291,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "回国"
+          "name": "正在回家"
         },
         {
           "lang": "hi-IN",
@@ -16326,7 +16326,7 @@
     {
       "id": 347,
       "name": "the prophecy fulfilled",
-      "transcription": "[ˈprɑːfəsɪ fʊlˈfɪld]",
+      "transcription": "[ðə ˈprɒfəsi fʊlˈfɪld]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -16420,7 +16420,7 @@
     {
       "id": 349,
       "name": "the end begins",
-      "transcription": "[end bɪˈɡɪnz]",
+      "transcription": "[ði end bɪˈɡɪnz]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -16436,7 +16436,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कार्य समाप्ति का प्रण लेकर कार्य प्रारंभ करना"
+          "name": "अंत शुरू होता है"
         },
         {
           "lang": "th-TH",
@@ -16467,7 +16467,7 @@
     {
       "id": 350,
       "name": "a new dawn",
-      "transcription": "[nuː dɑːn]",
+      "transcription": "[ə njuː dɔːn]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -16499,7 +16499,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "ein neuer Morgen"
+          "name": "eine neue Morgendämmerung"
         },
         {
           "lang": "id-ID",
@@ -16514,7 +16514,7 @@
     {
       "id": 351,
       "name": "rebirth of light",
-      "transcription": "[ˌriːˈbɜːrθ laɪt]",
+      "transcription": "[ˌriːˈbɜːθ əv laɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -16561,11 +16561,11 @@
     {
       "id": 352,
       "name": "rise of darkness",
-      "transcription": "[raɪz ˈdɑːrknəs]",
+      "transcription": "[raɪz əv ˈdɑːknəs]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "восстание тьмы"
+          "name": "восхождение тьмы"
         },
         {
           "lang": "vi-VN",
@@ -16581,7 +16581,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "การเพิ่มขึ้นของความมืด"
+          "name": "การผงาดขึ้นของความมืด"
         },
         {
           "lang": "tr-TR",
@@ -16679,11 +16679,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "denge geri yüklendi"
+          "name": "denge yeniden sağlandı"
         },
         {
           "lang": "pt-BR",
-          "name": "saldo restaurado"
+          "name": "equilíbrio restaurado"
         },
         {
           "lang": "de-DE",
