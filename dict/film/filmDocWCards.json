@@ -17,7 +17,7 @@
     {
       "id": 0,
       "name": "documentary",
-      "transcription": "[dɒkjʊˈmentərɪ]",
+      "transcription": "[ˌdɒkjʊˈmentəri]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -72,7 +72,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "lưu trữ"
+          "name": "kho lưu trữ"
         },
         {
           "lang": "zh-CN",
@@ -115,7 +115,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "метраж"
+          "name": "видеоматериал"
         },
         {
           "lang": "vi-VN",
@@ -131,7 +131,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ภาพ"
+          "name": "ภาพบันทึก"
         },
         {
           "lang": "tr-TR",
@@ -174,7 +174,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "झगड़ा"
+          "name": "कैमरा"
         },
         {
           "lang": "th-TH",
@@ -217,7 +217,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "镜片"
+          "name": "镜头"
         },
         {
           "lang": "hi-IN",
@@ -245,7 +245,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "lentille"
+          "name": "objectif"
         }
       ]
     },
@@ -256,43 +256,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "выстрел"
+          "name": "кадр"
         },
         {
           "lang": "vi-VN",
-          "name": "bắn"
+          "name": "cảnh quay"
         },
         {
           "lang": "zh-CN",
-          "name": "射击"
+          "name": "镜头"
         },
         {
           "lang": "hi-IN",
-          "name": "गोली मारना"
+          "name": "फ़िल्म का शॉट"
         },
         {
           "lang": "th-TH",
-          "name": "การยิง"
+          "name": "ช็อตภาพยนตร์"
         },
         {
           "lang": "tr-TR",
-          "name": "atış"
+          "name": "çekim"
         },
         {
           "lang": "pt-BR",
-          "name": "tomada"
+          "name": "plano"
         },
         {
           "lang": "de-DE",
-          "name": "Schuss"
+          "name": "Einstellung"
         },
         {
           "lang": "id-ID",
-          "name": "tembakan"
+          "name": "bidikan kamera"
         },
         {
           "lang": "fr-FR",
-          "name": "tir"
+          "name": "plan"
         }
       ]
     },
@@ -303,7 +303,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "рамка"
+          "name": "кадр"
         },
         {
           "lang": "vi-VN",
@@ -311,7 +311,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "框架"
+          "name": "画格"
         },
         {
           "lang": "hi-IN",
@@ -331,7 +331,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "rahmen"
+          "name": "Einzelbild"
         },
         {
           "lang": "id-ID",
@@ -397,7 +397,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "озвучка"
+          "name": "закадровый голос"
         },
         {
           "lang": "vi-VN",
@@ -429,7 +429,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "pengisi suara"
+          "name": "narasi suara"
         },
         {
           "lang": "fr-FR",
@@ -546,7 +546,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "面试"
+          "name": "采访"
         },
         {
           "lang": "hi-IN",
@@ -1102,7 +1102,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "режиссер"
+          "name": "создатель фильма"
         },
         {
           "lang": "vi-VN",
@@ -1149,11 +1149,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "директор"
+          "name": "режиссёр"
         },
         {
           "lang": "vi-VN",
-          "name": "giám đốc"
+          "name": "đạo diễn"
         },
         {
           "lang": "zh-CN",
@@ -1161,31 +1161,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "निदेशक"
+          "name": "फ़िल्म निर्देशक"
         },
         {
           "lang": "th-TH",
-          "name": "ผู้อำนวยการ"
+          "name": "ผู้กำกับภาพยนตร์"
         },
         {
           "lang": "tr-TR",
-          "name": "müdür"
+          "name": "yönetmen"
         },
         {
           "lang": "pt-BR",
-          "name": "diretor"
+          "name": "diretor de cinema"
         },
         {
           "lang": "de-DE",
-          "name": "Direktor"
+          "name": "Regisseur"
         },
         {
           "lang": "id-ID",
-          "name": "direktur"
+          "name": "sutradara"
         },
         {
           "lang": "fr-FR",
-          "name": "directeur"
+          "name": "réalisateur"
         }
       ]
     },
@@ -1196,7 +1196,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "производитель"
+          "name": "продюсер"
         },
         {
           "lang": "vi-VN",
@@ -1208,7 +1208,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "प्रावधान"
+          "name": "फ़िल्म निर्माता"
         },
         {
           "lang": "th-TH",
@@ -1228,7 +1228,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "produsen"
+          "name": "produser"
         },
         {
           "lang": "fr-FR",
@@ -1243,7 +1243,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "редактор"
+          "name": "монтажёр"
         },
         {
           "lang": "vi-VN",
@@ -1271,7 +1271,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Editor"
+          "name": "Filmeditor"
         },
         {
           "lang": "id-ID",
@@ -1279,7 +1279,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "éditeur"
+          "name": "monteur"
         }
       ]
     },
@@ -1290,7 +1290,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "помощник редактора"
+          "name": "ассистент монтажёра"
         },
         {
           "lang": "vi-VN",
@@ -1318,7 +1318,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "stellvertretender Redakteur"
+          "name": "Schnittassistent"
         },
         {
           "lang": "id-ID",
@@ -1326,7 +1326,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "rédacteur adjoint"
+          "name": "assistant monteur"
         }
       ]
     },
@@ -1384,7 +1384,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "звуковая команда"
+          "name": "звукозаписывающая группа"
         },
         {
           "lang": "vi-VN",
@@ -1400,7 +1400,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ลูกเรือเสียง"
+          "name": "ทีมบันทึกเสียง"
         },
         {
           "lang": "tr-TR",
@@ -1431,7 +1431,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "осветительная команда"
+          "name": "группа осветителей"
         },
         {
           "lang": "vi-VN",
@@ -1478,7 +1478,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "полевой регистратор"
+          "name": "полевой аудиорекордер"
         },
         {
           "lang": "vi-VN",
@@ -1568,7 +1568,7 @@
     {
       "id": 33,
       "name": "boom mic",
-      "transcription": "[buːm]",
+      "transcription": "[buːm maɪk]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1576,7 +1576,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "mic bùng nổ"
+          "name": "micro có cần"
         },
         {
           "lang": "zh-CN",
@@ -1604,7 +1604,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "mikrofon booming"
+          "name": "mikrofon bertangkai"
         },
         {
           "lang": "fr-FR",
@@ -1666,7 +1666,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "угол камеры"
+          "name": "ракурс камеры"
         },
         {
           "lang": "vi-VN",
@@ -1709,7 +1709,7 @@
     {
       "id": 36,
       "name": "close up",
-      "transcription": "[kloʊz ʌp]",
+      "transcription": "[ˈkləʊs ʌp]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -1717,7 +1717,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "đóng lại"
+          "name": "cảnh cận"
         },
         {
           "lang": "zh-CN",
@@ -1725,19 +1725,19 @@
         },
         {
           "lang": "hi-IN",
-          "name": "क्लोज़ अप"
+          "name": "क्लोज़-अप"
         },
         {
           "lang": "th-TH",
-          "name": "ใกล้ชิด"
+          "name": "ภาพระยะใกล้"
         },
         {
           "lang": "tr-TR",
-          "name": "kapatmak"
+          "name": "yakın çekim"
         },
         {
           "lang": "pt-BR",
-          "name": "fechar-se"
+          "name": "primeiro plano"
         },
         {
           "lang": "de-DE",
@@ -1745,7 +1745,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "menutup"
+          "name": "bidikan jarak dekat"
         },
         {
           "lang": "fr-FR",
@@ -1760,11 +1760,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "широкий план"
+          "name": "общий план"
         },
         {
           "lang": "vi-VN",
-          "name": "bắn rộng"
+          "name": "cảnh toàn"
         },
         {
           "lang": "zh-CN",
@@ -1776,11 +1776,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "ยิงมุมกว้าง"
+          "name": "ภาพมุมกว้าง"
         },
         {
           "lang": "tr-TR",
-          "name": "geniş atış"
+          "name": "geniş plan"
         },
         {
           "lang": "pt-BR",
@@ -1792,7 +1792,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "tembakan lebar"
+          "name": "bidikan lebar"
         },
         {
           "lang": "fr-FR",
@@ -1854,31 +1854,31 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "промежуток времени"
+          "name": "ускоренная интервальная съёмка"
         },
         {
           "lang": "vi-VN",
-          "name": "thời gian trôi đi"
+          "name": "quay tua nhanh"
         },
         {
           "lang": "zh-CN",
-          "name": "时间流逝"
+          "name": "延时摄影"
         },
         {
           "lang": "hi-IN",
-          "name": "समय समाप्त"
+          "name": "टाइम-लैप्स फ़ोटोग्राफ़ी"
         },
         {
           "lang": "th-TH",
-          "name": "เวลาที่ล่วงเลย"
+          "name": "การถ่ายภาพแบบไทม์แลปส์"
         },
         {
           "lang": "tr-TR",
-          "name": "zaman aşımı"
+          "name": "hızlandırılmış çekim"
         },
         {
           "lang": "pt-BR",
-          "name": "lapso de tempo"
+          "name": "fotografia em time-lapse"
         },
         {
           "lang": "de-DE",
@@ -1886,11 +1886,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "selang waktu"
+          "name": "fotografi selang waktu"
         },
         {
           "lang": "fr-FR",
-          "name": "laps de temps"
+          "name": "prise de vue en accéléré"
         }
       ]
     },
@@ -1901,11 +1901,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "выстрел с дрона"
+          "name": "съёмка с дрона"
         },
         {
           "lang": "vi-VN",
-          "name": "bắn bằng máy bay không người lái"
+          "name": "cảnh quay bằng drone"
         },
         {
           "lang": "zh-CN",
@@ -1913,31 +1913,31 @@
         },
         {
           "lang": "hi-IN",
-          "name": "ड्रोन शॉट"
+          "name": "ड्रोन से लिया गया शॉट"
         },
         {
           "lang": "th-TH",
-          "name": "โดรนยิง"
+          "name": "ภาพถ่ายจากโดรน"
         },
         {
           "lang": "tr-TR",
-          "name": "drone atışı"
+          "name": "drone çekimi"
         },
         {
           "lang": "pt-BR",
-          "name": "tiro de drone"
+          "name": "filmagem com drone"
         },
         {
           "lang": "de-DE",
-          "name": "Drohnenschuss"
+          "name": "Drohnenaufnahme"
         },
         {
           "lang": "id-ID",
-          "name": "tembakan drone"
+          "name": "bidikan drone"
         },
         {
           "lang": "fr-FR",
-          "name": "tir de drone"
+          "name": "prise de vue par drone"
         }
       ]
     },
@@ -2058,7 +2058,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เก็บภาพ"
+          "name": "ภาพจากคลังเอกสาร"
         },
         {
           "lang": "tr-TR",
@@ -2066,7 +2066,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "arquivar imagens"
+          "name": "imagens de arquivo"
         },
         {
           "lang": "de-DE",
@@ -2085,7 +2085,7 @@
     {
       "id": 44,
       "name": "black and white",
-      "transcription": "[blæk waɪt]",
+      "transcription": "[blæk ənd waɪt]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -2179,11 +2179,11 @@
     {
       "id": 46,
       "name": "live recording",
-      "transcription": "[lɪv rɪˈkɔːrdɪŋ]",
+      "transcription": "[laɪv rɪˈkɔːdɪŋ]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "живая запись"
+          "name": "запись вживую"
         },
         {
           "lang": "vi-VN",
@@ -2277,7 +2277,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "заметки на полях"
+          "name": "полевые заметки"
         },
         {
           "lang": "vi-VN",
@@ -2324,7 +2324,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "тематическое исследование"
+          "name": "исследование конкретного случая"
         },
         {
           "lang": "vi-VN",
@@ -2450,7 +2450,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "penyataan"
+          "name": "pernyataan"
         },
         {
           "lang": "fr-FR",
@@ -2657,7 +2657,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "ghi "
+          "name": "bản ghi"
         },
         {
           "lang": "zh-CN",
@@ -2681,7 +2681,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "aufzeichnen"
+          "name": "Aufzeichnung"
         },
         {
           "lang": "id-ID",
@@ -2689,7 +2689,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "enregistrer"
+          "name": "enregistrement"
         }
       ]
     },
@@ -2732,11 +2732,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "mengajukan"
+          "name": "berkas"
         },
         {
           "lang": "fr-FR",
-          "name": "déposer"
+          "name": "fichier"
         }
       ]
     },
@@ -2775,7 +2775,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "dokumentieren"
+          "name": "Dokument"
         },
         {
           "lang": "id-ID",
@@ -2888,7 +2888,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "официальный отчет"
+          "name": "официальная запись"
         },
         {
           "lang": "vi-VN",
@@ -3033,11 +3033,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "bảng điểm"
+          "name": "bản chép lời"
         },
         {
           "lang": "zh-CN",
-          "name": "成绩单"
+          "name": "文字实录"
         },
         {
           "lang": "hi-IN",
@@ -3307,7 +3307,7 @@
     {
       "id": 70,
       "name": "film stock",
-      "transcription": "[fɪlm stɑːk]",
+      "transcription": "[fɪlm stɒk]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -3315,11 +3315,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "kho phim"
+          "name": "phim nguyên liệu"
         },
         {
           "lang": "zh-CN",
-          "name": "胶片库存"
+          "name": "电影胶片"
         },
         {
           "lang": "hi-IN",
@@ -3327,7 +3327,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "หุ้นฟิล์ม"
+          "name": "ฟิล์มถ่ายภาพยนตร์"
         },
         {
           "lang": "tr-TR",
@@ -3335,7 +3335,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "estoque de filmes"
+          "name": "película cinematográfica"
         },
         {
           "lang": "de-DE",
@@ -3405,43 +3405,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "скрининг"
+          "name": "кинопоказ"
         },
         {
           "lang": "vi-VN",
-          "name": "sàng lọc"
+          "name": "buổi chiếu phim"
         },
         {
           "lang": "zh-CN",
-          "name": "筛选"
+          "name": "影片放映"
         },
         {
           "lang": "hi-IN",
-          "name": "स्क्रीनिंग"
+          "name": "फ़िल्म प्रदर्शन"
         },
         {
           "lang": "th-TH",
-          "name": "การคัดกรอง"
+          "name": "การฉายภาพยนตร์"
         },
         {
           "lang": "tr-TR",
-          "name": "tarama"
+          "name": "film gösterimi"
         },
         {
           "lang": "pt-BR",
-          "name": "triagem"
+          "name": "exibição de filme"
         },
         {
           "lang": "de-DE",
-          "name": "Screening"
+          "name": "Filmvorführung"
         },
         {
           "lang": "id-ID",
-          "name": "penyaringan"
+          "name": "pemutaran film"
         },
         {
           "lang": "fr-FR",
-          "name": "dépistage"
+          "name": "projection de film"
         }
       ]
     },
@@ -3546,43 +3546,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "длина объекта"
+          "name": "полнометражный формат"
         },
         {
           "lang": "vi-VN",
-          "name": "chiều dài đặc điểm"
+          "name": "thời lượng phim dài"
         },
         {
           "lang": "zh-CN",
-          "name": "特征长度"
+          "name": "长片时长"
         },
         {
           "lang": "hi-IN",
-          "name": "सुविधा की लंबाई"
+          "name": "पूर्ण लंबाई की फ़िल्म का प्रारूप"
         },
         {
           "lang": "th-TH",
-          "name": "ความยาวคุณลักษณะ"
+          "name": "ความยาวระดับภาพยนตร์ขนาดยาว"
         },
         {
           "lang": "tr-TR",
-          "name": "özellik uzunluğu"
+          "name": "uzun metraj"
         },
         {
           "lang": "pt-BR",
-          "name": "comprimento do recurso"
+          "name": "duração de longa-metragem"
         },
         {
           "lang": "de-DE",
-          "name": "Feature-Länge"
+          "name": "Spielfilmlänge"
         },
         {
           "lang": "id-ID",
-          "name": "panjang fitur"
+          "name": "durasi film panjang"
         },
         {
           "lang": "fr-FR",
-          "name": "long métrage"
+          "name": "durée de long métrage"
         }
       ]
     },
@@ -3656,7 +3656,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ตอนนักบิน"
+          "name": "ตอนนำร่อง"
         },
         {
           "lang": "tr-TR",
@@ -3687,7 +3687,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "серия"
+          "name": "сериал"
         },
         {
           "lang": "vi-VN",
@@ -3742,7 +3742,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "插曲"
+          "name": "一集"
         },
         {
           "lang": "hi-IN",
@@ -3922,7 +3922,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "резать"
+          "name": "монтажная склейка"
         },
         {
           "lang": "vi-VN",
@@ -3950,7 +3950,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "schneiden"
+          "name": "Schnitt"
         },
         {
           "lang": "id-ID",
@@ -3958,7 +3958,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "couper"
+          "name": "coupe"
         }
       ]
     },
@@ -3969,43 +3969,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "брать"
+          "name": "дубль"
         },
         {
           "lang": "vi-VN",
-          "name": "lấy"
+          "name": "lần quay"
         },
         {
           "lang": "zh-CN",
-          "name": "拿"
+          "name": "拍摄次数"
         },
         {
           "lang": "hi-IN",
-          "name": "लेना"
+          "name": "टेक"
         },
         {
           "lang": "th-TH",
-          "name": "เอา"
+          "name": "เทค"
         },
         {
           "lang": "tr-TR",
-          "name": "almak"
+          "name": "çekim tekrarı"
         },
         {
           "lang": "pt-BR",
-          "name": "pegar"
+          "name": "tomada"
         },
         {
           "lang": "de-DE",
-          "name": "nehmen"
+          "name": "Take"
         },
         {
           "lang": "id-ID",
-          "name": "mengambil"
+          "name": "pengambilan gambar"
         },
         {
           "lang": "fr-FR",
-          "name": "prendre"
+          "name": "prise"
         }
       ]
     },
@@ -4016,7 +4016,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "редактирование"
+          "name": "монтаж"
         },
         {
           "lang": "vi-VN",
@@ -4110,7 +4110,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "цветовая гамма"
+          "name": "цветокоррекция"
         },
         {
           "lang": "vi-VN",
@@ -4118,7 +4118,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "颜色等级"
+          "name": "调色"
         },
         {
           "lang": "hi-IN",
@@ -4138,7 +4138,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Farbgrad"
+          "name": "Farbkorrektur"
         },
         {
           "lang": "id-ID",
@@ -4146,7 +4146,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "qualité de couleur"
+          "name": "étalonnage"
         }
       ]
     },
@@ -4157,7 +4157,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "звуковой микс"
+          "name": "сведение звука"
         },
         {
           "lang": "vi-VN",
@@ -4302,11 +4302,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "đầu đề"
+          "name": "chú thích"
         },
         {
           "lang": "zh-CN",
-          "name": "标题"
+          "name": "说明文字"
         },
         {
           "lang": "hi-IN",
@@ -4322,7 +4322,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "rubrica"
+          "name": "legenda"
         },
         {
           "lang": "de-DE",
@@ -4345,7 +4345,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "титульная карточка"
+          "name": "титульный кадр"
         },
         {
           "lang": "vi-VN",
@@ -4435,31 +4435,31 @@
     {
       "id": 94,
       "name": "closing credits",
-      "transcription": "[ˈkləʊzɪŋ ˈkredəts]",
+      "transcription": "[ˈkləʊzɪŋ ˈkredɪts]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "заключительные титры"
+          "name": "финальные титры"
         },
         {
           "lang": "vi-VN",
-          "name": "đóng tín dụng"
+          "name": "phần danh đề cuối phim"
         },
         {
           "lang": "zh-CN",
-          "name": "结束学分"
+          "name": "片尾字幕"
         },
         {
           "lang": "hi-IN",
-          "name": "समापन क्रेडिट"
+          "name": "अंतिम क्रेडिट"
         },
         {
           "lang": "th-TH",
-          "name": "เครดิตปิด"
+          "name": "เครดิตท้ายเรื่อง"
         },
         {
           "lang": "tr-TR",
-          "name": "kredi kapanışı"
+          "name": "kapanış jeneriği"
         },
         {
           "lang": "pt-BR",
@@ -4471,11 +4471,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "kredit penutup"
+          "name": "kredit akhir film"
         },
         {
           "lang": "fr-FR",
-          "name": "générique de clôture"
+          "name": "générique de fin"
         }
       ]
     },
@@ -4486,7 +4486,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "конечный заголовок"
+          "name": "финальный титр"
         },
         {
           "lang": "vi-VN",
@@ -4533,7 +4533,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "повествовательная арка"
+          "name": "сюжетная дуга"
         },
         {
           "lang": "vi-VN",
@@ -4623,7 +4623,7 @@
     {
       "id": 98,
       "name": "cinematography",
-      "transcription": "[ˌsɪnəməˈtɑːɡrəfɪ]",
+      "transcription": "[ˌsɪnəməˈtɒɡrəfi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -4674,7 +4674,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "состав"
+          "name": "композиция"
         },
         {
           "lang": "vi-VN",
@@ -4702,7 +4702,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Zusammensetzung"
+          "name": "Bildkomposition"
         },
         {
           "lang": "id-ID",
@@ -4725,23 +4725,23 @@
         },
         {
           "lang": "vi-VN",
-          "name": "phơi bày"
+          "name": "độ phơi sáng"
         },
         {
           "lang": "zh-CN",
-          "name": "接触"
+          "name": "曝光"
         },
         {
           "lang": "hi-IN",
-          "name": "खुलासा"
+          "name": "एक्सपोज़र"
         },
         {
           "lang": "th-TH",
-          "name": "การรับสัมผัสเชื้อ"
+          "name": "การเปิดรับแสง"
         },
         {
           "lang": "tr-TR",
-          "name": "maruziyet"
+          "name": "pozlama"
         },
         {
           "lang": "pt-BR",
@@ -4757,7 +4757,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "exposition"
+          "name": "exposition photographique"
         }
       ]
     },
@@ -4866,7 +4866,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "bóng tối"
+          "name": "cái bóng"
         },
         {
           "lang": "zh-CN",
@@ -4929,7 +4929,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "refleks"
+          "name": "yansıma"
         },
         {
           "lang": "pt-BR",
@@ -4956,7 +4956,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "сосредоточить"
+          "name": "фокус"
         },
         {
           "lang": "vi-VN",
@@ -4992,14 +4992,14 @@
         },
         {
           "lang": "fr-FR",
-          "name": "se concentrer"
+          "name": "mise au point"
         }
       ]
     },
     {
       "id": 106,
       "name": "depth of field",
-      "transcription": "[depθ fiːld]",
+      "transcription": "[depθ əv fiːld]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -5054,7 +5054,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "lý lịch"
+          "name": "hậu cảnh"
         },
         {
           "lang": "zh-CN",
@@ -5191,43 +5191,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "кастрюля"
+          "name": "панорамирование камеры"
         },
         {
           "lang": "vi-VN",
-          "name": "chảo"
+          "name": "lia máy ngang"
         },
         {
           "lang": "zh-CN",
-          "name": "平底锅"
+          "name": "水平摇摄"
         },
         {
           "lang": "hi-IN",
-          "name": "कड़ाही"
+          "name": "कैमरे का क्षैतिज घुमाव"
         },
         {
           "lang": "th-TH",
-          "name": "กระทะ"
+          "name": "การแพนกล้อง"
         },
         {
           "lang": "tr-TR",
-          "name": "tava"
+          "name": "yatay kamera hareketi"
         },
         {
           "lang": "pt-BR",
-          "name": "frigideira"
+          "name": "panorâmica horizontal"
         },
         {
           "lang": "de-DE",
-          "name": "Pfanne"
+          "name": "horizontaler Kameraschwenk"
         },
         {
           "lang": "id-ID",
-          "name": "panci"
+          "name": "gerakan kamera horizontal"
         },
         {
           "lang": "fr-FR",
-          "name": "poêle"
+          "name": "panoramique horizontal"
         }
       ]
     },
@@ -5238,7 +5238,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "наклон"
+          "name": "вертикальное панорамирование"
         },
         {
           "lang": "vi-VN",
@@ -5258,7 +5258,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "eğilmek"
+          "name": "dikey kamera hareketi"
         },
         {
           "lang": "pt-BR",
@@ -5293,7 +5293,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "飞涨"
+          "name": "变焦"
         },
         {
           "lang": "hi-IN",
@@ -5332,7 +5332,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "увядать"
+          "name": "плавное затухание"
         },
         {
           "lang": "vi-VN",
@@ -5368,7 +5368,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "disparaître"
+          "name": "fondu"
         }
       ]
     },
@@ -5422,11 +5422,11 @@
     {
       "id": 115,
       "name": "crossfade",
-      "transcription": "[]",
+      "transcription": "[ˈkrɒsfeɪd]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "плавное затухание"
+          "name": "плавное наложение переходов"
         },
         {
           "lang": "vi-VN",
@@ -5473,54 +5473,54 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "вырез"
+          "name": "перебивка"
         },
         {
           "lang": "vi-VN",
-          "name": "đường cắt ngắn"
+          "name": "cảnh quay xen"
         },
         {
           "lang": "zh-CN",
-          "name": "剖面图"
+          "name": "切出镜头"
         },
         {
           "lang": "hi-IN",
-          "name": "कटअवे"
+          "name": "कटअवे शॉट"
         },
         {
           "lang": "th-TH",
-          "name": "ตัดออก"
+          "name": "ภาพตัดแทรก"
         },
         {
           "lang": "tr-TR",
-          "name": "kesit"
+          "name": "ara çekim"
         },
         {
           "lang": "pt-BR",
-          "name": "corte"
+          "name": "plano de corte"
         },
         {
           "lang": "de-DE",
-          "name": "abgeschnitten"
+          "name": "Zwischenschnitt"
         },
         {
           "lang": "id-ID",
-          "name": "potongan"
+          "name": "bidikan sisipan"
         },
         {
           "lang": "fr-FR",
-          "name": "coupe"
+          "name": "plan de coupe"
         }
       ]
     },
     {
       "id": 117,
       "name": "insert shot",
-      "transcription": "[ɪnˈsɜːrt ʃɑːt]",
+      "transcription": "[ˈɪnsɜːt ʃɒt]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "вставить снимок"
+          "name": "вставной кадр"
         },
         {
           "lang": "vi-VN",
@@ -5548,7 +5548,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Schuss einfügen"
+          "name": "Insertaufnahme"
         },
         {
           "lang": "id-ID",
@@ -5556,7 +5556,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "insérer un plan"
+          "name": "plan d'insertion"
         }
       ]
     },
@@ -5567,11 +5567,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "реакция выстрел"
+          "name": "кадр реакции"
         },
         {
           "lang": "vi-VN",
-          "name": "cú đánh phản ứng"
+          "name": "cảnh quay phản ứng"
         },
         {
           "lang": "zh-CN",
@@ -5583,74 +5583,74 @@
         },
         {
           "lang": "th-TH",
-          "name": "ปฏิกิริยายิง"
+          "name": "ภาพปฏิกิริยา"
         },
         {
           "lang": "tr-TR",
-          "name": "reaksiyon atışı"
+          "name": "tepki çekimi"
         },
         {
           "lang": "pt-BR",
-          "name": "tiro de reação"
+          "name": "plano de reação"
         },
         {
           "lang": "de-DE",
-          "name": "Reaktionsschuss"
+          "name": "Reaktionseinstellung"
         },
         {
           "lang": "id-ID",
-          "name": "tembakan reaksi"
+          "name": "bidikan reaksi"
         },
         {
           "lang": "fr-FR",
-          "name": "tir de réaction"
+          "name": "plan de réaction"
         }
       ]
     },
     {
       "id": 119,
       "name": "b-roll",
-      "transcription": "",
+      "transcription": "[ˈbiː rəʊl]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Б-ролл"
+          "name": "дополнительные видеокадры (B-roll)"
         },
         {
           "lang": "vi-VN",
-          "name": "b-cuộn"
+          "name": "cảnh quay bổ trợ"
         },
         {
           "lang": "zh-CN",
-          "name": "幕后花絮"
+          "name": "辅助镜头"
         },
         {
           "lang": "hi-IN",
-          "name": "बी-रोल"
+          "name": "पूरक फ़ुटेज (बी-रोल)"
         },
         {
           "lang": "th-TH",
-          "name": "บี-โรล"
+          "name": "ภาพประกอบเสริม"
         },
         {
           "lang": "tr-TR",
-          "name": "b-roll"
+          "name": "yardımcı görüntüler"
         },
         {
           "lang": "pt-BR",
-          "name": "rolo duplo"
+          "name": "imagens de apoio"
         },
         {
           "lang": "de-DE",
-          "name": "B-Rolle"
+          "name": "ergänzendes Filmmaterial"
         },
         {
           "lang": "id-ID",
-          "name": "b-gulungan"
+          "name": "rekaman pendukung"
         },
         {
           "lang": "fr-FR",
-          "name": "rouleau B"
+          "name": "images d'illustration"
         }
       ]
     },
@@ -5661,43 +5661,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "установочный выстрел"
+          "name": "установочный план"
         },
         {
           "lang": "vi-VN",
-          "name": "cú đánh thành lập"
+          "name": "cảnh quay giới thiệu bối cảnh"
         },
         {
           "lang": "zh-CN",
-          "name": "建立镜头"
+          "name": "交代环境的镜头"
         },
         {
           "lang": "hi-IN",
-          "name": "स्थापना शॉट"
+          "name": "स्थान परिचय शॉट"
         },
         {
           "lang": "th-TH",
-          "name": "สร้างการยิง"
+          "name": "ภาพเปิดแนะนำสถานที่"
         },
         {
           "lang": "tr-TR",
-          "name": "atış kurma"
+          "name": "mekân tanıtım çekimi"
         },
         {
           "lang": "pt-BR",
-          "name": "estabelecendo tiro"
+          "name": "plano de estabelecimento"
         },
         {
           "lang": "de-DE",
-          "name": "Gründungsschuss"
+          "name": "Establishing Shot"
         },
         {
           "lang": "id-ID",
-          "name": "menetapkan tembakan"
+          "name": "bidikan pengenal lokasi"
         },
         {
           "lang": "fr-FR",
-          "name": "coup d'établissement"
+          "name": "plan d'établissement"
         }
       ]
     },
@@ -5853,7 +5853,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "thiết kế bộ"
+          "name": "thiết kế bối cảnh"
         },
         {
           "lang": "zh-CN",
@@ -5881,7 +5881,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "mengatur desain"
+          "name": "desain set"
         },
         {
           "lang": "fr-FR",
@@ -5947,7 +5947,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "ngày bắn"
+          "name": "ngày quay phim"
         },
         {
           "lang": "zh-CN",
@@ -6014,7 +6014,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "agendar"
+          "name": "cronograma"
         },
         {
           "lang": "de-DE",
@@ -6037,7 +6037,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "график времени"
+          "name": "хронология событий"
         },
         {
           "lang": "vi-VN",
@@ -6049,7 +6049,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "इस समय"
+          "name": "समयरेखा"
         },
         {
           "lang": "th-TH",
@@ -6186,7 +6186,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "授予"
+          "name": "资助款"
         },
         {
           "lang": "hi-IN",
@@ -6194,19 +6194,19 @@
         },
         {
           "lang": "th-TH",
-          "name": "ยินยอม"
+          "name": "เงินทุนสนับสนุน"
         },
         {
           "lang": "tr-TR",
-          "name": "hibe etmek"
+          "name": "hibe"
         },
         {
           "lang": "pt-BR",
-          "name": "conceder"
+          "name": "subsídio"
         },
         {
           "lang": "de-DE",
-          "name": "gewähren"
+          "name": "Förderzuschuss"
         },
         {
           "lang": "id-ID",
@@ -6214,7 +6214,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "accorder"
+          "name": "subvention"
         }
       ]
     },
@@ -6261,7 +6261,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "parrainer"
+          "name": "sponsor"
         }
       ]
     },
@@ -6272,15 +6272,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "основа"
+          "name": "фонд"
         },
         {
           "lang": "vi-VN",
-          "name": "sự thành lập"
+          "name": "quỹ"
         },
         {
           "lang": "zh-CN",
-          "name": "基础"
+          "name": "基金会"
         },
         {
           "lang": "hi-IN",
@@ -6292,7 +6292,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "temel"
+          "name": "vakıf"
         },
         {
           "lang": "pt-BR",
@@ -6304,7 +6304,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "dasar"
+          "name": "yayasan"
         },
         {
           "lang": "fr-FR",
@@ -6813,7 +6813,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "jornal"
+          "name": "revista acadêmica"
         },
         {
           "lang": "de-DE",
@@ -6825,7 +6825,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "journal"
+          "name": "revue scientifique"
         }
       ]
     },
@@ -7071,7 +7071,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "общественный резонанс"
+          "name": "реакция общественности"
         },
         {
           "lang": "vi-VN",
@@ -7118,7 +7118,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "вопрос для прессы"
+          "name": "вопрос журналиста"
         },
         {
           "lang": "vi-VN",
@@ -7134,7 +7134,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "กดคำถาม"
+          "name": "คำถามจากสื่อ"
         },
         {
           "lang": "tr-TR",
@@ -7169,7 +7169,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "từ chối chính thức"
+          "name": "lời phủ nhận chính thức"
         },
         {
           "lang": "zh-CN",
@@ -7212,7 +7212,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "правительственный файл"
+          "name": "правительственный документ"
         },
         {
           "lang": "vi-VN",
@@ -7271,11 +7271,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "वर्गीकृत डेटा"
+          "name": "गोपनीय डेटा"
         },
         {
           "lang": "th-TH",
-          "name": "ข้อมูลที่จัดประเภท"
+          "name": "ข้อมูลลับ"
         },
         {
           "lang": "tr-TR",
@@ -7287,7 +7287,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "klassifizierte Daten"
+          "name": "geheime Daten"
         },
         {
           "lang": "id-ID",
@@ -7302,7 +7302,7 @@
     {
       "id": 155,
       "name": "declassified file",
-      "transcription": "[faɪl]",
+      "transcription": "[diːˈklæsɪfaɪd faɪl]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7349,7 +7349,7 @@
     {
       "id": 156,
       "name": "freedom of information",
-      "transcription": "[ˈfriːdəm ˌɪnfərˈmeɪʃn]",
+      "transcription": "[ˈfriːdəm əv ˌɪnfəˈmeɪʃən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -7639,23 +7639,23 @@
         },
         {
           "lang": "vi-VN",
-          "name": "tài khoản nhân chứng"
+          "name": "lời kể của nhân chứng"
         },
         {
           "lang": "zh-CN",
-          "name": "证人账户"
+          "name": "证人陈述"
         },
         {
           "lang": "hi-IN",
-          "name": "गवाह खाता"
+          "name": "गवाह का बयान"
         },
         {
           "lang": "th-TH",
-          "name": "บัญชีพยาน"
+          "name": "คำบอกเล่าของพยาน"
         },
         {
           "lang": "tr-TR",
-          "name": "tanık hesabı"
+          "name": "tanık anlatımı"
         },
         {
           "lang": "pt-BR",
@@ -7667,7 +7667,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "akun saksi"
+          "name": "kesaksian saksi"
         },
         {
           "lang": "fr-FR",
@@ -7745,7 +7745,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ประวัติช่องปาก"
+          "name": "ประวัติศาสตร์บอกเล่า"
         },
         {
           "lang": "tr-TR",
@@ -7839,7 +7839,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "หน่วยความจำ"
+          "name": "ความทรงจำ"
         },
         {
           "lang": "tr-TR",
@@ -7882,11 +7882,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "इतिहास"
+          "name": "संस्मरण"
         },
         {
           "lang": "th-TH",
-          "name": "ความทรงจำ"
+          "name": "หนังสือบันทึกความทรงจำ"
         },
         {
           "lang": "tr-TR",
@@ -7906,7 +7906,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "mémoire"
+          "name": "mémoires"
         }
       ]
     },
@@ -8011,7 +8011,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "повествовательный"
+          "name": "повествование"
         },
         {
           "lang": "vi-VN",
@@ -8047,7 +8047,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "narratif"
+          "name": "récit"
         }
       ]
     },
@@ -8203,7 +8203,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "kiểm tra thực tế"
+          "name": "kiểm chứng sự thật"
         },
         {
           "lang": "zh-CN",
@@ -8336,7 +8336,7 @@
     {
       "id": 177,
       "name": "confirmation",
-      "transcription": "[kɒnfəˈmeɪʃn]",
+      "transcription": "[ˌkɒnfəˈmeɪʃən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -8352,7 +8352,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "इसकी सूचना देने वाला"
+          "name": "पुष्टि"
         },
         {
           "lang": "th-TH",
@@ -8575,7 +8575,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "цитирование"
+          "name": "цитата"
         },
         {
           "lang": "vi-VN",
@@ -8669,7 +8669,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "конечная заметка"
+          "name": "концевая сноска"
         },
         {
           "lang": "vi-VN",
@@ -8865,7 +8865,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "轮询"
+          "name": "民意调查"
         },
         {
           "lang": "hi-IN",
@@ -8889,7 +8889,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "pemilihan"
+          "name": "jajak pendapat"
         },
         {
           "lang": "fr-FR",
@@ -8916,7 +8916,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "पढ़ाई का क्षेत्र"
+          "name": "क्षेत्र अध्ययन"
         },
         {
           "lang": "th-TH",
@@ -8998,7 +8998,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "группа образцов"
+          "name": "выборочная группа"
         },
         {
           "lang": "vi-VN",
@@ -9026,7 +9026,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Beispielgruppe"
+          "name": "Stichprobengruppe"
         },
         {
           "lang": "id-ID",
@@ -9210,7 +9210,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "experimentar"
+          "name": "experimento"
         },
         {
           "lang": "de-DE",
@@ -9241,7 +9241,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "多变的"
+          "name": "变量"
         },
         {
           "lang": "hi-IN",
@@ -9327,11 +9327,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "обнаружение"
+          "name": "результат исследования"
         },
         {
           "lang": "vi-VN",
-          "name": "tìm kiếm"
+          "name": "phát hiện"
         },
         {
           "lang": "zh-CN",
@@ -9351,11 +9351,11 @@
         },
         {
           "lang": "pt-BR",
-          "name": "encontrando"
+          "name": "resultado da pesquisa"
         },
         {
           "lang": "de-DE",
-          "name": "finden"
+          "name": "Forschungsergebnis"
         },
         {
           "lang": "id-ID",
@@ -9468,7 +9468,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "заключение"
+          "name": "вывод"
         },
         {
           "lang": "vi-VN",
@@ -9488,7 +9488,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "çözüm"
+          "name": "sonuç"
         },
         {
           "lang": "pt-BR",
@@ -9496,7 +9496,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Abschluss"
+          "name": "Schlussfolgerung"
         },
         {
           "lang": "id-ID",
@@ -9562,7 +9562,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "экспертная оценка"
+          "name": "научное рецензирование"
         },
         {
           "lang": "vi-VN",
@@ -9578,7 +9578,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "การทบทวนโดยเพื่อน"
+          "name": "การประเมินโดยผู้ทรงคุณวุฒิ"
         },
         {
           "lang": "tr-TR",
@@ -9609,27 +9609,27 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "абстрактный"
+          "name": "аннотация исследования"
         },
         {
           "lang": "vi-VN",
-          "name": "Tóm tắt"
+          "name": "bản tóm tắt nghiên cứu"
         },
         {
           "lang": "zh-CN",
-          "name": "抽象的"
+          "name": "摘要"
         },
         {
           "lang": "hi-IN",
-          "name": "अमूर्त"
+          "name": "शोध सारांश"
         },
         {
           "lang": "th-TH",
-          "name": "เชิงนามธรรม"
+          "name": "บทคัดย่อ"
         },
         {
           "lang": "tr-TR",
-          "name": "soyut"
+          "name": "araştırma özeti"
         },
         {
           "lang": "pt-BR",
@@ -9637,7 +9637,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Abstrakt"
+          "name": "Zusammenfassung"
         },
         {
           "lang": "id-ID",
@@ -9645,7 +9645,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "abstrait"
+          "name": "résumé"
         }
       ]
     },
@@ -9668,7 +9668,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "लिखित"
+          "name": "सिद्धांत"
         },
         {
           "lang": "th-TH",
@@ -9793,7 +9793,7 @@
     {
       "id": 208,
       "name": "dataset",
-      "transcription": "[]",
+      "transcription": "[ˈdeɪtəset]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -9974,7 +9974,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "s'orienter"
+          "name": "tendance"
         }
       ]
     },
@@ -9985,7 +9985,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "шаблон"
+          "name": "закономерность"
         },
         {
           "lang": "vi-VN",
@@ -10036,7 +10036,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "người mẫu"
+          "name": "mô hình"
         },
         {
           "lang": "zh-CN",
@@ -10126,15 +10126,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "проекция"
+          "name": "прогноз"
         },
         {
           "lang": "vi-VN",
-          "name": "chiếu"
+          "name": "dự báo"
         },
         {
           "lang": "zh-CN",
-          "name": "投影"
+          "name": "预测"
         },
         {
           "lang": "hi-IN",
@@ -10154,7 +10154,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Vorsprung"
+          "name": "Prognose"
         },
         {
           "lang": "id-ID",
@@ -10193,7 +10193,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "karşılaştırmak"
+          "name": "karşılaştırma"
         },
         {
           "lang": "pt-BR",
@@ -10267,7 +10267,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "график времени"
+          "name": "хронология событий"
         },
         {
           "lang": "vi-VN",
@@ -10279,7 +10279,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "इस समय"
+          "name": "समयरेखा"
         },
         {
           "lang": "th-TH",
@@ -10357,7 +10357,7 @@
     {
       "id": 220,
       "name": "chronology",
-      "transcription": "[krəˈnɑːlədʒɪ]",
+      "transcription": "[krəˈnɒlədʒi]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10502,7 +10502,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "диаграмма"
+          "name": "схема"
         },
         {
           "lang": "vi-VN",
@@ -10549,7 +10549,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "диаграмма"
+          "name": "график"
         },
         {
           "lang": "vi-VN",
@@ -10592,7 +10592,7 @@
     {
       "id": 225,
       "name": "infographic",
-      "transcription": "[]",
+      "transcription": "[ˌɪnfəʊˈɡræfɪk]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10639,43 +10639,43 @@
     {
       "id": 226,
       "name": "table",
-      "transcription": "[teɪbl]",
+      "transcription": "[ˈteɪbəl]",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "стол"
+          "name": "таблица"
         },
         {
           "lang": "vi-VN",
-          "name": "bàn"
+          "name": "bảng"
         },
         {
           "lang": "zh-CN",
-          "name": "桌子"
+          "name": "表格"
         },
         {
           "lang": "hi-IN",
-          "name": "मेज़"
+          "name": "तालिका"
         },
         {
           "lang": "th-TH",
-          "name": "โต๊ะ"
+          "name": "ตาราง"
         },
         {
           "lang": "tr-TR",
-          "name": "masa"
+          "name": "tablo"
         },
         {
           "lang": "pt-BR",
-          "name": "mesa"
+          "name": "tabela"
         },
         {
           "lang": "de-DE",
-          "name": "Tisch"
+          "name": "Tabelle"
         },
         {
           "lang": "id-ID",
-          "name": "meja"
+          "name": "tabel"
         },
         {
           "lang": "fr-FR",
@@ -10733,7 +10733,7 @@
     {
       "id": 228,
       "name": "infographic data",
-      "transcription": "[ˈdeɪtə , ˈdætə]",
+      "transcription": "[ˌɪnfəʊˈɡræfɪk ˈdeɪtə]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10968,7 +10968,7 @@
     {
       "id": 233,
       "name": "timestamp",
-      "transcription": "[]",
+      "transcription": "[ˈtaɪmstæmp]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -10984,7 +10984,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "TIMESTAMP"
+          "name": "समय की मुहर"
         },
         {
           "lang": "th-TH",
@@ -11399,15 +11399,15 @@
         },
         {
           "lang": "vi-VN",
-          "name": "chủ đề email"
+          "name": "chuỗi email"
         },
         {
           "lang": "zh-CN",
-          "name": "电子邮件线索"
+          "name": "电子邮件会话"
         },
         {
           "lang": "hi-IN",
-          "name": "ईमेल धागा"
+          "name": "ईमेल वार्तालाप"
         },
         {
           "lang": "th-TH",
@@ -11536,7 +11536,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "запись телефона"
+          "name": "запись о телефонном соединении"
         },
         {
           "lang": "vi-VN",
@@ -11861,7 +11861,7 @@
     {
       "id": 252,
       "name": "hidden mic",
-      "transcription": "[ˈhɪdn]",
+      "transcription": "[ˈhɪdən maɪk]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -12006,7 +12006,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "контакт"
+          "name": "разоблачение"
         },
         {
           "lang": "vi-VN",
@@ -12014,7 +12014,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "接触"
+          "name": "揭露"
         },
         {
           "lang": "hi-IN",
@@ -12034,7 +12034,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Belichtung"
+          "name": "Aufdeckung"
         },
         {
           "lang": "id-ID",
@@ -12042,7 +12042,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "exposition"
+          "name": "révélation"
         }
       ]
     },
@@ -12065,7 +12065,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "खोटा"
+          "name": "घोटाला"
         },
         {
           "lang": "th-TH",
@@ -12147,11 +12147,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "обнаружение"
+          "name": "разоблачение"
         },
         {
           "lang": "vi-VN",
-          "name": "sự mặc khải"
+          "name": "sự tiết lộ"
         },
         {
           "lang": "zh-CN",
@@ -12167,7 +12167,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "vahiy"
+          "name": "ifşa"
         },
         {
           "lang": "pt-BR",
@@ -12292,11 +12292,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "nói dối"
+          "name": "lời nói dối"
         },
         {
           "lang": "zh-CN",
-          "name": "说谎"
+          "name": "谎言"
         },
         {
           "lang": "hi-IN",
@@ -12320,7 +12320,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "berbohong"
+          "name": "kebohongan"
         },
         {
           "lang": "fr-FR",
@@ -12335,7 +12335,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "прикрыть"
+          "name": "сокрытие"
         },
         {
           "lang": "vi-VN",
@@ -12363,7 +12363,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "zudecken"
+          "name": "Vertuschung"
         },
         {
           "lang": "id-ID",
@@ -12371,7 +12371,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "couvrir"
+          "name": "dissimulation"
         }
       ]
     },
@@ -12429,43 +12429,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "вращение"
+          "name": "тенденциозная интерпретация"
         },
         {
           "lang": "vi-VN",
-          "name": "quay"
+          "name": "cách diễn giải thiên lệch"
         },
         {
           "lang": "zh-CN",
-          "name": "旋转"
+          "name": "有倾向性的解读"
         },
         {
           "lang": "hi-IN",
-          "name": "घुमाना"
+          "name": "पक्षपातपूर्ण व्याख्या"
         },
         {
           "lang": "th-TH",
-          "name": "การหมุน"
+          "name": "การตีความแบบมีอคติ"
         },
         {
           "lang": "tr-TR",
-          "name": "döndürmek"
+          "name": "taraflı yorum"
         },
         {
           "lang": "pt-BR",
-          "name": "rodar"
+          "name": "interpretação tendenciosa"
         },
         {
           "lang": "de-DE",
-          "name": "drehen"
+          "name": "tendenziöse Darstellung"
         },
         {
           "lang": "id-ID",
-          "name": "putaran"
+          "name": "interpretasi tendensius"
         },
         {
           "lang": "fr-FR",
-          "name": "rotation"
+          "name": "présentation orientée"
         }
       ]
     },
@@ -12488,7 +12488,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "प्रचार करना"
+          "name": "प्रचार"
         },
         {
           "lang": "th-TH",
@@ -12649,7 +12649,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "menyaring"
+          "name": "penyaring"
         },
         {
           "lang": "fr-FR",
@@ -12672,7 +12672,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "洞察力"
+          "name": "感知"
         },
         {
           "lang": "hi-IN",
@@ -12727,7 +12727,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "จุดชมวิว"
+          "name": "มุมมอง"
         },
         {
           "lang": "tr-TR",
@@ -12895,7 +12895,7 @@
     {
       "id": 274,
       "name": "frame of reference",
-      "transcription": "[freɪm ˈrefrəns]",
+      "transcription": "[freɪm əv ˈrefrəns]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -12911,7 +12911,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "आदर्श सिद्धान्त"
+          "name": "संदर्भ ढाँचा"
         },
         {
           "lang": "th-TH",
@@ -12966,7 +12966,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "tercüme"
+          "name": "yorum"
         },
         {
           "lang": "pt-BR",
@@ -13005,7 +13005,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "प्रलय"
+          "name": "निर्णय"
         },
         {
           "lang": "th-TH",
@@ -13060,7 +13060,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "anlayışlı"
+          "name": "anlayış"
         },
         {
           "lang": "pt-BR",
@@ -13072,7 +13072,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "memahami"
+          "name": "pemahaman"
         },
         {
           "lang": "fr-FR",
@@ -13463,7 +13463,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "цельность"
+          "name": "принципиальность"
         },
         {
           "lang": "vi-VN",
@@ -13483,7 +13483,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "bütünlük"
+          "name": "dürüstlük"
         },
         {
           "lang": "pt-BR",
@@ -13612,7 +13612,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "相信"
+          "name": "信任"
         },
         {
           "lang": "hi-IN",
@@ -13620,7 +13620,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เชื่อมั่น"
+          "name": "ความไว้วางใจ"
         },
         {
           "lang": "tr-TR",
@@ -13628,7 +13628,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "confiar"
+          "name": "confiança"
         },
         {
           "lang": "de-DE",
@@ -13636,7 +13636,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "memercayai"
+          "name": "kepercayaan"
         },
         {
           "lang": "fr-FR",
@@ -13890,7 +13890,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "gây ra"
+          "name": "nguyên nhân"
         },
         {
           "lang": "zh-CN",
@@ -13918,7 +13918,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "menyebabkan"
+          "name": "penyebab"
         },
         {
           "lang": "fr-FR",
@@ -13965,7 +13965,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "memengaruhi"
+          "name": "dampak"
         },
         {
           "lang": "fr-FR",
@@ -13984,7 +13984,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "sự va chạm"
+          "name": "tác động"
         },
         {
           "lang": "zh-CN",
@@ -14000,7 +14000,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "darbe"
+          "name": "etki"
         },
         {
           "lang": "pt-BR",
@@ -14047,7 +14047,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "etkilemek"
+          "name": "etki"
         },
         {
           "lang": "pt-BR",
@@ -14055,7 +14055,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "beeinflussen"
+          "name": "Einfluss"
         },
         {
           "lang": "id-ID",
@@ -14247,7 +14247,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "merasa"
+          "name": "perasaan"
         },
         {
           "lang": "fr-FR",
@@ -14329,7 +14329,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "jest yapmak"
+          "name": "jest"
         },
         {
           "lang": "pt-BR",
@@ -15030,7 +15030,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "หน่วยความจำส่วนรวม"
+          "name": "ความทรงจำร่วม"
         },
         {
           "lang": "tr-TR",
@@ -15065,11 +15065,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "chia sẻ kinh nghiệm"
+          "name": "trải nghiệm chung"
         },
         {
           "lang": "zh-CN",
-          "name": "分享经验"
+          "name": "共同经历"
         },
         {
           "lang": "hi-IN",
@@ -15077,7 +15077,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "แบ่งปันประสบการณ์"
+          "name": "ประสบการณ์ร่วม"
         },
         {
           "lang": "tr-TR",
@@ -15794,7 +15794,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Gleichwertigkeit"
+          "name": "Gleichheit"
         },
         {
           "lang": "id-ID",
@@ -16115,11 +16115,11 @@
         },
         {
           "lang": "tr-TR",
-          "name": "kurtarmak"
+          "name": "kurtarma"
         },
         {
           "lang": "pt-BR",
-          "name": "resgatar"
+          "name": "resgate"
         },
         {
           "lang": "de-DE",
@@ -16127,7 +16127,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "menyelamatkan"
+          "name": "penyelamatan"
         },
         {
           "lang": "fr-FR",
@@ -16256,7 +16256,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "ilerlemek"
+          "name": "ilerleme"
         },
         {
           "lang": "pt-BR",
@@ -16753,11 +16753,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "гонка"
+          "name": "раса"
         },
         {
           "lang": "vi-VN",
-          "name": "loài "
+          "name": "chủng tộc"
         },
         {
           "lang": "zh-CN",
@@ -16765,11 +16765,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "दौड़"
+          "name": "नस्ल"
         },
         {
           "lang": "th-TH",
-          "name": "แข่ง"
+          "name": "เชื้อชาติ"
         },
         {
           "lang": "tr-TR",
@@ -16777,19 +16777,19 @@
         },
         {
           "lang": "pt-BR",
-          "name": "corrida"
+          "name": "raça"
         },
         {
           "lang": "de-DE",
-          "name": "Wettrennen"
+          "name": "ethnische oder rassische Kategorie"
         },
         {
           "lang": "id-ID",
-          "name": "balapan"
+          "name": "ras"
         },
         {
           "lang": "fr-FR",
-          "name": "course"
+          "name": "race"
         }
       ]
     },
@@ -16988,7 +16988,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "руководящий"
+          "name": "лидерство"
         },
         {
           "lang": "vi-VN",
@@ -17227,7 +17227,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "cấu tạo"
+          "name": "hiến pháp"
         },
         {
           "lang": "zh-CN",
@@ -17325,7 +17325,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "移动"
+          "name": "社会运动"
         },
         {
           "lang": "hi-IN",
@@ -17458,7 +17458,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "возразить"
+          "name": "протест"
         },
         {
           "lang": "vi-VN",
@@ -17505,11 +17505,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "удар"
+          "name": "забастовка"
         },
         {
           "lang": "vi-VN",
-          "name": "đánh đập"
+          "name": "cuộc đình công"
         },
         {
           "lang": "zh-CN",
@@ -17521,23 +17521,23 @@
         },
         {
           "lang": "th-TH",
-          "name": "โจมตี"
+          "name": "การนัดหยุดงาน"
         },
         {
           "lang": "tr-TR",
-          "name": "çarpmak"
+          "name": "grev"
         },
         {
           "lang": "pt-BR",
-          "name": "batida"
+          "name": "greve"
         },
         {
           "lang": "de-DE",
-          "name": "schlagen"
+          "name": "Streik"
         },
         {
           "lang": "id-ID",
-          "name": "memukul"
+          "name": "mogok kerja"
         },
         {
           "lang": "fr-FR",
@@ -17572,7 +17572,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "rezistans"
+          "name": "direniş"
         },
         {
           "lang": "pt-BR",
@@ -17881,7 +17881,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "холодные факты"
+          "name": "сухие факты"
         },
         {
           "lang": "vi-VN",
@@ -18257,15 +18257,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "человеческая цена"
+          "name": "человеческая цена (потери и страдания)"
         },
         {
           "lang": "vi-VN",
-          "name": "chi phí nhân lực"
+          "name": "cái giá con người phải trả"
         },
         {
           "lang": "zh-CN",
-          "name": "人力成本"
+          "name": "人员伤亡与苦难的代价"
         },
         {
           "lang": "hi-IN",
@@ -18351,7 +18351,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "прочное изменение"
+          "name": "долговременное изменение"
         },
         {
           "lang": "vi-VN",
@@ -18445,7 +18445,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "системный сбой"
+          "name": "системный провал"
         },
         {
           "lang": "vi-VN",
@@ -18778,7 +18778,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "kết quả học tập"
+          "name": "kết quả nghiên cứu"
         },
         {
           "lang": "zh-CN",
@@ -18806,7 +18806,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "hasil belajar"
+          "name": "hasil penelitian"
         },
         {
           "lang": "fr-FR",
@@ -18872,7 +18872,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "tài liệu thực tế"
+          "name": "sự thật có tài liệu chứng minh"
         },
         {
           "lang": "zh-CN",
@@ -19150,7 +19150,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "скрытая программа"
+          "name": "скрытые намерения"
         },
         {
           "lang": "vi-VN",
@@ -19197,11 +19197,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "записанная память"
+          "name": "записанное воспоминание"
         },
         {
           "lang": "vi-VN",
-          "name": "bộ nhớ đã ghi"
+          "name": "ký ức được ghi lại"
         },
         {
           "lang": "zh-CN",
@@ -19213,7 +19213,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "หน่วยความจำที่บันทึกไว้"
+          "name": "ความทรงจำที่ถูกบันทึกไว้"
         },
         {
           "lang": "tr-TR",
@@ -19225,7 +19225,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "aufgezeichneten Speicher"
+          "name": "aufgezeichnete Erinnerung"
         },
         {
           "lang": "id-ID",
@@ -19448,7 +19448,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เก็บถาวรวัสดุ"
+          "name": "เอกสารจดหมายเหตุ"
         },
         {
           "lang": "tr-TR",
@@ -19710,7 +19710,7 @@
     {
       "id": 419,
       "name": "intellectual honesty",
-      "transcription": "[ˌɪntəˈlektʃʊəl ˈɑːnəsti]",
+      "transcription": "[ˌɪntəˈlektʃuəl ˈɒnəsti]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19757,7 +19757,7 @@
     {
       "id": 420,
       "name": "voice of reason",
-      "transcription": "[vɔɪs ˈriːzn]",
+      "transcription": "[vɔɪs əv ˈriːzən]",
       "translates": [
         {
           "lang": "ru-RU",
@@ -19793,7 +19793,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "suara alasan"
+          "name": "suara akal sehat"
         },
         {
           "lang": "fr-FR",
@@ -19824,7 +19824,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "รายงานวัตถุประสงค์"
+          "name": "รายงานที่เป็นกลาง"
         },
         {
           "lang": "tr-TR",
@@ -19996,7 +19996,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "простое доказательство"
+          "name": "очевидное доказательство"
         },
         {
           "lang": "vi-VN",
@@ -20306,7 +20306,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "historischen Kontext"
+          "name": "historischer Kontext"
         },
         {
           "lang": "id-ID",
