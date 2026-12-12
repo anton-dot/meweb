@@ -76,11 +76,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "我们必须保护这个领域"
+          "name": "我们必须保护王国"
         },
         {
           "lang": "hi-IN",
-          "name": "हमें क्षेत्र की रक्षा करनी चाहिए"
+          "name": "हमें राज्य की रक्षा करनी होगी"
         },
         {
           "lang": "th-TH",
@@ -100,7 +100,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kita harus melindungi dunia"
+          "name": "kita harus melindungi kerajaan"
         },
         {
           "lang": "fr-FR",
@@ -209,7 +209,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Я не оставлю надежду"
+          "name": "я не потеряю надежду"
         },
         {
           "lang": "vi-VN",
@@ -315,7 +315,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "आप चुने हुए में से एक हैं"
+          "name": "तुम चुने हुए व्यक्ति हो"
         },
         {
           "lang": "th-TH",
@@ -397,7 +397,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "баланс должен быть восстановлен"
+          "name": "равновесие необходимо восстановить"
         },
         {
           "lang": "vi-VN",
@@ -585,7 +585,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "старая магия все еще жива"
+          "name": "древняя магия всё ещё жива"
         },
         {
           "lang": "vi-VN",
@@ -617,7 +617,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "keajaiban lama masih hidup"
+          "name": "sihir kuno masih hidup"
         },
         {
           "lang": "fr-FR",
@@ -632,7 +632,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы стоим вместе как один"
+          "name": "мы едины и стоим плечом к плечу"
         },
         {
           "lang": "vi-VN",
@@ -977,7 +977,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "พระเจ้าจะพิพากษาเราทุกคน"
+          "name": "เหล่าเทพเจ้าจะตัดสินพวกเราทุกคน"
         },
         {
           "lang": "tr-TR",
@@ -1149,7 +1149,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "наша судьба написана звездами"
+          "name": "наша судьба написана на звёздах"
         },
         {
           "lang": "vi-VN",
@@ -1196,7 +1196,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "королевство воскреснет снова"
+          "name": "королевство вновь восстанет"
         },
         {
           "lang": "vi-VN",
@@ -1243,7 +1243,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "у тебя есть мой меч и моя верность"
+          "name": "мой меч и моя верность принадлежат тебе"
         },
         {
           "lang": "vi-VN",
@@ -1447,7 +1447,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ไฟในตัวจะไม่มีวันตาย"
+          "name": "ไฟในใจจะไม่มีวันดับ"
         },
         {
           "lang": "tr-TR",
@@ -1815,7 +1815,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "他们通过门户而来"
+          "name": "他们正穿过传送门而来"
         },
         {
           "lang": "hi-IN",
@@ -1995,11 +1995,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "держать линию до рассвета"
+          "name": "держать оборону до рассвета"
         },
         {
           "lang": "vi-VN",
-          "name": "giữ hàng cho đến bình minh"
+          "name": "giữ vững phòng tuyến đến bình minh"
         },
         {
           "lang": "zh-CN",
@@ -2007,11 +2007,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सुबह होने तक लाइन में लगे रहो"
+          "name": "भोर तक मोर्चा संभाले रखो"
         },
         {
           "lang": "th-TH",
-          "name": "ถือสายจนถึงรุ่งเช้า"
+          "name": "รักษาแนวป้องกันไว้จนถึงรุ่งสาง"
         },
         {
           "lang": "tr-TR",
@@ -2019,15 +2019,15 @@
         },
         {
           "lang": "pt-BR",
-          "name": "segure a linha até o amanhecer"
+          "name": "mantenham a linha de defesa até o amanhecer"
         },
         {
           "lang": "de-DE",
-          "name": "Halten Sie die Schlange bis zum Morgengrauen"
+          "name": "haltet die Verteidigungslinie bis zum Morgengrauen"
         },
         {
           "lang": "id-ID",
-          "name": "tahan antrean sampai fajar"
+          "name": "pertahankan garis pertahanan sampai fajar"
         },
         {
           "lang": "fr-FR",
@@ -2356,7 +2356,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Saya akan memberikan hidup saya untuk dunia ini"
+          "name": "aku akan mengorbankan nyawaku demi kerajaan"
         },
         {
           "lang": "fr-FR",
@@ -2497,7 +2497,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "keajaiban mengalir melalui segalanya"
+          "name": "sihir mengalir melalui segalanya"
         },
         {
           "lang": "fr-FR",
@@ -2606,7 +2606,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "у нас нет времени терять зря"
+          "name": "нам нельзя терять время"
         },
         {
           "lang": "vi-VN",
@@ -2685,7 +2685,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kumpulkan dewan sekaligus"
+          "name": "segera kumpulkan dewan"
         },
         {
           "lang": "fr-FR",
@@ -2716,7 +2716,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ชะตากรรมของโลกทั้งใบขึ้นอยู่กับเรา"
+          "name": "ชะตากรรมของทุกโลกขึ้นอยู่กับเรา"
         },
         {
           "lang": "tr-TR",
@@ -2732,7 +2732,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "nasib seluruh dunia bergantung pada kita"
+          "name": "nasib semua dunia bergantung pada kita"
         },
         {
           "lang": "fr-FR",
@@ -3033,7 +3033,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "Tôi sẽ giữ chúng lâu nhất có thể"
+          "name": "tôi sẽ cầm chân họ lâu nhất có thể"
         },
         {
           "lang": "zh-CN",
@@ -3076,7 +3076,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "спасайтесь, идите сейчас"
+          "name": "спасайтесь, уходите сейчас же"
         },
         {
           "lang": "vi-VN",
@@ -3092,15 +3092,15 @@
         },
         {
           "lang": "th-TH",
-          "name": "ช่วยตัวเองไปเดี๋ยวนี้"
+          "name": "เอาตัวรอดแล้วรีบไปเดี๋ยวนี้"
         },
         {
           "lang": "tr-TR",
-          "name": "kendini kurtar, hemen git"
+          "name": "kendinizi kurtarın, hemen gidin"
         },
         {
           "lang": "pt-BR",
-          "name": "salve-se, vá agora"
+          "name": "salvem-se, vão agora"
         },
         {
           "lang": "de-DE",
@@ -3108,7 +3108,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "selamatkan dirimu, pergi sekarang"
+          "name": "selamatkan diri kalian, pergi sekarang"
         },
         {
           "lang": "fr-FR",
@@ -3268,11 +3268,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "chúng ta không bao giờ có ý định sống sót"
+          "name": "chúng ta vốn không được định sẵn để sống sót"
         },
         {
           "lang": "zh-CN",
-          "name": "我们从来就不是为了生存"
+          "name": "我们本来就注定无法幸存"
         },
         {
           "lang": "hi-IN",
@@ -3452,7 +3452,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "звезды будут следить за нами"
+          "name": "звёзды будут оберегать нас"
         },
         {
           "lang": "vi-VN",
@@ -3472,7 +3472,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "yıldızlar bizi gözetleyecek"
+          "name": "yıldızlar bizi koruyacak"
         },
         {
           "lang": "pt-BR",
@@ -3484,7 +3484,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "bintang-bintang akan mengawasi kita"
+          "name": "bintang-bintang akan menjaga kita"
         },
         {
           "lang": "fr-FR",
@@ -3593,23 +3593,23 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "подготовить корабль к прыжку"
+          "name": "подготовить корабль к гиперпрыжку"
         },
         {
           "lang": "vi-VN",
-          "name": "chuẩn bị cho tàu nhảy"
+          "name": "chuẩn bị tàu cho bước nhảy không gian"
         },
         {
           "lang": "zh-CN",
-          "name": "准备船跳跃"
+          "name": "准备飞船进行空间跳跃"
         },
         {
           "lang": "hi-IN",
-          "name": "जहाज़ को कूदने के लिए तैयार करें"
+          "name": "यान को अंतरिक्ष छलाँग के लिए तैयार करो"
         },
         {
           "lang": "th-TH",
-          "name": "เตรียมเรือสำหรับการกระโดด"
+          "name": "เตรียมยานให้พร้อมสำหรับการกระโดดข้ามอวกาศ"
         },
         {
           "lang": "tr-TR",
@@ -3625,7 +3625,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "mempersiapkan kapal untuk melompat"
+          "name": "siapkan kapal untuk lompatan antariksa"
         },
         {
           "lang": "fr-FR",
@@ -3640,7 +3640,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "установить координаты внешнего края"
+          "name": "задать координаты внешней окраины"
         },
         {
           "lang": "vi-VN",
@@ -3687,7 +3687,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы теряем мощность в седьмом секторе"
+          "name": "в седьмом секторе падает мощность"
         },
         {
           "lang": "vi-VN",
@@ -3703,7 +3703,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เรากำลังสูญเสียอำนาจในภาคที่เจ็ด"
+          "name": "เรากำลังสูญเสียพลังงานในเขตเจ็ด"
         },
         {
           "lang": "tr-TR",
@@ -3719,11 +3719,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "kita kehilangan kekuatan di sektor tujuh"
+          "name": "kita kehilangan daya di sektor tujuh"
         },
         {
           "lang": "fr-FR",
-          "name": "nous perdons du pouvoir dans le secteur sept"
+          "name": "nous perdons de la puissance dans le secteur sept"
         }
       ]
     },
@@ -3938,7 +3938,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เราไม่สามารถโจมตีได้อีก"
+          "name": "เราไม่สามารถทนรับการโจมตีได้อีกครั้ง"
         },
         {
           "lang": "tr-TR",
@@ -3969,11 +3969,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "капитан упал"
+          "name": "капитан выведен из строя"
         },
         {
           "lang": "vi-VN",
-          "name": "thuyền trưởng đã xuống"
+          "name": "thuyền trưởng đã gục"
         },
         {
           "lang": "zh-CN",
@@ -3981,15 +3981,15 @@
         },
         {
           "lang": "hi-IN",
-          "name": "कप्तान नीचे है"
+          "name": "कप्तान घायल होकर गिर पड़ा है"
         },
         {
           "lang": "th-TH",
-          "name": "กัปตันลงแล้ว"
+          "name": "กัปตันล้มลงแล้ว"
         },
         {
           "lang": "tr-TR",
-          "name": "kaptan aşağıda"
+          "name": "kaptan yere düştü"
         },
         {
           "lang": "pt-BR",
@@ -4032,7 +4032,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "มีคนต้องรับคำสั่ง"
+          "name": "ต้องมีใครสักคนรับหน้าที่บัญชาการ"
         },
         {
           "lang": "tr-TR",
@@ -4071,7 +4071,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "我们与一艘未知船只有接触"
+          "name": "我们已与一艘不明飞船取得联系"
         },
         {
           "lang": "hi-IN",
@@ -4146,7 +4146,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "ouvre une chaîne, parlons-leur"
+          "name": "ouvre un canal de communication, parlons-leur"
         }
       ]
     },
@@ -4204,7 +4204,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "оно исходит из глубокого космоса"
+          "name": "сигнал идёт из дальнего космоса"
         },
         {
           "lang": "vi-VN",
@@ -4232,11 +4232,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "es kommt aus dem Weltraum"
+          "name": "es kommt aus dem tiefen Weltraum"
         },
         {
           "lang": "id-ID",
-          "name": "itu datang dari luar angkasa"
+          "name": "sinyalnya berasal dari antariksa jauh"
         },
         {
           "lang": "fr-FR",
@@ -4349,7 +4349,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "nẹp cho tác động"
+          "name": "chuẩn bị chịu va chạm"
         },
         {
           "lang": "zh-CN",
@@ -4361,11 +4361,11 @@
         },
         {
           "lang": "th-TH",
-          "name": "รั้งสำหรับการกระแทก"
+          "name": "เตรียมรับแรงกระแทก"
         },
         {
           "lang": "tr-TR",
-          "name": "darbeye karşı destek"
+          "name": "çarpışmaya hazırlan"
         },
         {
           "lang": "pt-BR",
@@ -4377,7 +4377,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "bersiap menghadapi dampak"
+          "name": "bersiap menghadapi benturan"
         },
         {
           "lang": "fr-FR",
@@ -4490,7 +4490,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "AI đã trở nên lừa đảo"
+          "name": "AI đã vượt khỏi tầm kiểm soát"
         },
         {
           "lang": "zh-CN",
@@ -4498,19 +4498,19 @@
         },
         {
           "lang": "hi-IN",
-          "name": "एआई ख़राब हो गया है"
+          "name": "एआई नियंत्रण से बाहर हो गया है"
         },
         {
           "lang": "th-TH",
-          "name": "AI โกงไปแล้ว"
+          "name": "เอไอหลุดจากการควบคุมแล้ว"
         },
         {
           "lang": "tr-TR",
-          "name": "AI haydut oldu"
+          "name": "yapay zekâ kontrolden çıktı"
         },
         {
           "lang": "pt-BR",
-          "name": "a IA se tornou desonesta"
+          "name": "a IA saiu de controle"
         },
         {
           "lang": "de-DE",
@@ -4518,11 +4518,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "AI menjadi nakal"
+          "name": "AI lepas kendali"
         },
         {
           "lang": "fr-FR",
-          "name": "l'IA est devenue voyou"
+          "name": "l'IA est devenue incontrôlable"
         }
       ]
     },
@@ -4537,7 +4537,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "nó đang kiểm soát toàn bộ nhà ga"
+          "name": "nó đang kiểm soát toàn bộ trạm"
         },
         {
           "lang": "zh-CN",
@@ -4768,15 +4768,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Я заблокирован от системы"
+          "name": "у меня больше нет доступа к системе"
         },
         {
           "lang": "vi-VN",
-          "name": "Tôi đã bị khóa khỏi hệ thống"
+          "name": "tôi không còn quyền truy cập vào hệ thống"
         },
         {
           "lang": "zh-CN",
-          "name": "我被系统锁定了"
+          "name": "我无法再访问系统"
         },
         {
           "lang": "hi-IN",
@@ -4788,7 +4788,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Sistemden kilitlendim"
+          "name": "sisteme erişimim engellendi"
         },
         {
           "lang": "pt-BR",
@@ -4800,7 +4800,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Saya terkunci dari sistem"
+          "name": "akses saya ke sistem diblokir"
         },
         {
           "lang": "fr-FR",
@@ -4862,7 +4862,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы полностью отрезаны"
+          "name": "мы полностью отрезаны от связи"
         },
         {
           "lang": "vi-VN",
@@ -5191,7 +5191,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы те, кого изучают"
+          "name": "это нас изучают"
         },
         {
           "lang": "vi-VN",
@@ -5207,7 +5207,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "พวกเราคือคนที่กำลังศึกษาอยู่"
+          "name": "เราต่างหากที่กำลังถูกศึกษา"
         },
         {
           "lang": "tr-TR",
@@ -5238,11 +5238,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "колония замолчала"
+          "name": "колония перестала выходить на связь"
         },
         {
           "lang": "vi-VN",
-          "name": "thuộc địa đã im lặng"
+          "name": "thuộc địa đã mất liên lạc"
         },
         {
           "lang": "zh-CN",
@@ -5270,7 +5270,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "koloni menjadi diam"
+          "name": "koloni berhenti mengirim kabar"
         },
         {
           "lang": "fr-FR",
@@ -5481,7 +5481,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "我们不再孤单"
+          "name": "我们不再是唯一的存在"
         },
         {
           "lang": "hi-IN",
@@ -5520,7 +5520,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Я видел, как он двигался в темноте"
+          "name": "я видел, как оно двигалось в темноте"
         },
         {
           "lang": "vi-VN",
@@ -5716,7 +5716,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "关掉灯，他们就能看到我们"
+          "name": "关掉灯，他们能看见我们"
         },
         {
           "lang": "hi-IN",
@@ -5724,7 +5724,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ปิดไฟเขาก็เห็นเรา"
+          "name": "ปิดไฟ พวกมันมองเห็นเราได้"
         },
         {
           "lang": "tr-TR",
@@ -5853,7 +5853,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "đến chỗ thoát hiểm ngay bây giờ"
+          "name": "đến khoang thoát hiểm ngay"
         },
         {
           "lang": "zh-CN",
@@ -5865,7 +5865,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ไปที่ฝักหลบหนีตอนนี้"
+          "name": "ไปที่แคปซูลหลบภัยเดี๋ยวนี้"
         },
         {
           "lang": "tr-TR",
@@ -6084,31 +6084,31 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "нам нужно добраться до моста"
+          "name": "нам нужно добраться до капитанского мостика"
         },
         {
           "lang": "vi-VN",
-          "name": "chúng ta phải đến được cây cầu"
+          "name": "chúng ta phải đến buồng chỉ huy"
         },
         {
           "lang": "zh-CN",
-          "name": "我们必须到达桥"
+          "name": "我们必须到达舰桥"
         },
         {
           "lang": "hi-IN",
-          "name": "हमें पुल तक पहुंचना है"
+          "name": "हमें यान के कमांड डेक तक पहुँचना है"
         },
         {
           "lang": "th-TH",
-          "name": "เราต้องไปถึงสะพาน"
+          "name": "เราต้องไปถึงห้องบัญชาการยาน"
         },
         {
           "lang": "tr-TR",
-          "name": "köprüye ulaşmalıyız"
+          "name": "köprüüstüne ulaşmalıyız"
         },
         {
           "lang": "pt-BR",
-          "name": "temos que chegar à ponte"
+          "name": "temos que chegar à ponte de comando"
         },
         {
           "lang": "de-DE",
@@ -6116,11 +6116,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "kita harus mencapai jembatan"
+          "name": "kita harus mencapai anjungan komando"
         },
         {
           "lang": "fr-FR",
-          "name": "nous devons atteindre le pont"
+          "name": "nous devons atteindre la passerelle de commandement"
         }
       ]
     },
@@ -6280,7 +6280,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "很荣幸为您服务"
+          "name": "能与你并肩服役是我的荣幸"
         },
         {
           "lang": "hi-IN",
@@ -6366,15 +6366,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "запускайте капсулы, пока не поздно"
+          "name": "запускайте спасательные капсулы, пока не поздно"
         },
         {
           "lang": "vi-VN",
-          "name": "khởi động nhóm trước khi quá muộn"
+          "name": "phóng các khoang thoát hiểm trước khi quá muộn"
         },
         {
           "lang": "zh-CN",
-          "name": "在为时已晚之前启动 pod"
+          "name": "趁还来得及，发射逃生舱"
         },
         {
           "lang": "hi-IN",
@@ -6382,7 +6382,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เปิดตัวฝักก่อนที่จะสายเกินไป"
+          "name": "ปล่อยแคปซูลหลบภัยก่อนที่จะสายเกินไป"
         },
         {
           "lang": "tr-TR",
@@ -6413,43 +6413,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Центр управления полетами, ты меня слышишь?"
+          "name": "центр управления полётами, вы меня слышите?"
         },
         {
           "lang": "vi-VN",
-          "name": "Kiểm soát nhiệm vụ, bạn có đọc tôi không"
+          "name": "trung tâm điều khiển, có nghe rõ tôi không?"
         },
         {
           "lang": "zh-CN",
-          "name": "任务控制中心，你读过我的话吗"
+          "name": "任务控制中心，能听到我吗？"
         },
         {
           "lang": "hi-IN",
-          "name": "मिशन नियंत्रण, क्या आप मुझे पढ़ते हैं"
+          "name": "मिशन कंट्रोल, क्या मेरी आवाज़ सुनाई दे रही है?"
         },
         {
           "lang": "th-TH",
-          "name": "การควบคุมภารกิจ คุณอ่านฉันออกไหม"
+          "name": "ศูนย์ควบคุมภารกิจ ได้ยินฉันไหม"
         },
         {
           "lang": "tr-TR",
-          "name": "görev kontrol, beni duyuyor musun"
+          "name": "görev kontrol merkezi, beni duyuyor musunuz?"
         },
         {
           "lang": "pt-BR",
-          "name": "controle de missão, você me lê"
+          "name": "controle da missão, está me ouvindo?"
         },
         {
           "lang": "de-DE",
-          "name": "Mission Control, verstehst du mich?"
+          "name": "Missionskontrolle, hört ihr mich?"
         },
         {
           "lang": "id-ID",
-          "name": "kontrol misi, apakah Anda membaca saya"
+          "name": "pusat kendali misi, apakah suara saya terdengar?"
         },
         {
           "lang": "fr-FR",
-          "name": "contrôle de mission, tu me lis"
+          "name": "centre de contrôle, vous me recevez ?"
         }
       ]
     },
@@ -6605,7 +6605,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "những ngôi sao đang chết dần từng người một"
+          "name": "những ngôi sao đang chết dần từng ngôi một"
         },
         {
           "lang": "zh-CN",
@@ -6789,11 +6789,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "наши запасы долго не продлятся"
+          "name": "наших запасов надолго не хватит"
         },
         {
           "lang": "vi-VN",
-          "name": "nguồn cung cấp của chúng tôi sẽ không còn tồn tại được lâu nữa"
+          "name": "nguồn dự trữ của chúng ta sẽ không còn đủ lâu nữa"
         },
         {
           "lang": "zh-CN",
@@ -6934,7 +6934,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "chuẩn bị xâm nhập khí quyển"
+          "name": "chuẩn bị đi vào khí quyển"
         },
         {
           "lang": "zh-CN",
@@ -6958,7 +6958,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Bereiten Sie sich auf den atmosphärischen Eintritt vor"
+          "name": "bereiten Sie sich auf den Eintritt in die Atmosphäre vor"
         },
         {
           "lang": "id-ID",
@@ -6966,7 +6966,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "préparez-vous à l'entrée atmosphérique"
+          "name": "préparez-vous à entrer dans l'atmosphère"
         }
       ]
     },
@@ -7310,11 +7310,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "cánh cổng đang làm mất ổn định thực tế"
+          "name": "cánh cổng đang làm mất ổn định thực tại"
         },
         {
           "lang": "zh-CN",
-          "name": "该门户正在破坏现实的稳定"
+          "name": "传送门正在破坏现实的稳定性"
         },
         {
           "lang": "hi-IN",
@@ -7494,7 +7494,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "это питается моей жизненной силой"
+          "name": "оно питается моей жизненной силой"
         },
         {
           "lang": "vi-VN",
@@ -7506,7 +7506,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "यह मेरी जीवन शक्ति को पोषित कर रहा है"
+          "name": "यह मेरी जीवन शक्ति से पोषण ले रहा है"
         },
         {
           "lang": "th-TH",
@@ -7526,7 +7526,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "itu memberi makan kekuatan hidupku"
+          "name": "ia menyerap kekuatan hidupku"
         },
         {
           "lang": "fr-FR",
@@ -7541,7 +7541,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "выруби ссылку, сейчас же"
+          "name": "немедленно разорви связь"
         },
         {
           "lang": "vi-VN",
@@ -7573,7 +7573,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "potong tautannya, sekarang"
+          "name": "putuskan koneksinya sekarang"
         },
         {
           "lang": "fr-FR",
@@ -7682,15 +7682,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Я должен был положить этому конец"
+          "name": "мне было суждено положить этому конец"
         },
         {
           "lang": "vi-VN",
-          "name": "Tôi đã có ý định kết thúc nó"
+          "name": "tôi được định sẵn để chấm dứt chuyện này"
         },
         {
           "lang": "zh-CN",
-          "name": "我本想结束它"
+          "name": "我注定要结束这一切"
         },
         {
           "lang": "hi-IN",
@@ -7698,7 +7698,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ฉันตั้งใจที่จะจบมัน"
+          "name": "ฉันถูกกำหนดมาให้ยุติเรื่องนี้"
         },
         {
           "lang": "tr-TR",
@@ -7714,7 +7714,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "Aku bermaksud untuk mengakhirinya"
+          "name": "aku ditakdirkan untuk mengakhirinya"
         },
         {
           "lang": "fr-FR",
@@ -7823,7 +7823,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "не позволяй моей жертве быть напрасной"
+          "name": "не дай моей жертве оказаться напрасной"
         },
         {
           "lang": "vi-VN",
@@ -7839,7 +7839,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ขออย่าให้เครื่องบูชาของข้าพเจ้าสูญเปล่า"
+          "name": "อย่าให้การเสียสละของฉันสูญเปล่า"
         },
         {
           "lang": "tr-TR",
@@ -8011,7 +8011,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "баланс между мирами завершен"
+          "name": "равновесие между мирами достигнуто"
         },
         {
           "lang": "vi-VN",
@@ -8215,7 +8215,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เราจะจดจำผู้ล้มลง"
+          "name": "เราจะจดจำผู้ที่เสียชีวิต"
         },
         {
           "lang": "tr-TR",
@@ -8231,7 +8231,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "kita akan mengingat yang jatuh"
+          "name": "kita akan mengenang mereka yang gugur"
         },
         {
           "lang": "fr-FR",
@@ -8246,7 +8246,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "и чтить их имена вечно"
+          "name": "и будем вечно чтить их имена"
         },
         {
           "lang": "vi-VN",
@@ -8258,7 +8258,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "और उनके नाम का सदैव आदर करो"
+          "name": "और उनके नामों का सदैव सम्मान करेंगे"
         },
         {
           "lang": "th-TH",
@@ -8266,7 +8266,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "ve isimlerini sonsuza kadar onurlandırın"
+          "name": "ve isimlerini sonsuza dek onurlandıracağız"
         },
         {
           "lang": "pt-BR",
@@ -8274,7 +8274,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "und ehre ihre Namen für immer"
+          "name": "und ihre Namen für immer ehren"
         },
         {
           "lang": "id-ID",
@@ -8481,7 +8481,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы живем в историях, которые они рассказывают"
+          "name": "мы продолжаем жить в историях, которые они рассказывают"
         },
         {
           "lang": "vi-VN",
@@ -8587,7 +8587,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "क्षेत्र फिर से सुरक्षित है"
+          "name": "राज्य फिर से सुरक्षित है"
         },
         {
           "lang": "th-TH",
@@ -8607,7 +8607,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "wilayah ini aman kembali"
+          "name": "kerajaan kembali aman"
         },
         {
           "lang": "fr-FR",
@@ -8622,7 +8622,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "свет светит еще раз"
+          "name": "свет вновь сияет"
         },
         {
           "lang": "vi-VN",
@@ -8669,7 +8669,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы сохранили все, что могли"
+          "name": "мы спасли всё, что смогли"
         },
         {
           "lang": "vi-VN",
@@ -8685,7 +8685,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เราได้บันทึกสิ่งที่เราสามารถทำได้"
+          "name": "เราช่วยสิ่งที่ช่วยได้ไว้แล้ว"
         },
         {
           "lang": "tr-TR",
@@ -8697,7 +8697,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "Wir haben gespart, was wir konnten"
+          "name": "wir haben gerettet, was wir konnten"
         },
         {
           "lang": "id-ID",
@@ -8705,7 +8705,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "nous avons économisé ce que nous pouvions"
+          "name": "nous avons sauvé ce que nous pouvions"
         }
       ]
     },
@@ -8716,23 +8716,23 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "и потеряли то, что должны"
+          "name": "и потеряли то, что пришлось потерять"
         },
         {
           "lang": "vi-VN",
-          "name": "và đánh mất những gì chúng ta phải có"
+          "name": "và mất đi những gì buộc phải mất"
         },
         {
           "lang": "zh-CN",
-          "name": "并失去了我们必须得到的东西"
+          "name": "也失去了不得不失去的东西"
         },
         {
           "lang": "hi-IN",
-          "name": "और जो हमें चाहिए वह खो दिया"
+          "name": "और वह खो दिया जिसे खोना अनिवार्य था"
         },
         {
           "lang": "th-TH",
-          "name": "และสูญเสียสิ่งที่เราต้องทำไป"
+          "name": "และสูญเสียสิ่งที่จำต้องสูญเสีย"
         },
         {
           "lang": "tr-TR",
@@ -8740,19 +8740,19 @@
         },
         {
           "lang": "pt-BR",
-          "name": "e perdemos o que devemos"
+          "name": "e perdemos o que tivemos de perder"
         },
         {
           "lang": "de-DE",
-          "name": "und verloren, was wir müssen"
+          "name": "und verloren, was wir verlieren mussten"
         },
         {
           "lang": "id-ID",
-          "name": "dan kehilangan apa yang seharusnya kita lakukan"
+          "name": "dan kehilangan apa yang terpaksa kita relakan"
         },
         {
           "lang": "fr-FR",
-          "name": "et j'ai perdu ce que nous devons"
+          "name": "et perdu ce que nous devions perdre"
         }
       ]
     },
@@ -8857,15 +8857,15 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "и еще одна тень к лицу"
+          "name": "и новая тень, с которой предстоит столкнуться"
         },
         {
           "lang": "vi-VN",
-          "name": "và một cái bóng khác đối mặt"
+          "name": "và một bóng tối khác phải đối mặt"
         },
         {
           "lang": "zh-CN",
-          "name": "和另一个影子面对"
+          "name": "还有另一道必须面对的阴影"
         },
         {
           "lang": "hi-IN",
