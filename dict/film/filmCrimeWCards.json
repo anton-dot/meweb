@@ -679,43 +679,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "толпа"
+          "name": "преступная группировка"
         },
         {
           "lang": "vi-VN",
-          "name": "đám đông"
+          "name": "băng nhóm tội phạm"
         },
         {
           "lang": "zh-CN",
-          "name": "暴民"
+          "name": "犯罪团伙"
         },
         {
           "lang": "hi-IN",
-          "name": "भीड़"
+          "name": "अपराधी गिरोह"
         },
         {
           "lang": "th-TH",
-          "name": "ม็อบ"
+          "name": "แก๊งอาชญากร"
         },
         {
           "lang": "tr-TR",
-          "name": "kalabalık"
+          "name": "suç çetesi"
         },
         {
           "lang": "pt-BR",
-          "name": "multidão"
+          "name": "quadrilha criminosa"
         },
         {
           "lang": "de-DE",
-          "name": "Menschenmenge"
+          "name": "Verbrecherbande"
         },
         {
           "lang": "id-ID",
-          "name": "massa"
+          "name": "geng kriminal"
         },
         {
           "lang": "fr-FR",
-          "name": "foule"
+          "name": "bande criminelle"
         }
       ]
     },
@@ -3546,43 +3546,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "резервный вызов вызова"
+          "name": "вызвать подкрепление"
         },
         {
           "lang": "vi-VN",
-          "name": "sao lưu cuộc gọi"
+          "name": "gọi chi viện"
         },
         {
           "lang": "zh-CN",
-          "name": "呼叫备份"
+          "name": "呼叫支援"
         },
         {
           "lang": "hi-IN",
-          "name": "कॉल बैकअप"
+          "name": "अतिरिक्त बल बुलाना"
         },
         {
           "lang": "th-TH",
-          "name": "สำรองข้อมูลการโทร"
+          "name": "เรียกกำลังเสริม"
         },
         {
           "lang": "tr-TR",
-          "name": "çağrı yedekleme"
+          "name": "takviye çağırmak"
         },
         {
           "lang": "pt-BR",
-          "name": "backup de chamadas"
+          "name": "chamar reforços"
         },
         {
           "lang": "de-DE",
-          "name": "Anrufsicherung"
+          "name": "Verstärkung anfordern"
         },
         {
           "lang": "id-ID",
-          "name": "panggilan cadangan"
+          "name": "memanggil bala bantuan"
         },
         {
           "lang": "fr-FR",
-          "name": "appel de secours"
+          "name": "appeler des renforts"
         }
       ]
     },
@@ -4533,43 +4533,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "безопасный дом"
+          "name": "конспиративная квартира"
         },
         {
           "lang": "vi-VN",
-          "name": "ngôi nhà an toàn"
+          "name": "nhà trú ẩn bí mật"
         },
         {
           "lang": "zh-CN",
-          "name": "安全屋"
+          "name": "秘密安全屋"
         },
         {
           "lang": "hi-IN",
-          "name": "सुरक्षित घर"
+          "name": "गुप्त सुरक्षित ठिकाना"
         },
         {
           "lang": "th-TH",
-          "name": "บ้านที่ปลอดภัย"
+          "name": "บ้านพักลับ"
         },
         {
           "lang": "tr-TR",
-          "name": "güvenli ev"
+          "name": "gizli güvenli ev"
         },
         {
           "lang": "pt-BR",
-          "name": "casa segura"
+          "name": "casa de segurança"
         },
         {
           "lang": "de-DE",
-          "name": "sicheres Haus"
+          "name": "konspirative Wohnung"
         },
         {
           "lang": "id-ID",
-          "name": "rumah aman"
+          "name": "rumah persembunyian"
         },
         {
           "lang": "fr-FR",
-          "name": "maison sûre"
+          "name": "planque"
         }
       ]
     },
@@ -5990,43 +5990,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "следовать примеру"
+          "name": "проверять зацепку"
         },
         {
           "lang": "vi-VN",
-          "name": "đi theo sự dẫn dắt"
+          "name": "lần theo manh mối"
         },
         {
           "lang": "zh-CN",
-          "name": "跟随引导"
+          "name": "追查线索"
         },
         {
           "lang": "hi-IN",
-          "name": "नेतृत्व का पालन करें"
+          "name": "सुराग का पीछा करना"
         },
         {
           "lang": "th-TH",
-          "name": "ตามผู้นำ"
+          "name": "ติดตามเบาะแส"
         },
         {
           "lang": "tr-TR",
-          "name": "liderliği takip et"
+          "name": "ipucunun peşinden gitmek"
         },
         {
           "lang": "pt-BR",
-          "name": "siga o exemplo"
+          "name": "seguir uma pista"
         },
         {
           "lang": "de-DE",
-          "name": "Folgen Sie der Führung"
+          "name": "einer Spur nachgehen"
         },
         {
           "lang": "id-ID",
-          "name": "ikuti petunjuk"
+          "name": "menelusuri petunjuk"
         },
         {
           "lang": "fr-FR",
-          "name": "suivre l'exemple"
+          "name": "suivre une piste"
         }
       ]
     },
@@ -6131,43 +6131,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "безопасная сцена"
+          "name": "обезопасить место происшествия"
         },
         {
           "lang": "vi-VN",
-          "name": "cảnh an toàn"
+          "name": "bảo vệ hiện trường"
         },
         {
           "lang": "zh-CN",
-          "name": "安全场景"
+          "name": "封锁保护现场"
         },
         {
           "lang": "hi-IN",
-          "name": "सुरक्षित दृश्य"
+          "name": "घटनास्थल को सुरक्षित करना"
         },
         {
           "lang": "th-TH",
-          "name": "ฉากที่ปลอดภัย"
+          "name": "รักษาความปลอดภัยที่เกิดเหตุ"
         },
         {
           "lang": "tr-TR",
-          "name": "güvenli sahne"
+          "name": "olay yerini güvenlik altına almak"
         },
         {
           "lang": "pt-BR",
-          "name": "cena segura"
+          "name": "isolar e proteger o local"
         },
         {
           "lang": "de-DE",
-          "name": "sichere Szene"
+          "name": "den Tatort sichern"
         },
         {
           "lang": "id-ID",
-          "name": "adegan aman"
+          "name": "mengamankan lokasi kejadian"
         },
         {
           "lang": "fr-FR",
-          "name": "scène sécurisée"
+          "name": "sécuriser les lieux"
         }
       ]
     },
@@ -6366,43 +6366,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "спускайся"
+          "name": "пригнись"
         },
         {
           "lang": "vi-VN",
-          "name": "xuống"
+          "name": "cúi xuống"
         },
         {
           "lang": "zh-CN",
-          "name": "下来"
+          "name": "趴下"
         },
         {
           "lang": "hi-IN",
-          "name": "नीचे उतरो"
+          "name": "झुक जाओ"
         },
         {
           "lang": "th-TH",
-          "name": "ลงไป"
+          "name": "หมอบลง"
         },
         {
           "lang": "tr-TR",
-          "name": "aşağı in"
+          "name": "eğil"
         },
         {
           "lang": "pt-BR",
-          "name": "descer"
+          "name": "abaixe-se"
         },
         {
           "lang": "de-DE",
-          "name": "geh runter"
+          "name": "runter!"
         },
         {
           "lang": "id-ID",
-          "name": "turun"
+          "name": "merunduk"
         },
         {
           "lang": "fr-FR",
-          "name": "descendre"
+          "name": "baisse-toi"
         }
       ]
     },
@@ -6413,27 +6413,27 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "оставаться в стороне"
+          "name": "не подходи"
         },
         {
           "lang": "vi-VN",
-          "name": "ở lại"
+          "name": "đừng lại gần"
         },
         {
           "lang": "zh-CN",
-          "name": "留在后面"
+          "name": "别靠近"
         },
         {
           "lang": "hi-IN",
-          "name": "रुको"
+          "name": "दूर रहो"
         },
         {
           "lang": "th-TH",
-          "name": "อยู่ข้างหลัง"
+          "name": "อย่าเข้ามาใกล้"
         },
         {
           "lang": "tr-TR",
-          "name": "geri çekil"
+          "name": "uzak dur"
         },
         {
           "lang": "pt-BR",
@@ -6445,7 +6445,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "tetap kembali"
+          "name": "jangan mendekat"
         },
         {
           "lang": "fr-FR",
@@ -6464,7 +6464,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "che chở cho tôi"
+          "name": "yểm trợ tôi"
         },
         {
           "lang": "zh-CN",
@@ -6472,11 +6472,11 @@
         },
         {
           "lang": "hi-IN",
-          "name": "मुझे कवर करे"
+          "name": "मुझे कवर दो"
         },
         {
           "lang": "th-TH",
-          "name": "ปกปิดฉัน"
+          "name": "คุ้มกันฉันด้วย"
         },
         {
           "lang": "tr-TR",
@@ -6484,11 +6484,11 @@
         },
         {
           "lang": "pt-BR",
-          "name": "me cubra"
+          "name": "me dê cobertura"
         },
         {
           "lang": "de-DE",
-          "name": "bedecke mich"
+          "name": "gib mir Deckung"
         },
         {
           "lang": "id-ID",
@@ -6507,43 +6507,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "иди, иди, иди"
+          "name": "давай, давай, давай!"
         },
         {
           "lang": "vi-VN",
-          "name": "đi đi đi"
+          "name": "mau lên, mau lên, mau lên!"
         },
         {
           "lang": "zh-CN",
-          "name": "去！去！去"
+          "name": "快！快！快！"
         },
         {
           "lang": "hi-IN",
-          "name": "जाओ जाओं जाओ"
+          "name": "चलो, चलो, चलो!"
         },
         {
           "lang": "th-TH",
-          "name": "ไปไปไป"
+          "name": "ไปเลย! ไปเลย! ไปเลย!"
         },
         {
           "lang": "tr-TR",
-          "name": "Yürü! Yürü! Yürü"
+          "name": "hadi, hadi, hadi!"
         },
         {
           "lang": "pt-BR",
-          "name": "Vai! Vai! Vai"
+          "name": "vai, vai, vai!"
         },
         {
           "lang": "de-DE",
-          "name": "Geh! Geh! Geh"
+          "name": "los, los, los!"
         },
         {
           "lang": "id-ID",
-          "name": "pergi pergi pergi"
+          "name": "ayo, ayo, ayo!"
         },
         {
           "lang": "fr-FR",
-          "name": "Allez! Allez! Allez"
+          "name": "allez, allez, allez !"
         }
       ]
     },
@@ -6601,43 +6601,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "держать огонь"
+          "name": "не стрелять"
         },
         {
           "lang": "vi-VN",
-          "name": "giữ lửa"
+          "name": "ngừng bắn"
         },
         {
           "lang": "zh-CN",
-          "name": "按住火"
+          "name": "不要开火"
         },
         {
           "lang": "hi-IN",
-          "name": "आद पकड़ना"
+          "name": "गोली मत चलाओ"
         },
         {
           "lang": "th-TH",
-          "name": "ถือไฟ"
+          "name": "อย่าเพิ่งยิง"
         },
         {
           "lang": "tr-TR",
-          "name": "Ateşi tut"
+          "name": "ateş etme"
         },
         {
           "lang": "pt-BR",
-          "name": "segurar fogo"
+          "name": "não atire"
         },
         {
           "lang": "de-DE",
-          "name": "Feuer halten"
+          "name": "nicht schießen"
         },
         {
           "lang": "id-ID",
-          "name": "tahan api"
+          "name": "jangan tembak"
         },
         {
           "lang": "fr-FR",
-          "name": "retenir le feu"
+          "name": "ne tire pas"
         }
       ]
     },
@@ -6742,27 +6742,27 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "подозреваемый вниз"
+          "name": "подозреваемый повержен"
         },
         {
           "lang": "vi-VN",
-          "name": "nghi ngờ xuống"
+          "name": "nghi phạm đã gục"
         },
         {
           "lang": "zh-CN",
-          "name": "嫌疑人倒下"
+          "name": "嫌疑人倒下了"
         },
         {
           "lang": "hi-IN",
-          "name": "संदेह नीचे"
+          "name": "संदिग्ध गिर गया है"
         },
         {
           "lang": "th-TH",
-          "name": "สงสัยลง"
+          "name": "ผู้ต้องสงสัยล้มลงแล้ว"
         },
         {
           "lang": "tr-TR",
-          "name": "şüphelenmek"
+          "name": "şüpheli yere düştü"
         },
         {
           "lang": "pt-BR",
@@ -6770,11 +6770,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "Verdächtiger niedergeschlagen"
+          "name": "Verdächtiger am Boden"
         },
         {
           "lang": "id-ID",
-          "name": "curiga turun"
+          "name": "tersangka tumbang"
         },
         {
           "lang": "fr-FR",
@@ -6789,43 +6789,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "все ясно"
+          "name": "опасности нет"
         },
         {
           "lang": "vi-VN",
-          "name": "tất cả đều rõ ràng"
+          "name": "không còn nguy hiểm"
         },
         {
           "lang": "zh-CN",
-          "name": "全部清除"
+          "name": "安全了"
         },
         {
           "lang": "hi-IN",
-          "name": "सब साफ"
+          "name": "अब कोई खतरा नहीं"
         },
         {
           "lang": "th-TH",
-          "name": "ชัดเจนทั้งหมด"
+          "name": "ปลอดภัยแล้ว"
         },
         {
           "lang": "tr-TR",
-          "name": "her şey temiz"
+          "name": "tehlike yok"
         },
         {
           "lang": "pt-BR",
-          "name": "tudo claro"
+          "name": "tudo seguro"
         },
         {
           "lang": "de-DE",
-          "name": "alles klar"
+          "name": "keine Gefahr mehr"
         },
         {
           "lang": "id-ID",
-          "name": "semuanya jelas"
+          "name": "situasi aman"
         },
         {
           "lang": "fr-FR",
-          "name": "tout est clair"
+          "name": "plus de danger"
         }
       ]
     },
@@ -6836,43 +6836,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "переехать"
+          "name": "выдвигаться к цели"
         },
         {
           "lang": "vi-VN",
-          "name": "chuyển đến"
+          "name": "tiến vào"
         },
         {
           "lang": "zh-CN",
-          "name": "搬进来"
+          "name": "进入目标区域"
         },
         {
           "lang": "hi-IN",
-          "name": "में स्थानांतरित"
+          "name": "आगे बढ़ना"
         },
         {
           "lang": "th-TH",
-          "name": "ย้ายเข้า"
+          "name": "เคลื่อนเข้าไป"
         },
         {
           "lang": "tr-TR",
-          "name": "taşınmak"
+          "name": "içeri ilerlemek"
         },
         {
           "lang": "pt-BR",
-          "name": "mudar-se"
+          "name": "avançar"
         },
         {
           "lang": "de-DE",
-          "name": "einziehen"
+          "name": "vorrücken"
         },
         {
           "lang": "id-ID",
-          "name": "pindah"
+          "name": "bergerak masuk"
         },
         {
           "lang": "fr-FR",
-          "name": "emménager"
+          "name": "avancer"
         }
       ]
     },
@@ -6977,39 +6977,39 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "надежное доказательство"
+          "name": "обеспечить сохранность улик"
         },
         {
           "lang": "vi-VN",
-          "name": "bằng chứng an toàn"
+          "name": "bảo quản chứng cứ"
         },
         {
           "lang": "zh-CN",
-          "name": "安全证据"
+          "name": "保护证据"
         },
         {
           "lang": "hi-IN",
-          "name": "सुरक्षित साक्ष्य"
+          "name": "सबूत सुरक्षित करना"
         },
         {
           "lang": "th-TH",
-          "name": "หลักฐานที่ปลอดภัย"
+          "name": "เก็บรักษาหลักฐาน"
         },
         {
           "lang": "tr-TR",
-          "name": "güvenli kanıt"
+          "name": "delilleri güvence altına almak"
         },
         {
           "lang": "pt-BR",
-          "name": "evidência segura"
+          "name": "preservar as provas"
         },
         {
           "lang": "de-DE",
-          "name": "sichere Beweise"
+          "name": "Beweismittel sichern"
         },
         {
           "lang": "id-ID",
-          "name": "bukti yang aman"
+          "name": "mengamankan barang bukti"
         },
         {
           "lang": "fr-FR",
@@ -7071,43 +7071,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "близкая территория"
+          "name": "перекрыть территорию"
         },
         {
           "lang": "vi-VN",
-          "name": "đóng khu vực"
+          "name": "phong tỏa khu vực"
         },
         {
           "lang": "zh-CN",
-          "name": "关闭区域"
+          "name": "封锁区域"
         },
         {
           "lang": "hi-IN",
-          "name": "करीबी क्षेत्र"
+          "name": "इलाके को बंद करना"
         },
         {
           "lang": "th-TH",
-          "name": "พื้นที่ปิด"
+          "name": "ปิดกั้นพื้นที่"
         },
         {
           "lang": "tr-TR",
-          "name": "yakın alan"
+          "name": "bölgeyi kapatmak"
         },
         {
           "lang": "pt-BR",
-          "name": "área próxima"
+          "name": "isolar a área"
         },
         {
           "lang": "de-DE",
-          "name": "Nahbereich"
+          "name": "das Gebiet absperren"
         },
         {
           "lang": "id-ID",
-          "name": "daerah dekat"
+          "name": "menutup area"
         },
         {
           "lang": "fr-FR",
-          "name": "zone proche"
+          "name": "boucler la zone"
         }
       ]
     },
@@ -7118,43 +7118,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "чистая комната"
+          "name": "проверить и обезопасить помещение"
         },
         {
           "lang": "vi-VN",
-          "name": "phòng trống"
+          "name": "kiểm tra và bảo đảm an toàn căn phòng"
         },
         {
           "lang": "zh-CN",
-          "name": "干净的房间"
+          "name": "搜查并确保房间安全"
         },
         {
           "lang": "hi-IN",
-          "name": "साफ़ कमरा"
+          "name": "कमरे की तलाशी लेकर सुरक्षित करना"
         },
         {
           "lang": "th-TH",
-          "name": "ห้องโล่ง"
+          "name": "ตรวจค้นและรักษาความปลอดภัยในห้อง"
         },
         {
           "lang": "tr-TR",
-          "name": "temiz oda"
+          "name": "odayı kontrol edip güvenli hale getirmek"
         },
         {
           "lang": "pt-BR",
-          "name": "limpar sala"
+          "name": "verificar e assegurar o cômodo"
         },
         {
           "lang": "de-DE",
-          "name": "klarer Raum"
+          "name": "den Raum überprüfen und sichern"
         },
         {
           "lang": "id-ID",
-          "name": "ruang kosong"
+          "name": "memeriksa dan mengamankan ruangan"
         },
         {
           "lang": "fr-FR",
-          "name": "pièce claire"
+          "name": "vérifier et sécuriser la pièce"
         }
       ]
     },
@@ -7165,43 +7165,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "съезжать"
+          "name": "выдвигаться"
         },
         {
           "lang": "vi-VN",
-          "name": "dọn ra ngoài"
+          "name": "xuất phát"
         },
         {
           "lang": "zh-CN",
-          "name": "搬出去"
+          "name": "出发"
         },
         {
           "lang": "hi-IN",
-          "name": "घर छोड़ देना"
+          "name": "रवाना होना"
         },
         {
           "lang": "th-TH",
-          "name": "ย้ายออก"
+          "name": "ออกเดินทาง"
         },
         {
           "lang": "tr-TR",
-          "name": "dışarı çıkmak"
+          "name": "harekete geçmek"
         },
         {
           "lang": "pt-BR",
-          "name": "sair"
+          "name": "partir"
         },
         {
           "lang": "de-DE",
-          "name": "ausziehen"
+          "name": "abrücken"
         },
         {
           "lang": "id-ID",
-          "name": "pindah"
+          "name": "berangkat"
         },
         {
           "lang": "fr-FR",
-          "name": "déménager"
+          "name": "se mettre en route"
         }
       ]
     },
@@ -7447,43 +7447,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "охранная дверь"
+          "name": "охранять дверь"
         },
         {
           "lang": "vi-VN",
-          "name": "cửa bảo vệ"
+          "name": "canh cửa"
         },
         {
           "lang": "zh-CN",
-          "name": "防护门"
+          "name": "守住门口"
         },
         {
           "lang": "hi-IN",
-          "name": "रक्षक द्वार"
+          "name": "दरवाज़े की निगरानी करना"
         },
         {
           "lang": "th-TH",
-          "name": "ประตูยาม"
+          "name": "เฝ้าประตู"
         },
         {
           "lang": "tr-TR",
-          "name": "koruma kapısı"
+          "name": "kapıyı korumak"
         },
         {
           "lang": "pt-BR",
-          "name": "porta de guarda"
+          "name": "vigiar a porta"
         },
         {
           "lang": "de-DE",
-          "name": "Schutztür"
+          "name": "die Tür bewachen"
         },
         {
           "lang": "id-ID",
-          "name": "pintu penjaga"
+          "name": "menjaga pintu"
         },
         {
           "lang": "fr-FR",
-          "name": "porte de garde"
+          "name": "garder la porte"
         }
       ]
     },
@@ -7494,43 +7494,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "периметр уплотнения"
+          "name": "оцепить периметр"
         },
         {
           "lang": "vi-VN",
-          "name": "chu vi niêm phong"
+          "name": "phong tỏa vòng ngoài"
         },
         {
           "lang": "zh-CN",
-          "name": "密封周长"
+          "name": "封锁外围"
         },
         {
           "lang": "hi-IN",
-          "name": "सील परिधि"
+          "name": "घेरा बंद करना"
         },
         {
           "lang": "th-TH",
-          "name": "ปริมณฑลซีล"
+          "name": "ปิดล้อมพื้นที่โดยรอบ"
         },
         {
           "lang": "tr-TR",
-          "name": "mühür çevre"
+          "name": "çevreyi kordon altına almak"
         },
         {
           "lang": "pt-BR",
-          "name": "perímetro de vedação"
+          "name": "isolar o perímetro"
         },
         {
           "lang": "de-DE",
-          "name": "Dichtungsumfang"
+          "name": "den Bereich abriegeln"
         },
         {
           "lang": "id-ID",
-          "name": "segel perimeter"
+          "name": "menutup perimeter"
         },
         {
           "lang": "fr-FR",
-          "name": "périmètre du joint"
+          "name": "boucler le périmètre"
         }
       ]
     },
@@ -7588,43 +7588,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "радио в"
+          "name": "доложить по рации"
         },
         {
           "lang": "vi-VN",
-          "name": "đài phát thanh ở"
+          "name": "báo cáo qua bộ đàm"
         },
         {
           "lang": "zh-CN",
-          "name": "收音机输入"
+          "name": "通过无线电报告"
         },
         {
           "lang": "hi-IN",
-          "name": "रेडियो में"
+          "name": "रेडियो पर सूचना देना"
         },
         {
           "lang": "th-TH",
-          "name": "วิทยุเข้า"
+          "name": "รายงานทางวิทยุสื่อสาร"
         },
         {
           "lang": "tr-TR",
-          "name": "radyo girişi"
+          "name": "telsizle bildirmek"
         },
         {
           "lang": "pt-BR",
-          "name": "rádio em"
+          "name": "informar pelo rádio"
         },
         {
           "lang": "de-DE",
-          "name": "Radio rein"
+          "name": "per Funk melden"
         },
         {
           "lang": "id-ID",
-          "name": "radio masuk"
+          "name": "melapor lewat radio"
         },
         {
           "lang": "fr-FR",
-          "name": "radio dans"
+          "name": "signaler par radio"
         }
       ]
     },
@@ -7682,43 +7682,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "отчет о файле"
+          "name": "подать рапорт"
         },
         {
           "lang": "vi-VN",
-          "name": "báo cáo tập tin"
+          "name": "nộp báo cáo"
         },
         {
           "lang": "zh-CN",
-          "name": "文件报告"
+          "name": "提交报告"
         },
         {
           "lang": "hi-IN",
-          "name": "फाइल की रिपोर्ट"
+          "name": "रिपोर्ट दाखिल करना"
         },
         {
           "lang": "th-TH",
-          "name": "รายงานไฟล์"
+          "name": "ยื่นรายงาน"
         },
         {
           "lang": "tr-TR",
-          "name": "dosya raporu"
+          "name": "rapor sunmak"
         },
         {
           "lang": "pt-BR",
-          "name": "relatório de arquivo"
+          "name": "registrar um relatório"
         },
         {
           "lang": "de-DE",
-          "name": "Aktenbericht"
+          "name": "einen Bericht einreichen"
         },
         {
           "lang": "id-ID",
-          "name": "laporan berkas"
+          "name": "mengajukan laporan"
         },
         {
           "lang": "fr-FR",
-          "name": "rapport de dossier"
+          "name": "déposer un rapport"
         }
       ]
     },
@@ -8011,43 +8011,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "детективное бюро"
+          "name": "отдел уголовного розыска"
         },
         {
           "lang": "vi-VN",
-          "name": "văn phòng thám tử"
+          "name": "phòng điều tra hình sự"
         },
         {
           "lang": "zh-CN",
-          "name": "侦探局"
+          "name": "刑事侦查部门"
         },
         {
           "lang": "hi-IN",
-          "name": "जासूसी ब्यूरो"
+          "name": "आपराधिक जाँच विभाग"
         },
         {
           "lang": "th-TH",
-          "name": "สำนักงานนักสืบ"
+          "name": "กองสืบสวนคดีอาญา"
         },
         {
           "lang": "tr-TR",
-          "name": "dedektif bürosu"
+          "name": "adli soruşturma birimi"
         },
         {
           "lang": "pt-BR",
-          "name": "agência de detetives"
+          "name": "departamento de investigação criminal"
         },
         {
           "lang": "de-DE",
-          "name": "Detektivbüro"
+          "name": "Kriminalpolizeiabteilung"
         },
         {
           "lang": "id-ID",
-          "name": "biro detektif"
+          "name": "unit penyidikan kriminal"
         },
         {
           "lang": "fr-FR",
-          "name": "bureau de détective"
+          "name": "service de police judiciaire"
         }
       ]
     },
@@ -8152,11 +8152,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "государственный защитник"
+          "name": "адвокат по назначению государства"
         },
         {
           "lang": "vi-VN",
-          "name": "luật sư công"
+          "name": "luật sư bào chữa do nhà nước chỉ định"
         },
         {
           "lang": "zh-CN",
@@ -8164,7 +8164,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "सरकारी बचाव वकील"
+          "name": "सरकार द्वारा नियुक्त बचाव वकील"
         },
         {
           "lang": "th-TH",
@@ -8172,7 +8172,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "kamu savunucusu"
+          "name": "devletçe atanan savunma avukatı"
         },
         {
           "lang": "pt-BR",
@@ -8184,11 +8184,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "pembela umum"
+          "name": "pengacara pembela yang ditunjuk negara"
         },
         {
           "lang": "fr-FR",
-          "name": "avocat commis d'office"
+          "name": "avocat commis d’office"
         }
       ]
     },
@@ -9797,43 +9797,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "следить за деньгами"
+          "name": "проследить денежные потоки"
         },
         {
           "lang": "vi-VN",
-          "name": "theo tiền"
+          "name": "lần theo dòng tiền"
         },
         {
           "lang": "zh-CN",
-          "name": "追随金钱"
+          "name": "追查资金流向"
         },
         {
           "lang": "hi-IN",
-          "name": "पैसे का पालन करें"
+          "name": "पैसों के लेनदेन का पता लगाना"
         },
         {
           "lang": "th-TH",
-          "name": "ติดตามเงิน"
+          "name": "ติดตามเส้นทางการเงิน"
         },
         {
           "lang": "tr-TR",
-          "name": "parayı takip et"
+          "name": "para akışını izlemek"
         },
         {
           "lang": "pt-BR",
-          "name": "siga o dinheiro"
+          "name": "seguir o rastro do dinheiro"
         },
         {
           "lang": "de-DE",
-          "name": "dem Geld folgen"
+          "name": "den Geldflüssen folgen"
         },
         {
           "lang": "id-ID",
-          "name": "mengikuti uang"
+          "name": "menelusuri aliran uang"
         },
         {
           "lang": "fr-FR",
-          "name": "suivre l'argent"
+          "name": "suivre les flux financiers"
         }
       ]
     },
@@ -9891,23 +9891,23 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "береги свою спину"
+          "name": "будь начеку"
         },
         {
           "lang": "vi-VN",
-          "name": "coi chừng sau lưng bạn"
+          "name": "coi chừng"
         },
         {
           "lang": "zh-CN",
-          "name": "小心你的背后"
+          "name": "小心背后"
         },
         {
           "lang": "hi-IN",
-          "name": "अपनी पीठ देखो"
+          "name": "सतर्क रहो"
         },
         {
           "lang": "th-TH",
-          "name": "ระวังหลังของคุณ"
+          "name": "ระวังตัวไว้"
         },
         {
           "lang": "tr-TR",
@@ -9915,15 +9915,15 @@
         },
         {
           "lang": "pt-BR",
-          "name": "cuidado com suas costas"
+          "name": "fique esperto"
         },
         {
           "lang": "de-DE",
-          "name": "Pass auf dich auf"
+          "name": "pass auf dich auf"
         },
         {
           "lang": "id-ID",
-          "name": "awasi punggungmu"
+          "name": "waspadalah"
         },
         {
           "lang": "fr-FR",
@@ -9938,23 +9938,23 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "оставаться на низком уровне"
+          "name": "не высовывайся"
         },
         {
           "lang": "vi-VN",
-          "name": "ở mức thấp"
+          "name": "cúi thấp người"
         },
         {
           "lang": "zh-CN",
-          "name": "保持低调"
+          "name": "保持低姿态"
         },
         {
           "lang": "hi-IN",
-          "name": "निम्न रहना"
+          "name": "नीचे झुके रहो"
         },
         {
           "lang": "th-TH",
-          "name": "อยู่ในระดับต่ำ"
+          "name": "ก้มตัวต่ำไว้"
         },
         {
           "lang": "tr-TR",
@@ -9966,15 +9966,15 @@
         },
         {
           "lang": "de-DE",
-          "name": "bleib niedrig"
+          "name": "bleib unten"
         },
         {
           "lang": "id-ID",
-          "name": "tetap rendah"
+          "name": "tetap merunduk"
         },
         {
           "lang": "fr-FR",
-          "name": "reste bas"
+          "name": "reste baissé"
         }
       ]
     },
@@ -10126,31 +10126,31 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "позвонить на помощь"
+          "name": "позвать на помощь"
         },
         {
           "lang": "vi-VN",
-          "name": "gọi trợ giúp"
+          "name": "gọi người giúp đỡ"
         },
         {
           "lang": "zh-CN",
-          "name": "呼叫帮助"
+          "name": "呼救"
         },
         {
           "lang": "hi-IN",
-          "name": "सहायता के लिए कॉल करें"
+          "name": "मदद बुलाना"
         },
         {
           "lang": "th-TH",
-          "name": "โทรขอความช่วยเหลือ"
+          "name": "ร้องขอความช่วยเหลือ"
         },
         {
           "lang": "tr-TR",
-          "name": "yardım çağır"
+          "name": "yardım çağırmak"
         },
         {
           "lang": "pt-BR",
-          "name": "ligue para ajuda"
+          "name": "pedir ajuda"
         },
         {
           "lang": "de-DE",
@@ -10158,11 +10158,11 @@
         },
         {
           "lang": "id-ID",
-          "name": "hubungi bantuan"
+          "name": "memanggil bantuan"
         },
         {
           "lang": "fr-FR",
-          "name": "appeler l'aide"
+          "name": "appeler à l’aide"
         }
       ]
     },
@@ -10267,11 +10267,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Подписывайтесь на меня"
+          "name": "следуй за мной"
         },
         {
           "lang": "vi-VN",
-          "name": "theo tôi"
+          "name": "đi theo tôi"
         },
         {
           "lang": "zh-CN",
@@ -10295,7 +10295,7 @@
         },
         {
           "lang": "de-DE",
-          "name": "folgen Sie mir"
+          "name": "folge mir"
         },
         {
           "lang": "id-ID",
@@ -11066,23 +11066,23 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "начать говорить"
+          "name": "начинай говорить"
         },
         {
           "lang": "vi-VN",
-          "name": "bắt đầu nói chuyện"
+          "name": "bắt đầu nói đi"
         },
         {
           "lang": "zh-CN",
-          "name": "开始说话"
+          "name": "开口说吧"
         },
         {
           "lang": "hi-IN",
-          "name": "वार्ता प्रारम्भ करें"
+          "name": "बोलना शुरू करो"
         },
         {
           "lang": "th-TH",
-          "name": "เริ่มพูด"
+          "name": "เริ่มพูดได้แล้ว"
         },
         {
           "lang": "tr-TR",
@@ -11094,11 +11094,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "Fang an zu reden"
+          "name": "fang an zu reden"
         },
         {
           "lang": "id-ID",
-          "name": "mulai berbicara"
+          "name": "mulai bicara"
         },
         {
           "lang": "fr-FR",
@@ -13369,43 +13369,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "под столом"
+          "name": "негласно, в обход правил"
         },
         {
           "lang": "vi-VN",
-          "name": "dưới bàn"
+          "name": "ngầm, trái quy định"
         },
         {
           "lang": "zh-CN",
-          "name": "在桌子底下"
+          "name": "私下违规地"
         },
         {
           "lang": "hi-IN",
-          "name": "मेज के नीचे"
+          "name": "गुप्त रूप से, नियमों के विरुद्ध"
         },
         {
           "lang": "th-TH",
-          "name": "ใต้โต๊ะ"
+          "name": "อย่างลับ ๆ นอกกฎ"
         },
         {
           "lang": "tr-TR",
-          "name": "masanın altında"
+          "name": "yasa dışı biçimde el altından"
         },
         {
           "lang": "pt-BR",
-          "name": "debaixo da mesa"
+          "name": "por baixo dos panos"
         },
         {
           "lang": "de-DE",
-          "name": "unter dem Tisch"
+          "name": "unter der Hand"
         },
         {
           "lang": "id-ID",
-          "name": "di bawah meja"
+          "name": "secara diam-diam dan tidak resmi"
         },
         {
           "lang": "fr-FR",
-          "name": "sous la table"
+          "name": "sous le manteau"
         }
       ]
     },
@@ -13604,7 +13604,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "прикрыть"
+          "name": "скрывать, замалчивать"
         },
         {
           "lang": "vi-VN",
@@ -13612,11 +13612,11 @@
         },
         {
           "lang": "zh-CN",
-          "name": "掩饰"
+          "name": "掩盖"
         },
         {
           "lang": "hi-IN",
-          "name": "कवर अप"
+          "name": "छिपाना"
         },
         {
           "lang": "th-TH",
@@ -13624,23 +13624,23 @@
         },
         {
           "lang": "tr-TR",
-          "name": "Örtmek"
+          "name": "örtbas etmek"
         },
         {
           "lang": "pt-BR",
-          "name": "cobrir"
+          "name": "acobertar"
         },
         {
           "lang": "de-DE",
-          "name": "zudecken"
+          "name": "vertuschen"
         },
         {
           "lang": "id-ID",
-          "name": "menutupi"
+          "name": "menutup-nutupi"
         },
         {
           "lang": "fr-FR",
-          "name": "couvrir"
+          "name": "dissimuler"
         }
       ]
     },
@@ -13651,43 +13651,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "чистая сцена"
+          "name": "очистить место происшествия"
         },
         {
           "lang": "vi-VN",
-          "name": "cảnh sạch sẽ"
+          "name": "dọn sạch hiện trường"
         },
         {
           "lang": "zh-CN",
-          "name": "干净的场景"
+          "name": "清理现场"
         },
         {
           "lang": "hi-IN",
-          "name": "स्वच्छ दृश्य"
+          "name": "घटनास्थल साफ करना"
         },
         {
           "lang": "th-TH",
-          "name": "ฉากที่สะอาด"
+          "name": "ทำความสะอาดที่เกิดเหตุ"
         },
         {
           "lang": "tr-TR",
-          "name": "temiz sahne"
+          "name": "olay yerini temizlemek"
         },
         {
           "lang": "pt-BR",
-          "name": "cena limpa"
+          "name": "limpar o local"
         },
         {
           "lang": "de-DE",
-          "name": "saubere Szene"
+          "name": "den Tatort reinigen"
         },
         {
           "lang": "id-ID",
-          "name": "adegan bersih"
+          "name": "membersihkan lokasi kejadian"
         },
         {
           "lang": "fr-FR",
-          "name": "scène propre"
+          "name": "nettoyer les lieux"
         }
       ]
     },
@@ -13745,43 +13745,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "записывать файлы"
+          "name": "сжечь документы"
         },
         {
           "lang": "vi-VN",
-          "name": "ghi tập tin"
+          "name": "đốt hồ sơ"
         },
         {
           "lang": "zh-CN",
-          "name": "刻录文件"
+          "name": "烧毁文件"
         },
         {
           "lang": "hi-IN",
-          "name": "फ़ाइलें जलाएँ"
+          "name": "दस्तावेज़ जलाना"
         },
         {
           "lang": "th-TH",
-          "name": "เบิร์นไฟล์"
+          "name": "เผาเอกสาร"
         },
         {
           "lang": "tr-TR",
-          "name": "dosyaları yaz"
+          "name": "dosyaları yakmak"
         },
         {
           "lang": "pt-BR",
-          "name": "gravar arquivos"
+          "name": "queimar os documentos"
         },
         {
           "lang": "de-DE",
-          "name": "Dateien brennen"
+          "name": "Akten verbrennen"
         },
         {
           "lang": "id-ID",
-          "name": "membakar file"
+          "name": "membakar berkas"
         },
         {
           "lang": "fr-FR",
-          "name": "graver des fichiers"
+          "name": "brûler les dossiers"
         }
       ]
     },
@@ -13886,43 +13886,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "свалка кузова"
+          "name": "избавиться от тела"
         },
         {
           "lang": "vi-VN",
-          "name": "đổ xác"
+          "name": "vứt bỏ thi thể"
         },
         {
           "lang": "zh-CN",
-          "name": "倾倒尸体"
+          "name": "抛尸"
         },
         {
           "lang": "hi-IN",
-          "name": "शरीर को डंप करें"
+          "name": "शव को फेंकना"
         },
         {
           "lang": "th-TH",
-          "name": "ทิ้งร่างกาย"
+          "name": "ทิ้งศพ"
         },
         {
           "lang": "tr-TR",
-          "name": "boşaltma gövdesi"
+          "name": "cesedi atmak"
         },
         {
           "lang": "pt-BR",
-          "name": "corpo de despejo"
+          "name": "livrar-se do corpo"
         },
         {
           "lang": "de-DE",
-          "name": "Kippkörper"
+          "name": "die Leiche beseitigen"
         },
         {
           "lang": "id-ID",
-          "name": "membuang tubuh"
+          "name": "membuang jasad"
         },
         {
           "lang": "fr-FR",
-          "name": "benne basculante"
+          "name": "se débarrasser du corps"
         }
       ]
     },
@@ -14074,7 +14074,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "удалить свидетеля"
+          "name": "устранить свидетеля"
         },
         {
           "lang": "vi-VN",
@@ -14082,35 +14082,35 @@
         },
         {
           "lang": "zh-CN",
-          "name": "删除证人"
+          "name": "除掉证人"
         },
         {
           "lang": "hi-IN",
-          "name": "गवाह हटाओ"
+          "name": "गवाह को हटाना"
         },
         {
           "lang": "th-TH",
-          "name": "ลบพยาน"
+          "name": "กำจัดพยาน"
         },
         {
           "lang": "tr-TR",
-          "name": "tanığı kaldırmak"
+          "name": "tanığı ortadan kaldırmak"
         },
         {
           "lang": "pt-BR",
-          "name": "remover testemunha"
+          "name": "eliminar a testemunha"
         },
         {
           "lang": "de-DE",
-          "name": "Zeuge entfernen"
+          "name": "den Zeugen beseitigen"
         },
         {
           "lang": "id-ID",
-          "name": "menghapus saksi"
+          "name": "menyingkirkan saksi"
         },
         {
           "lang": "fr-FR",
-          "name": "supprimer un témoin"
+          "name": "éliminer le témoin"
         }
       ]
     },
@@ -14685,43 +14685,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "мы переезжаем сегодня вечером"
+          "name": "действуем сегодня ночью"
         },
         {
           "lang": "vi-VN",
-          "name": "tối nay chúng ta di chuyển"
+          "name": "đêm nay chúng ta hành động"
         },
         {
           "lang": "zh-CN",
-          "name": "我们今晚搬家"
+          "name": "我们今晚行动"
         },
         {
           "lang": "hi-IN",
-          "name": "हम आज रात चलते हैं"
+          "name": "हम आज रात कार्रवाई करेंगे"
         },
         {
           "lang": "th-TH",
-          "name": "เราย้ายคืนนี้"
+          "name": "คืนนี้เราจะลงมือ"
         },
         {
           "lang": "tr-TR",
-          "name": "bu gece taşınıyoruz"
+          "name": "bu gece harekete geçiyoruz"
         },
         {
           "lang": "pt-BR",
-          "name": "nos mudamos esta noite"
+          "name": "vamos agir hoje à noite"
         },
         {
           "lang": "de-DE",
-          "name": "wir ziehen heute Abend um"
+          "name": "wir schlagen heute Nacht zu"
         },
         {
           "lang": "id-ID",
-          "name": "kita pindah malam ini"
+          "name": "kita bertindak malam ini"
         },
         {
           "lang": "fr-FR",
-          "name": "nous déménageons ce soir"
+          "name": "on passe à l’action ce soir"
         }
       ]
     },
@@ -15014,23 +15014,23 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "держать глаза открытыми"
+          "name": "смотри в оба"
         },
         {
           "lang": "vi-VN",
-          "name": "giữ cho mắt mở"
+          "name": "để mắt quan sát"
         },
         {
           "lang": "zh-CN",
-          "name": "睁大眼睛"
+          "name": "保持警惕"
         },
         {
           "lang": "hi-IN",
-          "name": "आँखें खुली रखें"
+          "name": "चौकन्ने रहो"
         },
         {
           "lang": "th-TH",
-          "name": "เปิดตาไว้"
+          "name": "คอยระวังให้ดี"
         },
         {
           "lang": "tr-TR",
@@ -15038,19 +15038,19 @@
         },
         {
           "lang": "pt-BR",
-          "name": "mantenha os olhos abertos"
+          "name": "fique de olhos abertos"
         },
         {
           "lang": "de-DE",
-          "name": "Augen offen halten"
+          "name": "halt die Augen offen"
         },
         {
           "lang": "id-ID",
-          "name": "buka mata"
+          "name": "tetap waspada"
         },
         {
           "lang": "fr-FR",
-          "name": "garde les yeux ouverts"
+          "name": "ouvre l’œil"
         }
       ]
     },
@@ -15343,43 +15343,43 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "они на нас напали"
+          "name": "они нас раскусили"
         },
         {
           "lang": "vi-VN",
-          "name": "họ đang theo dõi chúng tôi"
+          "name": "họ đã phát hiện ra chúng ta"
         },
         {
           "lang": "zh-CN",
-          "name": "他们正在攻击我们"
+          "name": "他们已经识破我们了"
         },
         {
           "lang": "hi-IN",
-          "name": "वे हम पर हैं"
+          "name": "उन्हें हमारी असलियत पता चल गई है"
         },
         {
           "lang": "th-TH",
-          "name": "พวกเขากำลังมาหาเรา"
+          "name": "พวกเขารู้ทันเราแล้ว"
         },
         {
           "lang": "tr-TR",
-          "name": "peşimizdeler"
+          "name": "bizi fark ettiler"
         },
         {
           "lang": "pt-BR",
-          "name": "eles estão atrás de nós"
+          "name": "eles já nos descobriram"
         },
         {
           "lang": "de-DE",
-          "name": "Sie sind auf uns los"
+          "name": "sie sind uns auf die Schliche gekommen"
         },
         {
           "lang": "id-ID",
-          "name": "mereka mengincar kita"
+          "name": "mereka sudah mengetahui kedok kita"
         },
         {
           "lang": "fr-FR",
-          "name": "ils sont sur nous"
+          "name": "ils nous ont démasqués"
         }
       ]
     },
