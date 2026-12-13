@@ -58,48 +58,48 @@
     {
       "id": 1682,
       "name": "a",
-      "transcription": "[eɪ]",
+      "transcription": "[ə, eɪ]",
       "image": "/fake_path/a.png",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "ля"
+          "name": "неопределённый артикль"
         },
         {
           "lang": "vi-VN",
-          "name": "Một"
+          "name": "mạo từ không xác định"
         },
         {
           "lang": "zh-CN",
-          "name": "一个"
+          "name": "不定冠词"
         },
         {
           "lang": "hi-IN",
-          "name": "ए"
+          "name": "अनिश्चित उपपद"
         },
         {
           "lang": "th-TH",
-          "name": "อัน"
+          "name": "คำนำหน้านามไม่ชี้เฉพาะ"
         },
         {
           "lang": "tr-TR",
-          "name": "A"
+          "name": "belirsiz tanımlık"
         },
         {
           "lang": "pt-BR",
-          "name": "um"
+          "name": "artigo indefinido"
         },
         {
           "lang": "de-DE",
-          "name": "A"
+          "name": "unbestimmter Artikel"
         },
         {
           "lang": "id-ID",
-          "name": "A"
+          "name": "artikel tak tentu"
         },
         {
           "lang": "fr-FR",
-          "name": "un"
+          "name": "article indéfini"
         }
       ]
     },
@@ -2563,7 +2563,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "sau đó"
+          "name": "sau"
         },
         {
           "lang": "zh-CN",
@@ -2571,7 +2571,7 @@
         },
         {
           "lang": "hi-IN",
-          "name": "बाद"
+          "name": "के बाद"
         },
         {
           "lang": "th-TH",
@@ -4378,48 +4378,48 @@
     {
       "id": 190,
       "name": "an",
-      "transcription": "[]",
+      "transcription": "[ən, æn]",
       "image": "/fake_path/an.png",
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "Неопределенный артикль"
+          "name": "неопределённый артикль"
         },
         {
           "lang": "vi-VN",
-          "name": "MỘT"
+          "name": "mạo từ không xác định"
         },
         {
           "lang": "zh-CN",
-          "name": "一个"
+          "name": "不定冠词"
         },
         {
           "lang": "hi-IN",
-          "name": "एक"
+          "name": "अनिश्चित उपपद"
         },
         {
           "lang": "th-TH",
-          "name": "หนึ่ง"
+          "name": "คำนำหน้านามไม่ชี้เฉพาะ"
         },
         {
           "lang": "tr-TR",
-          "name": "BİR"
+          "name": "belirsiz tanımlık"
         },
         {
           "lang": "pt-BR",
-          "name": "um"
+          "name": "artigo indefinido"
         },
         {
           "lang": "de-DE",
-          "name": "ein"
+          "name": "unbestimmter Artikel"
         },
         {
           "lang": "id-ID",
-          "name": "sebuah"
+          "name": "artikel tak tentu"
         },
         {
           "lang": "fr-FR",
-          "name": "un"
+          "name": "article indéfini"
         }
       ]
     },
@@ -17351,7 +17351,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "经过"
+          "name": "通过"
         },
         {
           "lang": "hi-IN",
@@ -47395,7 +47395,7 @@
         },
         {
           "lang": "vi-VN",
-          "name": "vì"
+          "name": "cho"
         },
         {
           "lang": "zh-CN",
@@ -49811,7 +49811,7 @@
         },
         {
           "lang": "tr-TR",
-          "name": "itibaren"
+          "name": "-den, -dan"
         },
         {
           "lang": "pt-BR",
@@ -49827,7 +49827,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "depuis"
+          "name": "de"
         }
       ]
     },
@@ -78063,7 +78063,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "наибольший"
+          "name": "большинство"
         },
         {
           "lang": "vi-VN",
@@ -78071,7 +78071,7 @@
         },
         {
           "lang": "zh-CN",
-          "name": "最多"
+          "name": "大多数"
         },
         {
           "lang": "hi-IN",
@@ -78079,23 +78079,23 @@
         },
         {
           "lang": "th-TH",
-          "name": "ที่สุด"
+          "name": "ส่วนใหญ่"
         },
         {
           "lang": "tr-TR",
-          "name": "en"
+          "name": "çoğu"
         },
         {
           "lang": "pt-BR",
-          "name": "maioria"
+          "name": "a maioria"
         },
         {
           "lang": "de-DE",
-          "name": "am meisten"
+          "name": "die meisten"
         },
         {
           "lang": "id-ID",
-          "name": "paling"
+          "name": "sebagian besar"
         },
         {
           "lang": "fr-FR",
@@ -82795,11 +82795,11 @@
         },
         {
           "lang": "de-DE",
-          "name": "Nummer"
+          "name": "Zahl"
         },
         {
           "lang": "id-ID",
-          "name": "nomor"
+          "name": "angka"
         },
         {
           "lang": "fr-FR",
@@ -86227,11 +86227,11 @@
         },
         {
           "lang": "vi-VN",
-          "name": "qua"
+          "name": "ở phía trên"
         },
         {
           "lang": "zh-CN",
-          "name": "超过"
+          "name": "在…上方"
         },
         {
           "lang": "hi-IN",
@@ -86239,7 +86239,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "เกิน"
+          "name": "เหนือ"
         },
         {
           "lang": "tr-TR",
@@ -86255,7 +86255,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "lebih"
+          "name": "di atas"
         },
         {
           "lang": "fr-FR",
@@ -116511,7 +116511,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "так"
+          "name": "поэтому"
         },
         {
           "lang": "vi-VN",
@@ -127455,7 +127455,7 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "что"
+          "name": "тот, то"
         },
         {
           "lang": "vi-VN",
@@ -127471,7 +127471,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ที่"
+          "name": "นั้น"
         },
         {
           "lang": "tr-TR",
@@ -127479,7 +127479,7 @@
         },
         {
           "lang": "pt-BR",
-          "name": "que"
+          "name": "aquele, aquela"
         },
         {
           "lang": "de-DE",
@@ -127491,7 +127491,7 @@
         },
         {
           "lang": "fr-FR",
-          "name": "que"
+          "name": "ce, cet, cette"
         }
       ]
     },
@@ -140271,11 +140271,11 @@
       "translates": [
         {
           "lang": "ru-RU",
-          "name": "который"
+          "name": "который (из нескольких)"
         },
         {
           "lang": "vi-VN",
-          "name": "cái mà"
+          "name": "cái nào"
         },
         {
           "lang": "zh-CN",
@@ -140287,7 +140287,7 @@
         },
         {
           "lang": "th-TH",
-          "name": "ที่"
+          "name": "อันไหน"
         },
         {
           "lang": "tr-TR",
@@ -140303,7 +140303,7 @@
         },
         {
           "lang": "id-ID",
-          "name": "yang"
+          "name": "yang mana"
         },
         {
           "lang": "fr-FR",
