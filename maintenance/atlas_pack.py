@@ -59,15 +59,14 @@ def collect():
                     require(0 <= x < panel["imageW"] and 0 <= y < panel["imageH"],
                             f"{path} misplaced {name}")
                     centers.append((x, y))
-                    if key not in ("houseExplore", "bodyExplore"):
-                        ipa = p["transcription"]
-                        require(ipa.startswith("[") and ipa.endswith("]") and len(ipa)>2,
-                                f"{path} IPA missing for {name}")
+                    ipa = p.get("transcription", "")
+                    require(ipa.startswith("[") and ipa.endswith("]") and ipa[1:-1].strip(),
+                            f"{path} IPA missing for {name}")
                 require(names, f"Missing markers in {path}")
                 require(len(set(centers)) == len(centers), f"Overlapping points in {path}")
                 count += len(names)
             points += count
-            require(activity.get("numAct", count) == count, f"Count mismatch {path}")
+            require(activity.get("numAct") == count, f"Count mismatch {path}")
             for img in images:
                 f = img.lstrip("/")
                 require((ROOT / f).is_file(), f)
