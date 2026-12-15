@@ -90,6 +90,16 @@ def main():
     assert len(set(locales)) == 10
     catalog = read('module/top_module.json')
     entries = [(c['name'], a) for c in catalog['cats'] for a in c['activities']]
+    icons = set()
+    for category, activity in entries:
+        if category != 'Verb Battles':
+            continue
+        icon = activity['img']
+        assert icon.startswith('/img/dict/top/') and icon.endswith('.png'), icon
+        content = (ROOT / icon.lstrip('/')).read_bytes()
+        assert content.startswith(b'\x89PNG\r\n\x1a\n'), icon
+        assert content not in icons, f'Duplicate battle icon: {icon}'
+        icons.add(content)
     totals = Counter()
     decks = Counter()
     for spec in plan['sets']:
