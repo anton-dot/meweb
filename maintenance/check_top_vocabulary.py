@@ -90,6 +90,8 @@ def main():
     assert len(set(locales)) == 10
     catalog = read('module/top_module.json')
     entries = [(c['name'], a) for c in catalog['cats'] for a in c['activities']]
+    # Keep the expression list available as source data without a second menu entry.
+    assert not any(a.get('rUrl') == 'etc/makeTakeCards' for _, a in entries)
     icons = set()
     for category, activity in entries:
         if category != 'Verb Battles':
@@ -98,8 +100,10 @@ def main():
         assert icon.startswith('/img/dict/top/') and icon.endswith('.png'), icon
         content = (ROOT / icon.lstrip('/')).read_bytes()
         assert content.startswith(b'\x89PNG\r\n\x1a\n'), icon
+        assert content[12:16] == b'IHDR' and content[16:24] == (256).to_bytes(4, 'big') * 2, icon
         assert content not in icons, f'Duplicate battle icon: {icon}'
         icons.add(content)
+    assert len(icons) == 24
     totals = Counter()
     decks = Counter()
     for spec in plan['sets']:
