@@ -33,7 +33,7 @@ def labels(item):
     return result
 
 
-def check_illustrations(data, spec, images):
+def check_release(data, spec):
     key = spec["rUrl"]
     items = data["items"]
     require(len(items) == spec["actualCards"], f"{key}: unexpected published count")
@@ -52,26 +52,35 @@ def check_illustrations(data, spec, images):
         ipa = card.get("transcription", "")
         require(ipa.startswith("[") and ipa.endswith("]") and ipa[1:-1].strip(),
                 f"{key}: invalid transcription for {name}")
-        path = Path(card["image"].removeprefix("/"))
-        require(path.is_relative_to("img/dict") and ".." not in path.parts,
-                f"{key}: invalid image path for {name}")
-        image = (ROOT / path).read_bytes()
-        require(image, f"{key}: empty image for {name}")
         if name.casefold() in words:
             words.remove(name.casefold())
-            require(path.is_relative_to("img/dict/pictureCards") and path.suffix == ".webp",
+            require(card["image"].startswith("/img/dict/pictureCards/"),
                     f"{key}: expected a card illustration for {name}")
-            require(image[:4] == b"RIFF" and image[8:12] == b"WEBP"
-                    and int.from_bytes(image[4:8], "little") + 8 == len(image),
-                    f"{key}: incomplete WebP for {name}")
-            digest = sha256(image).digest()
-            require(digest not in images, f"{path} duplicates {images.get(digest)}")
-            images[digest] = path
     require(not words, f"{key}: missing illustrated words {words}")
 
 
-def main():
+def check_images(key, items, files, images):
+    for card in items:
+        url = card.get("image") or ""
+        path = Path(url.removeprefix("/"))
+        require(url.startswith("/img/dict/") and ".." not in path.parts and path in files,
+                f"{key}: missing or invalid illustration for {card['name']}: {url!r}")
+        if path.is_relative_to("img/dict/pictureCards"):
+            image = (ROOT / path).read_bytes()
+            require(path.suffix == ".webp" and image[:4] == b"RIFF" and image[8:12] == b"WEBP"
+                    and int.from_bytes(image[4:8], "little") + 8 == len(image),
+                    f"{key}: incomplete WebP for {card['name']}")
+            digest = sha256(image).digest()
+            require(digest not in images or images[digest] == path,
+                    f"{path} duplicates {images.get(digest)}")
+            images[digest] = path
+
+
+def main(files=None):
     check_icons()
+    if files is None:
+        files = {p.relative_to(ROOT) for p in (ROOT / "img/dict").rglob("*")
+                 if p.is_file() and p.stat().st_size}
     images = {}
     menu = json.loads(read("module/hello_module.json"))
     plan = json.loads(read("docs/picture-cards-expansion.json"))
@@ -113,13 +122,14 @@ def main():
             require(size > 0 and size == deck["numAct"] == data["numWords"],
                     f"{key}: empty dictionary or wrong item count")
             if key in targets and targets[key].get("status") == "published":
-                check_illustrations(data, targets[key], images)
+                check_release(data, targets[key])
+            check_images(key, data["items"], files, images)
             stats["published"] += 1
             stats["cards"] += size
     require(not targets.keys() - seen, "Plan refers to deleted menu items")
     stored = {p.relative_to(ROOT) for p in (ROOT / "img/dict/pictureCards").rglob("*.webp")}
     require(stored == set(images.values()), "Unreferenced picture card illustrations")
-    print(f"{len(images)} unique card illustrations")
+    print(f"{len(images)} distinct WebP illustrations")
     print(f"{len(menu['cats'])} categories, {stats['published']} ready, "
           f"{stats['drafts']} drafts, {stats['cards']} published cards")
 
