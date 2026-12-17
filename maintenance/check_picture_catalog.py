@@ -71,7 +71,7 @@ def check_images(key, items, files, images):
     for card in items:
         url = card.get("image") or ""
         path = Path(url.removeprefix("/"))
-        require(url.startswith("/img/dict/") and ".." not in path.parts and path in files,
+        require(url.startswith("/img/dict/pictureCards/") and path.suffix == ".webp" and ".." not in path.parts and path in files,
                 f"{key}: missing or invalid illustration for {card['name']}: {url!r}")
         if path.is_relative_to("img/dict/pictureCards"):
             image = (ROOT / path).read_bytes()
