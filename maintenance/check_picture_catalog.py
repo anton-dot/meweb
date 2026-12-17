@@ -4,6 +4,7 @@ import json
 from collections import Counter
 from hashlib import sha256
 from pathlib import Path
+from unicodedata import normalize
 
 from check_picture_icons import main as check_icons
 
@@ -33,22 +34,29 @@ def labels(item):
     return result
 
 
-def check_release(data, spec):
-    key = spec["rUrl"]
-    items = data["items"]
-    require(len(items) == spec["actualCards"], f"{key}: unexpected published count")
-    words = {w.casefold() for w in spec["addedWords"]}
-    require(len(words) == len(spec["addedWords"]), f"{key}: duplicate planned word")
-    answers = set()
+def check_cards(key, items):
+    answers = {}
     ids = set()
     for card in items:
         name = card["name"]
         require(card["id"] not in ids, f"{key}: duplicate id for {name}")
         ids.add(card["id"])
         for lang, label in labels(card).items():
-            answer = lang, label.strip().casefold()
-            require(answer not in answers, f"{key}: ambiguous {lang} answer {label}")
-            answers.add(answer)
+            answer = lang, normalize("NFC", label.strip()).casefold()
+            if answer in answers:
+                raise ValueError(f"{key}: ambiguous {lang} answer {label!r} "
+                                 f"for {answers[answer]!r} and {name!r}")
+            answers[answer] = name
+
+
+def check_release(data, spec):
+    key = spec["rUrl"]
+    items = data["items"]
+    require(len(items) == spec["actualCards"], f"{key}: unexpected published count")
+    words = {w.casefold() for w in spec["addedWords"]}
+    require(len(words) == len(spec["addedWords"]), f"{key}: duplicate planned word")
+    for card in items:
+        name = card["name"]
         ipa = card.get("transcription", "")
         require(ipa.startswith("[") and ipa.endswith("]") and ipa[1:-1].strip(),
                 f"{key}: invalid transcription for {name}")
@@ -121,6 +129,7 @@ def main(files=None):
             size = len(data["items"])
             require(size > 0 and size == deck["numAct"] == data["numWords"],
                     f"{key}: empty dictionary or wrong item count")
+            check_cards(key, data["items"])
             if key in targets and targets[key].get("status") == "published":
                 check_release(data, targets[key])
             check_images(key, data["items"], files, images)
