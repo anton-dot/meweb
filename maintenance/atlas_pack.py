@@ -108,7 +108,12 @@ def main():
     files = collect()
     # Install the artwork before the catalog that refers to it.
     art = {f for f in files if f.endswith("Scene.webp") or f == "img/explore/atlas/city.webp"}
-    packs = {"atlas-scenes.zip": art, "atlases.zip": files - art}
+    extra = {f for f in art if f.startswith("img/explore/atlas/extra/")}
+    packs = {
+        "atlas-scenes.zip": art - extra,
+        "atlas-extra.zip": extra,
+        "atlases.zip": files - art,
+    }
     links = [link.rsplit("/", 1)[-1] for link in load("info/info.json")["DownloadLinks"]]
     require([link for link in links if link in packs] == list(packs), "Check atlas download links")
     for name, paths in packs.items():
