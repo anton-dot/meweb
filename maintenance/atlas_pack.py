@@ -29,7 +29,7 @@ def collect():
     catalog = load(CATALOG)
     files = {CATALOG}
     seen = set()
-    panels = points = 0
+    panels = points = quests = steps = 0
     for cat in catalog["cats"]:
         check_labels(cat)
         require(cat["activities"], f"Empty section {cat['name']}")
@@ -44,16 +44,33 @@ def collect():
             require(atlas["items"], path)
             images = {activity["img"]}
             count = 0
+            stories = {}
+            scenes = {}
+
             for panel in atlas["items"]:
                 panels += 1
                 images.add(panel["image"])
+                geometry = tuple(panel[k] for k in ("imageX", "imageY", "imageW", "imageH"))
+                bounds, labels = scenes.setdefault(panel["image"], (geometry, set()))
+                require(bounds == geometry, f"Misaligned layers in {path}")
                 names = set()
                 centers = []
                 for p in panel["points"]:
                     check_labels(p)
                     name = p["name"].strip().casefold()
                     require(name and name not in names, f"{path} duplicate {name}")
+                    require(name not in labels, f"Repeated scene word {name} in {path}")
+                    labels.add(name)
                     names.add(name)
+                    for clue in p.get("clues", []):
+                        title = clue["story"].strip()
+                        require(title and clue["text"].strip(), f"Empty clue in {path}")
+                        image, route = stories.setdefault(title, (panel["image"], {}))
+                        require(panel["image"] == image, f"Mixed scenes in {title}")
+                        order = clue["order"]
+                        require(type(order) is int and order not in route and name not in route.values(),
+                                f"Duplicate or invalid step in {title}")
+                        route[order] = name
                     x = p["pointX"] + p["pointW"] / 2
                     y = p["pointY"] + p["pointH"] / 2
                     require(0 <= x < panel["imageW"] and 0 <= y < panel["imageH"],
@@ -65,16 +82,22 @@ def collect():
                 require(names, f"Missing markers in {path}")
                 require(len(set(centers)) == len(centers), f"Overlapping points in {path}")
                 count += len(names)
+            require(count >= 20 and stories, f"Incomplete atlas {path}")
+            for title, (_, route) in stories.items():
+                require(len(route) >= 3 and sorted(route) == list(range(len(route))),
+                        f"Incomplete quest {title}")
+                quests += 1
+                steps += len(route)
             points += count
             require(activity.get("numAct") == count, f"Count mismatch {path}")
             for img in images:
                 f = img.lstrip("/")
                 require((ROOT / f).is_file(), f)
                 # The body pictures ship in the base packs. Avoid duplicates.
-                if key != "bodyExplore":
+                if key != "bodyExplore" or f.startswith("img/explore/atlas/"):
                     files.add(f)
     print(len(catalog["cats"]), "categories,", len(seen), "atlases,",
-          panels, "panels,", points, "points")
+          panels, "panels,", points, "points,", quests, "quests,", steps, "steps")
     return files
 
 
@@ -83,8 +106,17 @@ def main():
     parser.add_argument("--build", action="store_true")
     args = parser.parse_args()
     files = collect()
-    pack = ROOT / "atlases.zip"
-    if args.build:
+    # Install the artwork before the catalog that refers to it.
+    art = {f for f in files if f.endswith("Scene.webp") or f == "img/explore/atlas/city.webp"}
+    packs = {"atlas-scenes.zip": art, "atlases.zip": files - art}
+    links = [link.rsplit("/", 1)[-1] for link in load("info/info.json")["DownloadLinks"]]
+    require([link for link in links if link in packs] == list(packs), "Check atlas download links")
+    for name, paths in packs.items():
+        check_pack(ROOT / name, paths, args.build)
+
+
+def check_pack(pack, files, build):
+    if build:
         with ZipFile(pack, "w") as z:
             for name in sorted(files):
                 info = ZipInfo(name)
