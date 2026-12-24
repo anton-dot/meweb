@@ -5,23 +5,24 @@
     "Notes_ru": "Новый интерфейс и обновленное приложение. \nБыстрое и надежное!",
     "Version": 19,
     "Appversion": "2.1",
-    "AndroidversionNumber": 36,
-    "winversionNumber": 15,
-    "webversionNumber": 36,
-    "DownloadSizeMB": 110,
+    "AndroidversionNumber": 45,
+    "winversionNumber": 45,
+    "macversionNumber": 45,
+    "webversionNumber": 45,
+    "DownloadSizeMB": 140,
     "DownloadLinks": [
         "https://anton-dot.github.io/meweb/meweb0.zip",
         "https://anton-dot.github.io/meweb/meweb1.zip",
-        "https://anton-dot.github.io/meweb/atlases.zip"
+        "https://anton-dot.github.io/meweb/meweb2.zip"
     ],
     "DownloadLinksDiff": [
         "https://anton-dot.github.io/meweb/diff0.zip"
     ],
     "Notes_content": [
         {
-            "Version": 8,
+            "Version": 9,
             "Notes": "New content",
-            "Notes_ru": ""
+            "Notes_ru": "Total rewriten"
         }
     ]
 }
