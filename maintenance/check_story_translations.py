@@ -56,6 +56,13 @@ def main():
         for card in group["activities"]:
             key = card["rUrl"]
             check(card, f"catalog {key}")
+            # Old catalogs can omit the synopsis entirely. Once present,
+            # the English source and each title translation need a synopsis.
+            if "description" in card or any("description" in t for t in card["translates"]):
+                for entry in [card, *card["translates"]]:
+                    description = entry.get("description")
+                    if not isinstance(description, str) or not description.strip():
+                        raise ValueError(f"catalog {key}: missing description for {entry.get('lang', 'en-US')}")
             titles += 1
             if not card.get("inProgress"):
                 check_story(key)
