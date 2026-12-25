@@ -11,7 +11,7 @@ from check_picture_icons import main as check_icons
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCALES = {"ru-RU", "vi-VN", "zh-CN", "hi-IN", "th-TH",
-           "tr-TR", "pt-BR", "de-DE", "id-ID", "fr-FR"}
+           "tr-TR", "pt-BR", "de-DE", "id-ID", "fr-FR", "es-ES", "ar-SA"}
 
 
 def read(path):
