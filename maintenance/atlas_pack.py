@@ -5,7 +5,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-LANGUAGES = set("ru-RU vi-VN zh-CN hi-IN th-TH tr-TR pt-BR de-DE id-ID fr-FR".split())
+LANGUAGES = set("ru-RU vi-VN zh-CN hi-IN th-TH tr-TR pt-BR de-DE id-ID fr-FR es-ES ar-SA".split())
 CATALOG = "module/atlas_module.json"
 
 
@@ -103,9 +103,14 @@ def collect():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--build", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--build", action="store_true")
+    mode.add_argument("--catalog-only", action="store_true",
+                      help="Validate source JSON and artwork without checking release archives")
     args = parser.parse_args()
     files = collect()
+    if args.catalog_only:
+        return
     # Install the artwork before the catalog that refers to it.
     art = {f for f in files if f.endswith("Scene.webp") or f == "img/explore/atlas/city.webp"}
     extra = {f for f in art if f.startswith("img/explore/atlas/extra/")}

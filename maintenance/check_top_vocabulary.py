@@ -87,7 +87,8 @@ def main():
         raise RuntimeError('Run without -O so validation assertions are enabled.')
     plan = read('docs/top-vocabulary-expansion.json')
     locales = plan['locales']
-    assert len(set(locales)) == 10
+    assert len(locales) == len(set(locales)) == 12
+    assert {'es-ES', 'ar-SA'} <= set(locales)
     catalog = read('module/top_module.json')
     entries = [(c['name'], a) for c in catalog['cats'] for a in c['activities']]
     # Keep the expression list available as source data without a second menu entry.
