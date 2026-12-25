@@ -3,7 +3,6 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LEGACY = {"g_rb_a1", "g_turnip", "g_3pig", "g_redr", "g_sq", "g_oz_a2", "g_time"}
 REQUIRED = set("ru-RU vi-VN zh-CN hi-IN th-TH tr-TR pt-BR de-DE id-ID fr-FR es-ES ar-SA".split())
 
 
@@ -56,8 +55,6 @@ def main():
     for group in read("module/stories.json")["cats"]:
         for card in group["activities"]:
             key = card["rUrl"]
-            if key in LEGACY:
-                continue
             check(card, f"catalog {key}")
             titles += 1
             if not card.get("inProgress"):
