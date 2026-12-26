@@ -27,7 +27,7 @@ def check_labels(item):
 
 def collect():
     catalog = load(CATALOG)
-    files = {CATALOG}
+    files = set()
     seen = set()
     panels = points = quests = steps = 0
     for cat in catalog["cats"]:
@@ -42,6 +42,7 @@ def collect():
             files.add(path)
             atlas = load(path)
             require(atlas["items"], path)
+            require(activity["img"].startswith("/explore/covers/"), key)
             images = {activity["img"]}
             count = 0
             stories = {}
@@ -49,6 +50,7 @@ def collect():
 
             for panel in atlas["items"]:
                 panels += 1
+                require(panel["image"].startswith("/explore/scenes/"), path)
                 images.add(panel["image"])
                 geometry = tuple(panel[k] for k in ("imageX", "imageY", "imageW", "imageH"))
                 bounds, labels = scenes.setdefault(panel["image"], (geometry, set()))
@@ -57,6 +59,7 @@ def collect():
                 centers = []
                 for p in panel["points"]:
                     check_labels(p)
+                    require("image" not in p, f"Unused point image in {path}: {p['name']}")
                     name = p["name"].strip().casefold()
                     require(name and name not in names, f"{path} duplicate {name}")
                     require(name not in labels, f"Repeated scene word {name} in {path}")
@@ -92,13 +95,13 @@ def collect():
             require(activity.get("numAct") == count, f"Count mismatch {path}")
             for img in images:
                 f = img.lstrip("/")
-                require((ROOT / f).is_file(), f)
-                # The body pictures ship in the base packs. Avoid duplicates.
-                if key != "bodyExplore" or f.startswith("img/explore/atlas/"):
-                    files.add(f)
+                require(".." not in Path(f).parts and (ROOT / f).is_file(), f)
+                files.add(f)
+    stored = {p.relative_to(ROOT).as_posix() for p in (ROOT / "explore").rglob("*") if p.is_file()}
+    require(stored == files, f"Unexpected or missing atlas files: {sorted(stored ^ files)}")
     print(len(catalog["cats"]), "categories,", len(seen), "atlases,",
           panels, "panels,", points, "points,", quests, "quests,", steps, "steps")
-    return files
+    return files | {CATALOG}
 
 
 def main():
@@ -112,15 +115,16 @@ def main():
     if args.catalog_only:
         return
     # Install the artwork before the catalog that refers to it.
-    art = {f for f in files if f.endswith("Scene.webp") or f == "img/explore/atlas/city.webp"}
-    extra = {f for f in art if f.startswith("img/explore/atlas/extra/")}
+    art = {f for f in files if f.startswith("explore/scenes/")}
+    extra = {f for f in art if f.startswith("explore/scenes/extra/")}
     packs = {
         "atlas-scenes.zip": art - extra,
         "atlas-extra.zip": extra,
         "atlases.zip": files - art,
     }
     links = [link.rsplit("/", 1)[-1] for link in load("info/info.json")["DownloadLinks"]]
-    require([link for link in links if link in packs] == list(packs), "Check atlas download links")
+    separate = [link for link in links if link in packs]
+    require(not separate or separate == list(packs), "Check atlas download links")
     for name, paths in packs.items():
         check_pack(ROOT / name, paths, args.build)
 
