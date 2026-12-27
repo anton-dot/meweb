@@ -10,20 +10,80 @@ def read(path):
     return json.loads((ROOT / path).read_text(encoding="utf-8"))
 
 
+LANGS = {code.split("-")[0] for code in REQUIRED}
+
+
+def locale(tag):
+    if not isinstance(tag, str):
+        return None
+    return tag.strip().replace("_", "-").split("-")[0].lower()
+
+
 def check(obj, where, key="translates"):
     seen = set()
     for entry in obj.get(key) or []:
-        tag, name = entry.get("lang"), entry.get("name")
+        if not isinstance(entry, dict):
+            raise ValueError(f"{where}: expected a translation object")
+        tag, name = locale(entry.get("lang")), entry.get("name")
         if not tag or tag in seen or not isinstance(name, str) or not name.strip():
             raise ValueError(f"{where}: duplicate or empty translation {tag!r}")
         seen.add(tag)
-    missing = REQUIRED - seen
+    missing = LANGS - seen
     if missing:
         raise ValueError(f"{where}: missing {', '.join(sorted(missing))}")
 
 
+def check_labels(scene, path):
+    labels = scene.get("storyTranslations", {})
+    if not isinstance(labels, dict):
+        raise ValueError(f"{path}: expected storyTranslations dictionary")
+    for source, row in labels.items():
+        if not source.strip() or not isinstance(row, dict):
+            raise ValueError(f"{path}: invalid localized label {source!r}")
+        check({"translates": [{"lang": k, "name": v} for k, v in row.items()]},
+              f"{path} storyTranslations[{source!r}]")
+
+    def label(text, location):
+        if isinstance(text, str) and text.strip() and text.strip() not in labels:
+            raise ValueError(f"{location}: missing storyTranslations for {text!r}")
+
+    def walk(node, where):
+        if isinstance(node, list):
+            for i, value in enumerate(node):
+                walk(value, f"{where}[{i}]")
+        if not isinstance(node, dict):
+            return
+        if "hint" in node:
+            label(node["hint"], where)
+        for key in ("give", "item", "result"):
+            obj = node.get(key)
+            if isinstance(obj, dict) and "id" in obj:
+                for field in ("name", "text"):
+                    label(obj.get(field), f"{where}.{key}.{field}")
+        if "text" in node and "name" in node and "id" not in node:
+            label(node["name"], where)
+            label(node["text"], where)
+        for field in ("grammar", "secrets"):
+            for value in node.get(field) or []:
+                label(value, f"{where}.{field}")
+        for key, ending in (node.get("endings") or {}).items():
+            check(ending, f"{where}.endings.{key}", "translations")
+        if isinstance(node.get("results"), dict):
+            for word in node["results"].get("words") or []:
+                if isinstance(word, dict):
+                    check(word, f"{where}.results.words")
+                else:
+                    label(word, f"{where}.results.words")
+        for field, value in node.items():
+            if field not in ("storyTranslations", "translates", "translations", "endings"):
+                walk(value, f"{where}.{field}")
+
+    walk(scene, path)
+
+
 def check_dialog(path):
     scene = read(path)
+    check_labels(scene, path)
     check(scene, path, "Translations" if "Translations" in scene else "translations")
     if not scene.get("items"):
         raise ValueError(f"{path}: empty dialogue")
@@ -39,14 +99,20 @@ def check_story(key):
     for i, point in enumerate((game.get("startMap") or {}).get("points") or []):
         if point.get("name") or point.get("translates"):
             check(point, f"{key} map point {i}")
-    if not game.get("cats"):
+    chapters = game.get("storyChapters", game.get("cats"))
+    if not isinstance(chapters, list) or not chapters:
         raise ValueError(f"{key}: no chapters")
-    for i, chapter in enumerate(game["cats"]):
+    check_labels(game, key)
+    for i, chapter in enumerate(chapters):
         check(chapter, f"{key} chapter {i}")
-        for activity in chapter["activities"]:
-            scene = activity["rUrl"]
-            check(activity, f"{key} activity {scene}")
+        if not chapter.get("activities"):
+            raise ValueError(f"{key} chapter {i}: no activities")
+        for j, activity in enumerate(chapter["activities"]):
+            scene = activity.get("rUrl")
+            check(activity, f"{key} chapter {i} activity {j} ({scene})")
             if activity["aType"] == "Dialog":
+                if not scene:
+                    raise ValueError(f"{key} chapter {i} activity {j}: missing rUrl")
                 check_dialog(f"story/{game['dpath']}/dlg/{scene}.json")
 
 
