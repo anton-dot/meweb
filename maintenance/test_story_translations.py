@@ -40,6 +40,14 @@ class StoryTranslations(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing th"):
             audit.check_story("demo")
 
+    def test_scene_can_use_module_labels_but_incomplete_override_is_invalid(self):
+        self.game["storyTranslations"] = {"Key": dict.fromkeys(audit.LANGS, "ok")}
+        self.line["story"] = {"give": {"id": "key", "name": "Key"}}
+        audit.check_story("demo")
+        self.scene["storyTranslations"] = {"Key": {"ar": "مفتاح"}}
+        with self.assertRaisesRegex(ValueError, "missing"):
+            audit.check_story("demo")
+
     def test_duplicate_language_aliases(self):
         self.action["translates"] = [*self.action["translates"], {"lang": "ru_RU", "name": "ещё"}]
         with self.assertRaisesRegex(ValueError, "duplicate"):

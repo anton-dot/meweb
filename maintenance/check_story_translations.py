@@ -33,7 +33,7 @@ def check(obj, where, key="translates"):
         raise ValueError(f"{where}: missing {', '.join(sorted(missing))}")
 
 
-def check_labels(scene, path):
+def check_labels(scene, path, inherited=None):
     labels = scene.get("storyTranslations", {})
     if not isinstance(labels, dict):
         raise ValueError(f"{path}: expected storyTranslations dictionary")
@@ -42,6 +42,8 @@ def check_labels(scene, path):
             raise ValueError(f"{path}: invalid localized label {source!r}")
         check({"translates": [{"lang": k, "name": v} for k, v in row.items()]},
               f"{path} storyTranslations[{source!r}]")
+
+    labels = {**(inherited or {}), **labels}
 
     def label(text, location):
         if isinstance(text, str) and text.strip() and text.strip() not in labels:
@@ -81,9 +83,9 @@ def check_labels(scene, path):
     walk(scene, path)
 
 
-def check_dialog(path):
+def check_dialog(path, inherited=None):
     scene = read(path)
-    check_labels(scene, path)
+    check_labels(scene, path, inherited)
     check(scene, path, "Translations" if "Translations" in scene else "translations")
     if not scene.get("items"):
         raise ValueError(f"{path}: empty dialogue")
@@ -113,7 +115,7 @@ def check_story(key):
             if activity["aType"] == "Dialog":
                 if not scene:
                     raise ValueError(f"{key} chapter {i} activity {j}: missing rUrl")
-                check_dialog(f"story/{game['dpath']}/dlg/{scene}.json")
+                check_dialog(f"story/{game['dpath']}/dlg/{scene}.json", game.get('storyTranslations'))
 
 
 def main():
