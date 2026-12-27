@@ -6,23 +6,112 @@
     "Version": 19,
     "Appversion": "2.1",
     "AndroidversionNumber": 45,
-    "winversionNumber": 45,
+    "winversionNumber": 46,
     "macversionNumber": 46,
-    "webversionNumber": 45,
-    "DownloadSizeMB": 140,
+    "webversionNumber": 46,
+    "DownloadSizeMB": 150,
     "DownloadLinks": [
-        "https://anton-dot.github.io/meweb/meweb0.zip",
-        "https://anton-dot.github.io/meweb/meweb1.zip",
-        "https://anton-dot.github.io/meweb/meweb2.zip"
+        "https://anton-dot.github.io/meweb/offline/cards/v19-1.zip",
+        "https://anton-dot.github.io/meweb/offline/cards/v19-2.zip",
+        "https://anton-dot.github.io/meweb/offline/stories/v19-1.zip",
+        "https://anton-dot.github.io/meweb/offline/atlases/v19-1.zip"
     ],
-    "DownloadLinksDiff": [
-        "https://anton-dot.github.io/meweb/diff0.zip"
-    ],
+    "DownloadLinksDiff": [],
     "Notes_content": [
         {
             "Version": 9,
             "Notes": "New content",
-            "Notes_ru": "Total rewriten"
+            "Notes_ru": "Totally rewriten"
         }
-    ]
+    ],
+    "OfflinePacks": {
+        "cards": {
+            "Source": "65b7f88c884772b85aa33322cf0c3bd1868e17c6fd733dd54dc76a27f1008203",
+            "Version": 19,
+            "Archives": [
+                {
+                    "Url": "https://anton-dot.github.io/meweb/offline/cards/v19-1.zip",
+                    "Bytes": 45618657,
+                    "Sha256": "64cf4674f56746a0aeb75f74d812ee7b8c5e5385d5a48877c1f53053aea6e56e"
+                },
+                {
+                    "Url": "https://anton-dot.github.io/meweb/offline/cards/v19-2.zip",
+                    "Bytes": 58284363,
+                    "Sha256": "1f6faf0a852aa36196fc375147253cd0e4cf02bccc4d98115461d8bb0a9ccf3b"
+                }
+            ]
+        },
+        "stories": {
+            "Source": "508a78c1f48d468e0b998417cd6fd04969da4e96360bcabe0ec8da4644bd8fed",
+            "Version": 19,
+            "Archives": [
+                {
+                    "Url": "https://anton-dot.github.io/meweb/offline/stories/v19-1.zip",
+                    "Bytes": 28707903,
+                    "Sha256": "5e04f3303fd71f4201f3b1e3b916ce6525d29cde419f2b7e9ebfcffd450da306"
+                },
+                {
+                    "Url": "https://anton-dot.github.io/meweb/offline/stories/v19-2.zip",
+                    "Bytes": 59187509,
+                    "Sha256": "24e2a3cfd633fa31b15cdfea1c5dda53db83c3c2ed2762bd1207cb61818d83aa",
+                    "Developer": true
+                },
+                {
+                    "Url": "https://anton-dot.github.io/meweb/offline/stories/v19-3.zip",
+                    "Bytes": 51375495,
+                    "Sha256": "a6e6d7c9a33cd3c778e5b1cd9938ed077a57632b633e9a9ee4581bf240510eee",
+                    "Developer": true
+                }
+            ]
+        },
+        "atlases": {
+            "Source": "4f6d8c6c8eee27ffb83ecd39cde03f4c815b26cd1651a994451cda124b186516",
+            "Version": 19,
+            "Archives": [
+                {
+                    "Url": "https://anton-dot.github.io/meweb/offline/atlases/v19-1.zip",
+                    "Bytes": 24216677,
+                    "Sha256": "55b34fecce2a41e4cc69dc84fccac7e8ce8a0075fa075ad2f73f6f231698c031"
+                }
+            ]
+        }
+    },
+    "GamePacks": {
+        "oz": {
+            "Version": 1,
+            "MinBuild": 46,
+            "Source": "922ffab586017dde1528829481585b5258935ecd5c7389a8c5cdbccb942906cb",
+            "Archives": [
+                {
+                    "Url": "https://anton-dot.github.io/meweb/offline/games/oz/v1-1.zip",
+                    "Bytes": 14426638,
+                    "Sha256": "a37ef8f05dd942c7004f3afa23857339c8a1f592ceb86c29e6809b35a0dbb11e"
+                }
+            ]
+        },
+        "patrol": {
+            "Version": 1,
+            "MinBuild": 46,
+            "Source": "b0166064e07abbf1c2370e3045f3ddeab937f83b5ac1c7aee1728a7e9dddadf1",
+            "Archives": [
+                {
+                    "Url": "https://anton-dot.github.io/meweb/offline/games/patrol/v1-1.zip",
+                    "Bytes": 458,
+                    "Sha256": "775eac2c77608b90915faefd9d31d977b58597070ff687ff9635d62dbc48cc9b"
+                }
+            ]
+        },
+        "paths": {
+            "Version": 1,
+            "MinBuild": 46,
+            "Source": "1de6c554ed4e05b9ba29f020c2d862cfb311e0f0bd024d0e8bf5b2fd5839503c",
+            "Archives": [
+                {
+                    "Url": "https://anton-dot.github.io/meweb/offline/games/paths/v1-1.zip",
+                    "Bytes": 373117,
+                    "Sha256": "c018eec0d18265ce75647ab07ce32c6ac0b4edd06315f2c5bc908dd52728a585"
+                }
+            ]
+        }
+    }
 }
