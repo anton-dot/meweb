@@ -55,6 +55,12 @@ def check_labels(scene, path, inherited=None):
                 walk(value, f"{where}[{i}]")
         if not isinstance(node, dict):
             return
+        if isinstance(node.get("story"), dict) and "journal" in node["story"]:
+            notes = node["story"]["journal"]
+            for i, note in enumerate(notes if isinstance(notes, list) else [notes]):
+                if isinstance(note, dict) and "complete" not in note:
+                    for key in ("name", "text"):
+                        label(note.get(key), f"{where}.story.journal[{i}].{key}")
         if "hint" in node:
             label(node["hint"], where)
         for key in ("give", "item", "result"):

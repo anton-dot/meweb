@@ -48,6 +48,24 @@ class StoryTranslations(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing"):
             audit.check_story("demo")
 
+    def test_journal_labels_on_lines_and_answers(self):
+        self.game["journal"] = True
+        self.line["story"] = {"journal": {"id": "bell", "name": "A bell"}}
+        self.line["actions"] = [{
+            "name": "Look", "translates": self.line["translates"],
+            "story": {"journal": [
+                {"type": "task", "id": "door", "name": "Open", "text": "Use the key"},
+                {"complete": "door"}]}
+        }]
+        with self.assertRaisesRegex(ValueError, "A bell"):
+            audit.check_story("demo")
+        self.game["storyTranslations"] = {k: dict.fromkeys(audit.LANGS, "ok")
+                                          for k in ("A bell", "Open")}
+        with self.assertRaisesRegex(ValueError, "Use the key"):
+            audit.check_story("demo")
+        self.scene["storyTranslations"] = {"Use the key": dict.fromkeys(audit.LANGS, "ok")}
+        audit.check_story("demo")
+
     def test_duplicate_language_aliases(self):
         self.action["translates"] = [*self.action["translates"], {"lang": "ru_RU", "name": "ещё"}]
         with self.assertRaisesRegex(ValueError, "duplicate"):
