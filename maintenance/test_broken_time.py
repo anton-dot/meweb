@@ -31,8 +31,21 @@ class BrokenTime(unittest.TestCase):
                 key = solution(prompt(lines, "timeKey"))["name"]
                 pair = prompt(lines, "turnAgain")
                 names = [answer["name"] for answer in pair["actions"]]
+                self.assertEqual(len(set(names)), len(names))
+                if chapter in (3, 7, 8, 12):
+                    self.assertEqual(pair["dialogType"], "Write")
+                    self.assertEqual(pair["replyActor"], "Rin")
+                    self.assertGreater(len(names), 1)
+                    self.assertTrue(all(a["isCorrect"] for a in pair["actions"]))
+                    self.assertNotIn("___", pair["name"])
+                    self.assertEqual(pair["story"]["mistakes"]["hintAfter"], 2)
+                    word, = pair["story"]["results"]["words"]
+                    self.assertIn(word["name"], names)
+                    self.assertNotIn(word["name"], pair["name"])
+                    expected = next(a for a in pair["actions"] if a["name"] == word["name"])
+                    self.assertEqual(expected["translates"], word["translates"])
+                    continue
                 self.assertEqual(len(names), 2)
-                self.assertEqual(len(set(names)), 2)
                 # A phrase shared by both choices is fine, e.g. "at ten tonight".
                 pattern = re.compile(r"(?<!\w)" + re.escape(key) + r"(?!\w)", re.I)
                 self.assertNotEqual(sum(bool(pattern.search(s)) for s in names), 1,
@@ -68,8 +81,14 @@ class BrokenTime(unittest.TestCase):
                 self.assertNotIn(auxiliary, re.findall(r"[a-z]+", fill["name"].lower()))
                 stem = fill["name"].split("Write one word.")[-1].strip()
                 self.assertEqual(stem.replace("___", auxiliary), question["name"])
-                self.assertEqual(" ".join(build["story"]["words"]), reply["name"])
-                self.assertEqual(solution(build)["name"], reply["name"])
+                if chapter == 4:
+                    self.assertEqual(build["meta"], "sentenceCheck")
+                    self.assertEqual(build["dialogType"], "Write")
+                    self.assertNotIn("words", build["story"])
+                    self.assertIn(reply["name"], [a["name"] for a in build["actions"]])
+                else:
+                    self.assertEqual(" ".join(build["story"]["words"]), reply["name"])
+                    self.assertEqual(solution(build)["name"], reply["name"])
                 for task, spoken in ((fill, question), (build, reply)):
                     grammar, = task["story"]["results"]["grammar"]
                     self.assertNotIn(grammar, task["name"])
@@ -79,7 +98,68 @@ class BrokenTime(unittest.TestCase):
                     for prompt_tr, spoken_tr in zip(task["translates"], spoken["translates"]):
                         self.assertEqual(prompt_tr["lang"], spoken_tr["lang"])
                         self.assertNotIn(grammar, prompt_tr["name"])
-                        self.assertIn(spoken_tr["name"], prompt_tr["name"])
+                        if task.get("meta") == "sentenceCheck":
+                            self.assertNotIn(spoken_tr["name"], prompt_tr["name"])
+                        else:
+                            self.assertIn(spoken_tr["name"], prompt_tr["name"])
+
+    def test_practice_is_a_secondary_action_on_the_current_line(self):
+        for chapter in range(1, 13):
+            for suffix in (("road", "voices") if chapter % 4 == 0 else ("road",)):
+                with self.subTest(chapter=chapter, suffix=suffix):
+                    lines = scene(f"{chapter:02}-{suffix}")
+                    entry, = (x for x in lines if x.get("meta") == "practiceMenu")
+                    self.assertEqual(entry["story"]["id"], "practiceLink")
+                    self.assertNotIn("Want to try the other wheels", entry["name"])
+                    skip, practice = entry["actions"]
+                    self.assertEqual(skip["story"]["next"],
+                                     "@end" if suffix == "road" else "carryOn")
+                    self.assertNotIn("story", practice)
+                    for action in (skip, practice):
+                        self.assertTrue(action["isCorrect"])
+                        self.assertEqual(action["score"], 0)
+                        self.assertFalse(action["countsAsAnswer"])
+                    if suffix == "road":
+                        self.assertIn("journal", entry["story"])
+                        self.assertLess(lines.index(prompt(lines, "turnAgain")),
+                                        lines.index(entry))
+                        self.assertFalse(any(x.get("meta") == "tenseCheck"
+                                             for x in lines[lines.index(entry) + 1:]))
+        self.assertFalse(any(x["actions"] for x in scene("07-wheels")))
+        self.assertFalse(any(x["actions"] for x in scene("13-4")))
+
+    def test_full_sentences_on_both_routes_and_new_context_after_practice(self):
+        required = set()
+        optional = set()
+        for chapter in range(1, 13):
+            lines = scene(f"{chapter:02}-road")
+            entry = next(i for i, x in enumerate(lines) if x.get("meta") == "practiceMenu")
+            for i, x in enumerate(lines):
+                if x.get("meta") == "sentenceCheck":
+                    self.assertGreater(i, entry)
+                    self.assertEqual(x["dialogType"], "Write")
+                    self.assertEqual(x["replyActor"], "Rin")
+                    self.assertTrue(all(a["isCorrect"] for a in x["actions"]))
+                    self.assertIn(lines[i + 1]["name"], [a["name"] for a in x["actions"]])
+                    optional.add(chapter)
+                elif x.get("meta") == "tenseCheck" and x["dialogType"] == "Write":
+                    required.add(chapter)
+        self.assertEqual(required, {3, 7, 8, 12})
+        self.assertEqual(optional, {1, 4, 5, 9, 11})
+        for chapter in (4, 8, 12):
+            lines = scene(f"{chapter:02}-voices")
+            start = next(i for i, x in enumerate(lines)
+                         if x.get("story", {}).get("id") == "carryOn")
+            seen = {a["name"] for x in lines[:start] for a in x["actions"]}
+            for x in lines[start:]:
+                if x.get("meta") == "tenseCheck":
+                    accepted = {a["name"] for a in x["actions"] if a["isCorrect"]}
+                    self.assertFalse(seen.intersection(accepted))
+        wind = prompt(scene("08-voices"), "anotherTry")
+        self.assertIn("The wind was blowing through the trees at noon.",
+                      [a["name"] for a in wind["actions"]])
+        train = prompt(scene("12-voices"), "anotherTry")
+        self.assertTrue(all("tunnel" in a["name"] for a in train["actions"]))
 
     def test_help_and_breakfast_do_not_count_as_solutions(self):
         for name in ("13-1", "13-2", "13-3"):
