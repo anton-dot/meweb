@@ -113,5 +113,26 @@
                 }
             ]
         }
+    },
+    "GamePackReleases": {
+        "oz": [
+            {
+                "id": "oz",
+                "Version": 1,
+                "CompatibilityVersion": 1,
+                "MinBuild": 46,
+                "AssetsSha256": "88bd591c1816c405003e2a7c969498f427aaeab4e558970a0c9bf45b58375c02",
+                "Source": "88bd591c1816c405003e2a7c969498f427aaeab4e558970a0c9bf45b58375c02",
+                "Archives": [
+                    {
+                        "Url": "https://anton-dot.github.io/meweb/offline/games/oz/v1-f7fc01b67b37126325c2fd07509e2c616a6012214ccda17338bbc297b66524bd.zip",
+                        "Bytes": 19171527,
+                        "Sha256": "f7fc01b67b37126325c2fd07509e2c616a6012214ccda17338bbc297b66524bd"
+                    }
+                ],
+                "Signature": "rgLzmAzk/bN2laYMOHnkOeX+XeMk/+LJvtmGxRpROR0SUcdukjVWR6AkYZxTYM35J0yFrUFBlUKz3A2KwzqWT/KuVb/egs9ebuKjmg250j0Gg2xpz50XaP6u2qHuBZYek0caiUGvEAYn3N33v40fjXeiLF5xTzKHoevY/OwDQGH3KO/KNl47ME568uMfzPgh1U4VAJziZLsDjVg0hWRlHU02VCh16woteaMHIfoYaqmpeJ4LExj4KGHJ4Jcynkic/9eA3t+nWXG+y3cjlP8jqyl2+BrcXXMCfV/jbd6FrIodycVlIcSJDT6SKZqglZ2JnnXdZtufP6aA2gmUrHc58C8xwXgZCVvzFX2u8VNoUyt5HlV1zAGG2RYgOAMvwlfHU7QjORmX/HaYk+jBQnvV+rs27WnjjwJph2jiGGxAgMR1IhY8KAeih+PdTijonr3Zo1p/l/E2RGdPkqHnTZyx0BM7LLIjqaRiZx+uYOmDIGOOcL4S9/yAoNJgNwFj3qoc",
+                "PreRelease": true
+            }
+        ]
     }
 }
