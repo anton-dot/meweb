@@ -39,8 +39,61 @@ class StoryReplies(unittest.TestCase):
                         self.assertEqual(line["actor"], "")
                         self.assertEqual(person["name"], "Gerda")
                         self.assertIn("gerda", person["image"])
-        self.assertEqual(replies, {"Gerda": 35, "Kai": 1})
+        self.assertEqual(replies, {"Gerda": 33, "Kai": 1})
         self.assertEqual(props, {"leaf.webp", "scarf.webp", "mittens.webp", "pin.webp"})
+
+    def test_snow_recall_and_independent_requests(self):
+        story = {name: data["items"] for name, data in scenes("g_sq")}
+        first = next(x for x in story["01-roses"] if x["dialogType"] == "Talk")
+        self.assertFalse(any(a["name"].lower().rstrip("!.") in ("yes, i do", "i do")
+                             for a in first["actions"]))
+        ask, = (x for x in story["05-palace"] if x.get("meta") == "sentenceCheck")
+        self.assertEqual(ask["dialogType"], "Write")
+        self.assertTrue(all("yellow scarf" in a["name"] for a in ask["actions"]))
+        self.assertIn("Can you help me find a boy in a yellow scarf?",
+                      [a["name"] for a in ask["actions"]])
+        talk, = (x for x in story["07-snow"] if x["dialogType"] == "Talk")
+        self.assertEqual(talk["story"]["next"], "waitModel")
+        self.assertTrue(all(a["story"]["next"] == "nap" for a in talk["actions"]))
+        for x in (ask, talk):
+            self.assertGreater(len(x["actions"]), 1)
+            self.assertEqual(x["story"]["mistakes"]["hintAfter"], 2)
+        ride = story["02-sleigh"]
+        solution = "I heard him ask the driver to stop."
+        chosen = next(i for i, x in enumerate(ride)
+                      if any(a["name"] == solution for a in x["actions"]))
+        recorded = next(i for i, x in enumerate(ride)
+                        if any(n.get("id") == "ride" for n in x.get("story", {}).get("journal", [])))
+        self.assertGreater(recorded, chosen)
+        self.assertFalse(any(a["name"] == solution
+                             for x in story["08-ice"] for a in x["actions"]))
+
+    def test_narrative_choices_and_hidden_roses(self):
+        for name, scene in scenes("g_sq"):
+            for x in scene["items"]:
+                actions = x["actions"]
+                if (x["dialogType"] == "Normal" and len(actions) > 1
+                        and all(a["isCorrect"] for a in actions)):
+                    for a in actions:
+                        self.assertFalse(a["countsAsAnswer"])
+                        self.assertEqual(a["score"], 0)
+            if name == "04-hat":
+                cast = {a["id"]: a for a in scene["actors"]}
+                for x in scene["items"][7:16]:
+                    if x["actor"].startswith("Gerda"):
+                        self.assertTrue(cast[x["actor"]]["image"].endswith("/gerda-tea.webp"))
+
+    def test_role_voice_is_stable_across_portraits(self):
+        for key in ("g_sq", "g_time"):
+            voices = {}
+            for path, scene in scenes(key):
+                self.assertIn("audio", scene["requiredStoryFeatures"])
+                for actor in scene["actors"]:
+                    voice = actor["voice"]
+                    self.assertEqual(voices.setdefault(actor["name"], voice), voice)
+                    for setting in ("rate", "pitch"):
+                        self.assertTrue(.5 <= voice[setting] <= 2)
+            self.assertGreater(len({tuple(sorted(v.items())) for v in voices.values()}), 1)
 
     def test_time_replies_match_their_spoken_lines(self):
         checks = Counter()
