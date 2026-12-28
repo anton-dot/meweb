@@ -129,6 +129,7 @@ class GenreStories(unittest.TestCase):
                             answer = " ".join(line["story"]["words"])
                             self.assertEqual(answer, actions[0]["name"])
                             self.assertNotIn(answer, line["story"]["mistakes"]["hint"])
+                            self.assertNotEqual(answer, after_reply(lines, line)["name"])
 
     def test_independent_replies_and_quiet_endings(self):
         # The first two examples for each task must differ in meaning in every locale.
