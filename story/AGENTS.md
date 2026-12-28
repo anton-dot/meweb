@@ -1,5 +1,7 @@
 # Story translations
 
+See the [story design standard](../docs/story-standard.md) and [audit checklist](../docs/story-audit.md) for all ME Story work.
+
 Localize every story directly from the American English source into all 12 locales. Use the speaker, clues and surrounding dialogue to translate idioms, ambiguity and degrees of certainty. Use es-ES for Spanish and ar-SA for Modern Standard Arabic. Preserve English study forms, evidence IDs and times. Store text in logical order without directional overrides.
 
 - Provide all 12 catalog titles even when the story is in progress.
