@@ -57,6 +57,30 @@ class BrokenTime(unittest.TestCase):
                     self.assertEqual(len(task["actions"]), 2)
                     self.assertEqual(solution(task)["score"], 1)
 
+    def test_bakery_questions_shift_the_reference_time(self):
+        for chapter, auxiliary in ((4, "have"), (8, "had"), (12, "will")):
+            with self.subTest(chapter=chapter):
+                lines = scene(f"{chapter:02}-road")
+                i, = (i for i, line in enumerate(lines)
+                      if line.get("dialogType") == "Write" and "How long ___" in line["name"])
+                fill, question, build, reply = lines[i:i + 4]
+                self.assertEqual(solution(fill)["name"], auxiliary)
+                self.assertNotIn(auxiliary, re.findall(r"[a-z]+", fill["name"].lower()))
+                stem = fill["name"].split("Write one word.")[-1].strip()
+                self.assertEqual(stem.replace("___", auxiliary), question["name"])
+                self.assertEqual(" ".join(build["story"]["words"]), reply["name"])
+                self.assertEqual(solution(build)["name"], reply["name"])
+                for task, spoken in ((fill, question), (build, reply)):
+                    grammar, = task["story"]["results"]["grammar"]
+                    self.assertNotIn(grammar, task["name"])
+                    word, = task["story"]["results"]["words"]
+                    self.assertEqual(word["name"], spoken["name"])
+                    self.assertEqual(word["translates"], spoken["translates"])
+                    for prompt_tr, spoken_tr in zip(task["translates"], spoken["translates"]):
+                        self.assertEqual(prompt_tr["lang"], spoken_tr["lang"])
+                        self.assertNotIn(grammar, prompt_tr["name"])
+                        self.assertIn(spoken_tr["name"], prompt_tr["name"])
+
     def test_help_and_breakfast_do_not_count_as_solutions(self):
         for name in ("13-1", "13-2", "13-3"):
             with self.subTest(scene=name):
