@@ -32,6 +32,11 @@ def miss_labels(line):
             if "onMiss" in x.get("story", {})}
 
 
+def after_reply(lines, task):
+    """On a correct answer the dialogue skips the adjacent retry cues."""
+    return lines[lines.index(task) + 1 + len(miss_labels(task))]
+
+
 class GenreStories(unittest.TestCase):
     def assert_asset(self, path):
         self.assertTrue(path.startswith("/") and ".." not in path.split("/"), path)
@@ -45,6 +50,8 @@ class GenreStories(unittest.TestCase):
             module = audit.read(f"module/{key}.json")
             self.assert_asset(module["apath"])
             self.assert_asset(module["startMap"]["image"])
+            for chapter in module["storyChapters"]:
+                self.assert_asset(chapter["bgimg"])
             features = set()
             for route, scene in scenes(key):
                 with self.subTest(story=key, route=route):
@@ -123,23 +130,35 @@ class GenreStories(unittest.TestCase):
         checks = {
             (WAITER, 3): ("Toby", [
                 "Sorry! I'll get your pizza right now.", "I'm sorry! I will bring you a pizza.",
-                "I am sorry! I'll bring you a small pizza."],
+                "I am sorry! I'll bring you a small pizza.",
+                "Sorry about that! I’ll get your pizza.", "I’m really sorry! I’ll get your pizza.",
+                "I'm sorry! I'll bring you the right pizza."],
                 ["Sorry! I'll get your salad.", "I'll get your pizza.", "Sorry!"]),
             (WAITER, 5): ("Boy", [
                 "Could I borrow your pencil instead, please?", "Could I borrow your pencil, please?",
                 "Toby, can I have a pencil, please?", "Could I use a pencil instead, please?",
-                "Can I have a pencil, please?", "Could you pass me a pencil, please?"],
+                "Can I have a pencil, please?", "Could you pass me a pencil, please?",
+                "Can I have a pencil, please, Toby?", "Please, could you get me a pencil?",
+                "May I borrow your pencil?", "Could I have a pencil?",
+                "Toby, may I have a pencil, please?"],
                 ["Can I have a pen, please?", "Give me that pencil."]),
             (CADETS, 5): ("Jo", [
                 "Could you confirm the distance?", "Could you tell me the distance?",
                 "Could you repeat the distance?", "Could you please confirm the distance?",
-                "What was the distance again?", "How far away are you now?"],
+                "What was the distance again?", "How far away are you now?",
+                "How many meters did you say?", "Could you repeat the number?",
+                "What’s your distance in meters?", "Can you repeat how far away you are?"],
                 ["How many meters?", "Could you say that again?", "Can we dock now?"]),
             (SHIFT, 4): ("Tessa", [
                 "That can’t have been your wheel.", "That can’t be your wheel.",
                 "It can’t be your wheel.", "It cannot be your wheel.",
                 "It can't be coming from your wheel.", "No, it can't be coming from your wheel.",
-                "It can't be your wheel because it isn't moving.", "It couldn't have been your wheel."],
+                "It can't be your wheel because it isn't moving.", "It couldn't have been your wheel.",
+                "Your wheel can't be the source of that sound.",
+                "Your wheel can't be the source of that noise.",
+                "That can’t be your wheel because it’s not moving.",
+                "It can’t be your wheel. That sounded like a duck.",
+                "Your wheel doesn’t quack.", "It can’t be your wheel. It’s a duck!"],
                 ["It could be your wheel.", "It must be your wheel."]),
         }
         for key in (WAITER, CADETS, SHIFT):
@@ -169,32 +188,75 @@ class GenreStories(unittest.TestCase):
                         self.assertNotEqual(first[lang], second[lang], lang)
                     prompt = answer_key(task["name"])
                     self.assertFalse(any(text in prompt for text in answers))
+                    # Describe the situation before the first try. The model forms
+                    # belong in feedback, even when the prompt is translated.
+                    for entry in [task, *task["translates"]]:
+                        self.assertNotRegex(answer_key(entry["name"]),
+                                            r"\b(sorry|i'll|i will|can|could|can't|please)\b")
                     hint = task["story"]["mistakes"]["hint"].lstrip("✓ ")
                     self.assertTrue(answer_key(hint) in answers, hint)
 
     def test_waiter_changes_roles_and_the_customer_responds(self):
         chapters = [scene["items"] for _, scene in scenes(WAITER)]
-        for lines, role in zip(chapters, ("Toby", "Toby", "Toby", None, "Boy", None)):
-            self.assertEqual([x["replyActor"] for x in lines if has_task(x)], [role] if role else [])
-        for number, listener in ((3, "Boy"), (5, "Toby")):
-            lines = chapters[number - 1]
-            i, = [i for i, line in enumerate(lines) if has_task(line)]
-            self.assertEqual(lines[i + 1 + len(miss_labels(lines[i]))]["actor"], listener)
+        self.assertEqual([[x["replyActor"] for x in lines if has_task(x)] for lines in chapters],
+                         [["Toby"], [], ["Toby"], [], ["Toby", "Boy"], []])
+        apology, = filter(has_task, chapters[2])
+        self.assertEqual(after_reply(chapters[2], apology)["actor"], "Boy")
+        menu = chapters[4]
+        order, request = filter(has_task, menu)
+        self.assertEqual(request["dialogType"], "Write")
+        self.assertEqual(after_reply(menu, request)["actor"], "Toby")
+        self.assertEqual(order["image"], "/story/s26/img/order.webp")
+        self.assertIn(order["image"], [x.get("image") for x in menu[:menu.index(order)]])
+        self.assertEqual(order["story"]["mistakes"]["kind"], "game")
+        outcomes = {a["name"]: "ok" if a["isCorrect"] else
+                    a.get("story", {}).get("onMiss", order["story"]["onMiss"]) for a in order["actions"]}
+        self.assertEqual(outcomes, {
+            "A small pizza and one little leaf, right?": "ok",
+            "A large pizza and one little leaf, right?": "checkPizza",
+            "A small pizza and one big leaf, right?": "checkLeaf",
+            "A large pizza and one big leaf, right?": "checkSizes",
+        })
+        boy = after_reply(menu, order)
+        self.assertEqual(boy["actor"], "Boy")
+        self.assertIn("rabbit", boy["name"])
+        self.assertIn("/story/s26/img/plates.webp",
+                      [x.get("image") for x in menu[menu.index(boy):menu.index(request)]])
+
+    def test_illustrations_reveal_the_solution_in_the_dialogue_only(self):
+        for key, hidden in (
+            (WAITER, {"bg/06", "img/plates"}),
+            (CADETS, {"bg/02", "bg/05", "bg/06"}),
+            (SHIFT, {"bg/03", "bg/05", "bg/06", "bg/07", "bg/08", "img/family"}),
+        ):
+            module = audit.read(f"module/{key}.json")
+            previews = {c["bgimg"] for c in module["storyChapters"]}
+            frames = {x.get("image") for _, scene in scenes(key) for x in scene["items"]}
+            reveals = {f"/story/{module['dpath']}/{name}.webp" for name in hidden}
+            self.assertTrue(reveals.isdisjoint(previews))
+            self.assertTrue(reveals <= frames)
 
     def test_academy_linear_and_readback(self):
         chapters = [scene for _, scene in scenes(CADETS)]
         for i, chapter in enumerate(chapters, 1):
             for line in chapter["items"]:
-                if i in (1, 2, 3, 6):
+                if i in (1, 2, 4, 6):
                     self.assertFalse(has_task(line))
                 for item in [line, *line.get("actions", [])]:
                     self.assertTrue({"next", "set", "condition"}.isdisjoint(item.get("story", {})))
         eva = chapters[3]
         self.assertEqual({a["image"] for a in eva["actors"]},
                          {f"/story/s01/npc/{name}-eva.webp" for name in ("jo", "max")})
-        practice, = filter(has_task, eva["items"])
-        self.assertEqual(practice["replyActor"], "Max")
-        self.assertIn("words", practice["story"])
+        cargo = chapters[2]["items"]
+        stop, = filter(has_task, cargo)
+        self.assertEqual((stop["actor"], stop["replyActor"]), ("Max", "Jo"))
+        self.assertIn("Coming in slowly", cargo[cargo.index(stop) - 1]["name"])
+        self.assertEqual([a["name"] for a in stop["actions"] if a["isCorrect"]],
+                         ["Stay where you are. Wait for my call."])
+        self.assertEqual(len(miss_labels(stop)), 2)
+        self.assertIn("tug stops", after_reply(cargo, stop)["name"])
+        self.assertTrue(any(x["actor"] == "Max" and x["name"] == "Could you repeat that?"
+                            for x in eva["items"]))
         question, call = filter(has_task, chapters[4]["items"])
         self.assertEqual(question["dialogType"], "Write")
         docking = chapters[4]["items"]
@@ -209,6 +271,28 @@ class GenreStories(unittest.TestCase):
             "Twenty meters. Hold your position.": "orderOff",
             "Thirty meters. Hold your position.": "bothOff",
         })
+
+    def test_the_detective_can_hear_or_read_both_clues_before_answering(self):
+        chapters = [scene["items"] for _, scene in scenes(SHIFT)]
+        report, = filter(has_task, chapters[0])
+        self.assertIn("It could be a bird.", [w["name"] for w in report["story"]["results"]["words"]])
+        vent = chapters[3]
+        answer, = filter(has_task, vent)
+        before = vent[:vent.index(answer)]
+        sounds = [(i, line["story"]["audio"]["effect"]) for i, line in enumerate(before)
+                  if "effect" in line.get("story", {}).get("audio", {})]
+        self.assertEqual([name for _, name in sounds], ["squeak.mp3", "quack_echo.mp3"])
+        first, echo = (i for i, _ in sounds)
+        self.assertTrue(any("wheel" in x["name"] and "still" in x["name"]
+                            for x in before[first + 1:echo]))
+        self.assertIn("quack", before[echo]["name"])
+        self.assertIn("echo", before[echo]["name"])
+        self.assertNotIn("rule out", answer["name"].lower())
+        lemon = chapters[4]
+        clue = next(i for i, x in enumerate(lemon) if x.get("image") == "/story/ns/bg/05.webp")
+        self.assertNotIn("condition", lemon[clue].get("story", {}))
+        self.assertTrue(all(i > clue for i, x in enumerate(lemon)
+                            if "condition" in x.get("story", {})))
 
     def test_camera_and_trail_rejoin_and_keep_their_clue(self):
         chapters = [scene["items"] for _, scene in scenes(SHIFT)]
@@ -244,6 +328,7 @@ class GenreStories(unittest.TestCase):
                 if step.get("id") not in reactions:
                     clues.extend(note["id"] for note in step.get("journal", []))
                     if has_task(footage[i]):
+                        self.assertEqual(step["mistakes"]["kind"], "game")
                         tasks.append(step["onMiss"])
                 i = labels[step["next"]] if "next" in step else i + 1
             self.assertIn(labels["vent"], seen)
