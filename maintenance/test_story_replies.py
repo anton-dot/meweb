@@ -22,6 +22,19 @@ class StoryReplies(unittest.TestCase):
         self.assertNotEqual(line.get("meta"), "practiceMenu")
         return actors[0]
 
+    def test_snow_queen_is_available_in_the_public_catalog(self):
+        catalog = audit.read("module/stories.json")
+        card, = (a for c in catalog["cats"] for a in c["activities"]
+                 if a["rUrl"] == "g_sq")
+        self.assertFalse(card.get("fordev"))
+        self.assertFalse(card.get("inProgress"))
+        module = audit.read("module/g_sq.json")
+        self.assertEqual(card["minStoryEngine"], module["minStoryEngine"])
+        self.assertEqual(set(card["requiredStoryFeatures"]),
+                         set(module["requiredStoryFeatures"]))
+        self.assertTrue(module["storyChapters"])
+        self.assertTrue(module["cats"])  # Older clients still need their update prompt.
+
     def test_snow_queen_replies_and_props(self):
         audit.check_story("g_sq")
         replies = Counter()
