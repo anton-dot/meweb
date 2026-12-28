@@ -1,0 +1,255 @@
+"""Player-facing invariants for the three genre stories, including drafts."""
+import re
+import unittest
+
+import check_story_translations as audit
+
+
+WAITER = "g_the_worlds_worst_waiter"
+CADETS = "g_starship_academy"
+SHIFT = "g_night_shift"
+
+
+def scenes(key):
+    module = audit.read(f"module/{key}.json")
+    for chapter in module["storyChapters"]:
+        for activity in chapter["activities"]:
+            route = activity["rUrl"]
+            yield route, audit.read(f"story/{module['dpath']}/dlg/{route}.json")
+
+
+def has_task(line):
+    return bool(line.get("actions") or line.get("story", {}).get("search"))
+
+
+def answer_key(text):
+    # Compare these English fixtures without depending on quote style or punctuation.
+    return " ".join(re.sub(r"[.!?,]", "", text.lower().replace("’", "'")).split())
+
+
+def miss_labels(line):
+    return {x["story"]["onMiss"] for x in [line, *line.get("actions", [])]
+            if "onMiss" in x.get("story", {})}
+
+
+class GenreStories(unittest.TestCase):
+    def assert_asset(self, path):
+        self.assertTrue(path.startswith("/") and ".." not in path.split("/"), path)
+        self.assertGreater((audit.ROOT / path[1:]).stat().st_size, 0)
+
+    def test_modules_media_and_localizations(self):
+        cards = {a["rUrl"]: a for c in audit.read("module/stories.json")["cats"]
+                 for a in c["activities"]}
+        for key in (WAITER, CADETS, SHIFT):
+            audit.check_story(key)  # In-progress stories are skipped by the catalog check.
+            module = audit.read(f"module/{key}.json")
+            self.assert_asset(module["apath"])
+            self.assert_asset(module["startMap"]["image"])
+            features = set()
+            for route, scene in scenes(key):
+                with self.subTest(story=key, route=route):
+                    features.update(scene["requiredStoryFeatures"])
+                    self.assert_asset(scene["bg"])
+                    cast = {actor["id"]: actor["image"] for actor in scene["actors"]}
+                    self.assertEqual(len(cast), len(scene["actors"]))
+                    self.assertTrue(cast.keys() <= module["storyTranslations"].keys())
+                    for portrait in cast.values():
+                        self.assert_asset(portrait)
+                    for line in scene["items"]:
+                        if line.get("actor"):
+                            self.assertIn(line["actor"], cast)
+                        for field in ("image", "bg"):
+                            if line.get(field):
+                                self.assert_asset(line[field])
+                        effect = line.get("story", {}).get("audio", {}).get("effect")
+                        if effect:
+                            self.assert_asset(f"/story/{module['dpath']}/audio/{effect}")
+                        if line.get("actions"):
+                            self.assertIn(line["replyActor"], cast)
+                            # Keep the entire shuffled list when offering help so a
+                            # saved choice can be restored on the same route.
+                            if any(not a["isCorrect"] for a in line["actions"]):
+                                help_rule = line["story"]["mistakes"]
+                                self.assertEqual(help_rule.get("simplifyAfter", 0), 0)
+                                self.assertEqual(help_rule["hintAfter"], 2)
+                                self.assertTrue(help_rule["hint"].strip())
+                        else:
+                            self.assertNotIn("replyActor", line)
+                        for cue in line.get("optionalCardEffects", {}).values():
+                            if cue["target"] == "item":
+                                self.assertTrue(line.get("image"))
+            self.assertEqual(features, set(module["requiredStoryFeatures"]))
+            self.assertEqual(features, set(cards[key]["requiredStoryFeatures"]))
+            for feature in ("branch", "memory"):
+                self.assertEqual(feature in features, key == SHIFT)
+            self.assertTrue(features.isdisjoint({"cardEffects", "cardTargets", "cardTiming"}))
+
+    def test_reactions_do_not_gate_the_successful_path(self):
+        for key in (WAITER, CADETS, SHIFT):
+            for route, scene in scenes(key):
+                lines = scene["items"]
+                with self.subTest(story=key, route=route):
+                    labels = [x["story"]["id"] for x in lines if "id" in x.get("story", {})]
+                    self.assertEqual(len(labels), len(set(labels)))
+                    for i, line in enumerate(lines):
+                        if not has_task(line):
+                            continue
+                        actions = line.get("actions", [])
+                        if actions and not any(a.get("countsAsAnswer", True) for a in actions):
+                            self.assertEqual((key, route), (SHIFT, "03-footage"))
+                            self.assertFalse(miss_labels(line))
+                            continue
+                        targets = miss_labels(line)
+                        self.assertTrue(line["story"]["onMiss"])
+                        self.assertTrue(targets <= set(labels))
+                        reactions = lines[i + 1:i + 1 + len(targets)]
+                        self.assertEqual({x["story"]["id"] for x in reactions}, targets)
+                        for reaction in reactions:
+                            self.assertFalse(has_task(reaction))
+                            self.assertEqual(set(reaction["story"]), {"id"})
+                        self.assertLess(i + 1 + len(targets), len(lines))
+                        if actions:
+                            self.assertTrue(any(a["isCorrect"] for a in actions))
+                            for action in actions:
+                                self.assertEqual(action["score"], int(action["isCorrect"]))
+                                self.assertTrue(action.get("countsAsAnswer", True))
+                        if "words" in line["story"]:
+                            answer = " ".join(line["story"]["words"])
+                            self.assertEqual(answer, actions[0]["name"])
+                            self.assertNotIn(answer, line["story"]["mistakes"]["hint"])
+
+    def test_independent_replies_and_quiet_endings(self):
+        # The first two examples for each task must differ in meaning in every locale.
+        checks = {
+            (WAITER, 3): ("Toby", [
+                "Sorry! I'll get your pizza right now.", "I'm sorry! I will bring you a pizza.",
+                "I am sorry! I'll bring you a small pizza."],
+                ["Sorry! I'll get your salad.", "I'll get your pizza.", "Sorry!"]),
+            (WAITER, 5): ("Boy", [
+                "Could I borrow your pencil instead, please?", "Could I borrow your pencil, please?",
+                "Toby, can I have a pencil, please?", "Could I use a pencil instead, please?",
+                "Can I have a pencil, please?", "Could you pass me a pencil, please?"],
+                ["Can I have a pen, please?", "Give me that pencil."]),
+            (CADETS, 5): ("Jo", [
+                "Could you confirm the distance?", "Could you tell me the distance?",
+                "Could you repeat the distance?", "Could you please confirm the distance?",
+                "What was the distance again?", "How far away are you now?"],
+                ["How many meters?", "Could you say that again?", "Can we dock now?"]),
+            (SHIFT, 4): ("Tessa", [
+                "That can’t have been your wheel.", "That can’t be your wheel.",
+                "It can’t be your wheel.", "It cannot be your wheel.",
+                "It can't be coming from your wheel.", "No, it can't be coming from your wheel.",
+                "It can't be your wheel because it isn't moving.", "It couldn't have been your wheel."],
+                ["It could be your wheel.", "It must be your wheel."]),
+        }
+        for key in (WAITER, CADETS, SHIFT):
+            chapters = [scene["items"] for _, scene in scenes(key)]
+            self.assertFalse(any(map(has_task, chapters[-1])))
+            for number, lines in enumerate(chapters, 1):
+                with self.subTest(story=key, chapter=number):
+                    tasks = [x for x in lines if x["dialogType"] == "Write"]
+                    if (key, number) not in checks:
+                        self.assertFalse(tasks)
+                        continue
+                    task, = tasks
+                    role, accepted, rejected = checks[key, number]
+                    self.assertEqual(task["meta"], "sentenceCheck")
+                    self.assertEqual(task["replyActor"], role)
+                    self.assertNotIn("words", task["story"])
+                    self.assertEqual(task["story"]["mistakes"]["hintAfter"], 2)
+                    answers = {answer_key(a["name"]): {t["lang"]: t["name"] for t in a["translates"]}
+                               for a in task["actions"] if a["isCorrect"]}
+                    self.assertEqual(len(answers), len(task["actions"]))
+                    for text in accepted:
+                        self.assertTrue(answer_key(text) in answers, text)
+                    for text in rejected:
+                        self.assertFalse(answer_key(text) in answers, text)
+                    first, second = [answers[answer_key(x)] for x in accepted[:2]]
+                    for lang in first:
+                        self.assertNotEqual(first[lang], second[lang], lang)
+                    prompt = answer_key(task["name"])
+                    self.assertFalse(any(text in prompt for text in answers))
+                    hint = task["story"]["mistakes"]["hint"].lstrip("✓ ")
+                    self.assertTrue(answer_key(hint) in answers, hint)
+
+    def test_waiter_changes_roles_and_the_customer_responds(self):
+        chapters = [scene["items"] for _, scene in scenes(WAITER)]
+        for lines, role in zip(chapters, ("Toby", "Toby", "Toby", None, "Boy", None)):
+            self.assertEqual([x["replyActor"] for x in lines if has_task(x)], [role] if role else [])
+        for number, listener in ((3, "Boy"), (5, "Toby")):
+            lines = chapters[number - 1]
+            i, = [i for i, line in enumerate(lines) if has_task(line)]
+            self.assertEqual(lines[i + 1 + len(miss_labels(lines[i]))]["actor"], listener)
+
+    def test_academy_linear_and_readback(self):
+        chapters = [scene for _, scene in scenes(CADETS)]
+        for i, chapter in enumerate(chapters, 1):
+            for line in chapter["items"]:
+                if i in (1, 2, 3, 6):
+                    self.assertFalse(has_task(line))
+                for item in [line, *line.get("actions", [])]:
+                    self.assertTrue({"next", "set", "condition"}.isdisjoint(item.get("story", {})))
+        eva = chapters[3]
+        self.assertEqual({a["image"] for a in eva["actors"]},
+                         {f"/story/s01/npc/{name}-eva.webp" for name in ("jo", "max")})
+        practice, = filter(has_task, eva["items"])
+        self.assertEqual(practice["replyActor"], "Max")
+        self.assertIn("words", practice["story"])
+        question, call = filter(has_task, chapters[4]["items"])
+        self.assertEqual(question["dialogType"], "Write")
+        docking = chapters[4]["items"]
+        reveal, = [i for i, x in enumerate(docking) if x.get("image") == "/story/s01/bg/05.webp"]
+        self.assertGreater(reveal, docking.index(call) + len(miss_labels(call)))
+        self.assertEqual((call["replyActor"], call["story"]["listen"]), ("Jo", "call"))
+        outcomes = {a["name"]: "ok" if a["isCorrect"] else
+                    a.get("story", {}).get("onMiss", call["story"]["onMiss"]) for a in call["actions"]}
+        self.assertEqual(outcomes, {
+            "Twenty meters. You’re clear to dock.": "ok",
+            "Thirty meters. You’re clear to dock.": "distanceOff",
+            "Twenty meters. Hold your position.": "orderOff",
+            "Thirty meters. Hold your position.": "bothOff",
+        })
+
+    def test_camera_and_trail_rejoin_and_keep_their_clue(self):
+        chapters = [scene["items"] for _, scene in scenes(SHIFT)]
+        footage = chapters[2]
+        choice, = [x for x in footage if any("next" in a.get("story", {}) for a in x.get("actions", []))]
+        preview = footage[:footage.index(choice)]
+        self.assertFalse(any(map(has_task, preview)))
+        self.assertIn("/story/ns/bg/03.webp", [x.get("image") for x in preview])
+        self.assertEqual(choice["replyActor"], "Tessa")
+        self.assertEqual(len(choice["actions"]), 2)
+        self.assertEqual({a["story"]["next"] for a in choice["actions"]}, {"camera", "trail"})
+        labels = {x["story"]["id"]: i for i, x in enumerate(footage) if "id" in x.get("story", {})}
+        reactions = set().union(*(miss_labels(x) for x in footage))
+        common, = filter(has_task, chapters[3])
+        self.assertEqual(common["meta"], "sentenceCheck")
+        self.assertNotIn("condition", common["story"])
+        callbacks = [x["story"]["condition"] for x in chapters[4] if "condition" in x.get("story", {})]
+        self.assertEqual(len(callbacks), 2)
+        for action in choice["actions"]:
+            route = action["story"]["next"]
+            state = action["story"]["set"]
+            self.assertEqual(state, {"nsRoute": route})
+            self.assertTrue(action["isCorrect"])
+            self.assertFalse(action["countsAsAnswer"])
+            self.assertEqual(action["score"], 0)
+            # Walk the successful path. The camera route must skip the trail entirely.
+            seen, clues, tasks = set(), [], []
+            i = labels[route]
+            while i < len(footage):
+                self.assertNotIn(i, seen)
+                seen.add(i)
+                step = footage[i].get("story", {})
+                if step.get("id") not in reactions:
+                    clues.extend(note["id"] for note in step.get("journal", []))
+                    if has_task(footage[i]):
+                        tasks.append(step["onMiss"])
+                i = labels[step["next"]] if "next" in step else i + 1
+            self.assertIn(labels["vent"], seen)
+            self.assertEqual(clues, ["nsHeart" if route == "camera" else "nsTurn"])
+            self.assertEqual(tasks, ["countAgain" if route == "camera" else "lookCloser"])
+            self.assertEqual([test for test in callbacks if test["operator"] == "==" and
+                              state.get(test["variable"]) == test["value"]],
+                             [{"variable": "nsRoute", "operator": "==", "value": route}])
+        self.assertFalse(any(has_task(line) for chapter in chapters[5:] for line in chapter))
