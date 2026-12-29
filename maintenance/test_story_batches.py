@@ -223,6 +223,43 @@ class StoryBatches(unittest.TestCase):
         quote, = written_answers("g_undercover", "08-scene")
         self.assertTrue(all("quote" in s.lower() and "chicks" in s and s.endswith("?") for s in quote))
 
+    def test_contact_name_returns_over_coffee(self):
+        self.assert_paths("g_a_date_with_a_stranger", "03-scene", "wave", "s20Contact",
+                          {"chair": "Chair Thief", "client": "toughest client"}, ["05-scene"])
+        invitations, = written_answers("g_a_date_with_a_stranger", "05-scene")
+        self.assertIn("Coffee tomorrow?", invitations)
+        for text in invitations:
+            self.assertIn("coffee", text.lower())
+            self.assertIn("tomorrow", text.lower())
+
+    def test_batch_10_transfer_replies(self):
+        guess, = written_answers("g_dont_answer_the_door", "05-scene")
+        for text in guess:
+            for word in ("Ben", "green", "cap", "might", "wearing"):
+                self.assertIn(word, text)
+        team, = written_answers("g_the_final_minute", "05-scene")
+        self.assertIn("Shoot! You can do it!", team)
+        self.assertIn("You can do it! Shoot!", team)
+        for text in team:
+            self.assertIn("shoot", text.lower())
+            self.assertIn("can", text.lower())
+        memory, = written_answers("g_dads_old_car", "05-scene")
+        self.assertIn("I remember losing my shoe in the creek.", memory)
+        for text in memory:
+            self.assertRegex(text, r"remember.*(shoe|sneaker).*(creek|stream)")
+        empathy, = written_answers("g_dads_old_car", "06-scene")
+        self.assertIn("I understand why it's hard to say goodbye.", empathy)
+        self.assertIn("I can see why saying goodbye is hard for you.", empathy)
+        for text in empathy:
+            self.assertIn("why", text)
+            self.assertIn("hard", text)
+            self.assertIn("goodbye", text)
+        distress, = written_answers("g_seven_days_alone", "04-scene")
+        for text in distress:
+            self.assertIn("above Twin Lakes", text)
+            self.assertIn("help", text.lower())
+        self.assertEqual(len(distress), len({answer_key(text) for text in distress}))
+
     def test_confession_changes_title_without_skipping_the_tour(self):
         self.assert_paths("g_the_honest_thieves", "03-scene", "curator", "s16Confession",
                           {"nell": "The Loan That Never Was", "wes": "I'm the Thief"}, ["06-scene"])
