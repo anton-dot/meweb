@@ -223,6 +223,30 @@ class StoryBatches(unittest.TestCase):
         quote, = written_answers("g_undercover", "08-scene")
         self.assertTrue(all("quote" in s.lower() and "chicks" in s and s.endswith("?") for s in quote))
 
+    def test_confession_changes_title_without_skipping_the_tour(self):
+        self.assert_paths("g_the_honest_thieves", "03-scene", "curator", "s16Confession",
+                          {"nell": "The Loan That Never Was", "wes": "I'm the Thief"}, ["06-scene"])
+        tour, = written_answers("g_the_honest_thieves", "06-scene")
+        for text in tour:
+            self.assertRegex(text.lower(), r"first.*then.*tell")
+            self.assertRegex(text.lower(), r"(welcome|greet).*then")
+
+    def test_batch_09_transfer_replies(self):
+        warning, = written_answers("g_one_day_in_pompeii", "05-scene")
+        for text in warning:
+            self.assertRegex(text.lower(), r"roof could.*let('s| us).*here")
+        report, = written_answers("g_the_empty_tomb", "06-scene")
+        for text in report:
+            self.assertRegex(text, r"(may|might|could) have .*memorial")
+            self.assertNotIn("tomb", text)
+        course, = written_answers("g_below_zero", "06-scene")
+        for text in course:
+            self.assertRegex(text.lower(), r"street.*hover.*(above|over).*school")
+        clarify, = written_answers("g_the_wrong_agent", "06-scene")
+        self.assertIn("Do you mean the intelligence service?", clarify)
+        self.assertTrue(all("intelligence service" in text and text.endswith("?")
+                            for text in clarify))
+
     def test_batch_08_agreements_and_requests(self):
         case, = written_answers("g_customer_support_universe", "06-scene")
         self.assertIn("Would you mind reopening my case?", case)
