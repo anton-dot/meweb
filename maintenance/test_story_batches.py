@@ -23,7 +23,12 @@ BATCH_05 = (
     "g_day_100", "g_my_first_apartment", "g_radio_midnight",
     "g_undercover", "g_daily_truth",
 )
-STORIES = BATCH_TWO + BATCH_THREE + BATCH_04 + BATCH_05
+
+BATCH_06 = (
+    "g_ambassador", "g_last_experiment", "g_behind_the_scenes",
+    "g_end_of_time", "g_table_for_six",
+)
+STORIES = BATCH_TWO + BATCH_THREE + BATCH_04 + BATCH_05 + BATCH_06
 
 
 def written_answers(key, scene_id):
@@ -101,6 +106,10 @@ class StoryBatches(unittest.TestCase):
                         self.assertTrue(script["mistakes"]["hint"])
                         correct = {a["name"] for a in choices if a["isCorrect"]}
                         self.assertTrue(correct)
+                        for result in script.get("results", {}).get("words", []):
+                            self.assertIn(result["name"], correct)
+                            model = next(a for a in choices if a["name"] == result["name"])
+                            self.assertEqual(result["translates"], model["translates"])
                         self.assertTrue(all(a["score"] == int(a["isCorrect"]) for a in choices))
                         if item["dialogType"] == "Write":
                             modes.add("write")
@@ -161,6 +170,27 @@ class StoryBatches(unittest.TestCase):
     def test_both_interview_choices_survive_the_trial_period(self):
         self.assert_paths("g_interview", "05-scene", "approved", "ivPlan",
                           {"timers": "timers", "sensors": "sensors"}, ["07-scene"])
+
+    def test_customs_booth_and_dragon_improvisation_survive_until_the_finale(self):
+        self.assert_paths("g_ambassador", "04-scene", "terms", "amBooth",
+                          {"post": "post office", "fruit": "fruit stand"}, ["07-scene"])
+        self.assert_paths("g_behind_the_scenes", "06-scene", "crowd", "bsDragon",
+                          {"rematch": "cucumber", "chef": "colander"}, ["07-scene"])
+
+    def test_batch_06_conditions_commands_and_requests(self):
+        treaty, = written_answers("g_ambassador", "07-scene")
+        self.assertIn("Neither city may change the treaty alone.", treaty)
+        self.assertIn("Both cities must approve any changes to the treaty.", treaty)
+        buzz, = written_answers("g_last_experiment", "08-scene")
+        self.assertTrue(all("orange" in x.lower() and "should" in x.lower() for x in buzz))
+        wings, = written_answers("g_behind_the_scenes", "07-scene")
+        self.assertTrue(all(all(word in x.lower() for word in ("wings", "flap", "roar")) for x in wings))
+        time, = written_answers("g_end_of_time", "06-scene")
+        self.assertIn("If we wait, Mom might remember me tomorrow.", time)
+        self.assertIn("Mom might remember me tomorrow if we wait.", time)
+        seconds, = written_answers("g_table_for_six", "05-scene")
+        self.assertIn("Could you get me some more light, please?", seconds)
+        self.assertTrue(all("more" in x and "light" in x for x in seconds))
 
     def test_correction_reaches_readers_on_both_paths(self):
         self.assert_paths("g_daily_truth", "04-scene", "check", "dtHelp",
