@@ -13,7 +13,12 @@ BATCH_TWO = (
 BATCH_THREE = (
     "g_last_juror", "g_city_of_lies", "g_interview", "g_parallel_worlds", "g_silent_planet",
 )
-STORIES = BATCH_TWO + BATCH_THREE
+
+BATCH_04 = (
+    "g_wordsmith", "g_mirror_republic", "g_second_adam",
+    "g_city_below", "g_borrowed_lives",
+)
+STORIES = BATCH_TWO + BATCH_THREE + BATCH_04
 
 
 def written_answers(key, scene_id):
@@ -151,6 +156,19 @@ class StoryBatches(unittest.TestCase):
     def test_both_interview_choices_survive_the_trial_period(self):
         self.assert_paths("g_interview", "05-scene", "approved", "ivPlan",
                           {"timers": "timers", "sensors": "sensors"}, ["07-scene"])
+
+    def test_batch_04_replies_resolve_the_scene(self):
+        wishes, = written_answers("g_wordsmith", "06-scene")
+        self.assertTrue(all("sorry" in t.lower() and "wages" in t for t in wishes))
+        guard, = written_answers("g_mirror_republic", "06-scene")
+        self.assertIn("You don't have to wait until noon.", guard)
+        self.assertTrue(all(".." not in t and "you" in t.lower() for t in guard))
+        cue, = written_answers("g_second_adam", "07-scene")
+        self.assertTrue(all("nod" in t and "when" in t and t.endswith("?") for t in cue))
+        repair, = written_answers("g_city_below", "07-scene")
+        self.assertTrue(all("we should" in t.lower() and "open" not in t for t in repair))
+        loan, = written_answers("g_borrowed_lives", "07-scene")
+        self.assertTrue(all("provided" in t.lower() and "tomorrow" in t for t in loan))
 
     def test_claims_and_concessions(self):
         broadcast, = written_answers("g_last_juror", "06-scene")
