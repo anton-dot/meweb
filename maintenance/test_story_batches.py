@@ -1,34 +1,17 @@
 """Regression checks for the story routes reviewed from batch 02 onward."""
+import re
 import unittest
 
 import check_story_translations as audit
 from test_story_genres import answer_key, miss_labels, scenes
 
 
-BATCH_TWO = (
-    "g_impossible_journey", "g_last_passenger", "g_department_of_lost_things",
-    "g_memory_thief", "g_mission_mars",
-)
-
-BATCH_THREE = (
-    "g_last_juror", "g_city_of_lies", "g_interview", "g_parallel_worlds", "g_silent_planet",
-)
-
-BATCH_04 = (
-    "g_wordsmith", "g_mirror_republic", "g_second_adam",
-    "g_city_below", "g_borrowed_lives",
-)
-
-BATCH_05 = (
-    "g_day_100", "g_my_first_apartment", "g_radio_midnight",
-    "g_undercover", "g_daily_truth",
-)
-
-BATCH_06 = (
-    "g_ambassador", "g_last_experiment", "g_behind_the_scenes",
-    "g_end_of_time", "g_table_for_six",
-)
-STORIES = BATCH_TWO + BATCH_THREE + BATCH_04 + BATCH_05 + BATCH_06
+# Batch 01 has its own route checks in test_story_genres. Include every
+# later reviewed story even while its catalog card is still in progress.
+REGISTRY = (audit.ROOT / "docs/story-registry.md").read_text(encoding="utf-8")
+STORIES = tuple(key for batch, key in re.findall(
+    r"\[Проверено\]\(story-reviews/(\d+)\.md#(g_\w+)\)", REGISTRY
+) if int(batch) >= 2)
 
 
 def written_answers(key, scene_id):
@@ -38,6 +21,11 @@ def written_answers(key, scene_id):
 
 
 class StoryBatches(unittest.TestCase):
+    def test_registry_selects_all_batches_after_the_first(self):
+        completed = int(re.search(r"Завершено (\d+) из", REGISTRY)[1])
+        self.assertEqual(len(STORIES), completed - 5)
+        self.assertEqual(len(set(STORIES)), len(STORIES))
+
     def asset(self, path):
         self.assertTrue(path.startswith("/story/"), path)
         self.assertNotIn("..", path.split("/"))
@@ -170,6 +158,27 @@ class StoryBatches(unittest.TestCase):
     def test_both_interview_choices_survive_the_trial_period(self):
         self.assert_paths("g_interview", "05-scene", "approved", "ivPlan",
                           {"timers": "timers", "sensors": "sensors"}, ["07-scene"])
+
+    def test_sleeper_has_a_choice_before_helping(self):
+        self.assert_paths("g_the_sleeper", "04-scene", "paintbox", "s03Trust",
+                          {"log": "log", "latch": "latch"}, ["05-scene"])
+        brush, = written_answers("g_the_sleeper", "05-scene")
+        self.assertIn("The brush might have fallen out.", brush)
+        self.assertNotIn("The brush fell out.", brush)
+
+    def test_batch_07_reports_and_recommendations(self):
+        intent, = written_answers("g_we_come_in_peace", "06-scene")
+        self.assertIn("They might be thanking the crew.", intent)
+        self.assertNotIn("They are thanking the crew.", intent)
+        route, = written_answers("g_one_seat_to_earth", "06-scene")
+        for line in route:
+            self.assertRegex(line.lower(), r"longer.*\bbut\b.*safer")
+        field, = written_answers("g_the_generation_ship", "06-scene")
+        self.assertIn("According to the report, wheat might grow here.", field)
+        self.assertTrue(all("report" in s.lower() and "wheat" in s.lower() for s in field))
+        observation, = written_answers("g_the_other_earth", "06-scene")
+        self.assertIn("Both cameras recorded the same bright spot.", observation)
+        self.assertTrue(all("star" not in s.lower() for s in observation))
 
     def test_customs_booth_and_dragon_improvisation_survive_until_the_finale(self):
         self.assert_paths("g_ambassador", "04-scene", "terms", "amBooth",
