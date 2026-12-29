@@ -2,16 +2,16 @@
 
 После [PR №43](https://github.com/anton-dot/meweb/pull/43) в очередь входят позиции 14–151 [каталога](../module/stories.json). Первая сверка выполнена на [351f248](https://github.com/anton-dot/meweb/commit/351f24846e39ab140fe6a8fffee2334dfc653d24). Номера фиксируют исходный порядок, ключи совпадают с `rUrl`.
 
-**Завершено 0 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
+**Завершено 5 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
 
-- У 66 историй есть модули, всего 490 глав. В этих модулях не задана фоновая музыка через `apath`. Для каждой проверить, нужна ли она сцене.
-- У 72 историй есть карточки, но отсутствует `module/<rUrl>.json` в проверенной версии. Перед разработкой найти возможные заготовки, сверить обещание в карточке и написать недостающие сцены. Ссылка на модуль появится, когда файл будет создан.
+- На старте у 66 историй были модули, всего 490 глав. В исходных модулях не была задана фоновая музыка через `apath`. Для каждой проверить, нужна ли она сцене.
+- Для всех 72 карточек без модуля найдены сценарные заготовки. №80–100 входят в [подборку аниме и притч](anime-stories.md), №101–151 — в [сюжеты в разработке](story-ideas.md). В строках без модуля ключ открывает соответствующий фрагмент исходного замысла. Сверены ключ, название и уровень. Перед созданием сцен проверить актуальный текст и обещание в карточке.
 
 ## Исходная проверка
 
 На старте прочитаны все 1 697 файлов из 490 глав, включая необязательные занятия. В 845 случаях один из правильных вариантов совпал с текстом следующей строки. Среди 7 650 строк с вариантами ответа нет ни одной с явным `replyActor`. Проверять его нужно для ответов за героя. Найдено 15 строк с вводом `Write`. Это объём материала в исходниках, включая практику. Отдельно проверяем, что реально встречается на пути игрока и какие повторы полезны.
 
-См. [аудит первой пятёрки](story-reviews/01-initial.md).
+[Исходный аудит](story-reviews/01-initial.md) и [повторная проверка №14–18](story-reviews/01.md). Проверка сценария и данных не подтверждает работу на устройстве или результаты занятий. Следующая контрольная точка — [переработка №19–23 после исходного чтения](story-reviews/02-initial.md).
 
 ## Порядок работы
 
@@ -25,16 +25,16 @@
 
 | Партия | № | История | Уровень | Навык из каталога | Исходник | Этап |
 |---:|---:|---|---|---|---|---|
-| 01 | 14 | Королевство возможностей | B1+ | Модальные глаголы для разрешений, обязанностей и запретов | [15 гл.](../module/g_modal_kingdom.json) · 65 ф. · 104 повт. | Аудит |
-| 01 | 15 | Потерянный в Америке | B1+ | Американский английский в дороге | [18 гл.](../module/g_lost_in_america.json) · 78 ф. · 89 повт. | Аудит |
-| 01 | 16 | Отель № 13 | B1+ | Уточнение просьб постояльцев отеля | [13 гл.](../module/g_hotel_13.json) · 59 ф. · 83 повт. | Аудит |
-| 01 | 17 | Великий побег | B1+ | Страдательный залог и исполнитель действия | [12 гл.](../module/g_great_escape.json) · 55 ф. · 80 повт. | Аудит |
-| 01 | 18 | Тринадцатый остров | B1+ | Направления и ориентиры | [14 гл.](../module/g_thirteenth_island.json) · 62 ф. · 45 повт. | Аудит |
-| 02 | 19 | Невозможное путешествие | B1+ | Разница между used to и get used to | [12 гл.](../module/g_impossible_journey.json) · 40 ф. · 38 повт. | В очереди |
-| 02 | 20 | Последний пассажир | B1+ | Планы, отмены и исключения | [8 гл.](../module/g_last_passenger.json) · 26 ф. · 8 повт. | В очереди |
-| 02 | 21 | Бюро потерянных вещей | B1+ | Описание звуков и просьбы о помощи | [8 гл.](../module/g_department_of_lost_things.json) · 26 ф. · 8 повт. | В очереди |
-| 02 | 22 | Похититель воспоминаний | B2 | Сомнения в точности воспоминаний | [8 гл.](../module/g_memory_thief.json) · 26 ф. · 8 повт. | В очереди |
-| 02 | 23 | Миссия на Марс | B2 | Сообщение о неполадках и прогноз последствий | [8 гл.](../module/g_mission_mars.json) · 26 ф. · 8 повт. | В очереди |
+| 01 | 14 | Королевство возможностей | B1+ | Модальные глаголы для разрешений, обязанностей и запретов | [15 гл.](../module/g_modal_kingdom.json) · 65 ф. · 104 повт. | [Проверено](story-reviews/01.md#g_modal_kingdom) |
+| 01 | 15 | Потерянный в Америке | B1+ | Американский английский в дороге | [18 гл.](../module/g_lost_in_america.json) · 78 ф. · 89 повт. | [Проверено](story-reviews/01.md#g_lost_in_america) |
+| 01 | 16 | Отель № 13 | B1+ | Уточнение просьб постояльцев отеля | [13 гл.](../module/g_hotel_13.json) · 59 ф. · 83 повт. | [Проверено](story-reviews/01.md#g_hotel_13) |
+| 01 | 17 | Великий побег | B1+ | Страдательный залог и исполнитель действия | [12 гл.](../module/g_great_escape.json) · 55 ф. · 80 повт. | [Проверено](story-reviews/01.md#g_great_escape) |
+| 01 | 18 | Тринадцатый остров | B1+ | Направления и ориентиры | [14 гл.](../module/g_thirteenth_island.json) · 62 ф. · 45 повт. | [Проверено](story-reviews/01.md#g_thirteenth_island) |
+| 02 | 19 | Невозможное путешествие | B1+ | Разница между used to и get used to | [12 гл.](../module/g_impossible_journey.json) · 40 ф. · 38 повт. | [Аудит](story-reviews/02-initial.md) |
+| 02 | 20 | Последний пассажир | B1+ | Планы, отмены и исключения | [8 гл.](../module/g_last_passenger.json) · 26 ф. · 8 повт. | [Аудит](story-reviews/02-initial.md) |
+| 02 | 21 | Бюро потерянных вещей | B1+ | Описание звуков и просьбы о помощи | [8 гл.](../module/g_department_of_lost_things.json) · 26 ф. · 8 повт. | [Аудит](story-reviews/02-initial.md) |
+| 02 | 22 | Похититель воспоминаний | B2 | Сомнения в точности воспоминаний | [8 гл.](../module/g_memory_thief.json) · 26 ф. · 8 повт. | [Аудит](story-reviews/02-initial.md) |
+| 02 | 23 | Миссия на Марс | B2 | Сообщение о неполадках и прогноз последствий | [8 гл.](../module/g_mission_mars.json) · 26 ф. · 8 повт. | [Аудит](story-reviews/02-initial.md) |
 | 03 | 24 | Последняя присяжная | B2 | Сомнения в уликах и пересмотр выводов | [8 гл.](../module/g_last_juror.json) · 26 ф. · 8 повт. | В очереди |
 | 03 | 25 | Город лжи | B2 | Гарантии и уклонение от ответственности | [8 гл.](../module/g_city_of_lies.json) · 26 ф. · 8 повт. | В очереди |
 | 03 | 26 | Собеседование | B2 | Обсуждение условий работы на собеседовании | [8 гл.](../module/g_interview.json) · 26 ф. · 8 повт. | В очереди |
@@ -91,75 +91,75 @@
 | 13 | 77 | Человек, который никогда не лгал | B2 | Косвенные ответы и смягчение формулировок | [6 гл.](../module/g_the_man_who_never_lied.json) · 20 ф. · 6 повт. | В очереди |
 | 13 | 78 | Департамент счастья | B2+ | Как выразить сочувствие и усомниться в статистике | [6 гл.](../module/g_the_happiness_department.json) · 20 ф. · 6 повт. | В очереди |
 | 14 | 79 | Вселенной требуются сотрудники | B2+ | Обсуждение возможных решений и их последствий | [6 гл.](../module/g_the_universe_is_hiring.json) · 20 ф. · 6 повт. | В очереди |
-| 14 | 80 | Зонт под кроватью | A2 | Предлоги места и предметы быта | `g_umbrella_under_the_bed` | Нет модуля |
-| 14 | 81 | Остановка вместо билета | B1 | Автобусные маршруты и просьбы к водителю | `g_one_stop_for_a_fare` | Нет модуля |
-| 14 | 82 | Дракон на полях карты | A2+ | Цвета и пошаговые указания маршрута | `g_dragon_in_the_margins` | Нет модуля |
-| 14 | 83 | Ключ в деревянной рыбе | B1+ | Вопросы о прошлом с used to | `g_key_in_the_wooden_fish` | Нет модуля |
-| 15 | 84 | Жеребёнок северного ветра | B1 | Условия с if и сравнение расстояний | `g_foal_of_the_north_wind` | Нет модуля |
-| 15 | 85 | Куда уходит тень по утрам | B2 | Косвенная речь и условия договора | `g_shadow_with_a_day_job` | Нет модуля |
-| 15 | 86 | Самая маленькая лепёшка | A2 | Размер, количество и вежливые предложения | `g_smallest_loaf` | Нет модуля |
-| 15 | 87 | Самая медленная лодка | A2+ | Глаголы движения и вежливые просьбы | `g_slowest_boat` | Нет модуля |
-| 15 | 88 | Скамейка, которая гуляла | B1 | Распорядок дня и придаточные времени с until | `g_bench_in_yazd` | Нет модуля |
-| 16 | 89 | Полоска цвета индиго | B1+ | Принадлежность и слова both и neither | `g_a_strip_of_indigo` | Нет модуля |
-| 16 | 90 | Колокольчик для одного | B1 | Выражение цели с помощью so that | `g_a_bell_for_one` | Нет модуля |
-| 16 | 91 | Место для одного имени | B2 | Страдательный залог и вежливое несогласие | `g_room_for_one_name` | Нет модуля |
-| 16 | 92 | Фонарики для Луны | A2+ | Цвета и расположение предметов | `g_lanterns_for_the_moon` | Нет модуля |
-| 16 | 93 | Карп, который повернул назад | B1 | Описание запахов и состояния еды | `g_carp_that_turned_back` | Нет модуля |
-| 17 | 94 | Птица, которая платила слишком много | B1 | Количество с too much и enough | `g_bird_that_paid_too_much` | Нет модуля |
-| 17 | 95 | Первая посадка птицы Рух | B1 | Как давать пошаговые указания | `g_rocs_first_landing` | Нет модуля |
-| 17 | 96 | Джинну нужна подпись | B1+ | Вопросы с who и whose при получении посылки | `g_jinni_needs_a_signature` | Нет модуля |
-| 17 | 97 | Жемчужина для духа моря | B1+ | Догадки и выводы с might, must и can’t | `g_pearl_for_baba_darya` | Нет модуля |
-| 17 | 98 | А осла кто-нибудь спросил? | A2 | Простые вопросы с who и where | `g_ask_the_donkey` | Нет модуля |
-| 18 | 99 | Последнее слово в Марракеше | B1+ | Смена местоимений в косвенной речи | `g_last_word_in_marrakesh` | Нет модуля |
-| 18 | 100 | Свадьба на два голоса | B2 | Тактичное уточнение смысла двусмысленных фраз | `g_wedding_in_two_voices` | Нет модуля |
-| 18 | 101 | Зачем художники пишут картины | B1+ | Направление движения и догадки по уликам | `g_why_artists_paint` | Нет модуля |
-| 18 | 102 | Привет, яйцо! | A0 | Приветствия и знакомство | `g_hello_egg` | Нет модуля |
-| 18 | 103 | Зелёное солнце | A0 | Основные цвета | `g_green_sun` | Нет модуля |
-| 19 | 104 | Десять сапожек | A0 | Счёт от одного до десяти | `g_ten_boots` | Нет модуля |
-| 19 | 105 | Дверь для Дот | A0 | Формы и размеры | `g_door_for_dot` | Нет модуля |
-| 19 | 106 | Чей хвост? | A0 | Члены семьи | `g_whose_tail` | Нет модуля |
-| 19 | 107 | Два носа! | A0 | Части лица | `g_two_noses` | Нет модуля |
-| 19 | 108 | Обед для дракончика | A0 | Как сказать, какую еду любишь | `g_dragon_lunch` | Нет модуля |
-| 20 | 109 | Ботинок мяукает | A0 | Предлоги места in, on, under | `g_meowing_shoe` | Нет модуля |
-| 20 | 110 | Две двери, один номер | A1 | Как спросить дорогу в школе | `g_two_sevens` | Нет модуля |
-| 20 | 111 | Майло и красный носок | A1 | Приметы пропавшего питомца и его маршрут | `g_milos_sock` | Нет модуля |
-| 20 | 112 | Дедушкин пляж | A1 | Предметы быта и простые просьбы | `g_grandpas_beach` | Нет модуля |
-| 20 | 113 | Спасите! Люди! | A1 | Как рассказать о страхах и успокоить собеседника | `g_scared_of_people` | Нет модуля |
-| 21 | 114 | Тринадцать или тридцать? | A1 | Различение thirteen и thirty на слух | `g_candle_mixup` | Нет модуля |
-| 21 | 115 | Катер в 8:15 | A1 | Время отправления и объяснение маршрута | `g_boat_tickets` | Нет модуля |
-| 21 | 116 | Кто у меня в кармане? | A1 | Одежда и вопрос «Чьё это?» | `g_pocket_hello` | Нет модуля |
-| 21 | 117 | Тучка на верёвочке | A1 | Погода и вежливые просьбы | `g_cloud_on_a_string` | Нет модуля |
-| 21 | 118 | Печка на коньках | A1 | Глаголы движения и короткие команды | `g_stove_on_skates` | Нет модуля |
-| 22 | 119 | Две красные коробки | A1 | Различение ship и sheep на слух | `g_two_red_boxes` | Нет модуля |
-| 22 | 120 | У Луны выходной | A1 | Время суток и распорядок дня | `g_moon_night_off` | Нет модуля |
-| 22 | 121 | Обед с капибарой | A1 | Заказ блюд с добавками и без них | `g_capybara_lunch` | Нет модуля |
-| 22 | 122 | Охота за рецептами | A2 | Количество ингредиентов и кухонные меры | `g_recipe_hats` | Нет модуля |
-| 22 | 123 | Шестьсот левых ботинок | A2 | Порядок действий в инструкциях | `g_left_shoes` | Нет модуля |
-| 23 | 124 | Меловые линии | A2 | Как предложить и согласовать правила | `g_chalk_lines` | Нет модуля |
-| 23 | 125 | Палатка на двоих | A2 | Описание размеров и обмен покупок | `g_tent_for_two` | Нет модуля |
-| 23 | 126 | Уже переезжаем? | A2 | Уточнение дат по телефону | `g_moving_day` | Нет модуля |
-| 23 | 127 | Пена в прихожей | A2 | Бытовая техника и Past Simple | `g_bubbles_in_the_hall` | Нет модуля |
-| 23 | 128 | Стрижка для Перца | A2 | Запись на приём и перенос визита | `g_pepper_haircut` | Нет модуля |
-| 24 | 129 | Ответить всем | A2 | Адресаты писем и вежливые уточнения | `g_reply_all` | Нет модуля |
-| 24 | 130 | Говорящая сумка | A2 | Описание потерянных вещей и уточняющие вопросы | `g_talking_bag` | Нет модуля |
-| 24 | 131 | Пикник на воде | A2 | Распознавание gonna и wanna на слух | `g_floating_picnic` | Нет модуля |
-| 24 | 132 | Корона для лягушки | A2+ | Выбор между артиклями a и the | `g_frog_crown` | Нет модуля |
-| 24 | 133 | Алиби сороки | A2+ | Неправильные глаголы в Past Simple и вопросы с did | `g_magpie_alibi` | Нет модуля |
-| 25 | 134 | Рынок на пять минут | A2+ | Предлоги времени in, on и at | `g_five_minute_market` | Нет модуля |
-| 25 | 135 | Один блин для великана | A2+ | Исчисляемые и неисчисляемые существительные | `g_giant_pancake` | Нет модуля |
-| 25 | 136 | Крути педали! | B1 | Разница между stop doing и stop to do | `g_keep_pedaling` | Нет модуля |
-| 25 | 137 | Лавка значков | B1 | Названия профессий с помощью суффиксов | `g_magic_badges` | Нет модуля |
-| 25 | 138 | Когда свиньи полетят | B1 | Прямой и переносный смысл идиом | `g_when_pigs_fly` | Нет модуля |
-| 26 | 139 | Кит в фонтане | B1 | Местоимения в косвенной речи | `g_fountain_whale` | Нет модуля |
-| 26 | 140 | Наши первые гастроли | B1 | Как предложить другой вариант и согласовать условия | `g_tour_by_ferry` | Нет модуля |
-| 26 | 141 | Слоны срезают путь | B1 | Как описать маршрут и объяснить его выбор | `g_elephant_path` | Нет модуля |
-| 26 | 142 | Ученик Леонардо | B1+ | Предположения о результате с what if и would | `g_leonardos_apprentice` | Нет модуля |
-| 26 | 143 | Койка у окна | B1+ | Вежливые просьбы и уточнение сроков | `g_bed_by_window` | Нет модуля |
-| 27 | 144 | Чернила на манжете | B1+ | Просьбы в письмах и в разговоре | `g_ink_on_your_cuff` | Нет модуля |
-| 27 | 145 | Такой улицы нет | B2 | Пересказ свидетельств очевидцев и слухов | `g_postman_at_war` | Нет модуля |
-| 27 | 146 | Письма из будущего воскресенья | B2 | Сожаления о прошлом с I wish и if only | `g_letters_from_sunday` | Нет модуля |
-| 27 | 147 | Забывать запрещено | C1 | Как пассивный залог скрывает исполнителя действия | `g_right_to_forget` | Нет модуля |
-| 27 | 148 | Пока не растает лёд | C1 | Переговоры об условиях и уточнение двусмысленных формулировок | `g_waiting_for_ice` | Нет модуля |
-| 28 | 149 | Мэр перерезает ленту | C1 | Смысл политических обещаний и уклончивых ответов | `g_mayors_ribbon` | Нет модуля |
-| 28 | 150 | Не для печати | C1 | Как уточнить у собеседника, что можно публиковать | `g_off_the_record` | Нет модуля |
-| 28 | 151 | Место для двух пианино | C1 | Подтекст и интонация вежливых предложений | `g_room_for_two_pianos` | Нет модуля |
+| 14 | 80 | Зонт под кроватью | A2 | Предлоги места и предметы быта | [`g_umbrella_under_the_bed`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L13-L19) | Нет модуля |
+| 14 | 81 | Остановка вместо билета | B1 | Автобусные маршруты и просьбы к водителю | [`g_one_stop_for_a_fare`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L21-L27) | Нет модуля |
+| 14 | 82 | Дракон на полях карты | A2+ | Цвета и пошаговые указания маршрута | [`g_dragon_in_the_margins`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L29-L35) | Нет модуля |
+| 14 | 83 | Ключ в деревянной рыбе | B1+ | Вопросы о прошлом с used to | [`g_key_in_the_wooden_fish`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L37-L43) | Нет модуля |
+| 15 | 84 | Жеребёнок северного ветра | B1 | Условия с if и сравнение расстояний | [`g_foal_of_the_north_wind`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L45-L51) | Нет модуля |
+| 15 | 85 | Куда уходит тень по утрам | B2 | Косвенная речь и условия договора | [`g_shadow_with_a_day_job`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L53-L59) | Нет модуля |
+| 15 | 86 | Самая маленькая лепёшка | A2 | Размер, количество и вежливые предложения | [`g_smallest_loaf`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L63-L69) | Нет модуля |
+| 15 | 87 | Самая медленная лодка | A2+ | Глаголы движения и вежливые просьбы | [`g_slowest_boat`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L71-L77) | Нет модуля |
+| 15 | 88 | Скамейка, которая гуляла | B1 | Распорядок дня и придаточные времени с until | [`g_bench_in_yazd`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L79-L85) | Нет модуля |
+| 16 | 89 | Полоска цвета индиго | B1+ | Принадлежность и слова both и neither | [`g_a_strip_of_indigo`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L87-L93) | Нет модуля |
+| 16 | 90 | Колокольчик для одного | B1 | Выражение цели с помощью so that | [`g_a_bell_for_one`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L95-L101) | Нет модуля |
+| 16 | 91 | Место для одного имени | B2 | Страдательный залог и вежливое несогласие | [`g_room_for_one_name`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L103-L109) | Нет модуля |
+| 16 | 92 | Фонарики для Луны | A2+ | Цвета и расположение предметов | [`g_lanterns_for_the_moon`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L115-L121) | Нет модуля |
+| 16 | 93 | Карп, который повернул назад | B1 | Описание запахов и состояния еды | [`g_carp_that_turned_back`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L123-L129) | Нет модуля |
+| 17 | 94 | Птица, которая платила слишком много | B1 | Количество с too much и enough | [`g_bird_that_paid_too_much`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L131-L137) | Нет модуля |
+| 17 | 95 | Первая посадка птицы Рух | B1 | Как давать пошаговые указания | [`g_rocs_first_landing`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L143-L149) | Нет модуля |
+| 17 | 96 | Джинну нужна подпись | B1+ | Вопросы с who и whose при получении посылки | [`g_jinni_needs_a_signature`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L151-L157) | Нет модуля |
+| 17 | 97 | Жемчужина для духа моря | B1+ | Догадки и выводы с might, must и can’t | [`g_pearl_for_baba_darya`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L159-L165) | Нет модуля |
+| 17 | 98 | А осла кто-нибудь спросил? | A2 | Простые вопросы с who и where | [`g_ask_the_donkey`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L167-L173) | Нет модуля |
+| 18 | 99 | Последнее слово в Марракеше | B1+ | Смена местоимений в косвенной речи | [`g_last_word_in_marrakesh`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L175-L181) | Нет модуля |
+| 18 | 100 | Свадьба на два голоса | B2 | Тактичное уточнение смысла двусмысленных фраз | [`g_wedding_in_two_voices`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L183-L189) | Нет модуля |
+| 18 | 101 | Зачем художники пишут картины | B1+ | Направление движения и догадки по уликам | [`g_why_artists_paint`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L11-L21) | Нет модуля |
+| 18 | 102 | Привет, яйцо! | A0 | Приветствия и знакомство | [`g_hello_egg`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L25-L29) | Нет модуля |
+| 18 | 103 | Зелёное солнце | A0 | Основные цвета | [`g_green_sun`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L31-L35) | Нет модуля |
+| 19 | 104 | Десять сапожек | A0 | Счёт от одного до десяти | [`g_ten_boots`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L37-L41) | Нет модуля |
+| 19 | 105 | Дверь для Дот | A0 | Формы и размеры | [`g_door_for_dot`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L43-L47) | Нет модуля |
+| 19 | 106 | Чей хвост? | A0 | Члены семьи | [`g_whose_tail`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L49-L53) | Нет модуля |
+| 19 | 107 | Два носа! | A0 | Части лица | [`g_two_noses`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L55-L59) | Нет модуля |
+| 19 | 108 | Обед для дракончика | A0 | Как сказать, какую еду любишь | [`g_dragon_lunch`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L61-L65) | Нет модуля |
+| 20 | 109 | Ботинок мяукает | A0 | Предлоги места in, on, under | [`g_meowing_shoe`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L67-L71) | Нет модуля |
+| 20 | 110 | Две двери, один номер | A1 | Как спросить дорогу в школе | [`g_two_sevens`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L75-L79) | Нет модуля |
+| 20 | 111 | Майло и красный носок | A1 | Приметы пропавшего питомца и его маршрут | [`g_milos_sock`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L81-L85) | Нет модуля |
+| 20 | 112 | Дедушкин пляж | A1 | Предметы быта и простые просьбы | [`g_grandpas_beach`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L87-L91) | Нет модуля |
+| 20 | 113 | Спасите! Люди! | A1 | Как рассказать о страхах и успокоить собеседника | [`g_scared_of_people`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L93-L97) | Нет модуля |
+| 21 | 114 | Тринадцать или тридцать? | A1 | Различение thirteen и thirty на слух | [`g_candle_mixup`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L99-L103) | Нет модуля |
+| 21 | 115 | Катер в 8:15 | A1 | Время отправления и объяснение маршрута | [`g_boat_tickets`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L105-L109) | Нет модуля |
+| 21 | 116 | Кто у меня в кармане? | A1 | Одежда и вопрос «Чьё это?» | [`g_pocket_hello`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L111-L115) | Нет модуля |
+| 21 | 117 | Тучка на верёвочке | A1 | Погода и вежливые просьбы | [`g_cloud_on_a_string`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L117-L121) | Нет модуля |
+| 21 | 118 | Печка на коньках | A1 | Глаголы движения и короткие команды | [`g_stove_on_skates`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L123-L127) | Нет модуля |
+| 22 | 119 | Две красные коробки | A1 | Различение ship и sheep на слух | [`g_two_red_boxes`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L129-L133) | Нет модуля |
+| 22 | 120 | У Луны выходной | A1 | Время суток и распорядок дня | [`g_moon_night_off`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L135-L139) | Нет модуля |
+| 22 | 121 | Обед с капибарой | A1 | Заказ блюд с добавками и без них | [`g_capybara_lunch`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L141-L145) | Нет модуля |
+| 22 | 122 | Охота за рецептами | A2 | Количество ингредиентов и кухонные меры | [`g_recipe_hats`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L149-L153) | Нет модуля |
+| 22 | 123 | Шестьсот левых ботинок | A2 | Порядок действий в инструкциях | [`g_left_shoes`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L155-L159) | Нет модуля |
+| 23 | 124 | Меловые линии | A2 | Как предложить и согласовать правила | [`g_chalk_lines`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L161-L165) | Нет модуля |
+| 23 | 125 | Палатка на двоих | A2 | Описание размеров и обмен покупок | [`g_tent_for_two`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L167-L171) | Нет модуля |
+| 23 | 126 | Уже переезжаем? | A2 | Уточнение дат по телефону | [`g_moving_day`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L173-L177) | Нет модуля |
+| 23 | 127 | Пена в прихожей | A2 | Бытовая техника и Past Simple | [`g_bubbles_in_the_hall`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L179-L183) | Нет модуля |
+| 23 | 128 | Стрижка для Перца | A2 | Запись на приём и перенос визита | [`g_pepper_haircut`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L185-L189) | Нет модуля |
+| 24 | 129 | Ответить всем | A2 | Адресаты писем и вежливые уточнения | [`g_reply_all`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L191-L195) | Нет модуля |
+| 24 | 130 | Говорящая сумка | A2 | Описание потерянных вещей и уточняющие вопросы | [`g_talking_bag`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L197-L201) | Нет модуля |
+| 24 | 131 | Пикник на воде | A2 | Распознавание gonna и wanna на слух | [`g_floating_picnic`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L203-L207) | Нет модуля |
+| 24 | 132 | Корона для лягушки | A2+ | Выбор между артиклями a и the | [`g_frog_crown`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L211-L215) | Нет модуля |
+| 24 | 133 | Алиби сороки | A2+ | Неправильные глаголы в Past Simple и вопросы с did | [`g_magpie_alibi`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L217-L221) | Нет модуля |
+| 25 | 134 | Рынок на пять минут | A2+ | Предлоги времени in, on и at | [`g_five_minute_market`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L223-L227) | Нет модуля |
+| 25 | 135 | Один блин для великана | A2+ | Исчисляемые и неисчисляемые существительные | [`g_giant_pancake`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L229-L233) | Нет модуля |
+| 25 | 136 | Крути педали! | B1 | Разница между stop doing и stop to do | [`g_keep_pedaling`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L235-L239) | Нет модуля |
+| 25 | 137 | Лавка значков | B1 | Названия профессий с помощью суффиксов | [`g_magic_badges`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L241-L245) | Нет модуля |
+| 25 | 138 | Когда свиньи полетят | B1 | Прямой и переносный смысл идиом | [`g_when_pigs_fly`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L247-L251) | Нет модуля |
+| 26 | 139 | Кит в фонтане | B1 | Местоимения в косвенной речи | [`g_fountain_whale`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L253-L257) | Нет модуля |
+| 26 | 140 | Наши первые гастроли | B1 | Как предложить другой вариант и согласовать условия | [`g_tour_by_ferry`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L261-L265) | Нет модуля |
+| 26 | 141 | Слоны срезают путь | B1 | Как описать маршрут и объяснить его выбор | [`g_elephant_path`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L267-L271) | Нет модуля |
+| 26 | 142 | Ученик Леонардо | B1+ | Предположения о результате с what if и would | [`g_leonardos_apprentice`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L273-L277) | Нет модуля |
+| 26 | 143 | Койка у окна | B1+ | Вежливые просьбы и уточнение сроков | [`g_bed_by_window`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L279-L283) | Нет модуля |
+| 27 | 144 | Чернила на манжете | B1+ | Просьбы в письмах и в разговоре | [`g_ink_on_your_cuff`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L285-L289) | Нет модуля |
+| 27 | 145 | Такой улицы нет | B2 | Пересказ свидетельств очевидцев и слухов | [`g_postman_at_war`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L291-L295) | Нет модуля |
+| 27 | 146 | Письма из будущего воскресенья | B2 | Сожаления о прошлом с I wish и if only | [`g_letters_from_sunday`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L297-L301) | Нет модуля |
+| 27 | 147 | Забывать запрещено | C1 | Как пассивный залог скрывает исполнителя действия | [`g_right_to_forget`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L305-L309) | Нет модуля |
+| 27 | 148 | Пока не растает лёд | C1 | Переговоры об условиях и уточнение двусмысленных формулировок | [`g_waiting_for_ice`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L311-L315) | Нет модуля |
+| 28 | 149 | Мэр перерезает ленту | C1 | Смысл политических обещаний и уклончивых ответов | [`g_mayors_ribbon`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L317-L321) | Нет модуля |
+| 28 | 150 | Не для печати | C1 | Как уточнить у собеседника, что можно публиковать | [`g_off_the_record`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L323-L327) | Нет модуля |
+| 28 | 151 | Место для двух пианино | C1 | Подтекст и интонация вежливых предложений | [`g_room_for_two_pianos`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L329-L333) | Нет модуля |

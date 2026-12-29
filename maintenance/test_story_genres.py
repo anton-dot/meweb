@@ -12,7 +12,14 @@ WITNESS = "g_last_witness"
 ISLAND = "g_island_of_if"
 CITY = "g_phrasal_city"
 STORIES = (WAITER, CADETS, SHIFT, WITNESS, ISLAND, CITY)
-CHOICES = {(SHIFT, "03-footage"), (WITNESS, "08-scene"), (ISLAND, "11-scene")}
+KINGDOM = "g_modal_kingdom"
+ROAD = "g_lost_in_america"
+HOTEL = "g_hotel_13"
+ESCAPE = "g_great_escape"
+TIDE = "g_thirteenth_island"
+BATCH_ONE = (KINGDOM, ROAD, HOTEL, ESCAPE, TIDE)
+CHOICES = {(SHIFT, "03-footage"), (WITNESS, "08-scene"), (ISLAND, "11-scene"),
+           (KINGDOM, "07-scene"), (ROAD, "13-scene")}
 
 
 def scenes(key):
@@ -50,7 +57,7 @@ class GenreStories(unittest.TestCase):
     def test_modules_media_and_localizations(self):
         cards = {a["rUrl"]: a for c in audit.read("module/stories.json")["cats"]
                  for a in c["activities"]}
-        for key in STORIES:
+        for key in STORIES + BATCH_ONE:
             audit.check_story(key)  # In-progress stories are skipped by the catalog check.
             module = audit.read(f"module/{key}.json")
             self.assert_asset(module["apath"])
@@ -93,11 +100,11 @@ class GenreStories(unittest.TestCase):
             self.assertEqual(features, set(module["requiredStoryFeatures"]))
             self.assertEqual(features, set(cards[key]["requiredStoryFeatures"]))
             for feature in ("branch", "memory"):
-                self.assertEqual(feature in features, key in (SHIFT, WITNESS, ISLAND))
+                self.assertEqual(feature in features, key in (SHIFT, WITNESS, ISLAND, KINGDOM, ROAD))
             self.assertTrue(features.isdisjoint({"cardEffects", "cardTargets", "cardTiming"}))
 
     def test_reactions_do_not_gate_the_successful_path(self):
-        for key in STORIES:
+        for key in STORIES + BATCH_ONE:
             for route, scene in scenes(key):
                 lines = scene["items"]
                 with self.subTest(story=key, route=route):
@@ -130,6 +137,93 @@ class GenreStories(unittest.TestCase):
                             self.assertEqual(answer, actions[0]["name"])
                             self.assertNotIn(answer, line["story"]["mistakes"]["hint"])
                             self.assertNotEqual(answer, after_reply(lines, line)["name"])
+
+    def test_batch_one_transfer(self):
+        checks = {
+            (KINGDOM, 4): ("Bernard", "May I pass?", "I must pass."),
+            (KINGDOM, 14): ("Oliver", "The captain must open the gates.", "The captain may open the gates."),
+            (ROAD, 8): ("Alex", "How long will it take?", "How much will it cost?"),
+            (ROAD, 17): ("Alex", "How much longer will it take?", "How long will it take?"),
+            (HOTEL, 4): ("Maya", "What time should I call you?", "What is your room number?"),
+            (HOTEL, 12): ("Maya", "Could I have your sister's phone number, please?", "What is your number?"),
+            (ESCAPE, 6): ("Bruno", "Who stopped the pumps?", "When did the pumps stop?"),
+            (ESCAPE, 12): ("Jack", "The gate has to be closed from inside.",
+                           "The gate must be closed from outside."),
+            (TIDE, 8): ("May", "Turn right at the fork!", "Turn left at the fork!"),
+            (TIDE, 13): ("May", "Keep the red buoy on your right.", "Keep the red buoy on your left."),
+        }
+        passed = set()
+        for key in BATCH_ONE:
+            for index, (_, scene) in enumerate(scenes(key), 1):
+                for line in scene["items"]:
+                    if line["dialogType"] != "Write":
+                        continue
+                    with self.subTest(module=key, chapter=index):
+                        role, good, wrong = checks[key, index]
+                        self.assertEqual(line["replyActor"], role)
+                        self.assertEqual(line["meta"], "sentenceCheck")
+                        self.assertNotIn("words", line["story"])
+                        forms = {answer_key(a["name"]) for a in line["actions"] if a["isCorrect"]}
+                        self.assertIn(answer_key(good), forms)
+                        self.assertNotIn(answer_key(wrong), forms)
+                        self.assertFalse(any(form in answer_key(line["name"]) for form in forms))
+                        passed.add((key, index))
+        self.assertEqual(passed, set(checks))
+
+    def test_hotel_wake_up_and_phone_request(self):
+        hotel = [scene["items"] for _, scene in scenes(HOTEL)]
+        wake, number = [[line for line in hotel[ch - 1] if line["dialogType"] == "Write"][0]
+                        for ch in (4, 12)]
+        for answer in wake["actions"]:
+            # The call is due at six on the same morning. It is already past midnight.
+            self.assertNotIn("tomorrow", answer_key(answer["name"]).split())
+            self.assertGreater(len(answer_key(answer["name"]).split()), 2)
+        for lines, task in ((hotel[3], wake), (hotel[11], number)):
+            first_retry = lines[lines.index(task) + 1]
+            self.assertNotIn(answer_key(first_retry["name"]),
+                             {answer_key(a["name"]) for a in task["actions"]})
+
+    def test_batch_one_choices(self):
+        for key, index, var, join, returns, routes in [
+            (KINGDOM, 7, "mkWhistle", "road", (8, 14), {"signal", "dents"}),
+            (ROAD, 13, "laOpener", "opening", (18,), {"subway", "duet"}),
+        ]:
+            chapters = [scene["items"] for _, scene in scenes(key)]
+            lines = chapters[index - 1]
+            choice, = filter(has_task, lines)
+            labels = {x["story"]["id"]: i for i, x in enumerate(lines)
+                      if "id" in x.get("story", {})}
+            self.assertCountEqual([a["story"]["set"][var] for a in choice["actions"]], routes)
+            for a in choice["actions"]:
+                self.assertTrue(a["isCorrect"])
+                self.assertFalse(a["countsAsAnswer"])
+                self.assertEqual(a["score"], 0)
+                target = a["story"]["set"][var]
+                self.assertEqual(a["story"]["next"], target)
+                self.assertLess(labels[target], labels[join])
+                response = lines[labels[target]]
+                self.assertEqual(response["story"]["next"], join)
+                if key == KINGDOM:
+                    self.assertEqual(response["story"]["journal"][0]["id"], "mk" + target)
+            for number in returns:
+                conditions = [line["story"]["condition"] for line in chapters[number - 1]
+                              if "condition" in line.get("story", {})]
+                self.assertCountEqual(conditions, [
+                    {"variable": var, "operator": "==", "value": value} for value in routes
+                ])
+
+    def test_batch_one_localized_options(self):
+        for key in BATCH_ONE:
+            for route, scene in scenes(key):
+                for line in scene["items"]:
+                    actions = line["actions"]
+                    if len(actions) < 2 or line["dialogType"] == "Write":
+                        continue
+                    for lang in audit.REQUIRED:
+                        with self.subTest(story=key, scene=route, locale=lang):
+                            names = [next(t["name"] for t in a["translates"] if t["lang"] == lang)
+                                     for a in actions]
+                            self.assertEqual(len(names), len(set(names)))
 
     def test_independent_replies_and_quiet_endings(self):
         # The first two examples for each task must differ in meaning in every locale.
