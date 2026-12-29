@@ -223,6 +223,29 @@ class StoryBatches(unittest.TestCase):
         quote, = written_answers("g_undercover", "08-scene")
         self.assertTrue(all("quote" in s.lower() and "chicks" in s and s.endswith("?") for s in quote))
 
+    def test_batch_08_agreements_and_requests(self):
+        case, = written_answers("g_customer_support_universe", "06-scene")
+        self.assertIn("Would you mind reopening my case?", case)
+        self.assertTrue(all("reopen" in t.lower() for t in case))
+        schedule, = written_answers("g_high_noon_in_dustwood", "06-scene")
+        for text in schedule:
+            self.assertLess(text.index("this week"), text.index("next week"))
+            self.assertNotIn("check", text.lower())
+        contract, = written_answers("g_the_pirates_contract", "05-scene")
+        self.assertIn("Provided you take the wheel, I'll row.", contract)
+        self.assertTrue(all("provided" in t.lower() and "you be at" not in t for t in contract))
+        live, = written_answers("g_after_the_signal", "06-scene")
+        self.assertIn("Are we live?", live)
+        self.assertTrue(all("live" in t and t.endswith("?") for t in live))
+        revoke, = written_answers("g_identity_for_sale", "05-scene")
+        self.assertIn("I withdraw my consent to be recorded.", revoke)
+        self.assertIn("I withdraw my consent to being recorded.", revoke)
+        for text in revoke:
+            self.assertIn("withdraw", text)
+            self.assertIn("consent", text)
+            self.assertIn("record", text)
+            self.assertNotIn("going to withdraw", text)
+
     def test_batch_04_replies_resolve_the_scene(self):
         wishes, = written_answers("g_wordsmith", "06-scene")
         self.assertTrue(all("sorry" in t.lower() and "wages" in t for t in wishes))
