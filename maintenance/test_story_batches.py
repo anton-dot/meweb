@@ -18,7 +18,12 @@ BATCH_04 = (
     "g_wordsmith", "g_mirror_republic", "g_second_adam",
     "g_city_below", "g_borrowed_lives",
 )
-STORIES = BATCH_TWO + BATCH_THREE + BATCH_04
+
+BATCH_05 = (
+    "g_day_100", "g_my_first_apartment", "g_radio_midnight",
+    "g_undercover", "g_daily_truth",
+)
+STORIES = BATCH_TWO + BATCH_THREE + BATCH_04 + BATCH_05
 
 
 def written_answers(key, scene_id):
@@ -156,6 +161,28 @@ class StoryBatches(unittest.TestCase):
     def test_both_interview_choices_survive_the_trial_period(self):
         self.assert_paths("g_interview", "05-scene", "approved", "ivPlan",
                           {"timers": "timers", "sensors": "sensors"}, ["07-scene"])
+
+    def test_correction_reaches_readers_on_both_paths(self):
+        self.assert_paths("g_daily_truth", "04-scene", "check", "dtHelp",
+                          {"club": "every door", "paper": "school paper"}, ["07-scene"])
+        titles, = written_answers("g_daily_truth", "07-scene")
+        self.assertIn("Library Open During Construction", titles)
+        self.assertTrue(all({"library", "open", "construction"} <= set(t.lower().split()) for t in titles))
+
+    def test_batch_05_replies_keep_the_evidence_and_the_signal(self):
+        nest, = written_answers("g_day_100", "06-scene")
+        self.assertTrue(all("nest" in s.lower() and "tractor" in s.lower() for s in nest))
+        chicks, = written_answers("g_day_100", "07-scene")
+        self.assertIn("There might be chicks in the nest.", chicks)
+        self.assertNotIn("There are chicks in the nest.", chicks)
+        scratch, = written_answers("g_my_first_apartment", "07-scene")
+        self.assertTrue(all("hallway" in s.lower() and "floor" in s.lower() for s in scratch))
+        cue, = written_answers("g_radio_midnight", "07-scene")
+        for line in cue:
+            self.assertRegex(line.lower(), r"\b(three|3)\b")
+            self.assertRegex(line.lower(), r"\b(twice|two|2)\b")
+        quote, = written_answers("g_undercover", "08-scene")
+        self.assertTrue(all("quote" in s.lower() and "chicks" in s and s.endswith("?") for s in quote))
 
     def test_batch_04_replies_resolve_the_scene(self):
         wishes, = written_answers("g_wordsmith", "06-scene")
