@@ -170,6 +170,19 @@ class GenreStories(unittest.TestCase):
                         passed.add((key, index))
         self.assertEqual(passed, set(checks))
 
+    def test_hotel_wake_up_and_phone_request(self):
+        hotel = [scene["items"] for _, scene in scenes(HOTEL)]
+        wake, number = [[line for line in hotel[ch - 1] if line["dialogType"] == "Write"][0]
+                        for ch in (4, 12)]
+        for answer in wake["actions"]:
+            # The call is due at six on the same morning. It is already past midnight.
+            self.assertNotIn("tomorrow", answer_key(answer["name"]).split())
+            self.assertGreater(len(answer_key(answer["name"]).split()), 2)
+        for lines, task in ((hotel[3], wake), (hotel[11], number)):
+            first_retry = lines[lines.index(task) + 1]
+            self.assertNotIn(answer_key(first_retry["name"]),
+                             {answer_key(a["name"]) for a in task["actions"]})
+
     def test_batch_one_choices(self):
         for key, index, var, join, returns, routes in [
             (KINGDOM, 7, "mkWhistle", "road", (8, 14), {"signal", "dents"}),
