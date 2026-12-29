@@ -10,6 +10,11 @@ BATCH_TWO = (
     "g_memory_thief", "g_mission_mars",
 )
 
+BATCH_THREE = (
+    "g_last_juror", "g_city_of_lies", "g_interview", "g_parallel_worlds", "g_silent_planet",
+)
+STORIES = BATCH_TWO + BATCH_THREE
+
 
 def written_answers(key, scene_id):
     return [{a["name"] for a in item["actions"] if a["isCorrect"]}
@@ -26,7 +31,7 @@ class StoryBatches(unittest.TestCase):
     def test_cast_media_and_compatibility(self):
         cards = {c["rUrl"]: c for group in audit.read("module/stories.json")["cats"]
                  for c in group["activities"]}
-        for key in BATCH_TWO:
+        for key in STORIES:
             audit.check_story(key)
             module = audit.read("module/" + key + ".json")
             features = set()
@@ -65,7 +70,7 @@ class StoryBatches(unittest.TestCase):
             self.assertEqual(features, set(cards[key]["requiredStoryFeatures"]))
 
     def test_help_and_unassisted_replies(self):
-        for key in BATCH_TWO:
+        for key in STORIES:
             modes = set()
             for route, data in scenes(key):
                 lines = data["items"]
@@ -102,11 +107,13 @@ class StoryBatches(unittest.TestCase):
                             self.assertTrue(any(not a["isCorrect"] for a in choices))
             self.assertEqual(modes, {"recognition", "sentence", "write"}, key)
 
-    def test_both_paths_return_the_laugh_and_keep_the_two_replies(self):
-        chapters = dict(scenes("g_department_of_lost_things"))
-        lines = chapters["03-scene"]["items"]
+    def assert_paths(self, key, fork, join, variable, outcomes, required):
+        chapters = dict(scenes(key))
+        lines = chapters[fork]["items"]
         positions = {l["story"]["id"]: i for i, l in enumerate(lines) if "id" in l.get("story", {})}
-        for choice in lines[0]["actions"]:
+        decision, = [l for l in lines if l.get("actions")]
+        self.assertEqual({a["story"]["set"][variable] for a in decision["actions"]}, set(outcomes))
+        for choice in decision["actions"]:
             self.assertFalse(choice["countsAsAnswer"])
             self.assertEqual(choice["score"], 0)
             state = choice["story"]["set"]
@@ -116,13 +123,15 @@ class StoryBatches(unittest.TestCase):
                 self.assertNotIn(cursor, path)
                 path.append(cursor)
                 cursor = lines[positions[cursor]]["story"].get("next")
-            self.assertEqual(path[-1], "teacher")
-            self.assertEqual(path[0], state["dlLaugh"])
-            # Use only the saved choice when visiting the later scene.
+            self.assertEqual(path[-1], join)
+            self.assertEqual(path[0], state[variable])
+            # Only the saved choice should be needed to resolve the later callback.
             callbacks = []
             writes = []
-            for name in ("07-scene", "08-scene"):
-                for line in chapters[name]["items"]:
+            for name, chapter in chapters.items():
+                if name <= fork:
+                    continue
+                for line in chapter["items"]:
                     condition = line.get("story", {}).get("condition")
                     if condition:
                         self.assertEqual(condition["operator"], "==")
@@ -132,8 +141,28 @@ class StoryBatches(unittest.TestCase):
                     if line["dialogType"] == "Write":
                         writes.append(name)
             self.assertEqual(len(callbacks), 1)
-            self.assertIn("teacher" if path[0] == "borrow" else "jar shut", callbacks[0])
-            self.assertEqual(writes, ["07-scene", "08-scene"])
+            self.assertIn(outcomes[state[variable]], callbacks[0])
+            self.assertEqual(writes, required)
+
+    def test_both_paths_return_the_laugh_and_keep_the_two_replies(self):
+        self.assert_paths("g_department_of_lost_things", "03-scene", "teacher", "dlLaugh",
+                          {"borrow": "teacher", "wait": "jar shut"}, ["07-scene", "08-scene"])
+
+    def test_both_interview_choices_survive_the_trial_period(self):
+        self.assert_paths("g_interview", "05-scene", "approved", "ivPlan",
+                          {"timers": "timers", "sensors": "sensors"}, ["07-scene"])
+
+    def test_claims_and_concessions(self):
+        broadcast, = written_answers("g_last_juror", "06-scene")
+        self.assertIn("Could the broadcast have been recorded earlier?", broadcast)
+        self.assertNotIn("Was it recorded?", broadcast)
+        pledge, = written_answers("g_city_of_lies", "07-scene")
+        self.assertTrue(all("repair" in s.lower() for s in pledge))
+        offer, = written_answers("g_parallel_worlds", "07-scene")
+        self.assertTrue(all("rose" in s.lower() and "tree" in s.lower() for s in offer))
+        observed, predicted = written_answers("g_silent_planet", "07-scene")
+        self.assertTrue(all("branches" in s.lower() for s in observed))
+        self.assertTrue(all("arch" in s.lower() for s in predicted))
 
     def test_answers_carry_the_new_information(self):
         landing, = written_answers("g_impossible_journey", "11-scene")
