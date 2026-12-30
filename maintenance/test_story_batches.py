@@ -886,6 +886,60 @@ class StoryBatches(unittest.TestCase):
         self.assertIn('Press the button after you move the lever to the right.', steps)
         self.assertNotIn('Press the button before you move the lever to the right.', steps)
 
+    def test_chalk_rule_is_free_and_decides_the_result(self):
+        key = 'g_chalk_lines'
+        chapters = dict(scenes(key))
+        third = chapters['03-scene']['items']
+        rule = third[5]
+        self.assertNotIn('mistakes', rule.get('story', {}))
+        self.assertEqual(rule['replyActor'], 'Maya')
+        self.assertEqual(len(rule['actions']), 2)
+        for i, (value, winner) in enumerate([('in', "Maya's team did."), ('out', "Jay's team did.")]):
+            action = rule['actions'][i]
+            self.assertTrue(action['isCorrect'])
+            self.assertFalse(action['countsAsAnswer'])
+            self.assertEqual(action['score'], 0)
+            self.assertEqual(action['story']['next'], third[6 + i]['story']['id'])
+            self.assertEqual(third[6 + i]['story']['next'], third[8]['story']['id'])
+            state = action['story']['set']
+            self.assertEqual(state, {'s84Line': value})
+            lines = []
+            for scene in ['05-scene', '06-scene']:
+                for item in chapters[scene]['items']:
+                    cond = item.get('story', {}).get('condition')
+                    if cond and state[cond['variable']] == cond['value']:
+                        self.assertEqual(cond['operator'], '==')
+                        lines.append(item['name'])
+            self.assertEqual(len(lines), 3)
+            self.assertIn('line was ' + value, lines[0])
+            self.assertEqual(lines[-1], winner)
+        teams, = written_answers(key, '04-scene')
+        self.assertIn('How about three on three?', teams)
+        self.assertNotIn("Let's play two on two.", teams)
+
+    def test_exchange_and_calendar(self):
+        exchange, = written_answers('g_tent_for_two', '05-scene')
+        self.assertTrue({"I'd like to exchange it.", 'Can I exchange it?'} <= exchange)
+        self.assertNotIn('Can I have a refund?', exchange)
+        key = 'g_moving_day'
+        chapters = dict(scenes(key))
+        call = chapters['03-scene']['items'][3]
+        self.assertEqual((call['story']['listen'], call['name']), ('call', 'May sixth.'))
+        date = next(r for r in chapters['04-scene']['items'] if r['actions'])
+        self.assertEqual(' '.join(date['story']['words']), 'I need the truck on June fifth.')
+        request, = written_answers(key, '05-scene')
+        self.assertIn('Could you repeat the full date?', request)
+        self.assertNotIn('June fifth.', request)
+
+    def test_dish_soap_and_haircut(self):
+        what, = written_answers('g_bubbles_in_the_hall', '05-scene')
+        self.assertIn('I put dish soap in the dishwasher.', what)
+        self.assertTrue(all('dishwasher' in s and ('soap' in s or 'liquid' in s) for s in what))
+        requests, = written_answers('g_pepper_haircut', '05-scene')
+        self.assertIn("Can you cut Pepper's hair at ten?", requests)
+        self.assertIn('Could you give Pepper a haircut before noon?', requests)
+        self.assertFalse(any('at three' in s or 'at 3' in s for s in requests))
+
 
 if __name__ == "__main__":
     unittest.main()
