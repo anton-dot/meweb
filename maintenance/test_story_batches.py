@@ -373,6 +373,55 @@ class StoryBatches(unittest.TestCase):
         reveal, = [x for x in last["items"] if x.get("bg", "").endswith("06.webp")]
         self.assertIn("snores", reveal["name"])
 
+    def test_rescheduling_announcements_and_expected_profit(self):
+        move, = written_answers("g_my_boss_is_a_robot", "05-scene")
+        notes, = written_answers("g_my_boss_is_a_robot", "06-scene")
+        self.assertIn("Could we move the meeting to six?", move)
+        self.assertIn("Can you move the meeting to 6?", move)
+        self.assertNotIn("Could we move the meeting to five?", move)
+        self.assertTrue(all("until Wednesday" in a and "notes" in a for a in notes))
+        wedding, = written_answers("g_the_wedding_disaster", "05-scene")
+        self.assertTrue(all("here" in a and "wave" in a.lower() and "hear" in a for a in wedding))
+        self.assertIn("We're getting married here. Wave if you can hear me!", wedding)
+        self.assertIn("We're getting married right here. Wave if you can hear us!", wedding)
+        profit, = written_answers("g_startup_in_trouble", "06-scene")
+        self.assertTrue(all("profit" in a and ("$190" in a or "190 dollars" in a or "ninety dollars" in a) for a in profit))
+        self.assertIn("We expect to make a profit of $190.", profit)
+        self.assertNotIn("Our profit will be $200.", profit)
+        ride, = written_answers("g_the_great_british_mix_up", "06-scene")
+        self.assertTrue(all("ride" in a and "home" in a and a.endswith("?") for a in ride))
+        self.assertIn("Are you offering me a ride home?", ride)
+
+    def test_apology_depends_on_the_unresolved_complaint(self):
+        story = dict(scenes("g_the_neighbor_from_hell"))
+        fork = story["03-scene"]["items"]
+        choice, = (item for item in fork if item.get("actions"))
+        labels = {item["story"]["id"]: item for item in fork if "id" in item.get("story", {})}
+        self.assertEqual({act["story"]["next"] for act in choice["actions"]}, {"calls", "broom"})
+        for act in choice["actions"]:
+            self.assertEqual(act["score"], 0)
+            self.assertFalse(act["countsAsAnswer"])
+            state = act["story"]["set"]
+            branch = state["s32Promise"]
+            self.assertEqual(act["story"]["next"], branch)
+            self.assertEqual(labels[branch]["story"]["next"], "yarn")
+            self.assertIn("yarn", labels)
+            visible = []
+            for line in story["06-scene"]["items"]:
+                cond = line.get("story", {}).get("condition")
+                if cond:
+                    self.assertEqual(cond["operator"], "==")
+                    if state[cond["variable"]] != cond["value"]:
+                        continue
+                visible.append(line)
+            answer, = (item for item in visible if item["dialogType"] == "Write")
+            self.assertEqual(visible[visible.index(answer) + 1]["story"]["id"], answer["story"]["onMiss"])
+            topic, ending = ("ceiling", "breakfast") if branch == "calls" else ("midnight", "broom")
+            self.assertTrue(all(topic in a["name"] for a in answer["actions"]))
+            self.assertIn(ending, visible[-1]["name"])
+        dryer, = written_answers("g_the_neighbor_from_hell", "05-scene")
+        self.assertTrue(all(a.startswith("Could you") and "dryer" in a for a in dryer))
+
 
 if __name__ == "__main__":
     unittest.main()
