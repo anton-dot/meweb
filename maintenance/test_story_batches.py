@@ -422,6 +422,36 @@ class StoryBatches(unittest.TestCase):
         dryer, = written_answers("g_the_neighbor_from_hell", "05-scene")
         self.assertTrue(all(a.startswith("Could you") and "dryer" in a for a in dryer))
 
+    def test_privacy_family_evidence_and_umbrella(self):
+        number, = written_answers("g_the_art_of_saying_no", "05-scene")
+        self.assertIn("I'd rather you didn't give her my number.", number)
+        self.assertIn("I'd rather you not give my number to her.", number)
+        self.assertTrue(all("n't" in s or " not " in s for s in number))
+        family, = written_answers("g_the_last_human", "05-scene")
+        self.assertIn("If that's my daughter, the girl might be my granddaughter.", family)
+        self.assertIn("The child might be my granddaughter if that woman is my daughter.", family)
+        self.assertTrue(all("might" in s and "if " in s.lower() for s in family))
+        shelter, = written_answers("g_the_museum_of_humans", "06-scene")
+        self.assertIn("It might have been used to keep people dry.", shelter)
+        self.assertIn("People might have used it to stay dry.", shelter)
+        rain = dict(scenes("g_the_museum_of_humans"))["05-scene"]
+        self.assertFalse(rain["bg"].endswith("05.webp"))
+        reveal, = [l for l in rain["items"] if l.get("bg", "").endswith("05.webp")]
+        self.assertIn("opens up", reveal["name"])
+
+    def test_the_landing_and_the_complaints_box(self):
+        warning, = written_answers("g_the_man_who_never_lied", "05-scene")
+        self.assertIn("Landing here might be a little risky.", warning)
+        self.assertTrue(all("a little" in s and "landing" in s.lower() for s in warning))
+        argument, offer = written_answers("g_the_happiness_department", "06-scene")
+        self.assertIn("Fewer complaints don't necessarily mean people are happier.", argument)
+        self.assertTrue(all("necessarily" in s and "happier" in s for s in argument))
+        self.assertIn("If you'd like to talk, I'm here to listen.", offer)
+        self.assertTrue(all("if " in s.lower() and "listen" in s for s in offer))
+        tea = dict(scenes("g_the_happiness_department"))
+        self.assertEqual(tea["03-scene"]["items"][-1]["name"], tea["06-scene"]["items"][-1]["name"])
+        self.assertFalse(any(l.get("actions") for l in tea["05-scene"]["items"]))
+
 
 if __name__ == "__main__":
     unittest.main()
