@@ -1042,6 +1042,50 @@ class StoryBatches(unittest.TestCase):
             self.assertFalse(any(r.get('bg') for r in scene['items'][:line-1]))
             self.assertTrue(scene['items'][line-1]['bg'].endswith('/06.webp'))
 
+    def test_the_letter_or_the_drawing(self):
+        key = 'g_ink_on_your_cuff'
+        question, = written_answers(key, '05-scene')
+        self.assertIn('May I ask why you drew a snail?', question)
+        self.assertNotIn('Did you write to me?', question)
+        last = dict(scenes(key))['06-scene']['items']
+        labels = {line['story']['id']: i for i, line in enumerate(last)
+                  if line.get('story', {}).get('id')}
+        self.assertEqual(set(labels), {'letter', 'drawing', 'together'})
+        self.assertEqual(len(last[0]['actions']), 2)
+        for action in last[0]['actions']:
+            self.assertFalse(action['countsAsAnswer'])
+            self.assertTrue(action['isCorrect'])
+            self.assertEqual(action['score'], 0)
+            target = action['story']['next']
+            i, path = labels[target], []
+            while i < len(last):
+                self.assertNotIn(i, path)
+                path.append(i)
+                following = last[i].get('story', {}).get('next')
+                i = labels[following] if following else i + 1
+            self.assertEqual(path, ([1, 2] if target == 'letter' else [3, 4]) + list(range(5, 10)))
+            self.assertTrue(last[path[2]]['bg'].endswith('/06.webp'))
+
+    def test_what_vera_saw_and_what_ada_regrets(self):
+        sighting, = written_answers('g_postman_at_war', '05-scene')
+        self.assertIn('Vera saw Ruth walking toward North Station this morning.', sighting)
+        self.assertIn('She was last seen heading towards North Station.', sighting)
+        self.assertTrue(all('North Station' in s and 'train' not in s for s in sighting))
+        regret, = written_answers('g_letters_from_sunday', '05-scene')
+        self.assertIn("I wish I'd told you sooner that I was scared.", regret)
+        self.assertIn('If only I had told you how afraid I was.', regret)
+        self.assertNotIn("I wish I'd canceled dinner.", regret)
+
+    def test_responsibility_and_both_clearances(self):
+        log, = written_answers('g_right_to_forget', '05-scene')
+        self.assertIn('The original memory was erased by the server owner.', log)
+        self.assertIn('The owner of the server deleted the original recording.', log)
+        self.assertTrue(all('owner' in s and 'original' in s.lower() and 'client' not in s for s in log))
+        agreement, = written_answers('g_waiting_for_ice', '05-scene')
+        self.assertIn("We'll share the berth until both ships are cleared to leave.", agreement)
+        self.assertIn("We'll stop sharing the berth provided that both ships are cleared to leave.", agreement)
+        self.assertNotIn("We'll share the berth until one ship is cleared to leave.", agreement)
+
 
 if __name__ == "__main__":
     unittest.main()
