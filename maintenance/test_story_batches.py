@@ -452,6 +452,48 @@ class StoryBatches(unittest.TestCase):
         self.assertEqual(tea["03-scene"]["items"][-1]["name"], tea["06-scene"]["items"][-1]["name"])
         self.assertFalse(any(l.get("actions") for l in tea["05-scene"]["items"]))
 
+    def test_sharing_a_boat_and_localizing_an_object(self):
+        ferry, = written_answers("g_the_universe_is_hiring", "05-scene")
+        self.assertIn("If we let them decide, they might share the boat.", ferry)
+        self.assertIn("They might share it if they could choose.", ferry)
+        self.assertTrue(all("if " in s.lower() and "might share" in s for s in ferry))
+        handle, = written_answers("g_umbrella_under_the_bed", "04-scene")
+        self.assertIn("Under the bed, next to the box.", handle)
+        self.assertIn("It's beside the box, under the bed.", handle)
+        self.assertTrue(all("under" in s.lower() and "box" in s and "bed" in s for s in handle))
+        stops, = written_answers("g_one_stop_for_a_fare", "05-scene")
+        self.assertIn("Past the bakery, before the bridge.", stops)
+        self.assertIn("Could you let me off just past the bakery, before the bridge?", stops)
+        self.assertTrue(all("past the bakery" in s.lower() and "before the bridge" in s.lower()
+                            for s in stops))
+
+    def test_fork_in_the_river_and_puppet_reveal(self):
+        path, = written_answers("g_dragon_in_the_margins", "05-scene")
+        self.assertIn("Follow the blue line to the fork and stop.", path)
+        self.assertTrue(all("blue" in s and "stop" in s.lower() for s in path))
+        old, = written_answers("g_key_in_the_wooden_fish", "04-scene")
+        self.assertIn("Where did the door use to be before you moved it?", old)
+        self.assertTrue(all("did " in s and "door use to" in s for s in old))
+        show = dict(scenes("g_key_in_the_wooden_fish"))["06-scene"]
+        self.assertTrue(show["bg"].endswith("01.webp"))
+        change, = [x for x in show["items"] if x.get("bg", "").endswith("06.webp")]
+        self.assertIn("Leaf bows", change["name"])
+
+    def test_illustrated_stories_keep_their_own_art_and_music(self):
+        cards = {c["rUrl"]: c for group in audit.read("module/stories.json")["cats"]
+                 for c in group["activities"]}
+        for key in ("g_umbrella_under_the_bed", "g_one_stop_for_a_fare",
+                    "g_dragon_in_the_margins", "g_key_in_the_wooden_fish"):
+            module = audit.read("module/" + key + ".json")
+            prefix = f"/story/{module['dpath']}/"
+            self.assertTrue(module["apath"].startswith(prefix + "mus/"))
+            self.assertEqual(module["artStyle"], cards[key]["artStyle"])
+            self.assertEqual(cards[key]["img"], prefix + "ico.webp")
+            self.assertEqual(module["startMap"]["image"], prefix + "map.webp")
+            for scene, data in scenes(key):
+                self.assertTrue(data["bg"].startswith(prefix))
+                self.assertTrue(all(a["image"].startswith(prefix) for a in data["actors"]))
+
 
 if __name__ == "__main__":
     unittest.main()

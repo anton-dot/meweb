@@ -2,7 +2,7 @@
 
 После [PR №43](https://github.com/anton-dot/meweb/pull/43) в очередь входят позиции 14–151 [каталога](../module/stories.json). Первая сверка выполнена на [351f248](https://github.com/anton-dot/meweb/commit/351f24846e39ab140fe6a8fffee2334dfc653d24). Номера фиксируют исходный порядок, ключи совпадают с `rUrl`.
 
-**Завершено 65 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
+**Завершено 70 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
 
 - На старте у 66 историй были модули, всего 490 глав. В исходных модулях не была задана фоновая музыка через `apath`. Для каждой проверить, нужна ли она сцене.
 - Для всех 72 карточек без модуля найдены сценарные заготовки. №80–100 входят в [подборку аниме и притч](anime-stories.md), №101–151 — в [сюжеты в разработке](story-ideas.md). В строках без модуля ключ открывает соответствующий фрагмент исходного замысла. Сверены ключ, название и уровень. Перед созданием сцен проверить актуальный текст и обещание в карточке.
@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая контрольная точка — [доработка №79–83](story-reviews/14-initial.md). Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая пятёрка — №84–88. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -30,6 +30,7 @@
 | №64–68 | [Первичный аудит](story-reviews/11-initial.md) | [Чтение и проверка](story-reviews/11.md) |
 | №69–73 | [Первичный аудит](story-reviews/12-initial.md) | [Чтение и проверка](story-reviews/12.md) |
 | №74–78 | [Первичный аудит](story-reviews/13-initial.md) | [Чтение и проверка](story-reviews/13.md) |
+| №79–83 | [Первичный аудит](story-reviews/14-initial.md) | [Чтение и проверка](story-reviews/14.md) |
 
 ## Порядок работы
 
@@ -113,11 +114,11 @@
 | 13 | 76 | Музей людей | B2 | Как объяснить назначение предмета | [6 гл.](../module/g_the_museum_of_humans.json) · 20 ф. · 6 повт. | [Проверено](story-reviews/13.md#g_the_museum_of_humans) |
 | 13 | 77 | Человек, который никогда не лгал | B2 | Косвенные ответы и смягчение формулировок | [6 гл.](../module/g_the_man_who_never_lied.json) · 20 ф. · 6 повт. | [Проверено](story-reviews/13.md#g_the_man_who_never_lied) |
 | 13 | 78 | Департамент счастья | B2+ | Как выразить сочувствие и усомниться в статистике | [6 гл.](../module/g_the_happiness_department.json) · 20 ф. · 6 повт. | [Проверено](story-reviews/13.md#g_the_happiness_department) |
-| 14 | 79 | Вселенной требуются сотрудники | B2+ | Обсуждение возможных решений и их последствий | [6 гл.](../module/g_the_universe_is_hiring.json) · 20 ф. · 6 повт. | [Аудит](story-reviews/14-initial.md) |
-| 14 | 80 | Зонт под кроватью | A2 | Предлоги места и предметы быта | [`g_umbrella_under_the_bed`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L13-L19) | [Аудит](story-reviews/14-initial.md) |
-| 14 | 81 | Остановка вместо билета | B1 | Автобусные маршруты и просьбы к водителю | [`g_one_stop_for_a_fare`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L21-L27) | [Аудит](story-reviews/14-initial.md) |
-| 14 | 82 | Дракон на полях карты | A2+ | Цвета и пошаговые указания маршрута | [`g_dragon_in_the_margins`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L29-L35) | [Аудит](story-reviews/14-initial.md) |
-| 14 | 83 | Ключ в деревянной рыбе | B1+ | Вопросы о прошлом с used to | [`g_key_in_the_wooden_fish`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L37-L43) | [Аудит](story-reviews/14-initial.md) |
+| 14 | 79 | Вселенной требуются сотрудники | B2+ | Обсуждение возможных решений и их последствий | [6 гл.](../module/g_the_universe_is_hiring.json) · 20 ф. · 6 повт. | [Проверено](story-reviews/14.md#g_the_universe_is_hiring) |
+| 14 | 80 | Зонт под кроватью | A2 | Предлоги места и предметы быта | [`g_umbrella_under_the_bed`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L13-L19) | [Проверено](story-reviews/14.md#g_umbrella_under_the_bed) |
+| 14 | 81 | Остановка вместо билета | B1 | Автобусные маршруты и просьбы к водителю | [`g_one_stop_for_a_fare`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L21-L27) | [Проверено](story-reviews/14.md#g_one_stop_for_a_fare) |
+| 14 | 82 | Дракон на полях карты | A2+ | Цвета и пошаговые указания маршрута | [`g_dragon_in_the_margins`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L29-L35) | [Проверено](story-reviews/14.md#g_dragon_in_the_margins) |
+| 14 | 83 | Ключ в деревянной рыбе | B1+ | Вопросы о прошлом с used to | [`g_key_in_the_wooden_fish`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L37-L43) | [Проверено](story-reviews/14.md#g_key_in_the_wooden_fish) |
 | 15 | 84 | Жеребёнок северного ветра | B1 | Условия с if и сравнение расстояний | [`g_foal_of_the_north_wind`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L45-L51) | Нет модуля |
 | 15 | 85 | Куда уходит тень по утрам | B2 | Косвенная речь и условия договора | [`g_shadow_with_a_day_job`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L53-L59) | Нет модуля |
 | 15 | 86 | Самая маленькая лепёшка | A2 | Размер, количество и вежливые предложения | [`g_smallest_loaf`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L63-L69) | Нет модуля |
