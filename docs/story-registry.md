@@ -2,7 +2,7 @@
 
 После [PR №43](https://github.com/anton-dot/meweb/pull/43) в очередь входят позиции 14–151 [каталога](../module/stories.json). Первая сверка выполнена на [351f248](https://github.com/anton-dot/meweb/commit/351f24846e39ab140fe6a8fffee2334dfc653d24). Номера фиксируют исходный порядок, ключи совпадают с `rUrl`.
 
-**Завершено 105 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
+**Завершено 110 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
 
 - На старте у 66 историй были модули, всего 490 глав. В исходных модулях не была задана фоновая музыка через `apath`. Для каждой проверить, нужна ли она сцене.
 - Для всех 72 карточек без модуля найдены сценарные заготовки. №80–100 входят в [подборку аниме и притч](anime-stories.md), №101–151 — в [сюжеты в разработке](story-ideas.md). В строках без модуля ключ открывает соответствующий фрагмент исходного замысла. Сверены ключ, название и уровень. Перед созданием сцен проверить актуальный текст и обещание в карточке.
@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая пятёрка — №119–123. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая контрольная точка — аудит №124–128. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -38,6 +38,7 @@
 | №104–108 | [Первичный аудит](story-reviews/19-initial.md) | [Чтение и проверка](story-reviews/19.md) |
 | №109–113 | [Первичный аудит](story-reviews/20-initial.md) | [Чтение и проверка](story-reviews/20.md) |
 | №114–118 | [Первичный аудит](story-reviews/21-initial.md) | [Чтение и проверка](story-reviews/21.md) |
+| №119–123 | [Первичный аудит](story-reviews/22-initial.md) | [Чтение и проверка](story-reviews/22.md) |
 
 ## Порядок работы
 
@@ -161,11 +162,11 @@
 | 21 | 116 | Кто у меня в кармане? | A1 | Одежда и вопрос «Чьё это?» | [`g_pocket_hello`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L111-L115) | [Проверено](story-reviews/21.md#g_pocket_hello) |
 | 21 | 117 | Тучка на верёвочке | A1 | Погода и вежливые просьбы | [`g_cloud_on_a_string`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L117-L121) | [Проверено](story-reviews/21.md#g_cloud_on_a_string) |
 | 21 | 118 | Печка на коньках | A1 | Глаголы движения и короткие команды | [`g_stove_on_skates`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L123-L127) | [Проверено](story-reviews/21.md#g_stove_on_skates) |
-| 22 | 119 | Две красные коробки | A1 | Различение ship и sheep на слух | [`g_two_red_boxes`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L129-L133) | Нет модуля |
-| 22 | 120 | У Луны выходной | A1 | Время суток и распорядок дня | [`g_moon_night_off`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L135-L139) | Нет модуля |
-| 22 | 121 | Обед с капибарой | A1 | Заказ блюд с добавками и без них | [`g_capybara_lunch`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L141-L145) | Нет модуля |
-| 22 | 122 | Охота за рецептами | A2 | Количество ингредиентов и кухонные меры | [`g_recipe_hats`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L149-L153) | Нет модуля |
-| 22 | 123 | Шестьсот левых ботинок | A2 | Порядок действий в инструкциях | [`g_left_shoes`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L155-L159) | Нет модуля |
+| 22 | 119 | Две красные коробки | A1 | Различение ship и sheep на слух | [`g_two_red_boxes`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L129-L133) | [Проверено](story-reviews/22.md#g_two_red_boxes) |
+| 22 | 120 | У Луны выходной | A1 | Время суток и распорядок дня | [`g_moon_night_off`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L135-L139) | [Проверено](story-reviews/22.md#g_moon_night_off) |
+| 22 | 121 | Обед с капибарой | A1 | Заказ блюд с добавками и без них | [`g_capybara_lunch`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L141-L145) | [Проверено](story-reviews/22.md#g_capybara_lunch) |
+| 22 | 122 | Охота за рецептами | A2 | Количество ингредиентов и кухонные меры | [`g_recipe_hats`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L149-L153) | [Проверено](story-reviews/22.md#g_recipe_hats) |
+| 22 | 123 | Шестьсот левых ботинок | A2 | Порядок действий в инструкциях | [`g_left_shoes`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L155-L159) | [Проверено](story-reviews/22.md#g_left_shoes) |
 | 23 | 124 | Меловые линии | A2 | Как предложить и согласовать правила | [`g_chalk_lines`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L161-L165) | Нет модуля |
 | 23 | 125 | Палатка на двоих | A2 | Описание размеров и обмен покупок | [`g_tent_for_two`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L167-L171) | Нет модуля |
 | 23 | 126 | Уже переезжаем? | A2 | Уточнение дат по телефону | [`g_moving_day`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L173-L177) | Нет модуля |

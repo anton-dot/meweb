@@ -851,6 +851,41 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(last["bg"].endswith("/05.webp"))
         self.assertTrue(last["items"][1]["bg"].endswith("/06.webp"))
 
+    def test_toy_orders_are_heard_before_the_courier_asks_again(self):
+        key = 'g_two_red_boxes'
+        chapters = dict(scenes(key))
+        for chapter, voice, line, clue in [('02-scene', 'Tom', 'A ship.', 'sail'),
+                                           ('04-scene', 'Sam', 'A sheep, please.', 'ear')]:
+            task, = [x for x in chapters[chapter]['items'] if x['actions']]
+            self.assertEqual((task['actor'], task['name'], task['replyActor']), (voice, line, 'Nina'))
+            self.assertEqual(task['story']['listen'], 'call')
+            answer, = [a['name'] for a in task['actions'] if a['isCorrect']]
+            self.assertIn(clue, answer)
+        self.assertIn('Can you repeat that?', written_answers(key, '05-scene')[0])
+
+    def test_two_shifts_and_one_salad(self):
+        key = 'g_moon_night_off'
+        shift, = written_answers(key, '05-scene')
+        time, = written_answers(key, '06-scene')
+        self.assertIn('The Leaves!', shift)
+        self.assertIn('At sunrise.', time)
+        self.assertNotIn('At midnight.', time)
+        meal, = written_answers('g_capybara_lunch', '05-scene')
+        self.assertTrue({'A salad without onions, please.', 'Salad, no onions.'} <= meal)
+        self.assertTrue(all('salad' in s.lower() and 'onion' in s for s in meal))
+
+    def test_recipe_and_factory_orders(self):
+        quantity, = written_answers('g_recipe_hats', '05-scene')
+        self.assertTrue({'Half a cup.', 'We need half a cup of sugar.'} <= quantity)
+        recipe = dict(scenes('g_recipe_hats'))['05-scene']['items']
+        self.assertIn('three, half a cup, one spoonful', recipe[1]['name'])
+        self.assertIn('eggs, sugar, cocoa', recipe[2]['name'])
+        steps, = written_answers('g_left_shoes', '05-scene')
+        self.assertTrue(all('right' in s.lower() and 'button' in s.lower() for s in steps))
+        self.assertIn('Before you press the button, move the lever to the right.', steps)
+        self.assertIn('Press the button after you move the lever to the right.', steps)
+        self.assertNotIn('Press the button before you move the lever to the right.', steps)
+
 
 if __name__ == "__main__":
     unittest.main()
