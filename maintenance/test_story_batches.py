@@ -702,6 +702,52 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(last["bg"].endswith("05.webp"))
         self.assertTrue(last["items"][3]["bg"].endswith("06.webp"))
 
+    def test_boot_count_and_ticket_window(self):
+        key = "g_ten_boots"
+        boots = dict(scenes(key))
+        self.assertTrue(boots["01-scene"]["items"][3]["bg"].endswith("/07.webp"))
+        self.assertNotEqual(boots["02-scene"]["items"][-1]["story"]["audio"]["effect"],
+                            boots["03-scene"]["items"][0]["story"]["audio"]["effect"])
+        count, = written_answers(key, "05-scene")
+        self.assertIn("Ten.", count)
+        self.assertTrue(all("ten" in s.lower() for s in count))
+        self.assertTrue(boots["06-scene"]["bg"].endswith("/05.webp"))
+        self.assertTrue(boots["06-scene"]["items"][1]["bg"].endswith("/06.webp"))
+        door, = written_answers("g_door_for_dot", "05-scene")
+        self.assertIn("A big square, please!", door)
+        self.assertIn("Big square!", door)
+        self.assertTrue(all("square" in s.lower() and re.search("big|large", s.lower()) for s in door))
+
+    def test_tails_and_noses(self):
+        family, = written_answers("g_whose_tail", "04-scene")
+        self.assertIn("Your sister!", family)
+        self.assertTrue(all("your" in s.lower() and "sis" in s.lower() for s in family))
+        key = "g_two_noses"
+        robot = dict(scenes(key))
+        for n in range(1, 6):
+            self.assertNotIn("Zip", {x["actor"] for x in robot[f"{n:02}-scene"]["items"]})
+        found, = written_answers(key, "05-scene")
+        self.assertIn("Mouth!", found)
+        self.assertTrue(all("mouth" in s.lower() for s in found))
+        beginning = robot["01-scene"]["items"]
+        end = robot["06-scene"]["items"]
+        self.assertNotEqual(beginning[1]["story"]["audio"]["effect"], beginning[2]["story"]["audio"]["effect"])
+        self.assertEqual(beginning[2]["story"]["audio"]["effect"], end[-2]["story"]["audio"]["effect"])
+
+    def test_dragon_changes_roles_before_the_apples_are_baked(self):
+        key = "g_dragon_lunch"
+        cast = [x["replyActor"] for _, chapter in scenes(key) for x in chapter["items"] if x["actions"]]
+        self.assertEqual(cast, ["Dragon", "Nora", "Nora", "Dragon"])
+        offer, = written_answers(key, "05-scene")
+        preference, = written_answers(key, "06-scene")
+        self.assertIn("Apples?", offer)
+        self.assertIn("I like apples.", preference)
+        self.assertTrue(all("apple" in s.lower() and len(s.split()) >= 3 for s in preference))
+        end = dict(scenes(key))["06-scene"]
+        self.assertTrue(end["bg"].endswith("05.webp"))
+        self.assertTrue(end["items"][3]["bg"].endswith("06.webp"))
+        self.assertEqual(end["items"][3]["story"]["audio"]["effect"], "puff.mp3")
+
 
 if __name__ == "__main__":
     unittest.main()
