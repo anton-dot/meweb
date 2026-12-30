@@ -2,7 +2,7 @@
 
 После [PR №43](https://github.com/anton-dot/meweb/pull/43) в очередь входят позиции 14–151 [каталога](../module/stories.json). Первая сверка выполнена на [351f248](https://github.com/anton-dot/meweb/commit/351f24846e39ab140fe6a8fffee2334dfc653d24). Номера фиксируют исходный порядок, ключи совпадают с `rUrl`.
 
-**Завершено 95 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
+**Завершено 100 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
 
 - На старте у 66 историй были модули, всего 490 глав. В исходных модулях не была задана фоновая музыка через `apath`. Для каждой проверить, нужна ли она сцене.
 - Для всех 72 карточек без модуля найдены сценарные заготовки. №80–100 входят в [подборку аниме и притч](anime-stories.md), №101–151 — в [сюжеты в разработке](story-ideas.md). В строках без модуля ключ открывает соответствующий фрагмент исходного замысла. Сверены ключ, название и уровень. Перед созданием сцен проверить актуальный текст и обещание в карточке.
@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая контрольная точка — [доработка №109–113](story-reviews/20-initial.md). Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая пятёрка — №114–118. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -36,6 +36,7 @@
 | №94–98 | [Первичный аудит](story-reviews/17-initial.md) | [Чтение и проверка](story-reviews/17.md) |
 | №99–103 | [Первичный аудит](story-reviews/18-initial.md) | [Чтение и проверка](story-reviews/18.md) |
 | №104–108 | [Первичный аудит](story-reviews/19-initial.md) | [Чтение и проверка](story-reviews/19.md) |
+| №109–113 | [Первичный аудит](story-reviews/20-initial.md) | [Чтение и проверка](story-reviews/20.md) |
 
 ## Порядок работы
 
@@ -149,11 +150,11 @@
 | 19 | 106 | Чей хвост? | A0 | Члены семьи | [`g_whose_tail`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L49-L53) | [Проверено](story-reviews/19.md#g_whose_tail) |
 | 19 | 107 | Два носа! | A0 | Части лица | [`g_two_noses`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L55-L59) | [Проверено](story-reviews/19.md#g_two_noses) |
 | 19 | 108 | Обед для дракончика | A0 | Как сказать, какую еду любишь | [`g_dragon_lunch`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L61-L65) | [Проверено](story-reviews/19.md#g_dragon_lunch) |
-| 20 | 109 | Ботинок мяукает | A0 | Предлоги места in, on, under | [`g_meowing_shoe`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L67-L71) | [Аудит](story-reviews/20-initial.md) |
-| 20 | 110 | Две двери, один номер | A1 | Как спросить дорогу в школе | [`g_two_sevens`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L75-L79) | [Аудит](story-reviews/20-initial.md) |
-| 20 | 111 | Майло и красный носок | A1 | Приметы пропавшего питомца и его маршрут | [`g_milos_sock`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L81-L85) | [Аудит](story-reviews/20-initial.md) |
-| 20 | 112 | Дедушкин пляж | A1 | Предметы быта и простые просьбы | [`g_grandpas_beach`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L87-L91) | [Аудит](story-reviews/20-initial.md) |
-| 20 | 113 | Спасите! Люди! | A1 | Как рассказать о страхах и успокоить собеседника | [`g_scared_of_people`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L93-L97) | [Аудит](story-reviews/20-initial.md) |
+| 20 | 109 | Ботинок мяукает | A0 | Предлоги места in, on, under | [`g_meowing_shoe`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L67-L71) | [Проверено](story-reviews/20.md#g_meowing_shoe) |
+| 20 | 110 | Две двери, один номер | A1 | Как спросить дорогу в школе | [`g_two_sevens`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L75-L79) | [Проверено](story-reviews/20.md#g_two_sevens) |
+| 20 | 111 | Майло и красный носок | A1 | Приметы пропавшего питомца и его маршрут | [`g_milos_sock`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L81-L85) | [Проверено](story-reviews/20.md#g_milos_sock) |
+| 20 | 112 | Дедушкин пляж | A1 | Предметы быта и простые просьбы | [`g_grandpas_beach`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L87-L91) | [Проверено](story-reviews/20.md#g_grandpas_beach) |
+| 20 | 113 | Спасите! Люди! | A1 | Как рассказать о страхах и успокоить собеседника | [`g_scared_of_people`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L93-L97) | [Проверено](story-reviews/20.md#g_scared_of_people) |
 | 21 | 114 | Тринадцать или тридцать? | A1 | Различение thirteen и thirty на слух | [`g_candle_mixup`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L99-L103) | Нет модуля |
 | 21 | 115 | Катер в 8:15 | A1 | Время отправления и объяснение маршрута | [`g_boat_tickets`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L105-L109) | Нет модуля |
 | 21 | 116 | Кто у меня в кармане? | A1 | Одежда и вопрос «Чьё это?» | [`g_pocket_hello`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L111-L115) | Нет модуля |
