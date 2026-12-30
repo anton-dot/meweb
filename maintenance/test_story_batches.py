@@ -1086,6 +1086,48 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("We'll stop sharing the berth provided that both ships are cleared to leave.", agreement)
         self.assertNotIn("We'll share the berth until one ship is cleared to leave.", agreement)
 
+    def test_what_the_mayor_promised(self):
+        key = 'g_mayors_ribbon'
+        chapters = dict(scenes(key))
+        recording, = [r for r in chapters['03-scene']['items'] if r['actions']]
+        self.assertEqual(recording['story']['listen'], 'call')
+        self.assertEqual(recording['actor'], 'Ines')
+        self.assertEqual(recording['replyActor'], 'Ruth')
+        self.assertEqual(recording['name'], "We'll open the bridge… to bikes, too.")
+        questions, = written_answers(key, '05-scene')
+        self.assertIn('Can cyclists ride all the way across the bridge today?', questions)
+        self.assertIn('Will people have to get off their bikes to cross the bridge today?', questions)
+        self.assertIn('As of today, can cyclists ride across the bridge without dismounting?', questions)
+        self.assertTrue(all('today' in s.lower() for s in questions))
+        self.assertNotIn('Can cyclists walk across today?', questions)
+
+    def test_broadcast_permission_has_a_scope(self):
+        key = 'g_off_the_record'
+        consent, = written_answers(key, '05-scene')
+        self.assertIn('May we air just the new ending and credit you by name?', consent)
+        self.assertIn('Can we put just the new ending on the record?', consent)
+        self.assertTrue(all(re.search(r'\b(only|just) the (new|second)\b', s.lower())
+                            for s in consent))
+        self.assertNotIn('May we use the interview?', consent)
+        scene = dict(scenes(key))['05-scene']['items']
+        self.assertIn('Leave everything else out.', scene[-1]['name'])
+
+    def test_two_heights_and_a_pause(self):
+        key = 'g_room_for_two_pianos'
+        chapters = dict(scenes(key))
+        early = [r['name'] for r in chapters['02-scene']['items'] if r['actor'] == 'Vera']
+        self.assertEqual(early.count('By all means, take it.'), 2)
+        items = chapters['03-scene']['items']
+        self.assertGreaterEqual(items[3]['story']['audio']['pauseMs'], 1000)
+        self.assertEqual(items[4]['name'], early[0])
+        self.assertEqual(items[4]['story']['listen'], 'call')
+        seat = chapters['04-scene']
+        self.assertTrue(seat['bg'].endswith('/03.webp'))
+        self.assertTrue(seat['items'][3]['bg'].endswith('/04.webp'))
+        offers, = written_answers(key, '05-scene')
+        self.assertIn('How about we check both heights together?', offers)
+        self.assertNotIn('Give me the stool.', offers)
+
 
 if __name__ == "__main__":
     unittest.main()
