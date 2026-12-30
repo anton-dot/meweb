@@ -812,6 +812,45 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue({"It's OK. I'm here.", "I won't let go.", "Yes, I'll stay."} <= comfort)
         self.assertTrue(chapters["06-scene"]["items"][1]["bg"].endswith("/06.webp"))
 
+    def test_candles_are_confirmed_before_the_balloon_order(self):
+        key = "g_candle_mixup"
+        chapter = dict(scenes(key))["02-scene"]
+        self.assertIn("listen", chapter["requiredStoryFeatures"])
+        call = chapter["items"][4]
+        self.assertEqual((call["actor"], call["replyActor"], call["story"]["listen"]), ("Lily", "Jo", "call"))
+        self.assertEqual([a["name"] for a in call["actions"] if a["isCorrect"]], ["13, right?"])
+        order, = written_answers(key, "05-scene")
+        self.assertTrue(all(" or " in x and re.search("13|thirteen", x.lower())
+                            and re.search("30|thirty", x.lower()) for x in order))
+        self.assertIn("Did you say thirty or thirteen?", order)
+        self.assertIn("Thirteen or thirty?", order)
+        self.assertEqual(dict(scenes(key))["05-scene"]["items"][7]["name"], "Thirty.")
+
+    def test_the_island_and_the_green_coat(self):
+        directions, = written_answers("g_boat_tickets", "05-scene")
+        self.assertIn("Go straight to the little blue boat, then turn left.", directions)
+        self.assertIn("Go straight. Turn left at the blue boat.", directions)
+        self.assertTrue(all("blue boat" in s and "left" in s and "right" not in s for s in map(str.lower, directions)))
+        owner, = written_answers("g_pocket_hello", "05-scene")
+        self.assertTrue({"My sister's!", "Esi's!", "It's my little sister's.", "It belongs to Esi!"} <= owner)
+        self.assertTrue(all("Esi" in s or "sister" in s for s in owner))
+
+    def test_when_to_rain_and_where_to_turn(self):
+        key = "g_cloud_on_a_string"
+        requests, = written_answers(key, "05-scene")
+        self.assertIn("Rain here, please!", requests)
+        self.assertIn("Could you water the flowers?", requests)
+        self.assertTrue(all("please" in s.lower() or s.endswith("?") for s in requests))
+        last = dict(scenes(key))["06-scene"]
+        self.assertEqual(last["items"][0]["story"]["audio"]["effect"], "rain.mp3")
+        key = "g_stove_on_skates"
+        turn, = written_answers(key, "05-scene")
+        self.assertTrue({"Turn right!", "Into the snowbank!"} <= turn)
+        self.assertTrue(all("left" not in s and ("right" in s.lower() or "snow" in s.lower()) for s in turn))
+        last = dict(scenes(key))["06-scene"]
+        self.assertTrue(last["bg"].endswith("/05.webp"))
+        self.assertTrue(last["items"][1]["bg"].endswith("/06.webp"))
+
 
 if __name__ == "__main__":
     unittest.main()
