@@ -778,7 +778,7 @@ class StoryBatches(unittest.TestCase):
         self.assertEqual(card["translates"], module["translates"])
         key = "g_grandpas_beach"
         ask, = written_answers(key, "04-scene")
-        self.assertTrue(all("bucket" in s for s in ask))
+        self.assertTrue(all("bucket" in s.lower() for s in ask))
         self.assertIn("My bucket, please.", ask)
         self.assertIn("Could you bring me the red bucket, please?", ask)
         tower = dict(scenes(key))["05-scene"]
