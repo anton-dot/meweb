@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая пятёрка — №104–108. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая контрольная точка — [доработка №104–108](story-reviews/19-initial.md). Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -143,11 +143,11 @@
 | 18 | 101 | Зачем художники пишут картины | B1+ | Направление движения и догадки по уликам | [`g_why_artists_paint`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L11-L21) | [Проверено](story-reviews/18.md#g_why_artists_paint) |
 | 18 | 102 | Привет, яйцо! | A0 | Приветствия и знакомство | [`g_hello_egg`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L25-L29) | [Проверено](story-reviews/18.md#g_hello_egg) |
 | 18 | 103 | Зелёное солнце | A0 | Основные цвета | [`g_green_sun`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L31-L35) | [Проверено](story-reviews/18.md#g_green_sun) |
-| 19 | 104 | Десять сапожек | A0 | Счёт от одного до десяти | [`g_ten_boots`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L37-L41) | Нет модуля |
-| 19 | 105 | Дверь для Дот | A0 | Формы и размеры | [`g_door_for_dot`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L43-L47) | Нет модуля |
-| 19 | 106 | Чей хвост? | A0 | Члены семьи | [`g_whose_tail`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L49-L53) | Нет модуля |
-| 19 | 107 | Два носа! | A0 | Части лица | [`g_two_noses`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L55-L59) | Нет модуля |
-| 19 | 108 | Обед для дракончика | A0 | Как сказать, какую еду любишь | [`g_dragon_lunch`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L61-L65) | Нет модуля |
+| 19 | 104 | Десять сапожек | A0 | Счёт от одного до десяти | [`g_ten_boots`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L37-L41) | [Аудит](story-reviews/19-initial.md) |
+| 19 | 105 | Дверь для Дот | A0 | Формы и размеры | [`g_door_for_dot`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L43-L47) | [Аудит](story-reviews/19-initial.md) |
+| 19 | 106 | Чей хвост? | A0 | Члены семьи | [`g_whose_tail`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L49-L53) | [Аудит](story-reviews/19-initial.md) |
+| 19 | 107 | Два носа! | A0 | Части лица | [`g_two_noses`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L55-L59) | [Аудит](story-reviews/19-initial.md) |
+| 19 | 108 | Обед для дракончика | A0 | Как сказать, какую еду любишь | [`g_dragon_lunch`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L61-L65) | [Аудит](story-reviews/19-initial.md) |
 | 20 | 109 | Ботинок мяукает | A0 | Предлоги места in, on, under | [`g_meowing_shoe`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L67-L71) | Нет модуля |
 | 20 | 110 | Две двери, один номер | A1 | Как спросить дорогу в школе | [`g_two_sevens`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L75-L79) | Нет модуля |
 | 20 | 111 | Майло и красный носок | A1 | Приметы пропавшего питомца и его маршрут | [`g_milos_sock`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L81-L85) | Нет модуля |
