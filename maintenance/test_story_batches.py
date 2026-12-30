@@ -748,6 +748,70 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(end["items"][3]["bg"].endswith("06.webp"))
         self.assertEqual(end["items"][3]["story"]["audio"]["effect"], "puff.mp3")
 
+    def test_two_meows_and_two_sevens(self):
+        key = "g_meowing_shoe"
+        chapter = dict(scenes(key))["04-scene"]
+        self.assertEqual([x["story"]["audio"]["effect"] for x in chapter["items"]
+                          if x.get("story", {}).get("audio", {}).get("effect")], ["toy.mp3", "cat.mp3"])
+        place, = written_answers(key, "05-scene")
+        self.assertTrue(all("shelf" in answer.lower() and "on " in answer.lower() for answer in place))
+        self.assertIn("He's on the top shelf!", place)
+        key = "g_two_sevens"
+        way, = written_answers(key, "05-scene")
+        self.assertIn("How do I get backstage?", way)
+        self.assertIn("Which way do I go?", way)
+        last = dict(scenes(key))["06-scene"]
+        self.assertTrue(last["bg"].endswith("/05.webp"))
+        self.assertTrue(last["items"][2]["bg"].endswith("/06.webp"))
+
+    def test_asking_for_a_dog_or_a_bucket(self):
+        key = "g_milos_sock"
+        question, = written_answers(key, "04-scene")
+        self.assertTrue(all("sock" in s and "collar" not in s for s in question))
+        self.assertIn("Have you seen a dog carrying a sock?", question)
+        self.assertIn("Did you see a white dog with a red sock in his mouth?", question)
+        card, = [c for group in audit.read("module/stories.json")["cats"]
+                 for c in group["activities"] if c["rUrl"] == key]
+        module = audit.read("module/" + key + ".json")
+        self.assertEqual(card["description"], module["description"])
+        self.assertNotIn(card["description"], question)
+        self.assertEqual(card["translates"], module["translates"])
+        key = "g_grandpas_beach"
+        ask, = written_answers(key, "04-scene")
+        self.assertTrue(all("bucket" in s for s in ask))
+        self.assertIn("My bucket, please.", ask)
+        self.assertIn("Could you bring me the red bucket, please?", ask)
+        tower = dict(scenes(key))["05-scene"]
+        self.assertTrue(tower["bg"].endswith("/04.webp"))
+        self.assertTrue(tower["items"][2]["bg"].endswith("/05.webp"))
+
+    def test_the_scarf_changes_the_conversation_but_both_paths_require_comfort(self):
+        key = "g_scared_of_people"
+        chapters = dict(scenes(key))
+        third = chapters["03-scene"]["items"]
+        self.assertEqual(third[3]["story"]["words"], ["Can", "I", "open", "the", "door?"])
+        self.assertEqual(third[8]["replyActor"], "Mia")
+        for action, path, line in zip(third[8]["actions"], ((9, 10), (11, 12, 13)),
+                                      ("Hold on to my scarf", "You said you'd stay close")):
+            self.assertFalse(action["countsAsAnswer"])
+            self.assertEqual(action["score"], 0)
+            self.assertEqual(action["story"]["next"], third[path[0]]["story"]["id"])
+            self.assertEqual(third[path[-1]]["story"]["next"], third[14]["story"]["id"])
+            state = action["story"]["set"]
+            callbacks = []
+            for row in chapters["05-scene"]["items"]:
+                cond = row.get("story", {}).get("condition")
+                if cond:
+                    self.assertEqual(cond["operator"], "==")
+                    self.assertEqual(cond["variable"], "s73Scarf")
+                    if state[cond["variable"]] == cond["value"]:
+                        callbacks.append(row["name"])
+            self.assertEqual(len(callbacks), 1)
+            self.assertTrue(callbacks[0].startswith(line))
+        comfort, = written_answers(key, "05-scene")
+        self.assertTrue({"It's OK. I'm here.", "I won't let go.", "Yes, I'll stay."} <= comfort)
+        self.assertTrue(chapters["06-scene"]["items"][1]["bg"].endswith("/06.webp"))
+
 
 if __name__ == "__main__":
     unittest.main()
