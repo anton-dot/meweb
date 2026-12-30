@@ -599,6 +599,56 @@ class StoryBatches(unittest.TestCase):
         self.assertEqual(meal[1]["story"]["audio"]["effect"], "crisp.mp3")
         self.assertIn("Crunch", meal[1]["name"])
 
+    def test_fruit_order_and_landing_sequence(self):
+        order, = written_answers("g_bird_that_paid_too_much", "04-scene")
+        self.assertIn("That's enough. Could you carry some fruit over the gate instead?", order)
+        self.assertIn("No more gold, please. Could you carry the fruit over the gate?", order)
+        self.assertTrue(all("gate" in s for s in order))
+        key = "g_rocs_first_landing"
+        lower, = written_answers(key, "04-scene")
+        self.assertIn("Lower the boat first. Then let go.", lower)
+        self.assertIn("Set the boat down on the water and then let go.", lower)
+        self.assertTrue(all(re.search(r"(lower|set|put|bring).+(let go|release)", s.lower())
+                            for s in lower))
+        landing = dict(scenes(key))["04-scene"]["items"]
+        task, = [i for i, item in enumerate(landing) if item["dialogType"] == "Write"]
+        self.assertEqual(landing[task + 2]["story"]["audio"]["effect"], "splash.mp3")
+        last = dict(scenes(key))["06-scene"]
+        self.assertTrue(last["bg"].endswith("05.webp"))
+        self.assertTrue(last["items"][-2]["bg"].endswith("06.webp"))
+
+    def test_receipt_changes_the_speaker_and_recipient(self):
+        key = "g_jinni_needs_a_signature"
+        speakers = [x["replyActor"] for _, chapter in scenes(key) for x in chapter["items"]
+                    if x["dialogType"] == "Write"]
+        self.assertEqual(speakers, ["Jinni", "Yusuf"])
+        question, = written_answers(key, "04-scene")
+        self.assertIn("Whose signature do I need?", question)
+        self.assertIn("Who should sign for the package?", question)
+        recipient, = written_answers(key, "05-scene")
+        self.assertIn("Amal's. She brought the ferry in.", recipient)
+        self.assertTrue(all("Amal" in answer and "Yusuf" not in answer for answer in recipient))
+        receipt = dict(scenes(key))["05-scene"]["items"]
+        self.assertIn("day of delivery", receipt[2]["name"])
+
+    def test_hidden_boats_and_donkeys_reply(self):
+        key = "g_pearl_for_baba_darya"
+        trail, = written_answers(key, "05-scene")
+        self.assertIn("They might be following our light. Hold it higher.", trail)
+        self.assertIn("Maybe they're following us. Hold the pearl up.", trail)
+        self.assertTrue(all("must" not in line for line in trail))
+        fog = dict(scenes(key))["05-scene"]
+        self.assertTrue(fog["bg"].endswith("04.webp"))
+        reveal, = [i for i, line in enumerate(fog["items"]) if line.get("bg", "").endswith("05.webp")]
+        self.assertEqual(fog["items"][reveal - 3]["dialogType"], "Write")
+        key = "g_ask_the_donkey"
+        asks, = written_answers(key, "04-scene")
+        self.assertIn("Who are you waiting for?", asks)
+        self.assertTrue(all("who" in answer.lower() for answer in asks))
+        knock = dict(scenes(key))["05-scene"]["items"][0]
+        self.assertIn("twice", knock["name"])
+        self.assertEqual(knock["story"]["audio"]["effect"], "hoof.mp3")
+
 
 if __name__ == "__main__":
     unittest.main()
