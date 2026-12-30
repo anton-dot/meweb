@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая контрольная точка — аудит №124–128. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая контрольная точка — [доработка №124–128](story-reviews/23-initial.md). Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -167,11 +167,11 @@
 | 22 | 121 | Обед с капибарой | A1 | Заказ блюд с добавками и без них | [`g_capybara_lunch`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L141-L145) | [Проверено](story-reviews/22.md#g_capybara_lunch) |
 | 22 | 122 | Охота за рецептами | A2 | Количество ингредиентов и кухонные меры | [`g_recipe_hats`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L149-L153) | [Проверено](story-reviews/22.md#g_recipe_hats) |
 | 22 | 123 | Шестьсот левых ботинок | A2 | Порядок действий в инструкциях | [`g_left_shoes`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L155-L159) | [Проверено](story-reviews/22.md#g_left_shoes) |
-| 23 | 124 | Меловые линии | A2 | Как предложить и согласовать правила | [`g_chalk_lines`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L161-L165) | Нет модуля |
-| 23 | 125 | Палатка на двоих | A2 | Описание размеров и обмен покупок | [`g_tent_for_two`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L167-L171) | Нет модуля |
-| 23 | 126 | Уже переезжаем? | A2 | Уточнение дат по телефону | [`g_moving_day`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L173-L177) | Нет модуля |
-| 23 | 127 | Пена в прихожей | A2 | Бытовая техника и Past Simple | [`g_bubbles_in_the_hall`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L179-L183) | Нет модуля |
-| 23 | 128 | Стрижка для Перца | A2 | Запись на приём и перенос визита | [`g_pepper_haircut`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L185-L189) | Нет модуля |
+| 23 | 124 | Меловые линии | A2 | Как предложить и согласовать правила | [`g_chalk_lines`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L161-L165) | [Аудит](story-reviews/23-initial.md) |
+| 23 | 125 | Палатка на двоих | A2 | Описание размеров и обмен покупок | [`g_tent_for_two`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L167-L171) | [Аудит](story-reviews/23-initial.md) |
+| 23 | 126 | Уже переезжаем? | A2 | Уточнение дат по телефону | [`g_moving_day`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L173-L177) | [Аудит](story-reviews/23-initial.md) |
+| 23 | 127 | Пена в прихожей | A2 | Бытовая техника и Past Simple | [`g_bubbles_in_the_hall`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L179-L183) | [Аудит](story-reviews/23-initial.md) |
+| 23 | 128 | Стрижка для Перца | A2 | Запись на приём и перенос визита | [`g_pepper_haircut`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L185-L189) | [Аудит](story-reviews/23-initial.md) |
 | 24 | 129 | Ответить всем | A2 | Адресаты писем и вежливые уточнения | [`g_reply_all`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L191-L195) | Нет модуля |
 | 24 | 130 | Говорящая сумка | A2 | Описание потерянных вещей и уточняющие вопросы | [`g_talking_bag`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L197-L201) | Нет модуля |
 | 24 | 131 | Пикник на воде | A2 | Распознавание gonna и wanna на слух | [`g_floating_picnic`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L203-L207) | Нет модуля |
