@@ -6,6 +6,8 @@
     "Version": 19,
     "Appversion": "2.1",
     "AndroidversionNumber": 45,
+    "googlePlayVersionNumber": 45,
+    "ruStoreVersionNumber": 46,
     "winversionNumber": 46,
     "macversionNumber": 46,
     "webversionNumber": 46,
