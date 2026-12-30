@@ -977,6 +977,38 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue({'Where did you find it?', 'Where did you find the ring?'} <= places)
         self.assertFalse(any('did you found' in s for s in places))
 
+    def test_time_clues_and_units_of_flour(self):
+        date, = written_answers('g_five_minute_market', '05-scene')
+        self.assertIn('Come at dawn on the first Saturday in May.', date)
+        self.assertIn('Come on the first Saturday of May at sunrise.', date)
+        self.assertTrue(all('first Saturday' in s and 'May' in s and
+                            any(p in s.lower() for p in ['dawn', 'sunrise', 'sun comes up', 'sun rises'])
+                            for s in date))
+        quantity, = written_answers('g_giant_pancake', '05-scene')
+        self.assertTrue({'We need three bags of flour.', 'Three bags of flour, please.'} <= quantity)
+        self.assertFalse(any('bucket' in s or 'six' in s.lower() for s in quantity))
+
+    def test_when_pedaling_can_stop(self):
+        key = 'g_keep_pedaling'
+        rows = dict(scenes(key))
+        before = next(r for r in rows['04-scene']['items'] if r['actions'])
+        self.assertEqual(' '.join(before['story']['words']), 'Keep pedaling until the green light comes on.')
+        self.assertIn('green light comes on', rows['05-scene']['items'][0]['name'])
+        after, = written_answers(key, '05-scene')
+        self.assertIn('You can stop pedaling now.', after)
+        self.assertFalse(any('stop to pedal' in s.lower() for s in after))
+
+    def test_badges_and_the_literal_cake(self):
+        answer, = written_answers('g_magic_badges', '05-scene')
+        self.assertTrue(all('climber' in s for s in answer))
+        key = 'g_when_pigs_fly'
+        lines = dict(scenes(key))['05-scene']['items']
+        cake = next(r for r in lines if r['name'] == 'Piece of cake!')
+        self.assertNotIn('проще', cake['translates'][0]['name'].lower())
+        meaning, = written_answers(key, '05-scene')
+        self.assertIn('I meant it would be easy.', meaning)
+        self.assertNotIn('A big piece, please.', meaning)
+
 
 if __name__ == "__main__":
     unittest.main()
