@@ -649,6 +649,59 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("twice", knock["name"])
         self.assertEqual(knock["story"]["audio"]["effect"], "hoof.mp3")
 
+    def test_ring_and_wedding_speech(self):
+        key = "g_last_word_in_marrakesh"
+        ring = dict(scenes(key))["05-scene"]["items"]
+        self.assertTrue(ring[1]["bg"].endswith("/05.webp"))
+        self.assertEqual(ring[3]["replyActor"], "Amira")
+        words, = written_answers(key, "05-scene")
+        self.assertIn("He said it was my turn.", words)
+        self.assertIn("He said I'd be next.", words)
+        self.assertTrue(all("you" not in s.lower() for s in words))
+        key = "g_wedding_in_two_voices"
+        wedding = dict(scenes(key))
+        self.assertEqual(wedding["03-scene"]["items"][-2]["story"]["audio"]["effect"], "tray.mp3")
+        self.assertEqual(wedding["06-scene"]["items"][-3]["story"]["audio"]["effect"], "tap.mp3")
+        repair, = written_answers(key, "05-scene")
+        self.assertIn("He said go first. Do you think he meant the first dance?", repair)
+        self.assertTrue(all("go first" in s.lower() and s.endswith("?") for s in repair))
+
+    def test_gallery_orders_the_clues_before_the_reveals(self):
+        key = "g_why_artists_paint"
+        chapters = dict(scenes(key))
+        self.assertEqual(len(chapters), 8)
+        track = chapters["04-scene"]
+        self.assertTrue(track["bg"].endswith("02.webp"))
+        self.assertEqual(track["items"][2]["replyActor"], "Lina")
+        self.assertTrue(track["items"][4]["bg"].endswith("04.webp"))
+        old = chapters["06-scene"]
+        self.assertTrue(old["bg"].endswith("06.webp"))
+        self.assertEqual(old["items"][5]["replyActor"], "Guard")
+        answers, = written_answers(key, "06-scene")
+        self.assertTrue(all("left" in s and "water" in s for s in answers))
+        self.assertIn("Restore the light on the left because it's the only one reflected in the water.", answers)
+        end = chapters["08-scene"]
+        self.assertTrue(end["bg"].endswith("07.webp"))
+        self.assertTrue(end["items"][-1]["bg"].endswith("08.webp"))
+
+    def test_greeting_and_paint_are_used_again_with_a_new_partner(self):
+        key = "g_hello_egg"
+        chapters = dict(scenes(key))
+        for ch in ("01-scene", "02-scene"):
+            self.assertEqual({a["id"] for a in chapters[ch]["actors"]}, {"Egg", "Mia"})
+        names, = written_answers(key, "04-scene")
+        self.assertTrue(all("Pip" in s for s in names))
+        meet, = written_answers(key, "05-scene")
+        self.assertIn("What's your name?", meet)
+        self.assertTrue(all("Bea" not in s for s in meet))
+        key = "g_green_sun"
+        colors, = written_answers(key, "05-scene")
+        self.assertTrue(all("yellow" in s.lower() and "please" in s.lower() for s in colors))
+        self.assertIn("Could I have some yellow paint, please?", colors)
+        last = dict(scenes(key))["06-scene"]
+        self.assertTrue(last["bg"].endswith("05.webp"))
+        self.assertTrue(last["items"][3]["bg"].endswith("06.webp"))
+
 
 if __name__ == "__main__":
     unittest.main()

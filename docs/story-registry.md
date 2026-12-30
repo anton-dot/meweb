@@ -2,7 +2,7 @@
 
 После [PR №43](https://github.com/anton-dot/meweb/pull/43) в очередь входят позиции 14–151 [каталога](../module/stories.json). Первая сверка выполнена на [351f248](https://github.com/anton-dot/meweb/commit/351f24846e39ab140fe6a8fffee2334dfc653d24). Номера фиксируют исходный порядок, ключи совпадают с `rUrl`.
 
-**Завершено 85 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
+**Завершено 90 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
 
 - На старте у 66 историй были модули, всего 490 глав. В исходных модулях не была задана фоновая музыка через `apath`. Для каждой проверить, нужна ли она сцене.
 - Для всех 72 карточек без модуля найдены сценарные заготовки. №80–100 входят в [подборку аниме и притч](anime-stories.md), №101–151 — в [сюжеты в разработке](story-ideas.md). В строках без модуля ключ открывает соответствующий фрагмент исходного замысла. Сверены ключ, название и уровень. Перед созданием сцен проверить актуальный текст и обещание в карточке.
@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая пятёрка — №99–103. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая пятёрка — №104–108. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -34,6 +34,7 @@
 | №84–88 | [Первичный аудит](story-reviews/15-initial.md) | [Чтение и проверка](story-reviews/15.md) |
 | №89–93 | [Первичный аудит](story-reviews/16-initial.md) | [Чтение и проверка](story-reviews/16.md) |
 | №94–98 | [Первичный аудит](story-reviews/17-initial.md) | [Чтение и проверка](story-reviews/17.md) |
+| №99–103 | [Первичный аудит](story-reviews/18-initial.md) | [Чтение и проверка](story-reviews/18.md) |
 
 ## Порядок работы
 
@@ -137,11 +138,11 @@
 | 17 | 96 | Джинну нужна подпись | B1+ | Вопросы с who и whose при получении посылки | [`g_jinni_needs_a_signature`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L151-L157) | [Проверено](story-reviews/17.md#g_jinni_needs_a_signature) |
 | 17 | 97 | Жемчужина для духа моря | B1+ | Догадки и выводы с might, must и can’t | [`g_pearl_for_baba_darya`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L159-L165) | [Проверено](story-reviews/17.md#g_pearl_for_baba_darya) |
 | 17 | 98 | А осла кто-нибудь спросил? | A2 | Простые вопросы с who и where | [`g_ask_the_donkey`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L167-L173) | [Проверено](story-reviews/17.md#g_ask_the_donkey) |
-| 18 | 99 | Последнее слово в Марракеше | B1+ | Смена местоимений в косвенной речи | [`g_last_word_in_marrakesh`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L175-L181) | Нет модуля |
-| 18 | 100 | Свадьба на два голоса | B2 | Тактичное уточнение смысла двусмысленных фраз | [`g_wedding_in_two_voices`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L183-L189) | Нет модуля |
-| 18 | 101 | Зачем художники пишут картины | B1+ | Направление движения и догадки по уликам | [`g_why_artists_paint`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L11-L21) | Нет модуля |
-| 18 | 102 | Привет, яйцо! | A0 | Приветствия и знакомство | [`g_hello_egg`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L25-L29) | Нет модуля |
-| 18 | 103 | Зелёное солнце | A0 | Основные цвета | [`g_green_sun`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L31-L35) | Нет модуля |
+| 18 | 99 | Последнее слово в Марракеше | B1+ | Смена местоимений в косвенной речи | [`g_last_word_in_marrakesh`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L175-L181) | [Проверено](story-reviews/18.md#g_last_word_in_marrakesh) |
+| 18 | 100 | Свадьба на два голоса | B2 | Тактичное уточнение смысла двусмысленных фраз | [`g_wedding_in_two_voices`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L183-L189) | [Проверено](story-reviews/18.md#g_wedding_in_two_voices) |
+| 18 | 101 | Зачем художники пишут картины | B1+ | Направление движения и догадки по уликам | [`g_why_artists_paint`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L11-L21) | [Проверено](story-reviews/18.md#g_why_artists_paint) |
+| 18 | 102 | Привет, яйцо! | A0 | Приветствия и знакомство | [`g_hello_egg`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L25-L29) | [Проверено](story-reviews/18.md#g_hello_egg) |
+| 18 | 103 | Зелёное солнце | A0 | Основные цвета | [`g_green_sun`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L31-L35) | [Проверено](story-reviews/18.md#g_green_sun) |
 | 19 | 104 | Десять сапожек | A0 | Счёт от одного до десяти | [`g_ten_boots`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L37-L41) | Нет модуля |
 | 19 | 105 | Дверь для Дот | A0 | Формы и размеры | [`g_door_for_dot`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L43-L47) | Нет модуля |
 | 19 | 106 | Чей хвост? | A0 | Члены семьи | [`g_whose_tail`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L49-L53) | Нет модуля |
