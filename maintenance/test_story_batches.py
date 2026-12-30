@@ -1009,6 +1009,39 @@ class StoryBatches(unittest.TestCase):
         self.assertIn('I meant it would be easy.', meaning)
         self.assertNotIn('A big piece, please.', meaning)
 
+    def test_report_the_mark_and_pause_for_the_announcement(self):
+        marks, = written_answers('g_fountain_whale', '05-scene')
+        self.assertIn('She said her whale has a yellow star on its tail.', marks)
+        self.assertIn('Lily told me her toy whale had a yellow star on his tail.', marks)
+        self.assertTrue(all('yellow star' in s and 'tail' in s and
+                            (' said ' in s or ' told me ' in s) for s in marks))
+        key = 'g_tour_by_ferry'
+        plan, = written_answers(key, '05-scene')
+        self.assertIn("Let's pause when the light comes on.", plan)
+        self.assertNotIn("Let's pause.", plan)
+        self.assertIn('below the speaker', dict(scenes(key))['05-scene']['items'][1]['name'])
+
+    def test_elephant_detour_and_predictions(self):
+        routes, = written_answers('g_elephant_path', '05-scene')
+        self.assertIn('They walk through here because the fence blocks their way to the pond.', routes)
+        self.assertTrue(all('through ' in s and 'because ' in s and 'fence ' in s for s in routes))
+        forecast, = written_answers('g_leonardos_apprentice', '05-scene')
+        self.assertIn("I think it'll land on the table.", forecast)
+        self.assertIn('It would land more gently.', forecast)
+        self.assertNotIn('It landed on the table.', forecast)
+
+    def test_screen_deadline_and_late_reveals(self):
+        requests, = written_answers('g_bed_by_window', '05-scene')
+        self.assertIn('Could you move the screen by six?', requests)
+        self.assertIn('Would you mind pulling the screen back before six?', requests)
+        self.assertTrue(all('screen' in s and (' by ' in s or ' before ' in s) for s in requests))
+        for key, line in [('g_fountain_whale', 5), ('g_elephant_path', 3),
+                          ('g_leonardos_apprentice', 3), ('g_bed_by_window', 3)]:
+            scene = dict(scenes(key))['06-scene']
+            self.assertFalse(scene['bg'].endswith('/06.webp'))
+            self.assertFalse(any(r.get('bg') for r in scene['items'][:line-1]))
+            self.assertTrue(scene['items'][line-1]['bg'].endswith('/06.webp'))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -2,7 +2,7 @@
 
 После [PR №43](https://github.com/anton-dot/meweb/pull/43) в очередь входят позиции 14–151 [каталога](../module/stories.json). Первая сверка выполнена на [351f248](https://github.com/anton-dot/meweb/commit/351f24846e39ab140fe6a8fffee2334dfc653d24). Номера фиксируют исходный порядок, ключи совпадают с `rUrl`.
 
-**Завершено 125 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
+**Завершено 130 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
 
 - На старте у 66 историй были модули, всего 490 глав. В исходных модулях не была задана фоновая музыка через `apath`. Для каждой проверить, нужна ли она сцене.
 - Для всех 72 карточек без модуля найдены сценарные заготовки. №80–100 входят в [подборку аниме и притч](anime-stories.md), №101–151 — в [сюжеты в разработке](story-ideas.md). В строках без модуля ключ открывает соответствующий фрагмент исходного замысла. Сверены ключ, название и уровень. Перед созданием сцен проверить актуальный текст и обещание в карточке.
@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая контрольная точка — [доработка №139–143](story-reviews/26-initial.md). Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая контрольная точка — аудит №144–148. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -42,6 +42,7 @@
 | №124–128 | [Первичный аудит](story-reviews/23-initial.md) | [Чтение и проверка](story-reviews/23.md) |
 | №129–133 | [Первичный аудит](story-reviews/24-initial.md) | [Чтение и проверка](story-reviews/24.md) |
 | №134–138 | [Первичный аудит](story-reviews/25-initial.md) | [Чтение и проверка](story-reviews/25.md) |
+| №139–143 | [Первичный аудит](story-reviews/26-initial.md) | [Чтение и проверка](story-reviews/26.md) |
 
 ## Порядок работы
 
@@ -185,11 +186,11 @@
 | 25 | 136 | Крути педали! | B1 | Разница между stop doing и stop to do | [`g_keep_pedaling`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L235-L239) | [Проверено](story-reviews/25.md#g_keep_pedaling) |
 | 25 | 137 | Лавка значков | B1 | Названия профессий с помощью суффиксов | [`g_magic_badges`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L241-L245) | [Проверено](story-reviews/25.md#g_magic_badges) |
 | 25 | 138 | Когда свиньи полетят | B1 | Прямой и переносный смысл идиом | [`g_when_pigs_fly`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L247-L251) | [Проверено](story-reviews/25.md#g_when_pigs_fly) |
-| 26 | 139 | Кит в фонтане | B1 | Местоимения в косвенной речи | [`g_fountain_whale`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L253-L257) | [Аудит](story-reviews/26-initial.md) |
-| 26 | 140 | Наши первые гастроли | B1 | Как предложить другой вариант и согласовать условия | [`g_tour_by_ferry`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L261-L265) | [Аудит](story-reviews/26-initial.md) |
-| 26 | 141 | Слоны срезают путь | B1 | Как описать маршрут и объяснить его выбор | [`g_elephant_path`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L267-L271) | [Аудит](story-reviews/26-initial.md) |
-| 26 | 142 | Ученик Леонардо | B1+ | Предположения о результате с what if и would | [`g_leonardos_apprentice`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L273-L277) | [Аудит](story-reviews/26-initial.md) |
-| 26 | 143 | Койка у окна | B1+ | Вежливые просьбы и уточнение сроков | [`g_bed_by_window`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L279-L283) | [Аудит](story-reviews/26-initial.md) |
+| 26 | 139 | Кит в фонтане | B1 | Местоимения в косвенной речи | [`g_fountain_whale`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L253-L257) | [Проверено](story-reviews/26.md#g_fountain_whale) |
+| 26 | 140 | Наши первые гастроли | B1 | Как предложить другой вариант и согласовать условия | [`g_tour_by_ferry`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L261-L265) | [Проверено](story-reviews/26.md#g_tour_by_ferry) |
+| 26 | 141 | Слоны срезают путь | B1 | Как описать маршрут и объяснить его выбор | [`g_elephant_path`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L267-L271) | [Проверено](story-reviews/26.md#g_elephant_path) |
+| 26 | 142 | Ученик Леонардо | B1+ | Предположения о результате с what if и would | [`g_leonardos_apprentice`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L273-L277) | [Проверено](story-reviews/26.md#g_leonardos_apprentice) |
+| 26 | 143 | Койка у окна | B1+ | Вежливые просьбы и уточнение сроков | [`g_bed_by_window`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L279-L283) | [Проверено](story-reviews/26.md#g_bed_by_window) |
 | 27 | 144 | Чернила на манжете | B1+ | Просьбы в письмах и в разговоре | [`g_ink_on_your_cuff`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L285-L289) | Нет модуля |
 | 27 | 145 | Такой улицы нет | B2 | Пересказ свидетельств очевидцев и слухов | [`g_postman_at_war`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L291-L295) | Нет модуля |
 | 27 | 146 | Письма из будущего воскресенья | B2 | Сожаления о прошлом с I wish и if only | [`g_letters_from_sunday`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L297-L301) | Нет модуля |
