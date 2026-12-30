@@ -2,7 +2,7 @@
 
 После [PR №43](https://github.com/anton-dot/meweb/pull/43) в очередь входят позиции 14–151 [каталога](../module/stories.json). Первая сверка выполнена на [351f248](https://github.com/anton-dot/meweb/commit/351f24846e39ab140fe6a8fffee2334dfc653d24). Номера фиксируют исходный порядок, ключи совпадают с `rUrl`.
 
-**Завершено 90 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
+**Завершено 95 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
 
 - На старте у 66 историй были модули, всего 490 глав. В исходных модулях не была задана фоновая музыка через `apath`. Для каждой проверить, нужна ли она сцене.
 - Для всех 72 карточек без модуля найдены сценарные заготовки. №80–100 входят в [подборку аниме и притч](anime-stories.md), №101–151 — в [сюжеты в разработке](story-ideas.md). В строках без модуля ключ открывает соответствующий фрагмент исходного замысла. Сверены ключ, название и уровень. Перед созданием сцен проверить актуальный текст и обещание в карточке.
@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая контрольная точка — [доработка №104–108](story-reviews/19-initial.md). Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая пятёрка — №109–113. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -35,6 +35,7 @@
 | №89–93 | [Первичный аудит](story-reviews/16-initial.md) | [Чтение и проверка](story-reviews/16.md) |
 | №94–98 | [Первичный аудит](story-reviews/17-initial.md) | [Чтение и проверка](story-reviews/17.md) |
 | №99–103 | [Первичный аудит](story-reviews/18-initial.md) | [Чтение и проверка](story-reviews/18.md) |
+| №104–108 | [Первичный аудит](story-reviews/19-initial.md) | [Чтение и проверка](story-reviews/19.md) |
 
 ## Порядок работы
 
@@ -143,11 +144,11 @@
 | 18 | 101 | Зачем художники пишут картины | B1+ | Направление движения и догадки по уликам | [`g_why_artists_paint`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L11-L21) | [Проверено](story-reviews/18.md#g_why_artists_paint) |
 | 18 | 102 | Привет, яйцо! | A0 | Приветствия и знакомство | [`g_hello_egg`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L25-L29) | [Проверено](story-reviews/18.md#g_hello_egg) |
 | 18 | 103 | Зелёное солнце | A0 | Основные цвета | [`g_green_sun`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L31-L35) | [Проверено](story-reviews/18.md#g_green_sun) |
-| 19 | 104 | Десять сапожек | A0 | Счёт от одного до десяти | [`g_ten_boots`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L37-L41) | [Аудит](story-reviews/19-initial.md) |
-| 19 | 105 | Дверь для Дот | A0 | Формы и размеры | [`g_door_for_dot`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L43-L47) | [Аудит](story-reviews/19-initial.md) |
-| 19 | 106 | Чей хвост? | A0 | Члены семьи | [`g_whose_tail`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L49-L53) | [Аудит](story-reviews/19-initial.md) |
-| 19 | 107 | Два носа! | A0 | Части лица | [`g_two_noses`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L55-L59) | [Аудит](story-reviews/19-initial.md) |
-| 19 | 108 | Обед для дракончика | A0 | Как сказать, какую еду любишь | [`g_dragon_lunch`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L61-L65) | [Аудит](story-reviews/19-initial.md) |
+| 19 | 104 | Десять сапожек | A0 | Счёт от одного до десяти | [`g_ten_boots`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L37-L41) | [Проверено](story-reviews/19.md#g_ten_boots) |
+| 19 | 105 | Дверь для Дот | A0 | Формы и размеры | [`g_door_for_dot`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L43-L47) | [Проверено](story-reviews/19.md#g_door_for_dot) |
+| 19 | 106 | Чей хвост? | A0 | Члены семьи | [`g_whose_tail`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L49-L53) | [Проверено](story-reviews/19.md#g_whose_tail) |
+| 19 | 107 | Два носа! | A0 | Части лица | [`g_two_noses`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L55-L59) | [Проверено](story-reviews/19.md#g_two_noses) |
+| 19 | 108 | Обед для дракончика | A0 | Как сказать, какую еду любишь | [`g_dragon_lunch`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L61-L65) | [Проверено](story-reviews/19.md#g_dragon_lunch) |
 | 20 | 109 | Ботинок мяукает | A0 | Предлоги места in, on, under | [`g_meowing_shoe`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L67-L71) | Нет модуля |
 | 20 | 110 | Две двери, один номер | A1 | Как спросить дорогу в школе | [`g_two_sevens`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L75-L79) | Нет модуля |
 | 20 | 111 | Майло и красный носок | A1 | Приметы пропавшего питомца и его маршрут | [`g_milos_sock`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L81-L85) | Нет модуля |
