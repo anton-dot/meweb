@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая пятёрка — №94–98. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая контрольная точка — [доработка №94–98](story-reviews/17-initial.md). Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -131,11 +131,11 @@
 | 16 | 91 | Место для одного имени | B2 | Страдательный залог и вежливое несогласие | [`g_room_for_one_name`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L103-L109) | [Проверено](story-reviews/16.md#g_room_for_one_name) |
 | 16 | 92 | Фонарики для Луны | A2+ | Цвета и расположение предметов | [`g_lanterns_for_the_moon`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L115-L121) | [Проверено](story-reviews/16.md#g_lanterns_for_the_moon) |
 | 16 | 93 | Карп, который повернул назад | B1 | Описание запахов и состояния еды | [`g_carp_that_turned_back`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L123-L129) | [Проверено](story-reviews/16.md#g_carp_that_turned_back) |
-| 17 | 94 | Птица, которая платила слишком много | B1 | Количество с too much и enough | [`g_bird_that_paid_too_much`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L131-L137) | Нет модуля |
-| 17 | 95 | Первая посадка птицы Рух | B1 | Как давать пошаговые указания | [`g_rocs_first_landing`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L143-L149) | Нет модуля |
-| 17 | 96 | Джинну нужна подпись | B1+ | Вопросы с who и whose при получении посылки | [`g_jinni_needs_a_signature`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L151-L157) | Нет модуля |
-| 17 | 97 | Жемчужина для духа моря | B1+ | Догадки и выводы с might, must и can’t | [`g_pearl_for_baba_darya`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L159-L165) | Нет модуля |
-| 17 | 98 | А осла кто-нибудь спросил? | A2 | Простые вопросы с who и where | [`g_ask_the_donkey`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L167-L173) | Нет модуля |
+| 17 | 94 | Птица, которая платила слишком много | B1 | Количество с too much и enough | [`g_bird_that_paid_too_much`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L131-L137) | [Аудит](story-reviews/17-initial.md) |
+| 17 | 95 | Первая посадка птицы Рух | B1 | Как давать пошаговые указания | [`g_rocs_first_landing`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L143-L149) | [Аудит](story-reviews/17-initial.md) |
+| 17 | 96 | Джинну нужна подпись | B1+ | Вопросы с who и whose при получении посылки | [`g_jinni_needs_a_signature`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L151-L157) | [Аудит](story-reviews/17-initial.md) |
+| 17 | 97 | Жемчужина для духа моря | B1+ | Догадки и выводы с might, must и can’t | [`g_pearl_for_baba_darya`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L159-L165) | [Аудит](story-reviews/17-initial.md) |
+| 17 | 98 | А осла кто-нибудь спросил? | A2 | Простые вопросы с who и where | [`g_ask_the_donkey`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L167-L173) | [Аудит](story-reviews/17-initial.md) |
 | 18 | 99 | Последнее слово в Марракеше | B1+ | Смена местоимений в косвенной речи | [`g_last_word_in_marrakesh`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L175-L181) | Нет модуля |
 | 18 | 100 | Свадьба на два голоса | B2 | Тактичное уточнение смысла двусмысленных фраз | [`g_wedding_in_two_voices`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L183-L189) | Нет модуля |
 | 18 | 101 | Зачем художники пишут картины | B1+ | Направление движения и догадки по уликам | [`g_why_artists_paint`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L11-L21) | Нет модуля |
