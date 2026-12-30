@@ -2,7 +2,7 @@
 
 После [PR №43](https://github.com/anton-dot/meweb/pull/43) в очередь входят позиции 14–151 [каталога](../module/stories.json). Первая сверка выполнена на [351f248](https://github.com/anton-dot/meweb/commit/351f24846e39ab140fe6a8fffee2334dfc653d24). Номера фиксируют исходный порядок, ключи совпадают с `rUrl`.
 
-**Завершено 115 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
+**Завершено 120 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
 
 - На старте у 66 историй были модули, всего 490 глав. В исходных модулях не была задана фоновая музыка через `apath`. Для каждой проверить, нужна ли она сцене.
 - Для всех 72 карточек без модуля найдены сценарные заготовки. №80–100 входят в [подборку аниме и притч](anime-stories.md), №101–151 — в [сюжеты в разработке](story-ideas.md). В строках без модуля ключ открывает соответствующий фрагмент исходного замысла. Сверены ключ, название и уровень. Перед созданием сцен проверить актуальный текст и обещание в карточке.
@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая контрольная точка — [доработка №129–133](story-reviews/24-initial.md). Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая контрольная точка — аудит №134–138. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -40,6 +40,7 @@
 | №114–118 | [Первичный аудит](story-reviews/21-initial.md) | [Чтение и проверка](story-reviews/21.md) |
 | №119–123 | [Первичный аудит](story-reviews/22-initial.md) | [Чтение и проверка](story-reviews/22.md) |
 | №124–128 | [Первичный аудит](story-reviews/23-initial.md) | [Чтение и проверка](story-reviews/23.md) |
+| №129–133 | [Первичный аудит](story-reviews/24-initial.md) | [Чтение и проверка](story-reviews/24.md) |
 
 ## Порядок работы
 
@@ -173,11 +174,11 @@
 | 23 | 126 | Уже переезжаем? | A2 | Уточнение дат по телефону | [`g_moving_day`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L173-L177) | [Проверено](story-reviews/23.md#g_moving_day) |
 | 23 | 127 | Пена в прихожей | A2 | Бытовая техника и Past Simple | [`g_bubbles_in_the_hall`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L179-L183) | [Проверено](story-reviews/23.md#g_bubbles_in_the_hall) |
 | 23 | 128 | Стрижка для Перца | A2 | Запись на приём и перенос визита | [`g_pepper_haircut`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L185-L189) | [Проверено](story-reviews/23.md#g_pepper_haircut) |
-| 24 | 129 | Ответить всем | A2 | Адресаты писем и вежливые уточнения | [`g_reply_all`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L191-L195) | [Аудит](story-reviews/24-initial.md) |
-| 24 | 130 | Говорящая сумка | A2 | Описание потерянных вещей и уточняющие вопросы | [`g_talking_bag`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L197-L201) | [Аудит](story-reviews/24-initial.md) |
-| 24 | 131 | Пикник на воде | A2 | Распознавание gonna и wanna на слух | [`g_floating_picnic`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L203-L207) | [Аудит](story-reviews/24-initial.md) |
-| 24 | 132 | Корона для лягушки | A2+ | Выбор между артиклями a и the | [`g_frog_crown`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L211-L215) | [Аудит](story-reviews/24-initial.md) |
-| 24 | 133 | Алиби сороки | A2+ | Неправильные глаголы в Past Simple и вопросы с did | [`g_magpie_alibi`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L217-L221) | [Аудит](story-reviews/24-initial.md) |
+| 24 | 129 | Ответить всем | A2 | Адресаты писем и вежливые уточнения | [`g_reply_all`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L191-L195) | [Проверено](story-reviews/24.md#g_reply_all) |
+| 24 | 130 | Говорящая сумка | A2 | Описание потерянных вещей и уточняющие вопросы | [`g_talking_bag`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L197-L201) | [Проверено](story-reviews/24.md#g_talking_bag) |
+| 24 | 131 | Пикник на воде | A2 | Распознавание gonna и wanna на слух | [`g_floating_picnic`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L203-L207) | [Проверено](story-reviews/24.md#g_floating_picnic) |
+| 24 | 132 | Корона для лягушки | A2+ | Выбор между артиклями a и the | [`g_frog_crown`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L211-L215) | [Проверено](story-reviews/24.md#g_frog_crown) |
+| 24 | 133 | Алиби сороки | A2+ | Неправильные глаголы в Past Simple и вопросы с did | [`g_magpie_alibi`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L217-L221) | [Проверено](story-reviews/24.md#g_magpie_alibi) |
 | 25 | 134 | Рынок на пять минут | A2+ | Предлоги времени in, on и at | [`g_five_minute_market`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L223-L227) | Нет модуля |
 | 25 | 135 | Один блин для великана | A2+ | Исчисляемые и неисчисляемые существительные | [`g_giant_pancake`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L229-L233) | Нет модуля |
 | 25 | 136 | Крути педали! | B1 | Разница между stop doing и stop to do | [`g_keep_pedaling`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L235-L239) | Нет модуля |

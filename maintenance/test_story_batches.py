@@ -940,6 +940,43 @@ class StoryBatches(unittest.TestCase):
         self.assertIn('Could you give Pepper a haircut before noon?', requests)
         self.assertFalse(any('at three' in s or 'at 3' in s for s in requests))
 
+    def test_mail_recipients_and_lost_property(self):
+        key = 'g_reply_all'
+        chapters = dict(scenes(key))
+        targets = [a['name'] for i in ['03-scene', '05-scene'] for r in chapters[i]['items']
+                   if r['dialogType'] == 'Normal' for a in r['actions'] if a['isCorrect']]
+        self.assertEqual(targets, ["I'll reply to everyone.", "I'll email Leo and Ruby."])
+        self.assertIn("Could you bring the projector?", written_answers(key, '05-scene')[0])
+        asks, = written_answers('g_talking_bag', '05-scene')
+        self.assertTrue({"What's inside?", 'What did you have in your bag?'} <= asks)
+        self.assertFalse(any('parrot' in x.lower() for x in asks))
+
+    def test_club_picnic_gear_is_hidden_until_size_is_known(self):
+        key = 'g_floating_picnic'
+        chapters = dict(scenes(key))
+        message = chapters['03-scene']['items'][4]
+        self.assertEqual((message['story']['listen'], message['replyActor']), ('call', 'Kim'))
+        self.assertIn('gonna', message['name'])
+        self.assertIn('wanna', message['name'])
+        counter = chapters['05-scene']
+        self.assertTrue(counter['bg'].endswith('/04.webp'))
+        self.assertEqual(counter['items'][1]['actions'][0]['name'], 'A small, please.')
+        self.assertTrue(counter['items'][3]['bg'].endswith('/05.webp'))
+        gear, = written_answers(key, '05-scene')
+        self.assertTrue(all(re.search('four|4', s) for s in gear))
+        self.assertIn("I'll bring four life jackets to the dock.", gear)
+
+    def test_frog_prop_and_a_question_for_the_finder(self):
+        key = 'g_frog_crown'
+        request = next(r for r in dict(scenes(key))['04-scene']['items'] if r['actions'])
+        self.assertEqual(' '.join(request['story']['words']), 'Please give Flora a paper crown.')
+        crown, = written_answers(key, '05-scene')
+        self.assertTrue(all('the crown with the red' in s.lower() for s in crown))
+        self.assertIn('Return the crown with the red stone.', crown)
+        places, = written_answers('g_magpie_alibi', '05-scene')
+        self.assertTrue({'Where did you find it?', 'Where did you find the ring?'} <= places)
+        self.assertFalse(any('did you found' in s for s in places))
+
 
 if __name__ == "__main__":
     unittest.main()
