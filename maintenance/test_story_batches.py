@@ -521,6 +521,84 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("Let's wait until the sun reaches the wall.", time)
         self.assertTrue(all("until the sun" in s and "wall" in s for s in time))
 
+    def test_new_story_resume_addresses_and_unassisted_prompts(self):
+        cards = {c["rUrl"]: c for group in audit.read("module/stories.json")["cats"]
+                 for c in group["activities"]}
+        directories = set()
+        for key in STORIES:
+            module = audit.read(f"module/{key}.json")
+            directory = module["dpath"]
+            if not re.fullmatch("s[0-9]+", directory) or int(directory[1:]) < 49:
+                continue
+            with self.subTest(story=key):
+                self.assertNotIn(directory, directories)
+                directories.add(directory)
+                routes = list(scenes(key))
+                self.assertEqual(len(dict(routes)), len(routes))
+                self.assertEqual(module["startMap"]["name"], directory)
+                self.assertEqual(module["translates"], cards[key]["translates"])
+                for j, (route, scene) in enumerate(routes):
+                    point = module["startMap"]["points"][j]
+                    self.assertEqual(int(point["name"]), j)
+                    self.assertIn("resume", scene["requiredStoryFeatures"])
+                    self.assertEqual(scene["translations"], point["translates"])
+                    self.assertEqual(scene["translations"], module["storyChapters"][j]["translates"])
+                    labels = [i["story"]["id"] for i in scene["items"] if i.get("story", {}).get("id")]
+                    self.assertEqual(len(set(labels)), len(labels))
+                    for item in scene["items"]:
+                        if item["dialogType"] == "Write":
+                            self.assertNotRegex(item["name"], r"\bUse (the words |\w+ and )")
+                            self.assertNotIn("words", item["story"])
+                            self.assertFalse(item["story"]["mistakes"]["penalty"])
+
+    def test_shared_border_and_silent_wake_up(self):
+        key = "g_a_strip_of_indigo"
+        layouts, = written_answers(key, "04-scene")
+        self.assertIn("Could we lay all three pieces side by side?", layouts)
+        self.assertIn("Can we put all three panels in a row?", layouts)
+        owners, = written_answers(key, "05-scene")
+        self.assertIn("It belongs to all three families.", owners)
+        self.assertTrue(all("three" in answer for answer in layouts | owners))
+        key = "g_a_bell_for_one"
+        answers, = written_answers(key, "04-scene")
+        self.assertIn("Tie the string to his wrist so that he can feel it.", answers)
+        self.assertIn("Loop it around his wrist so he can feel a tug.", answers)
+        self.assertTrue(all("feel" in a and "wrist" in a for a in answers))
+        effects = [line["story"]["audio"]["effect"] for _, scene in scenes(key)
+                   for line in scene["items"] if line.get("story", {}).get("audio", {}).get("effect")]
+        self.assertEqual(effects, ["large.mp3", "tiny.mp3", "taps.mp3"])
+        dawn = dict(scenes(key))["06-scene"]
+        self.assertTrue(dawn["bg"].endswith("05.webp"))
+        self.assertTrue(dawn["items"][3]["bg"].endswith("06.webp"))
+
+    def test_workshop_registration_and_new_customer(self):
+        key = "g_room_for_one_name"
+        request, = written_answers(key, "04-scene")
+        self.assertIn("Could we register as a workshop?", request)
+        self.assertIn("May we enter under our business name?", request)
+        mark, = written_answers(key, "06-scene")
+        self.assertIn("The third mark was left by the cat.", mark)
+        self.assertIn("The cat signed it.", mark)
+        self.assertTrue(all("cat" in reply for reply in mark))
+
+    def test_door_landmark_and_crispy_bottom(self):
+        key = "g_lanterns_for_the_moon"
+        cord, = written_answers(key, "05-scene")
+        self.assertIn("The yellow one, just above the door!", cord)
+        self.assertIn("It's the yellow string over the door!", cord)
+        self.assertTrue(all("yellow" in s and "door" in s and "blue" not in s for s in cord))
+        landing = dict(scenes(key))["05-scene"]["items"]
+        when, = [i for i, line in enumerate(landing) if line["dialogType"] == "Write"]
+        self.assertEqual(landing[when + 2]["story"]["audio"]["effect"], "landing.mp3")
+        key = "g_carp_that_turned_back"
+        dinner, = written_answers(key, "04-scene")
+        self.assertIn("No, just the bottom. Grandpa likes it crispy.", dinner)
+        self.assertIn("Only the rice at the bottom. My grandpa likes it crunchy.", dinner)
+        self.assertTrue(all("bottom" in s and "grandpa" in s.lower() for s in dinner))
+        meal = dict(scenes(key))["05-scene"]["items"]
+        self.assertEqual(meal[1]["story"]["audio"]["effect"], "crisp.mp3")
+        self.assertIn("Crunch", meal[1]["name"])
+
 
 if __name__ == "__main__":
     unittest.main()
