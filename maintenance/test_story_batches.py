@@ -1128,6 +1128,28 @@ class StoryBatches(unittest.TestCase):
         self.assertIn('How about we check both heights together?', offers)
         self.assertNotIn('Give me the stool.', offers)
 
+    def test_guided_replies_before_the_first_independent_attempt(self):
+        for key, chapter, actor, phrase in [
+            ('g_modal_kingdom', '03-scene', 'Sir Arthur',
+             'The new law says I must challenge every dragon.'),
+            ('g_great_escape', '04-scene', 'Ruby',
+             'This belt is holding the door shut.'),
+        ]:
+            chapters = dict(scenes(key))
+            lines = chapters[chapter]['items']
+            task, = [line for line in lines if 'words' in line.get('story', {})]
+            script = task['story']
+            self.assertEqual(task['replyActor'], actor)
+            self.assertEqual(' '.join(script['words']), phrase)
+            self.assertEqual([a['name'] for a in task['actions']], [phrase])
+            self.assertNotIn(phrase, script['mistakes']['hint'])
+            self.assertEqual(script['onMiss'], lines[lines.index(task) + 1]['story']['id'])
+            self.assertTrue(any(line['actions'] for name, scene in chapters.items()
+                                if name < chapter for line in scene['items']))
+            first = next(name for name, scene in chapters.items()
+                         if any(line['dialogType'] == 'Write' for line in scene['items']))
+            self.assertLess(chapter, first)
+
 
 if __name__ == "__main__":
     unittest.main()
