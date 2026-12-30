@@ -2,6 +2,8 @@
 
 №6 · A2 · [Карта](../../module/g_oz_a2.json) · [Первая редакция](oz.md) · [Тесты](../../maintenance/test_oz_network.py)
 
+Следующая редакция описана в [проверке вопросов с did и инструкций с if](oz-questions.md). Числа ниже относятся к версии до этой доработки.
+
 База [meweb 9679313](https://github.com/anton-dot/meweb/commit/967931320a371dba9caf3de2eb991ea199f2ac94). Формат сцен сопоставлен с [menglish 7e7ad02](https://github.com/anton-dot/menglish/tree/7e7ad020588802f8ec2eb613cce51c6117149263/WEB_FL/menglish). Проверены сценарий и данные. Прогон на устройстве и замер с учениками не проводились.
 
 ## Что мешало первому прохождению

@@ -17,6 +17,35 @@ def script(item):
     return item.get("story", {})
 
 
+def miss_targets(row):
+    # ME Story 5 supports a fallback, a map by first bad tile and
+    # individual answers that route a known mistake to a specific line.
+    miss = script(row).get("onMiss")
+    targets = set()
+    if isinstance(miss, dict):
+        targets.update(miss.values())
+    elif miss:
+        targets.add(miss)
+    targets.update(script(a)["onMiss"] for a in row["actions"] if "onMiss" in script(a))
+    return targets
+
+
+def tile_reply(row, selection):
+    """Resolve a builder mistake in the same priority order as StoryPlay."""
+    miss = script(row)["onMiss"]
+    if isinstance(miss, str):
+        return miss
+    text = " ".join(selection)
+    if text in miss:
+        return miss[text]
+    solutions = [a["name"].lower() + " " for a in row["actions"] if a["isCorrect"]]
+    for i, tile in enumerate(selection, 1):
+        prefix = " ".join(selection[:i]).lower() + " "
+        if not any(answer.startswith(prefix) for answer in solutions):
+            return miss.get(tile, miss["*"])
+    return miss["*"]
+
+
 class OzNetwork(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -156,7 +185,8 @@ class OzNetwork(unittest.TestCase):
             lines = scene["items"]
             labels = {script(x)["id"]: i for i, x in enumerate(lines) if "id" in script(x)}
             self.assertEqual(len(labels), sum("id" in script(x) for x in lines))
-            replies = {script(x)["onMiss"] for x in lines if "onMiss" in script(x)}
+            replies = set().union(*(miss_targets(x) for x in lines))
+            self.assertEqual(replies, {label for label in labels if label.startswith("retry")})
             i, visits = 0, set()
             while i < len(lines):
                 self.assertNotIn(i, visits)
@@ -180,15 +210,19 @@ class OzNetwork(unittest.TestCase):
                 target = s.get("next")
                 options = row["actions"]
                 if retry and "onMiss" in s:
-                    response = lines[labels[s["onMiss"]]]
-                    self.assertFalse(response["actions"])
-                    self.assertEqual(set(script(response)), {"id"})
+                    responses = [lines[labels[label]] for label in miss_targets(row)]
+                    self.assertTrue(responses)
+                    for response in responses:
+                        self.assertFalse(response["actions"])
+                        self.assertEqual(set(script(response)), {"id"})
+                        self.assertEqual(response["dialogType"], "Normal")
                     self.assertEqual(s["mistakes"]["limit"], 0)
                     self.assertFalse(s["mistakes"]["penalty"])
                     self.assertEqual(s["mistakes"]["hintAfter"], 2)
                     hint = s["mistakes"]["hint"]
                     self.assertIn(hint, self.module["storyTranslations"])
-                    self.assertNotIn(response["name"], hint)
+                    for response in responses:
+                        self.assertNotIn(response["name"], hint)
                 if "puzzle" in s or "search" in s:
                     self.assertEqual(options, [])
                     self.assertIn("onMiss", s)
@@ -229,7 +263,12 @@ class OzNetwork(unittest.TestCase):
                     if kind == "read":
                         self.assertTrue(any(not a["isCorrect"] and not a["score"] for a in options))
                     if kind == "tiles":
-                        self.assertEqual(" ".join(s["words"]), correct[0]["name"])
+                        pool = list(s["words"])
+                        if isinstance(s["onMiss"], dict):
+                            self.assertIn("*", s["onMiss"])
+                            for tile in s["onMiss"].keys() - {"*"}:
+                                pool.remove(tile)
+                        self.assertEqual(" ".join(pool), correct[0]["name"])
                     if kind not in ("write", "talk"):
                         self.assertEqual(s["results"]["words"][0]["name"], correct[0]["name"])
                     if kind == "talk" and (skip_gate if part == (9, 2) else skip_mia):
@@ -260,10 +299,12 @@ class OzNetwork(unittest.TestCase):
             self.assertEqual(route, self.play(contact, message, retry=True, resume=True, **choices))
             trail, journal, tasks = route
             self.assertEqual(tasks, Counter(
-                read=10, tiles=5, write=5 + 2 * practice, personal=3, tap=1,
+                read=10, tiles=6, write=6 + 2 * practice, personal=3, tap=1,
                 letter=2, search=1, partner=1,
                 talk=int(not skip_gate) + int(practice and not skip_mia)))
-            self.assertEqual(len(journal), 13)
+            self.assertEqual(len(journal), 16)
+            self.assertIn(((7, 8), "Ask the Bug where he dropped the missing piece."), trail)
+            self.assertIn(((7, 9), "It fell into the Null Zone. Take the stairs."), trail)
             if interrupt:
                 self.assertEqual(trail.count(((8, 4), "I found Mia!")), 2 if contact == "mic" else 0)
                 self.assertEqual(trail.count(((8, 4), "Tap, tap. Eli kept his promise.")),
@@ -298,6 +339,7 @@ class OzNetwork(unittest.TestCase):
         samples = {
             (4, 3): ("What did you see in the mirror?", "What did you saw in the mirror?"),
             (6, 5): ("Did you hear a break between the taps?", "Did you heard a pause?"),
+            (7, 8): ("Where did you drop it?", "Where did you dropped it?"),
             (9, 2): ("When we get an answer from outside.", "When someone answers inside."),
             (9, 5): ("Let go if the light turns blue.", "If the light turns pink, let go."),
             (10, 2): ("Did you change the first rule?", "Did you changed the first rule?"),
@@ -314,7 +356,16 @@ class OzNetwork(unittest.TestCase):
                         self.assertEqual(item["meta"], "sentenceCheck")
                     self.assertNotIn("results", script(item))
                     answers = {key(a["name"]): a for a in item["actions"] if a["isCorrect"]}
-                    self.assertEqual(len(answers), len(item["actions"]))
+                    keys = [key(a["name"]) for a in item["actions"]]
+                    self.assertEqual(len(set(keys)), len(keys))
+                    if item["dialogType"] == "Talk":
+                        self.assertEqual(len({k.replace(" ", "") for k in keys}), len(keys))
+                    for a in item["actions"]:
+                        if a["isCorrect"]:
+                            continue
+                        self.assertEqual(a["score"], 0)
+                        self.assertEqual(set(script(a)), {"onMiss"})
+                        self.assertNotIn(key(a["name"]), answers)
                     good, bad = next(school) if part == (10, 6) else samples[part]
                     self.assertIn(key(good), answers)
                     self.assertNotIn(key(bad), answers)
@@ -332,6 +383,11 @@ class OzNetwork(unittest.TestCase):
                                                       or good.startswith("Call me")):
                             expected = [condition]
                         self.assertEqual(result.get("grammar", []), expected, text)
+                    if part == (7, 8):
+                        self.assertIn("where'd you drop it", answers)
+                        self.assertIn("where did you lose it", answers)
+                        for phrase in ("where is it", "could you tell me where you dropped it"):
+                            self.assertNotIn("grammar", script(answers[phrase])["results"])
                     if part == (9, 2):
                         self.assertEqual({script(a)["next"] for a in answers.values()}, {"heardRule"})
                     if part == (9, 5):
@@ -347,6 +403,80 @@ class OzNetwork(unittest.TestCase):
                     if good.startswith("Call me"):
                         self.assertIn("when you find it call me", answers)
                 prior.update(key(x["name"]) for x in [item, *item["actions"]])
+
+    def test_learn_before_writing(self):
+        route, journal, _ = self.play("box", "seat", practice=True)
+        prompts = [text for _, text in route]
+        for part, sample in [((2, 4), "Did she take her headset off?"),
+                             ((2, 5), "Where did she go?"),
+                             ((3, 9), "Did you see his face?"),
+                             ((5, 2), "What did you lose?")]:
+            row, = (r for r in self.scenes[part]["items"] if r["actions"])
+            self.assertEqual(row["replyActor"], "Lexi")
+            self.assertIn(sample, [a["name"] for a in row["actions"] if a["isCorrect"]])
+        self.assertLess(prompts.index("Did you see Mia before I put on my headset?"),
+                        prompts.index("Ask Tyne if he saw the lion's face. Leave one word out."))
+        self.assertIn("Did she go home?", journal["ozWhereDid"])
+        self.assertIn("Where did she go?", journal["ozWhereDid"])
+        self.assertIn("Why did you turn Buzz off?", journal["ozWhyDid"])
+        self.assertIn("Wait if the light is red.", journal["ozIf"])
+        seen = set()
+        for scene in self.scenes.values():
+            for row in scene["items"]:
+                if script(row).get("id", "").startswith("retry"):
+                    continue
+                if row.get("meta") == "sentenceCheck":
+                    for answer in row["actions"]:
+                        if answer["isCorrect"]:
+                            self.assertNotIn(key(answer["name"]), seen)
+                if "journal" in script(row):
+                    note = script(row)["journal"]
+                    for line in note["text"].splitlines():
+                        seen.update(key(x) for x in line.split(" — "))
+                seen.add(key(row["name"]))
+                if row["dialogType"] == "Normal":
+                    seen.update(key(a["name"]) for a in row["actions"])
+
+    def test_first_wrong_tile_gets_help(self):
+        for part, wrong, label in [((3, 7), "the red button.", "retryRedButton"),
+                                   ((3, 9), "saw", "retrySaw"),
+                                   ((5, 2), "lost?", "retryLost")]:
+            row, = (r for r in self.scenes[part]["items"] if r["actions"])
+            pool = script(row)["words"]
+            self.assertIn("Leave one", row["name"])
+            self.assertEqual(tile_reply(row, [pool[0], wrong]), label)
+            self.assertEqual(tile_reply(row, [pool[1]]), script(row)["onMiss"]["*"])
+            # The player may submit a proper subset. The unused tile is never required.
+            solutions = [a["name"] for a in row["actions"] if a["isCorrect"]]
+            possible = [seq for n in range(1, len(pool) + 1)
+                        for seq in itertools.permutations(pool, n) if " ".join(seq) in solutions]
+            self.assertEqual(len(possible), 1)
+            self.assertEqual(Counter(pool) - Counter(possible[0]), Counter([wrong]))
+
+    def test_targeted_errors_do_not_advance(self):
+        examples = [
+            ((4, 3), "What did you saw in the mirror?", "retryMirrorSee", "see"),
+            ((4, 3), "What you saw?", "retryMirrorOrder", "did"),
+            ((6, 5), "Did you heard a pause?", "retryPauseHear", "hear"),
+            ((7, 8), "Where did you dropped it?", "retryPieceDrop", "drop"),
+            ((9, 5), "If the light will turn blue, let go.", "retryBlueIf", "will"),
+            ((10, 2), "Did you changed the first rule?", "retryRuleChange", "change"),
+            ((10, 3), "If you will hear one tap, turn it blue.", "retryTapIf", "will"),
+            ((10, 6), "Where did you left it?", "retryHeadsetLeave", "leave"),
+            ((10, 6), "Did you saw it yesterday?", "retryPianoSee", "see"),
+            ((10, 6), "Did you see it?", "retryPianoDay", "yesterday"),
+            ((10, 6), "If you will find it, call me.", "retryFindIf", "will"),
+        ]
+        for part, answer, target, term in examples:
+            lines = self.scenes[part]["items"]
+            row, = (r for r in lines if any(key(a["name"]) == key(answer) for a in r["actions"]))
+            match, = (a for a in row["actions"] if key(a["name"]) == key(answer.upper().rstrip("?.!")))
+            self.assertFalse(match["isCorrect"])
+            self.assertEqual(script(match), {"onMiss": target})
+            self.assertNotEqual(script(row)["onMiss"], target)
+            response, = (r for r in lines if script(r).get("id") == target)
+            for lang in response["translates"]:
+                self.assertIn(term, lang["name"].lower(), (part, target, lang["lang"]))
 
     def test_clues_and_actions(self):
         def at(part, field):
