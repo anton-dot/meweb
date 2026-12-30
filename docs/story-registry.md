@@ -2,7 +2,7 @@
 
 После [PR №43](https://github.com/anton-dot/meweb/pull/43) в очередь входят позиции 14–151 [каталога](../module/stories.json). Первая сверка выполнена на [351f248](https://github.com/anton-dot/meweb/commit/351f24846e39ab140fe6a8fffee2334dfc653d24). Номера фиксируют исходный порядок, ключи совпадают с `rUrl`.
 
-**Завершено 130 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
+**Завершено 135 из 138 историй.** Всего 28 партий, в последней три истории. Статус в реестре описывает ход работы. Доступность в приложении задаётся отдельно.
 
 - На старте у 66 историй были модули, всего 490 глав. В исходных модулях не была задана фоновая музыка через `apath`. Для каждой проверить, нужна ли она сцене.
 - Для всех 72 карточек без модуля найдены сценарные заготовки. №80–100 входят в [подборку аниме и притч](anime-stories.md), №101–151 — в [сюжеты в разработке](story-ideas.md). В строках без модуля ключ открывает соответствующий фрагмент исходного замысла. Сверены ключ, название и уровень. Перед созданием сцен проверить актуальный текст и обещание в карточке.
@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая контрольная точка — аудит №144–148. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая контрольная точка — аудит №149–151. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -43,6 +43,7 @@
 | №129–133 | [Первичный аудит](story-reviews/24-initial.md) | [Чтение и проверка](story-reviews/24.md) |
 | №134–138 | [Первичный аудит](story-reviews/25-initial.md) | [Чтение и проверка](story-reviews/25.md) |
 | №139–143 | [Первичный аудит](story-reviews/26-initial.md) | [Чтение и проверка](story-reviews/26.md) |
+| №144–148 | [Первичный аудит](story-reviews/27-initial.md) | [Чтение и проверка](story-reviews/27.md) |
 
 ## Порядок работы
 
@@ -191,11 +192,11 @@
 | 26 | 141 | Слоны срезают путь | B1 | Как описать маршрут и объяснить его выбор | [`g_elephant_path`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L267-L271) | [Проверено](story-reviews/26.md#g_elephant_path) |
 | 26 | 142 | Ученик Леонардо | B1+ | Предположения о результате с what if и would | [`g_leonardos_apprentice`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L273-L277) | [Проверено](story-reviews/26.md#g_leonardos_apprentice) |
 | 26 | 143 | Койка у окна | B1+ | Вежливые просьбы и уточнение сроков | [`g_bed_by_window`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L279-L283) | [Проверено](story-reviews/26.md#g_bed_by_window) |
-| 27 | 144 | Чернила на манжете | B1+ | Просьбы в письмах и в разговоре | [`g_ink_on_your_cuff`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L285-L289) | Нет модуля |
-| 27 | 145 | Такой улицы нет | B2 | Пересказ свидетельств очевидцев и слухов | [`g_postman_at_war`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L291-L295) | Нет модуля |
-| 27 | 146 | Письма из будущего воскресенья | B2 | Сожаления о прошлом с I wish и if only | [`g_letters_from_sunday`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L297-L301) | Нет модуля |
-| 27 | 147 | Забывать запрещено | C1 | Как пассивный залог скрывает исполнителя действия | [`g_right_to_forget`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L305-L309) | Нет модуля |
-| 27 | 148 | Пока не растает лёд | C1 | Переговоры об условиях и уточнение двусмысленных формулировок | [`g_waiting_for_ice`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L311-L315) | Нет модуля |
+| 27 | 144 | Чернила на манжете | B1+ | Просьбы в письмах и в разговоре | [`g_ink_on_your_cuff`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L285-L289) | [Проверено](story-reviews/27.md#g_ink_on_your_cuff) |
+| 27 | 145 | Такой улицы нет | B2 | Пересказ свидетельств очевидцев и слухов | [`g_postman_at_war`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L291-L295) | [Проверено](story-reviews/27.md#g_postman_at_war) |
+| 27 | 146 | Письма из будущего воскресенья | B2 | Сожаления о прошлом с I wish и if only | [`g_letters_from_sunday`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L297-L301) | [Проверено](story-reviews/27.md#g_letters_from_sunday) |
+| 27 | 147 | Забывать запрещено | C1 | Как пассивный залог скрывает исполнителя действия | [`g_right_to_forget`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L305-L309) | [Проверено](story-reviews/27.md#g_right_to_forget) |
+| 27 | 148 | Пока не растает лёд | C1 | Переговоры об условиях и уточнение двусмысленных формулировок | [`g_waiting_for_ice`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L311-L315) | [Проверено](story-reviews/27.md#g_waiting_for_ice) |
 | 28 | 149 | Мэр перерезает ленту | C1 | Смысл политических обещаний и уклончивых ответов | [`g_mayors_ribbon`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L317-L321) | Нет модуля |
 | 28 | 150 | Не для печати | C1 | Как уточнить у собеседника, что можно публиковать | [`g_off_the_record`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L323-L327) | Нет модуля |
 | 28 | 151 | Место для двух пианино | C1 | Подтекст и интонация вежливых предложений | [`g_room_for_two_pianos`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L329-L333) | Нет модуля |
