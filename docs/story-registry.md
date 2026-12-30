@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая пятёрка — №114–118. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая контрольная точка — [доработка №114–118](story-reviews/21-initial.md). Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -155,11 +155,11 @@
 | 20 | 111 | Майло и красный носок | A1 | Приметы пропавшего питомца и его маршрут | [`g_milos_sock`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L81-L85) | [Проверено](story-reviews/20.md#g_milos_sock) |
 | 20 | 112 | Дедушкин пляж | A1 | Предметы быта и простые просьбы | [`g_grandpas_beach`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L87-L91) | [Проверено](story-reviews/20.md#g_grandpas_beach) |
 | 20 | 113 | Спасите! Люди! | A1 | Как рассказать о страхах и успокоить собеседника | [`g_scared_of_people`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L93-L97) | [Проверено](story-reviews/20.md#g_scared_of_people) |
-| 21 | 114 | Тринадцать или тридцать? | A1 | Различение thirteen и thirty на слух | [`g_candle_mixup`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L99-L103) | Нет модуля |
-| 21 | 115 | Катер в 8:15 | A1 | Время отправления и объяснение маршрута | [`g_boat_tickets`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L105-L109) | Нет модуля |
-| 21 | 116 | Кто у меня в кармане? | A1 | Одежда и вопрос «Чьё это?» | [`g_pocket_hello`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L111-L115) | Нет модуля |
-| 21 | 117 | Тучка на верёвочке | A1 | Погода и вежливые просьбы | [`g_cloud_on_a_string`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L117-L121) | Нет модуля |
-| 21 | 118 | Печка на коньках | A1 | Глаголы движения и короткие команды | [`g_stove_on_skates`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L123-L127) | Нет модуля |
+| 21 | 114 | Тринадцать или тридцать? | A1 | Различение thirteen и thirty на слух | [`g_candle_mixup`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L99-L103) | [Аудит](story-reviews/21-initial.md) |
+| 21 | 115 | Катер в 8:15 | A1 | Время отправления и объяснение маршрута | [`g_boat_tickets`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L105-L109) | [Аудит](story-reviews/21-initial.md) |
+| 21 | 116 | Кто у меня в кармане? | A1 | Одежда и вопрос «Чьё это?» | [`g_pocket_hello`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L111-L115) | [Аудит](story-reviews/21-initial.md) |
+| 21 | 117 | Тучка на верёвочке | A1 | Погода и вежливые просьбы | [`g_cloud_on_a_string`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L117-L121) | [Аудит](story-reviews/21-initial.md) |
+| 21 | 118 | Печка на коньках | A1 | Глаголы движения и короткие команды | [`g_stove_on_skates`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L123-L127) | [Аудит](story-reviews/21-initial.md) |
 | 22 | 119 | Две красные коробки | A1 | Различение ship и sheep на слух | [`g_two_red_boxes`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L129-L133) | Нет модуля |
 | 22 | 120 | У Луны выходной | A1 | Время суток и распорядок дня | [`g_moon_night_off`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L135-L139) | Нет модуля |
 | 22 | 121 | Обед с капибарой | A1 | Заказ блюд с добавками и без них | [`g_capybara_lunch`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/story-ideas.md#L141-L145) | Нет модуля |
