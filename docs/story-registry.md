@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая пятёрка — №89–93. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая контрольная точка — [доработка №89–93](story-reviews/16-initial.md). Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -125,11 +125,11 @@
 | 15 | 86 | Самая маленькая лепёшка | A2 | Размер, количество и вежливые предложения | [`g_smallest_loaf`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L63-L69) | [Проверено](story-reviews/15.md#g_smallest_loaf) |
 | 15 | 87 | Самая медленная лодка | A2+ | Глаголы движения и вежливые просьбы | [`g_slowest_boat`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L71-L77) | [Проверено](story-reviews/15.md#g_slowest_boat) |
 | 15 | 88 | Скамейка, которая гуляла | B1 | Распорядок дня и придаточные времени с until | [`g_bench_in_yazd`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L79-L85) | [Проверено](story-reviews/15.md#g_bench_in_yazd) |
-| 16 | 89 | Полоска цвета индиго | B1+ | Принадлежность и слова both и neither | [`g_a_strip_of_indigo`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L87-L93) | Нет модуля |
-| 16 | 90 | Колокольчик для одного | B1 | Выражение цели с помощью so that | [`g_a_bell_for_one`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L95-L101) | Нет модуля |
-| 16 | 91 | Место для одного имени | B2 | Страдательный залог и вежливое несогласие | [`g_room_for_one_name`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L103-L109) | Нет модуля |
-| 16 | 92 | Фонарики для Луны | A2+ | Цвета и расположение предметов | [`g_lanterns_for_the_moon`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L115-L121) | Нет модуля |
-| 16 | 93 | Карп, который повернул назад | B1 | Описание запахов и состояния еды | [`g_carp_that_turned_back`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L123-L129) | Нет модуля |
+| 16 | 89 | Полоска цвета индиго | B1+ | Принадлежность и слова both и neither | [`g_a_strip_of_indigo`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L87-L93) | [Аудит](story-reviews/16-initial.md) |
+| 16 | 90 | Колокольчик для одного | B1 | Выражение цели с помощью so that | [`g_a_bell_for_one`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L95-L101) | [Аудит](story-reviews/16-initial.md) |
+| 16 | 91 | Место для одного имени | B2 | Страдательный залог и вежливое несогласие | [`g_room_for_one_name`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L103-L109) | [Аудит](story-reviews/16-initial.md) |
+| 16 | 92 | Фонарики для Луны | A2+ | Цвета и расположение предметов | [`g_lanterns_for_the_moon`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L115-L121) | [Аудит](story-reviews/16-initial.md) |
+| 16 | 93 | Карп, который повернул назад | B1 | Описание запахов и состояния еды | [`g_carp_that_turned_back`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L123-L129) | [Аудит](story-reviews/16-initial.md) |
 | 17 | 94 | Птица, которая платила слишком много | B1 | Количество с too much и enough | [`g_bird_that_paid_too_much`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L131-L137) | Нет модуля |
 | 17 | 95 | Первая посадка птицы Рух | B1 | Как давать пошаговые указания | [`g_rocs_first_landing`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L143-L149) | Нет модуля |
 | 17 | 96 | Джинну нужна подпись | B1+ | Вопросы с who и whose при получении посылки | [`g_jinni_needs_a_signature`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L151-L157) | Нет модуля |
