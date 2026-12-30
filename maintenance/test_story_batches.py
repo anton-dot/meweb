@@ -494,6 +494,33 @@ class StoryBatches(unittest.TestCase):
                 self.assertTrue(data["bg"].startswith(prefix))
                 self.assertTrue(all(a["image"].startswith(prefix) for a in data["actors"]))
 
+    def test_the_mile_and_the_limit_of_the_agreement(self):
+        warning, = written_answers("g_foal_of_the_north_wind", "04-scene")
+        self.assertIn("If you guess again, we'll have to walk another mile.", warning)
+        self.assertIn("We will have to walk one more mile if you guess again.", warning)
+        self.assertTrue(all("guess" in s and "mile" in s and "if " in s.lower() for s in warning))
+        mare = dict(scenes("g_foal_of_the_north_wind"))["05-scene"]
+        self.assertEqual(mare["items"][0]["story"]["audio"]["effect"], "call.mp3")
+        self.assertIn("two short", mare["items"][0]["name"])
+        terms, = written_answers("g_shadow_with_a_day_job", "05-scene")
+        self.assertIn("She never agreed to give you her arm.", terms)
+        self.assertTrue(all("never agreed" in s and "arm" in s for s in terms))
+
+    def test_offers_waiting_and_priorities(self):
+        lid, = written_answers("g_smallest_loaf", "05-scene")
+        self.assertIn("Would you like to close the lid yourself?", lid)
+        self.assertTrue(all("close" in s and "lid" in s and s.endswith("?") for s in lid))
+        chapter = dict(scenes("g_slowest_boat"))["04-scene"]
+        stop, = written_answers("g_slowest_boat", "04-scene")
+        self.assertIn("Wait. Let them pass first.", stop)
+        self.assertIn("Please wait and let the kids pass.", stop)
+        self.assertTrue(chapter["bg"].endswith("03.webp"))
+        action, = [i for i, x in enumerate(chapter["items"]) if x.get("bg", "").endswith("04.webp")]
+        self.assertEqual(chapter["items"][action - 2]["dialogType"], "Write")
+        time, = written_answers("g_bench_in_yazd", "04-scene")
+        self.assertIn("Let's wait until the sun reaches the wall.", time)
+        self.assertTrue(all("until the sun" in s and "wall" in s for s in time))
+
 
 if __name__ == "__main__":
     unittest.main()
