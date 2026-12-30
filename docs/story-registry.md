@@ -13,7 +13,7 @@
 
 ## Отчёты по партиям
 
-Следующая пятёрка — №79–83. Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
+Следующая контрольная точка — [доработка №79–83](story-reviews/14-initial.md). Сведения о проверках на устройстве и занятиях с учениками приведены отдельно в каждом разборе.
 
 | № в каталоге | До правок | После правок |
 |---|---|---|
@@ -113,11 +113,11 @@
 | 13 | 76 | Музей людей | B2 | Как объяснить назначение предмета | [6 гл.](../module/g_the_museum_of_humans.json) · 20 ф. · 6 повт. | [Проверено](story-reviews/13.md#g_the_museum_of_humans) |
 | 13 | 77 | Человек, который никогда не лгал | B2 | Косвенные ответы и смягчение формулировок | [6 гл.](../module/g_the_man_who_never_lied.json) · 20 ф. · 6 повт. | [Проверено](story-reviews/13.md#g_the_man_who_never_lied) |
 | 13 | 78 | Департамент счастья | B2+ | Как выразить сочувствие и усомниться в статистике | [6 гл.](../module/g_the_happiness_department.json) · 20 ф. · 6 повт. | [Проверено](story-reviews/13.md#g_the_happiness_department) |
-| 14 | 79 | Вселенной требуются сотрудники | B2+ | Обсуждение возможных решений и их последствий | [6 гл.](../module/g_the_universe_is_hiring.json) · 20 ф. · 6 повт. | В очереди |
-| 14 | 80 | Зонт под кроватью | A2 | Предлоги места и предметы быта | [`g_umbrella_under_the_bed`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L13-L19) | Нет модуля |
-| 14 | 81 | Остановка вместо билета | B1 | Автобусные маршруты и просьбы к водителю | [`g_one_stop_for_a_fare`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L21-L27) | Нет модуля |
-| 14 | 82 | Дракон на полях карты | A2+ | Цвета и пошаговые указания маршрута | [`g_dragon_in_the_margins`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L29-L35) | Нет модуля |
-| 14 | 83 | Ключ в деревянной рыбе | B1+ | Вопросы о прошлом с used to | [`g_key_in_the_wooden_fish`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L37-L43) | Нет модуля |
+| 14 | 79 | Вселенной требуются сотрудники | B2+ | Обсуждение возможных решений и их последствий | [6 гл.](../module/g_the_universe_is_hiring.json) · 20 ф. · 6 повт. | [Аудит](story-reviews/14-initial.md) |
+| 14 | 80 | Зонт под кроватью | A2 | Предлоги места и предметы быта | [`g_umbrella_under_the_bed`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L13-L19) | [Аудит](story-reviews/14-initial.md) |
+| 14 | 81 | Остановка вместо билета | B1 | Автобусные маршруты и просьбы к водителю | [`g_one_stop_for_a_fare`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L21-L27) | [Аудит](story-reviews/14-initial.md) |
+| 14 | 82 | Дракон на полях карты | A2+ | Цвета и пошаговые указания маршрута | [`g_dragon_in_the_margins`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L29-L35) | [Аудит](story-reviews/14-initial.md) |
+| 14 | 83 | Ключ в деревянной рыбе | B1+ | Вопросы о прошлом с used to | [`g_key_in_the_wooden_fish`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L37-L43) | [Аудит](story-reviews/14-initial.md) |
 | 15 | 84 | Жеребёнок северного ветра | B1 | Условия с if и сравнение расстояний | [`g_foal_of_the_north_wind`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L45-L51) | Нет модуля |
 | 15 | 85 | Куда уходит тень по утрам | B2 | Косвенная речь и условия договора | [`g_shadow_with_a_day_job`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L53-L59) | Нет модуля |
 | 15 | 86 | Самая маленькая лепёшка | A2 | Размер, количество и вежливые предложения | [`g_smallest_loaf`](https://github.com/anton-dot/meweb/blob/b8be9cc7d611e6718316d14380f4ef57bb303498/docs/anime-stories.md#L63-L69) | Нет модуля |
