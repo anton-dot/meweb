@@ -348,6 +348,31 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(all("five" in a.lower() or "5" in a for a in time))
         self.assertFalse(any("15" in a for a in time))
 
+    def test_costumes_objections_and_gate_numbers(self):
+        repairs, = written_answers("g_almost_super", "06-scene")
+        self.assertTrue(all("can" in x and "sew" in x and "fix" in x for x in repairs))
+        counter, = written_answers("g_the_trial_of_humanity", "05-scene")
+        self.assertIn("Granted, they own the hotels, but they don't own the beach.", counter)
+        self.assertTrue(all("hotels" in x and "beach" in x for x in counter))
+        gates, = written_answers("g_flight_404", "05-scene")
+        self.assertIn("Where's Gate Twelve?", gates)
+        self.assertIn("How do I get to Gate 12?", gates)
+        self.assertTrue(all("Gate" in x and "404" not in x for x in gates))
+
+    def test_the_last_knock_and_the_sleeping_sitter(self):
+        symptoms, = written_answers("g_doctor_i_feel_strange", "05-scene")
+        self.assertIn("My hands shake before every show.", symptoms)
+        self.assertIn("No, my hands tremble before each show.", symptoms)
+        stage = dict(scenes("g_doctor_i_feel_strange"))["06-scene"]
+        self.assertEqual(stage["items"][-2]["story"]["audio"]["effect"], "two.mp3")
+        orders, = written_answers("g_the_accidental_babysitter", "05-scene")
+        for order in orders:
+            self.assertRegex(order.lower(), r"dry .*tuck .* in")
+        last = dict(scenes("g_the_accidental_babysitter"))["06-scene"]
+        self.assertFalse(last["bg"].endswith("06.webp"))
+        reveal, = [x for x in last["items"] if x.get("bg", "").endswith("06.webp")]
+        self.assertIn("snores", reveal["name"])
+
 
 if __name__ == "__main__":
     unittest.main()
