@@ -306,7 +306,7 @@ class TheCarpsReport(unittest.TestCase):
         self.assertEqual(amended["optionalCardEffects"]["enter"]["type"], "pageTurn")
         for row in (previous[3], amended):
             self.assertEqual(script(row)["audio"]["effect"], "scratch.mp3")
-            self.assertTrue(row["bg"].endswith("/ink.webp"))
+            self.assertTrue(row["bg"].endswith("/ink.webp" if row is previous[3] else "/saved.webp"))
         self.assertIn("Kitchen Gods", rows[4]["name"])
         self.assertEqual(rows[-2]["name"], "Have they tasted it yet?")
         self.assertIn("last line blank", rows[-1]["name"])
@@ -357,7 +357,7 @@ class FourChalkMarks(unittest.TestCase):
         self.assertEqual(circle["optionalCardEffects"]["enter"]["type"], "ink")
         self.assertNotIn("/marks.webp", json.dumps(rows[:i + 5]))
         build, = (r for r in rows if script(r).get("words"))
-        self.assertEqual(" ".join(script(build)["words"]), "Count today's fruit instead of the marks.")
+        self.assertEqual(" ".join(script(build)["words"]), "One fruit is enough. Count it just once.")
         self.assertEqual(build["replyActor"], "Vi")
         self.assertIn("one bag", after_reply(rows, build)["name"])
 

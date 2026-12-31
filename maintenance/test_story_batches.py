@@ -630,9 +630,13 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(all("gate" in s for s in order))
         key = "g_rocs_first_landing"
         lower, = written_answers(key, "04-scene")
-        self.assertIn("Lower the boat first. Then let go.", lower)
+        self.assertIn("Lower the boat until it floats. Then let go.", lower)
+        self.assertIn("Lower the boat into the water, then open your claws.", lower)
+        self.assertNotIn("Lower the boat first. Then let go.", lower)
+        self.assertNotIn("Let go of the boat first, then lower it.", lower)
         self.assertIn("Set the boat down on the water and then let go.", lower)
-        self.assertTrue(all(re.search(r"(lower|set|put|bring).+(let go|release)", s.lower())
+        self.assertTrue(all(re.search(r"(lower|set|put|bring).+(let go|release|open your claws)", s.lower())
+                            and ("water" in s.lower() or "float" in s.lower())
                             for s in lower))
         landing = dict(scenes(key))["04-scene"]["items"]
         task, = [i for i, item in enumerate(landing) if item["dialogType"] == "Write"]
@@ -662,7 +666,7 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("Maybe they're following us. Hold the pearl up.", trail)
         self.assertTrue(all("must" not in line for line in trail))
         fog = dict(scenes(key))["05-scene"]
-        self.assertTrue(fog["bg"].endswith("04.webp"))
+        self.assertTrue(fog["bg"].endswith("/fog.webp"))
         reveal, = [i for i, line in enumerate(fog["items"]) if line.get("bg", "").endswith("05.webp")]
         self.assertEqual(fog["items"][reveal - 3]["dialogType"], "Write")
         key = "g_ask_the_donkey"
