@@ -99,9 +99,13 @@ class StoryBatches(unittest.TestCase):
                             model = next(a for a in choices if a["name"] == result["name"])
                             self.assertEqual(result["translates"], model["translates"])
                         self.assertTrue(all(a["score"] == int(a["isCorrect"]) for a in choices))
-                        if item["dialogType"] == "Write":
-                            modes.add("write")
-                            self.assertEqual(item["meta"], "sentenceCheck")
+                        if item["dialogType"] in {"Write", "Talk"}:
+                            modes.add(item["dialogType"].lower())
+                            if item["dialogType"] == "Write":
+                                self.assertEqual(item["meta"], "sentenceCheck")
+                            else:
+                                self.assertNotIn("meta", item)
+                                self.assertIn(item["replyActor"], {a["id"] for a in data["actors"]})
                             self.assertNotIn("words", script)
                             self.assertGreater(len(correct), 1)
                             self.assertTrue({answer_key(x) for x in correct}.isdisjoint(
@@ -112,7 +116,8 @@ class StoryBatches(unittest.TestCase):
                         else:
                             modes.add("recognition")
                             self.assertTrue(any(not a["isCorrect"] for a in choices))
-            self.assertEqual(modes, {"recognition", "sentence", "write"}, key)
+            production = "talk" if key == "g_the_final_minute" else "write"
+            self.assertEqual(modes, {"recognition", "sentence", production}, key)
 
     def assert_paths(self, key, fork, join, variable, outcomes, required):
         chapters = dict(scenes(key))
@@ -237,12 +242,14 @@ class StoryBatches(unittest.TestCase):
         for text in guess:
             for word in ("Ben", "green", "cap", "might", "wearing"):
                 self.assertIn(word, text)
-        team, = written_answers("g_the_final_minute", "05-scene")
+        attack = dict(scenes("g_the_final_minute"))["05-scene"]
+        call, = (row for row in attack["items"] if row["dialogType"] == "Talk")
+        team = {a["name"] for a in call["actions"] if a["isCorrect"]}
         self.assertIn("Shoot! You can do it!", team)
         self.assertIn("You can do it! Shoot!", team)
         for text in team:
-            self.assertIn("shoot", text.lower())
-            self.assertIn("can", text.lower())
+            self.assertRegex(text.lower(), r"\b(shoot|take the shot|take it)\b")
+            self.assertRegex(text.lower(), r"\b(can|trust|believe|got this)\b")
         memory, = written_answers("g_dads_old_car", "05-scene")
         self.assertIn("I remember losing my shoe in the creek.", memory)
         for text in memory:
@@ -553,12 +560,14 @@ class StoryBatches(unittest.TestCase):
 
     def test_shared_border_and_silent_wake_up(self):
         key = "g_a_strip_of_indigo"
-        layouts, = written_answers(key, "04-scene")
-        self.assertIn("Could we lay all three pieces side by side?", layouts)
-        self.assertIn("Can we put all three panels in a row?", layouts)
+        cloth = dict(scenes(key))["04-scene"]
+        puzzle, = (r["story"]["puzzle"] for r in cloth["items"] if "puzzle" in r.get("story", {}))
+        self.assertEqual(puzzle["kind"], "jigsaw")
+        self.assertEqual((puzzle["width"], puzzle["height"]), (3, 1))
+        self.asset(puzzle["image"])
         owners, = written_answers(key, "05-scene")
         self.assertIn("It belongs to all three families.", owners)
-        self.assertTrue(all("three" in answer for answer in layouts | owners))
+        self.assertTrue(all("three" in answer for answer in owners))
         key = "g_a_bell_for_one"
         answers, = written_answers(key, "04-scene")
         self.assertIn("Tie the string to his wrist so that he can feel it.", answers)

@@ -15,8 +15,10 @@ class OurFirstTour(unittest.TestCase):
         first, second = (lines("s100", i) for i in (4, 5))
         self.assertEqual([script(t)["audio"]["effect"] for t in first[5:7]], ["drum.mp3", "ding.mp3"])
         self.assertTrue(second[1]["bg"].endswith("/lamp.webp"))
-        self.assertTrue(second[6]["bg"].endswith("/sticks.webp"))
-        self.assertEqual(script(second[6])["audio"]["effect"], "ding.mp3")
+        self.assertTrue(second[7]["bg"].endswith("/sticks.webp"))
+        self.assertTrue(first[7]["name"].endswith("Dock…"))
+        self.assertEqual(script(first[8])["audio"]["effect"], "drum.mp3")
+        self.assertEqual(script(second[7])["audio"]["effect"], "ding.mp3")
         self.assertEqual(after_reply(second, second[3]), second[5])
         forms = writing("s100", 5)
         self.assertTrue(all("light" in x for x in forms))
@@ -25,8 +27,17 @@ class OurFirstTour(unittest.TestCase):
 
     def test_the_audience_can_hear_the_dock_number(self):
         rows = lines("s100", 5)
-        self.assertIn("Dock Four", rows[7]["name"])
-        step = script(rows[8])
+        self.assertEqual(rows[6]["actor"], "Brother")
+        self.assertIn("sign", rows[6]["name"])
+        self.assertNotIn("Dock Four", " ".join(r["name"] for r in rows[:8]))
+        announcement = rows[8]
+        step = script(announcement)
+        self.assertIn("listen", scene("s100", 5)["requiredStoryFeatures"])
+        self.assertEqual((announcement["actor"], step["listen"]), ("Announcer", "announcement"))
+        self.assertIn("Dock Four", announcement["name"])
+        self.assertEqual(step["puzzle"]["hint"], step["mistakes"]["hint"])
+        self.assertNotRegex(step["puzzle"]["hint"].lower(), "four|4")
+        self.assertNotRegex(" ".join(r["name"] for r in rows[9:11]).lower(), "four|4")
         self.assertEqual(step["puzzle"]["answer"], "Dock 4")
         self.assertEqual(set(step["onMiss"]), {"Dock 2", "Dock 12"})
         for entry in step["puzzle"]["entries"]:
@@ -34,9 +45,36 @@ class OurFirstTour(unittest.TestCase):
             self.assertTrue(entry["image"].endswith(f"/dock{number}.webp"))
         self.assertEqual({script(r)["id"] for r in rows[9:11]}, set(step["onMiss"].values()))
         self.assertIn("Four!", rows[11]["name"])
-        encore = lines("s100", 6)
-        self.assertEqual(script(encore[-1])["audio"]["effect"], "cheer.mp3")
-        self.assertEqual(script(encore[2])["audio"]["effect"], "ding.mp3")
+
+    def test_music_waits_until_the_number_and_the_encore_are_heard(self):
+        music = audit.read("module/g_tour_by_ferry.json")["apath"]
+        self.assertTrue(music and (audit.ROOT / music.lstrip("/")).is_file())
+        for chapter, stop_at, resume_at in ((5, 7, 11), (6, 2, 5)):
+            with self.subTest(chapter=chapter):
+                steps = [script(row).get("audio", {}) for row in lines("s100", chapter)]
+                self.assertEqual(steps[stop_at]["effect"], "ding.mp3")
+                self.assertEqual(steps[stop_at]["music"], "")
+                self.assertLess(steps[stop_at]["fadeMs"], steps[stop_at]["pauseMs"])
+                self.assertFalse(any("music" in cue for cue in steps[stop_at + 1:resume_at]))
+                self.assertEqual(steps[resume_at]["music"], music)
+        self.assertEqual(script(lines("s100", 6)[-1])["audio"]["effect"], "cheer.mp3")
+
+    def test_the_passenger_who_checked_his_watch_now_keeps_the_beat(self):
+        crowd = scene("s100", 3)
+        first, last = crowd["items"], lines("s100", 6)
+        self.assertIn("checks his watch", first[0]["name"])
+        self.assertEqual((first[2]["actor"], first[2]["name"]), ("Brother", "Just me."))
+        self.assertIn("city ferry", first[3]["name"])
+        self.assertIn("One fan", first[4]["name"])
+        self.assertIn("One more song!", last[-2]["name"])
+        self.assertIn("beat on his watch", last[-1]["name"])
+        self.assertTrue(crowd["bg"].endswith("/passengers.webp"))
+        self.assertTrue(last[2]["bg"].endswith("/encore.webp"))
+        portraits = {a["image"] for i in range(2, 6)
+                     for a in scene("s100", i)["actors"] if a["id"] == "Brother"}
+        self.assertEqual(portraits, {"/story/s100/img/lou-brother.webp"})
+        for image in [crowd["bg"], last[2]["bg"], *portraits]:
+            self.assertTrue((audit.ROOT / image.lstrip("/")).is_file())
 
 
 class ElephantShortcut(unittest.TestCase):

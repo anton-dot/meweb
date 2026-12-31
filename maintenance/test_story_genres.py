@@ -270,8 +270,13 @@ class GenreStories(unittest.TestCase):
                 "Could you repeat the distance?", "Could you please confirm the distance?",
                 "What was the distance again?", "How far away are you now?",
                 "How many meters did you say?", "Could you repeat the number?",
+                "How far are you from the bay?", "How far away are you from the bay?",
+                "How many meters away did you say you were?",
+                "Could you repeat the number of meters?", "Can you repeat the number of meters?",
                 "What’s your distance in meters?", "Can you repeat how far away you are?"],
-                ["How many meters?", "Could you say that again?", "Can we dock now?"]),
+                ["How many meters?", "Could you say that again?", "Can we dock now?",
+                 "How many meters did you say away you were?",
+                 "How many meters did you say away you are?"]),
             (SHIFT, 4): ("Tessa", [
                 "That can’t have been your wheel.", "That can’t be your wheel.",
                 "It can’t be your wheel.", "It cannot be your wheel.",
@@ -415,10 +420,28 @@ class GenreStories(unittest.TestCase):
         chapters = [scene for _, scene in scenes(CADETS)]
         for i, chapter in enumerate(chapters, 1):
             for line in chapter["items"]:
-                if i in (1, 2, 4, 6):
+                if i in (1, 4, 6):
                     self.assertFalse(has_task(line))
                 for item in [line, *line.get("actions", [])]:
                     self.assertTrue({"next", "set", "condition"}.isdisjoint(item.get("story", {})))
+        wave = chapters[1]["items"]
+        readback, = filter(has_task, wave)
+        self.assertEqual((readback["actor"], readback["replyActor"]), ("", "Jo"))
+        model = wave[wave.index(readback) - 1]
+        self.assertEqual(model["actor"], "Jo")
+        self.assertIn("wait here", model["name"])
+        self.assertIn("Could you repeat that?", readback["name"])
+        step = readback["story"]
+        self.assertEqual(step["listen"], "call")
+        self.assertEqual(step["audio"]["effect"], "radio.mp3")
+        self.assertGreaterEqual(step["audio"]["pauseMs"], 650)
+        self.assertEqual(" ".join(step["words"]), "We’ll stay where we are.")
+        answer, = readback["actions"]
+        self.assertEqual(step["results"]["words"][0]["translates"], answer["translates"])
+        self.assertEqual(set(readback["optionalCardEffects"]), {"correct", "wrong"})
+        retry = wave[wave.index(readback) + 1]
+        self.assertEqual((retry["actor"], retry["story"]["id"]), ("Max", step["onMiss"]))
+        self.assertIn("staying put", after_reply(wave, readback)["name"])
         eva = chapters[3]
         self.assertEqual({a["image"] for a in eva["actors"]},
                          {f"/story/s01/npc/{name}-eva.webp" for name in ("jo", "max")})
