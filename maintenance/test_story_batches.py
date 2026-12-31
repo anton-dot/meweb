@@ -1021,7 +1021,7 @@ class StoryBatches(unittest.TestCase):
         request = next(r for r in dict(scenes(key))['04-scene']['items'] if r['actions'])
         self.assertEqual(' '.join(request['story']['words']), 'Please give Flora a paper crown.')
         crown, = written_answers(key, '05-scene')
-        self.assertTrue(all('the crown with the red' in s.lower() for s in crown))
+        self.assertTrue(all(re.search(r'\bthe crown with (?:a|the) red\b', s.lower()) for s in crown))
         self.assertIn('Return the crown with the red stone.', crown)
         places, = written_answers('g_magpie_alibi', '05-scene')
         self.assertTrue({'Where did you find it?', 'Where did you find the ring?'} <= places)

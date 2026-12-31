@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 135 из 151. Осталось 16.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 140 из 151. Осталось 11.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -120,7 +120,11 @@
 
 [№126 Moving Day Already?](story-reviews/individuality-27.md#g_moving_day) · [№127 Bubbles in the Hall](story-reviews/individuality-27.md#g_bubbles_in_the_hall) · [№128 A Haircut for Pepper](story-reviews/individuality-27.md#g_pepper_haircut) · [№129 Reply All](story-reviews/individuality-27.md#g_reply_all) · [№131 A Floating Picnic](story-reviews/individuality-27.md#g_floating_picnic)
 
-Далее №132, 133, 134, 135, 136. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит двадцать восьмой пятёрки](story-reviews/individuality-28-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-28.md).
+
+[№132 A Crown for a Frog](story-reviews/individuality-28.md#g_frog_crown) · [№133 The Magpie’s Alibi](story-reviews/individuality-28.md#g_magpie_alibi) · [№134 The Five-Minute Market](story-reviews/individuality-28.md#g_five_minute_market) · [№135 One Pancake for a Giant](story-reviews/individuality-28.md#g_giant_pancake) · [№136 Keep Pedaling!](story-reviews/individuality-28.md#g_keep_pedaling)
+
+Далее №137, 138, 139, 141, 142. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 
