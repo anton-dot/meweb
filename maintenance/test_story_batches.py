@@ -981,7 +981,9 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(all('dishwasher' in s and ('soap' in s or 'liquid' in s) for s in what))
         requests, = written_answers('g_pepper_haircut', '05-scene')
         self.assertIn("Can you cut Pepper's hair at ten?", requests)
-        self.assertIn('Could you give Pepper a haircut before noon?', requests)
+        self.assertIn('Could you give Pepper a haircut at ten?', requests)
+        self.assertNotIn('Could you give Pepper a haircut before noon?', requests)
+        self.assertNotIn('Could you give Pepper a haircut at eleven thirty?', requests)
         self.assertFalse(any('at three' in s or 'at 3' in s for s in requests))
 
     def test_mail_recipients_and_lost_property(self):
@@ -989,7 +991,11 @@ class StoryBatches(unittest.TestCase):
         chapters = dict(scenes(key))
         targets = [a['name'] for i in ['03-scene', '05-scene'] for r in chapters[i]['items']
                    if r['dialogType'] == 'Normal' for a in r['actions'] if a['isCorrect']]
-        self.assertEqual(targets, ["I'll reply to everyone.", "I'll email Leo and Ruby."])
+        self.assertEqual(targets, ["I'll reply to everyone."])
+        edit = chapters['05-scene']['items'][3]['story']['puzzle']
+        self.assertEqual(edit['kind'], 'proofread')
+        self.assertEqual([t if isinstance(t, str) else t['options'][t['answer']] for t in edit['tokens']],
+                         ['To:', 'Leo and Ruby', 'Cc:', 'Nobody'])
         self.assertIn("Could you bring the projector?", written_answers(key, '05-scene')[0])
         asks, = written_answers('g_talking_bag', '05-scene')
         self.assertTrue({"What's inside?", 'What did you have in your bag?'} <= asks)
