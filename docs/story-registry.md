@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 145 из 151. Осталось 6.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 150 из 151. Осталось 1.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -128,7 +128,11 @@
 
 [№137 The Badge Shop](story-reviews/individuality-29.md#g_magic_badges) · [№138 When Pigs Fly](story-reviews/individuality-29.md#g_when_pigs_fly) · [№139 A Whale in the Fountain](story-reviews/individuality-29.md#g_fountain_whale) · [№141 The Elephant Shortcut](story-reviews/individuality-29.md#g_elephant_path) · [№142 Leonardo’s Apprentice](story-reviews/individuality-29.md#g_leonardos_apprentice)
 
-Далее №146, 147, 148, 149, 150. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит тридцатой пятёрки](story-reviews/individuality-30-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-30.md).
+
+[№146 Letters from Next Sunday](story-reviews/individuality-30.md#g_letters_from_sunday) · [№147 Forgetting Is a Crime](story-reviews/individuality-30.md#g_right_to_forget) · [№148 Until the Ice Melts](story-reviews/individuality-30.md#g_waiting_for_ice) · [№149 The Mayor Cuts a Ribbon](story-reviews/individuality-30.md#g_mayors_ribbon) · [№150 Off the Record](story-reviews/individuality-30.md#g_off_the_record)
+
+Далее №151. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 
