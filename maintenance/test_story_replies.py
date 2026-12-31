@@ -53,7 +53,7 @@ class StoryReplies(unittest.TestCase):
                         self.assertEqual(person["name"], "Gerda")
                         self.assertIn("gerda", person["image"])
         self.assertEqual(replies, {"Gerda": 33, "Kai": 1})
-        self.assertEqual(props, {"leaf.webp", "scarf.webp", "mittens.webp", "pin.webp"})
+        self.assertEqual(props, {"leaf.webp", "scarf.webp", "mittens.webp", "pin.webp", "half-rose.webp"})
 
     def test_snow_recall_and_independent_requests(self):
         story = {name: data["items"] for name, data in scenes("g_sq")}

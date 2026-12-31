@@ -162,7 +162,7 @@ class TheWorkshop(unittest.TestCase):
 
 class SixClocks(unittest.TestCase):
     def test_distinguish_waking_up_from_being_ready(self):
-        self.assertEqual(list(sequence("g_bed_by_window")), ["choice", "place", "words", "write"])
+        self.assertEqual(list(sequence("g_bed_by_window")), ["choice", "place", "words", "write", "search"])
         outside = lines("s103", 1)
         self.assertIn("free until six", outside[2]["name"])
         clocks = lines("s103", 3)
@@ -188,6 +188,7 @@ class SixClocks(unittest.TestCase):
         self.assertIn("privacy screen", after_reply(photo, photo[6])["name"])
         self.assertEqual(morning[0]["optionalCardEffects"]["enter"]["type"], "shake")
         self.assertEqual(script(morning[0])["audio"]["effect"], "alarms.mp3")
+        self.assertIn("green privacy screen", morning[2]["name"])
         task = morning[4]
         self.assertEqual((task["dialogType"], task["replyActor"]), ("Write", "Joe"))
         self.assertNotIn("by six", task["name"])
@@ -195,6 +196,8 @@ class SixClocks(unittest.TestCase):
         forms = writing("s103", 5)
         self.assertEqual(len(forms), len(task["actions"]))
         self.assertTrue({"could you move the screen by six", "would you mind pulling the screen back before six",
+                         "could you move the green privacy screen by six",
+                         "could you roll back the screen by six", "would you mind pulling back the screen before six",
                          "could you move the green screen by six", "would you please move the screen by six",
                          "could you move that screen before six", "could you roll the screen aside by six", "could you move the privacy screen by 6:00"}
                         <= forms)
@@ -205,6 +208,8 @@ class SixClocks(unittest.TestCase):
         self.assertEqual(after_reply(morning, task), morning[6])
         self.assertEqual(script(morning[7])["audio"]["effect"], "screen.mp3")
         self.assertEqual(morning[7]["optionalCardEffects"]["enter"]["type"], "slide")
+        self.assertTrue(morning[7]["bg"].endswith("/dawn.webp"))
+        self.assertFalse(any(r.get("bg") for r in morning[:7]))
 
     def test_gus_sees_the_ship_before_joe_opens_the_bag(self):
         end = scene("s103", 6)
@@ -212,12 +217,46 @@ class SixClocks(unittest.TestCase):
         self.assertTrue(end["bg"].endswith("/window.webp"))
         self.assertNotIn("/06.webp", json.dumps([end["actors"], rows[:2]]))
         self.assertEqual(script(rows[0])["audio"]["effect"], "horn.mp3")
+        self.assertIn("At six", rows[0]["name"])
         self.assertIn("orange jacket", rows[1]["name"])
         self.assertTrue(rows[2]["bg"].endswith("/06.webp"))
-        self.assertEqual(rows[4]["optionalEffects"][0]["type"], "zoom")
+        self.assertNotIn("/wave.webp", json.dumps(rows[:-4]))
+        self.assertTrue(rows[-4]["bg"].endswith("/wave.webp"))
+        self.assertEqual(rows[-3]["optionalEffects"][0]["type"], "zoom")
+        self.assertIn("stops waving", rows[-2]["name"])
+        self.assertNotIn("/binoculars.webp", json.dumps(rows[:-1]))
+        self.assertTrue(rows[-1]["bg"].endswith("/binoculars.webp"))
         self.assertEqual((rows[-1]["actor"], rows[-1]["name"]), ("Gus", "She brought binoculars, too."))
         self.assertNotIn("effect", script(rows[-1])["audio"])
         self.assertFalse(any(r["actions"] for r in rows))
+        for row in (lines("s103", 5)[-1], rows[-4], rows[-1]):
+            self.assertTrue((audit.ROOT / row["bg"].lstrip("/")).is_file())
+
+    def test_joe_guides_gus_toward_his_daughter(self):
+        end = scene("s103", 6)
+        rows = end["items"]
+        step = script(rows[3])
+        board = step["search"]
+        self.assertEqual(board["image"], end["bg"])
+        self.assertEqual((board["width"], board["height"]), (406, 406))
+        self.assertEqual(board["targets"], ["jacket"])
+        self.assertNotIn("replyActor", rows[3])
+        self.assertEqual(step["mistakes"]["hintAfter"], 2)
+        self.assertFalse(step["mistakes"]["penalty"])
+        replies = {script(r)["id"]: r for r in rows[4:-4]}
+        self.assertEqual(set(replies), set(step["onMiss"].values()))
+        for x, y, direction in [(250, 183, None), (239, 172, None), (261, 192, None),
+                                (129, 138, "right"), (316, 190, "left"),
+                                (250, 142, "lower"), (250, 245, "Up")]:
+            with self.subTest(x=x, y=y):
+                spot, = (s["id"] for s in board["spots"] if s["x"] <= x < s["x"] + s["w"]
+                         and s["y"] <= y < s["y"] + s["h"])
+                if direction is None:
+                    self.assertEqual(spot, "jacket")
+                else:
+                    reply = replies[step["onMiss"][spot]]
+                    self.assertEqual(reply["actor"], "Joe")
+                    self.assertIn(direction, reply["name"])
 
 
 class NoSuchStreet(unittest.TestCase):

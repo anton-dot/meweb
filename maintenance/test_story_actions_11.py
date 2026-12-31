@@ -98,11 +98,14 @@ class SilentBell(unittest.TestCase):
         self.assertEqual(script(after_reply(rice, rice[5]))["audio"]["effect"], "taps.mp3")
         trial = lines("s50", 4)
         self.assertIn("bracelet", trial[3]["name"])
+        self.assertIn("what the baker will feel", trial[5]["name"])
         self.assertNotIn("wrist", json.dumps([r["name"] for r in trial[:6]]))
         self.assertEqual(trial[5]["replyActor"], "Ema")
         self.assertIn("A bell he can feel", after_reply(trial, trial[5])["name"])
         choices = writing("s50", 4)
         for phrase in ("I'll tie it around his wrist so he can feel a tug.",
+                       "Tie the red string to his wrist so that he can feel it.",
+                       "Tie the string to his wrist so he can feel it when I pull it.",
                        "I will tie it around his wrist so he can feel a tug.",
                        "We could tie it to his wrist so that he can feel it.",
                        "Loop it around his wrist so he can feel the tug."):
@@ -156,7 +159,29 @@ class SilentBell(unittest.TestCase):
         self.assertFalse(any(script(r).get("audio", {}).get("effect") or r["actions"]
                              for r in lines("s50", 5) + dawn))
         self.assertIn("who wakes up the bell", lines("s50", 1)[-1]["name"])
-        self.assertEqual(dawn[-1]["name"], "Who wakes you up, Ema?")
+        self.assertEqual(dawn[-2]["name"], "Who wakes you up, Ema?")
+        self.assertEqual((dawn[-1]["actor"], dawn[-1]["name"]), ("Ema", "Usually Ken. Today, a warm roll."))
+
+    def test_bakers_surprise_reaches_the_other_five_and_ema(self):
+        request, bells, trial, dawn = (lines("s50", n) for n in (1, 2, 5, 6))
+        self.assertIn("baker", request[3]["name"])
+        self.assertIn("before dawn", request[3]["name"])
+        self.assertIn("the other five", request[3]["name"])
+        self.assertIn("Ema rings", bells[0]["name"])
+        self.assertEqual(script(bells[3])["onMiss"], script(bells[4])["id"])
+        self.assertIn("bake", bells[4]["name"])
+        self.assertIn("smell of fresh bread", trial[2]["name"])
+        self.assertIn("falls back asleep", dawn[2]["name"])
+        self.assertIn("smell of warm bread wakes Ema", dawn[3]["name"])
+        self.assertIn("loop of red string", dawn[3]["name"])
+        self.assertIn("basket", dawn[3]["name"])
+        self.assertTrue(dawn[3]["bg"].endswith("/06.webp"))
+        self.assertIn("already eating", dawn[5]["name"])
+        self.assertIn("kept the loop", dawn[6]["name"])
+        self.assertEqual([r["actor"] for r in dawn[4:]], ["Ema", "Guest", "Ema", "Guest", "Ema"])
+        story = [scene("s50", i) for i in range(1, 7)]
+        self.assertNotRegex(json.dumps(story, ensure_ascii=False).lower(),
+                            r"daughter|ferry|dock|паром|пристан|доч[ьк]|渡轮|女儿|فيري|عبّارة")
 
 
 class TheCarpsReport(unittest.TestCase):

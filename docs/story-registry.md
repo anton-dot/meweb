@@ -12,11 +12,15 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 5 из 151. Осталось 146.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 10 из 151. Осталось 141.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
-Вторая пятёрка — №5, 6, 42, 90, 143. Проверяем мотивы секретного стука и встречи у воды. Далее №11, 20, 116, 130, 145, затем №87, 88, 109, 110, 144. Развязку №144 сверяем с №148. После них берём оставшиеся позиции по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит второй пятёрки](story-reviews/individuality-02-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-02.md).
+
+[№5 The Snow Queen](story-reviews/individuality-02.md#g_sq) · [№6 OZ Network](story-reviews/individuality-02.md#g_oz_a2) · [№42 The End of Time](story-reviews/individuality-02.md#g_end_of_time) · [№90 A Bell for One](story-reviews/individuality-02.md#g_a_bell_for_one) · [№143 The Bed by the Window](story-reviews/individuality-02.md#g_bed_by_window)
+
+Далее №11, 20, 116, 130, 145, затем №87, 88, 109, 110, 144. Развязку №144 сверяем с №148. После них берём оставшиеся позиции по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 
