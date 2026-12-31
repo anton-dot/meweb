@@ -272,7 +272,7 @@ class Babysitter(unittest.TestCase):
 
 class WeddingBanks(unittest.TestCase):
     def test_announcement_reaches_grandma_before_the_whole_crowd(self):
-        self.assertEqual(list(sequence("g_the_wedding_disaster")), ["choice", "words", "write", "search"])
+        self.assertEqual(list(sequence("g_the_wedding_disaster")), ["choice", "words", "write", "search", "talk"])
         opening = lines("s30", 1)
         choice, build, reply = (next(r for r in lines("s30", chapter) if r["actions"]) for chapter in (2, 4, 5))
         self.assertIn("if you can hear me", opening[2]["name"])
