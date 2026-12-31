@@ -69,7 +69,7 @@ class TenLittleBoots(unittest.TestCase):
     def test_count_pairs_then_add_the_boot_in_the_water(self):
         key = "g_ten_boots"
         audit.check_story(key)
-        self.assertEqual(list(sequence(key)), ["choice", "words", "write", "place", "write"])
+        self.assertEqual(list(sequence(key)), ["choice", "words", "write", "write", "place", "write"])
         group = lines("s64", 1)[3]["bg"]
         self.assertEqual(group, lines("s64", 1)[1]["bg"])
         jump = scene("s64", 2)
@@ -85,9 +85,11 @@ class TenLittleBoots(unittest.TestCase):
         self.assertEqual((tracks[4]["replyActor"], accepted(tracks[4])), ("Kit", {"one"}))
         count = lines("s64", 4)
         self.assertEqual(script(count[3])["words"], ["How", "many", "boots?"])
-        self.assertIn("two, four, six, eight", after_reply(count, count[3])["name"].lower())
-        self.assertIn("one for me", count[6]["name"])
-        self.assertIn("Nine boots", count[6]["name"])
+        self.assertIn("Stand still", after_reply(count, count[3])["name"])
+        self.assertEqual(count[6]["name"], "How many boots do we have on? Say it in words.")
+        self.assertTrue({"nine", "nine boots", "we have nine boots"} <= accepted(count[6]))
+        self.assertIn("two, four, six, eight", count[7]["name"].lower())
+        self.assertIn("missing a boot", after_reply(count, count[6])["name"])
         pond = lines("s64", 5)
         self.assertEqual(pond[0]["optionalCardEffects"]["enter"]["type"], "float")
         self.assertIn("Count that one", pond[2]["name"])
@@ -133,16 +135,21 @@ class TenLittleBoots(unittest.TestCase):
         self.assertEqual(solutions, [("Leaf", "Boot")])
         self.assertIn("Here, Frog", after_reply(rows, task)["name"])
         landing = rows[7]
-        self.assertTrue(landing["bg"].endswith("/bg/leaf.webp"))
+        self.assertTrue(landing["bg"].endswith("/bg/return.webp"))
         self.assertNotIn(landing["bg"], json.dumps([chapter["actors"], rows[:7]]))
         self.assertEqual(script(landing)["audio"], {"effect": "leaf.mp3", "pauseMs": 1330})
         self.assertEqual(landing["optionalCardEffects"]["enter"]["type"], "ripple")
-        self.assertEqual(rows[8]["name"], "How many boats? Say it in words.")
-        self.assertEqual(after_reply(rows, rows[8])["actor"], "Frog")
-        self.assertIn("No wet feet", rows[-1]["name"])
+        self.assertEqual(rows[8]["actor"], "FrogBoat")
+        self.assertIn("Your boot!", rows[8]["name"])
+        self.assertTrue(rows[9]["bg"].endswith("/bg/leaf.webp"))
+        self.assertEqual(rows[10]["name"], "How many boats? Say it in words.")
+        self.assertEqual(after_reply(rows, rows[10])["actor"], "FrogBoat")
+        self.assertIn("No wet feet", after_reply(rows, rows[10])["name"])
+        self.assertEqual(rows[-1]["name"], "Splash! Splash!")
 
     def test_a_different_number_for_a_different_noun(self):
         prompts = {
+            4: (["Nine.", "Nine boots.", "We have nine boots."], ["Ten.", "Nine boats.", "Nine boot."]),
             5: (["Ten.", "We have ten boots.", "We've got ten boots.", "Ten in all!", "Ten red boots."],
                 ["Nine.", "One.", "Ten boats.", "Ten boot.", "Ten feet."]),
             6: (["One.", "Only one.", "Just one boat.", "One boat.", "There's one boat.", "I see one."],
@@ -205,10 +212,10 @@ class ASeatForDot(unittest.TestCase):
         self.assertNotIn("replyActor", task)
         puzzle = script(task)["puzzle"]
         cards = {a["name"]: a["image"].split("/")[-1] for a in puzzle["options"]}
-        self.assertEqual(cards, {"Round door": "round.webp", "Small square": "window.webp",
+        self.assertEqual(cards, {"Small circle": "round.webp", "Small square": "window.webp",
                                  "Big square": "big.webp"})
         slots = {s["name"]: s["answer"] for s in puzzle["slots"]}
-        self.assertEqual(slots, {"Bo": "Round door", "Ticket": "Small square", "Dot": "Big square"})
+        self.assertEqual(slots, {"Bo": "Small circle", "Ticket": "Small square", "Dot": "Big square"})
         ui = audit.read("module/g_door_for_dot.json")["storyTranslations"]
         for key in [*cards, *slots, puzzle["hint"]]:
             self.assertEqual(set(ui[key]), audit.LANGS)
@@ -232,12 +239,14 @@ class ASeatForDot(unittest.TestCase):
         self.assertTrue(end[1]["bg"].endswith("/enter.webp"))
         self.assertNotIn("/06.webp", json.dumps(end[:4]))
         self.assertTrue(end[4]["bg"].endswith("/06.webp"))
-        self.assertIn("first", end[-1]["name"])
+        self.assertIn("first", end[-2]["name"])
+        self.assertTrue(end[-1]["name"].endswith("sit here!"))
+        self.assertEqual(end[-1]["actor"], "Dot")
 
 
 class TwoStripedTails(unittest.TestCase):
     def test_kit_changes_my_to_your_then_whispers_a_new_answer(self):
-        self.assertEqual(list(sequence("g_whose_tail")), ["choice", "words", "write", "search"])
+        self.assertEqual(list(sequence("g_whose_tail")), ["choice", "words", "write", "search", "write"])
         photo, game, curtain = [lines("s66", n) for n in (2, 3, 4)]
         for task in (photo[5], game[0], curtain[3]):
             self.assertEqual(task["replyActor"], "Kit")
@@ -305,7 +314,10 @@ class TwoStripedTails(unittest.TestCase):
         self.assertTrue(counter["image"].endswith("/ben.webp"))
         self.assertTrue(end["bg"].endswith("/01.webp"))
         self.assertTrue(end["items"][1]["bg"].endswith("/06.webp"))
-        self.assertEqual(end["items"][-1]["name"], "Your ears!")
+        final = end["items"][5]
+        self.assertEqual((final["dialogType"], final["replyActor"]), ("Write", "Sister"))
+        self.assertIn("your ears", accepted(final))
+        self.assertIn("Too late!", after_reply(end["items"], final)["name"])
 
 
 class ThirteenthGroup(unittest.TestCase):
