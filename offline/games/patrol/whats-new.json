@@ -1,17 +1,17 @@
 {
-  "1": {
-    "ru": "Вылетайте на защиту Бухты маяков. Отбивайте волны дронов и дополняйте английские фразы по рации, чтобы починить самолёт.",
-    "en": "Defend Lighthouse Bay against waves of drones. Complete English phrases over the radio to repair your plane.",
-    "de": "Verteidige die Leuchtturmbucht gegen Drohnenwellen. Ergänze englische Funksprüche, um dein Flugzeug zu reparieren.",
-    "vi": "Bảo vệ Vịnh Hải Đăng trước từng đợt tấn công của máy bay không người lái. Hoàn thành các câu tiếng Anh qua bộ đàm để sửa máy bay.",
-    "hi": "लाइटहाउस खाड़ी को ड्रोन के हमलों से बचाएँ। अपना विमान ठीक करने के लिए रेडियो पर अंग्रेज़ी के वाक्य पूरे करें।",
-    "zh": "守卫灯塔湾，抵御一波波无人机。在无线电中补全英语短句来修复飞机。",
-    "id": "Lindungi Teluk Mercusuar dari gelombang serangan drone. Lengkapi frasa bahasa Inggris lewat radio untuk memperbaiki pesawat.",
-    "pt": "Defenda a Baía dos Faróis de ondas de drones. Complete frases em inglês pelo rádio para consertar o avião.",
-    "es": "Defiende la Bahía de los Faros de oleadas de drones. Completa frases en inglés por radio para reparar tu avión.",
-    "ar": "دافع عن خليج المنارات ضد موجات الطائرات المسيّرة. أكمل العبارات الإنجليزية عبر اللاسلكي لإصلاح طائرتك.",
-    "fr": "Défends la baie des Phares contre des vagues de drones. Complète les phrases en anglais à la radio pour réparer ton avion.",
-    "tr": "Fenerler Koyu’nu dalga dalga gelen dronlara karşı savun. Uçağını onarmak için telsizden gelen İngilizce ifadeleri tamamla.",
-    "th": "ปกป้องอ่าวประภาคารจากฝูงโดรนที่บุกมาเป็นระลอก เติมวลีภาษาอังกฤษทางวิทยุให้สมบูรณ์เพื่อซ่อมเครื่องบิน"
-  }
+    "1": {
+        "ru": "Интерфейс и пояснения на 12 языках. Во всех 552 заданиях B1+ теперь есть перевод фразы целиком.",
+        "en": "Menus and study notes in 12 languages, with full sentence translations for all 552 B1+ radio calls.",
+        "de": "Menüs und Erklärungen gibt es jetzt in 12 Sprachen. Alle 552 Funkaufgaben ab Niveau B1 enthalten eine Übersetzung des ganzen Satzes.",
+        "vi": "Giao diện và phần giải thích có sẵn bằng 12 ngôn ngữ. Cả 552 nhiệm vụ liên lạc vô tuyến từ trình độ B1 trở lên đều có bản dịch trọn câu.",
+        "hi": "मेन्यू और स्पष्टीकरण अब 12 भाषाओं में उपलब्ध हैं। B1 और उससे ऊपर के स्तरों के सभी 552 रेडियो कार्यों में पूरे वाक्य का अनुवाद दिया गया है।",
+        "zh": "界面和讲解支持 12 种语言。B1 及以上级别的全部 552 道无线电通话练习都提供整句翻译。",
+        "id": "Menu dan penjelasan tersedia dalam 12 bahasa. Semua 552 tugas komunikasi radio tingkat B1 ke atas kini dilengkapi terjemahan kalimat lengkap.",
+        "pt": "Menus e explicações em 12 idiomas. As 552 tarefas de comunicação por rádio de nível B1 ou superior agora incluem a tradução da frase inteira.",
+        "es": "Menús y explicaciones en 12 idiomas. Las 552 tareas de radio de nivel B1 o superior ya incluyen la traducción de la frase completa.",
+        "ar": "الواجهة والشروحات متاحة الآن بـ 12 لغة. تضمّ جميع مهام الاتصال اللاسلكي البالغ عددها 552 مهمة للمستوى B1 فما فوق ترجمة الجملة كاملة.",
+        "fr": "Menus et explications en 12 langues. Les 552 exercices de communication radio de niveau B1 et plus proposent désormais la traduction de la phrase entière.",
+        "tr": "Menüler ve açıklamalar 12 dilde sunuluyor. B1 ve üzeri seviyelerdeki 552 telsiz görevinin tamamında artık cümlenin tam çevirisi var.",
+        "th": "เมนูและคำอธิบายรองรับ 12 ภาษาแล้ว ภารกิจสื่อสารทางวิทยุทั้ง 552 ข้อตั้งแต่ระดับ B1 ขึ้นไปมีคำแปลให้ครบทั้งประโยค"
+    }
 }

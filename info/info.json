@@ -84,26 +84,30 @@
             "Version": 1,
             "CompatibilityVersion": 1,
             "MinBuild": 46,
-            "Source": "88bd591c1816c405003e2a7c969498f427aaeab4e558970a0c9bf45b58375c02",
+            "Source": "27b19f2d7941f787e0675266d0fbf2df3e36ead72c74425f2183613c0b9c68d9",
             "Archives": [
                 {
                     "Url": "https://anton-dot.github.io/meweb/offline/games/oz/v1-1.zip",
-                    "Bytes": 19171527,
-                    "Sha256": "0485394fe51cde1f29b4408bb0466035d9b8626c919ca6c58741e8f3896dd8e9"
+                    "Bytes": 23123149,
+                    "Sha256": "8d71b9e25f2d15375c1467dac311114579abe26901ff7e5d8ec4f6cf234d9649"
                 }
             ]
         },
         "patrol": {
+            "id": "patrol",
             "Version": 1,
-            "MinBuild": 46,
-            "Source": "b0166064e07abbf1c2370e3045f3ddeab937f83b5ac1c7aee1728a7e9dddadf1",
+            "CompatibilityVersion": 4,
+            "MinBuild": 47,
+            "AssetsSha256": "9c7dd47675006c339a7d8c73a9ead320c8ad3982d9196e9d45a8f671c083219d",
+            "Source": "9c7dd47675006c339a7d8c73a9ead320c8ad3982d9196e9d45a8f671c083219d",
             "Archives": [
                 {
                     "Url": "https://anton-dot.github.io/meweb/offline/games/patrol/v1-1.zip",
-                    "Bytes": 458,
-                    "Sha256": "775eac2c77608b90915faefd9d31d977b58597070ff687ff9635d62dbc48cc9b"
+                    "Bytes": 2973437,
+                    "Sha256": "c3aba1a70dd448b2979a65e1caeae472392b5ff4365612171cc8e3245c3e7e48"
                 }
-            ]
+            ],
+            "Signature": "G/7KS/Gn4MhstKacgmdNVQB04pWryLTpyKuvk/SInfYRIm2ED3JjUg+BYms4ajBwdezasGZvkmOk3DiHiDUjIshj1mmEQIQLS9LhbSzOajBy/kAvCdj8ZHrkLsQKrJWAZ0FGQhtk08ipFqM0rMyBHjnA4sjlhY0htWesT7FdBwhl+wZXLlmGe0FZbzGecVxd58xmX/YvN/sQR7qmVyNuNP1dU7+9htpNnaH4c4amsPv2Xn8FRRfcD3VhVifoe8e1ej2bs8VAvsrK+A3JwKArW8OiSN1dfXG2nZ4PhHnpLqYIHFBVmbiJw5Zz/u+Idz17ePOlsN//907o1vBTgQ1Zcnd9zURHaH7iRARCQM93Mczrds6hD3lARmJXdiEnkmCVtVMmpL8rzOjHiKZ5tIOHOpjdaGz5zUV7zIb3Kn6Hm7SOAkvd1E/F1t5t2PDLvr477RqLq90td6fFdgPysv4KQH19j0p9LLRXHRQU3f+MJRmLRn3/2fJt84oFGtW532GG"
         },
         "paths": {
             "Version": 1,
