@@ -99,8 +99,10 @@ class GenreStories(unittest.TestCase):
                                 self.assertTrue(line.get("image"))
             self.assertEqual(features, set(module["requiredStoryFeatures"]))
             self.assertEqual(features, set(cards[key]["requiredStoryFeatures"]))
-            for feature in ("branch", "memory"):
-                self.assertEqual(feature in features, key in (SHIFT, WITNESS, ISLAND, KINGDOM, ROAD))
+            choices = (SHIFT, WITNESS, ISLAND, KINGDOM, ROAD)
+            # A successful call skips the model answer without saving a story choice.
+            self.assertEqual("branch" in features, key in choices + (HOTEL,))
+            self.assertEqual("memory" in features, key in choices)
             self.assertTrue(features.isdisjoint({"cardEffects", "cardTargets", "cardTiming"}))
 
     def test_reactions_do_not_gate_the_successful_path(self):
@@ -143,6 +145,7 @@ class GenreStories(unittest.TestCase):
             (KINGDOM, 4): ("Bernard", "May I pass?", "I must pass."),
             (KINGDOM, 14): ("Oliver", "The captain must open the gates.", "The captain may open the gates."),
             (ROAD, 8): ("Alex", "How long will it take?", "How much will it cost?"),
+            (ROAD, 10): ("Alex", "Can we record your story?", "We recorded your story."),
             (ROAD, 17): ("Alex", "How much longer will it take?", "How long will it take?"),
             (HOTEL, 4): ("Maya", "What time should I call you?", "What is your room number?"),
             (HOTEL, 12): ("Maya", "Could I have your sister's phone number, please?", "What is your number?"),
@@ -217,7 +220,7 @@ class GenreStories(unittest.TestCase):
             for route, scene in scenes(key):
                 for line in scene["items"]:
                     actions = line["actions"]
-                    if len(actions) < 2 or line["dialogType"] == "Write":
+                    if len(actions) < 2 or line["dialogType"] in ("Write", "Talk"):
                         continue
                     for lang in audit.REQUIRED:
                         with self.subTest(story=key, scene=route, locale=lang):
