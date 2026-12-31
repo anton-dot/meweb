@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 25 из 151. Осталось 126.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 30 из 151. Осталось 121.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -32,7 +32,11 @@
 
 [№1 The Rolling Bun](story-reviews/individuality-05.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/individuality-05.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/individuality-05.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/individuality-05.md#g_redr) · [№7 Broken Time](story-reviews/individuality-05.md#g_time)
 
-Далее №8, 9, 12, 13, 14. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит шестой пятёрки](story-reviews/individuality-06-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-06.md).
+
+[№8 Night Shift](story-reviews/individuality-06.md#g_night_shift) · [№9 The World's Worst Waiter](story-reviews/individuality-06.md#g_the_worlds_worst_waiter) · [№12 The Island of IF](story-reviews/individuality-06.md#g_island_of_if) · [№13 Phrasal City](story-reviews/individuality-06.md#g_phrasal_city) · [№14 The Modal Kingdom](story-reviews/individuality-06.md#g_modal_kingdom)
+
+Далее №15, 16, 17, 18, 19. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 

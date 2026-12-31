@@ -249,6 +249,9 @@ class GenreStories(unittest.TestCase):
                  "If I had left the safety lock on, the ring would have cracked."]),
             (CITY, 5): ("Leo", ["Plug it in!", "Please plug it in.", "Could you please plug it in?"],
                         ["Plug in it.", "Turn it on."]),
+            (CITY, 13): ("Leo", ["Look for it!", "Please look for it.", "Could you look for it?",
+                                 "Grace, could you please look for it on the tape?"],
+                         ["Look it for!", "Look for him!", "Look it up!"]),
             (CITY, 14): ("Grace", ["Put it off!", "Please put it off.", "Please push it back."],
                          ["Put off it.", "Call it off."]),
             (WAITER, 3): ("Toby", [
@@ -535,4 +538,6 @@ class GenreStories(unittest.TestCase):
             self.assertEqual([test for test in callbacks if test["operator"] == "==" and
                               state.get(test["variable"]) == test["value"]],
                              [{"variable": "nsRoute", "operator": "==", "value": route}])
-        self.assertFalse(any(has_task(line) for chapter in chapters[5:] for line in chapter))
+        guide, = filter(has_task, chapters[5])
+        self.assertEqual((guide["dialogType"], guide["replyActor"]), ("Talk", "Tessa"))
+        self.assertFalse(any(has_task(line) for chapter in chapters[6:] for line in chapter))
