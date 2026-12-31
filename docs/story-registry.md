@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 70 из 151. Осталось 81.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 75 из 151. Осталось 76.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -68,7 +68,11 @@
 
 [№53 Identity for Sale](story-reviews/individuality-14.md#g_identity_for_sale) · [№54 One Day in Pompeii](story-reviews/individuality-14.md#g_one_day_in_pompeii) · [№55 The Empty Tomb](story-reviews/individuality-14.md#g_the_empty_tomb) · [№56 Below Zero](story-reviews/individuality-14.md#g_below_zero) · [№57 The Honest Thieves](story-reviews/individuality-14.md#g_the_honest_thieves)
 
-Далее №58, 59, 61, 62, 63. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит пятнадцатой пятёрки](story-reviews/individuality-15-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-15.md).
+
+[№58 The Wrong Agent](story-reviews/individuality-15.md#g_the_wrong_agent) · [№59 Don't Answer the Door](story-reviews/individuality-15.md#g_dont_answer_the_door) · [№61 A Date with a Stranger](story-reviews/individuality-15.md#g_a_date_with_a_stranger) · [№62 Dad's Old Car](story-reviews/individuality-15.md#g_dads_old_car) · [№63 Seven Days Alone](story-reviews/individuality-15.md#g_seven_days_alone)
+
+Далее №64, 65, 66, 67, 68. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 

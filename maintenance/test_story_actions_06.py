@@ -23,7 +23,8 @@ class StationCourtAndMountain(unittest.TestCase):
              "Please send help to the slope above Twin Lakes.", "I'm below Twin Lakes. Please help!"),
         ]:
             with self.subTest(folder=folder):
-                early, = (r for r in lines(folder, choice) if r["actions"])
+                early, = (r for r in lines(folder, choice)
+                          if any(a.get("countsAsAnswer", True) for a in r["actions"]))
                 middle, = (r for r in lines(folder, build) if "words" in script(r))
                 mode = "Talk" if folder == "s19" else "Write"
                 end, = (r for r in lines(folder, final) if r["dialogType"] == mode)
@@ -151,7 +152,7 @@ class StationCourtAndMountain(unittest.TestCase):
                 self.assertNotIn(made["image"], json.dumps(play[:play.index(made)]))
 
     def test_only_the_pair_of_lakes_can_trigger_the_radio_call(self):
-        self.assertEqual(list(sequence("g_seven_days_alone")), ["choice", "words", "search", "write"])
+        self.assertEqual(list(sequence("g_seven_days_alone")), ["choice", "decision", "words", "search", "write"])
         evening = lines("s22", 4)
         task, = (r for r in evening if script(r).get("search"))
         self.assertNotIn("replyActor", task)
@@ -203,7 +204,7 @@ class StationCourtAndMountain(unittest.TestCase):
         silent = lines("s22", 3)
         evening = lines("s22", 4)
         self.assertEqual(script(silent[-1])["audio"]["effect"], "switch.mp3")
-        self.assertEqual(script(evening[0])["audio"]["effect"], "switch.mp3")
+        self.assertEqual(script(evening[1])["audio"]["effect"], "switch.mp3")
         self.assertIn("blinking", silent[-1]["name"])
         self.assertEqual(evening[-1]["actor"], "Dot")
         self.assertEqual(evening[-1]["name"], silent[-2]["name"])
