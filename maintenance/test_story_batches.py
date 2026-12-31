@@ -287,7 +287,7 @@ class StoryBatches(unittest.TestCase):
             self.assertRegex(text.lower(), r"roof could.*let('s| us).*here")
         report, = written_answers("g_the_empty_tomb", "06-scene")
         for text in report:
-            self.assertRegex(text, r"(may|might|could) have .*memorial")
+            self.assertRegex(text, r"(?:(?:may|might|could) have|(?:might|could)['’]ve) .*memorial")
             self.assertNotIn("tomb", text)
         course, = written_answers("g_below_zero", "06-scene")
         for text in course:
