@@ -79,7 +79,7 @@ class OurFirstTour(unittest.TestCase):
 
 class ElephantShortcut(unittest.TestCase):
     def test_align_before_explaining(self):
-        self.assertEqual(list(sequence("g_elephant_path")), ["choice", "words", "overlay", "write"])
+        self.assertEqual(list(sequence("g_elephant_path")), ["choice", "words", "overlay", "write", "search"])
         old, calendar, line = (scene("s101", i) for i in (3, 4, 5))
         self.assertTrue(calendar["bg"].endswith("/calendar.webp"))
         self.assertNotIn("crossing.webp", json.dumps([old, calendar]))
@@ -100,7 +100,7 @@ class ElephantShortcut(unittest.TestCase):
         report = lines("s101", 5)
         self.assertEqual(report[4]["replyActor"], "Nina")
         self.assertIn("they walk through the bakery because the fence cuts across the path", writing("s101", 5))
-        self.assertIn("move that section", after_reply(report, report[4])["name"])
+        self.assertIn("which section", after_reply(report, report[4])["name"])
         last = lines("s101", 6)
         self.assertEqual(script(last[2])["audio"]["effect"], "tap.mp3")
         self.assertTrue(last[4]["bg"].endswith("/roll.webp"))
@@ -109,7 +109,7 @@ class ElephantShortcut(unittest.TestCase):
 
 class TheWorkshop(unittest.TestCase):
     def test_change_only_the_window_first(self):
-        self.assertEqual(list(sequence("g_leonardos_apprentice")), ["choice", "words", "identify", "write"])
+        self.assertEqual(list(sequence("g_leonardos_apprentice")), ["choice", "words", "identify", "write", "talk"])
         first = lines("s102", 2)
         self.assertEqual(accepted(first[5]), {"the model would reach the table"})
         self.assertEqual(first[5]["replyActor"], "Pietro")
@@ -152,7 +152,7 @@ class TheWorkshop(unittest.TestCase):
         self.assertNotIn("/06.webp", json.dumps([last["actors"], last["items"][:2]]))
         self.assertEqual(last["items"][0]["optionalCardEffects"]["enter"]["type"], "sway")
         self.assertIn("levels out", last["items"][1]["name"])
-        chair = last["items"][2]
+        chair = after_reply(last["items"], last["items"][3])
         self.assertIn("opens the window", chair["name"])
         self.assertTrue(chair["bg"].endswith("/06.webp"))
         self.assertEqual(script(chair)["audio"]["effect"], "click.mp3")
