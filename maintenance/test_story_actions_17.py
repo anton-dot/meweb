@@ -74,13 +74,18 @@ class PepperAndTheMagpie(unittest.TestCase):
 
 class TalkingBag(unittest.TestCase):
     def test_the_chef_appears_after_the_second_bag(self):
-        self.assertEqual(list(sequence("g_talking_bag")), ["choice", "words", "write", "search"])
+        self.assertEqual(list(sequence("g_talking_bag")), ["choice", "words", "write", "search", "letters"])
         first, second, third, fourth = (lines("s90", n) for n in range(1, 5))
         self.assertEqual(script(first[0])["audio"], {"effect": "brakes.mp3", "pauseMs": 1860})
         self.assertEqual((script(second[2])["listen"], second[2]["replyActor"]), ("call", "Lena"))
         self.assertEqual(accepted(second[2]), {"two blue stripes"})
         self.assertIn("handles", second[3]["name"])
-        self.assertEqual(third[0]["name"], third[1]["name"])
+        self.assertIn("Last stop!", first[1]["name"])
+        self.assertEqual((first[2]["actor"], first[2]["name"]), ("Voice", "One more time!"))
+        self.assertIn("Another trip?", first[3]["name"])
+        self.assertNotEqual(third[0]["name"], third[1]["name"])
+        self.assertIn("Don't forget your", third[1]["name"])
+        self.assertIn("driving my bus", third[2]["name"])
         self.assertEqual(third[1]["optionalCardEffects"]["enter"]["type"], "pulse")
         self.assertTrue(third[4]["bg"].endswith("/twins.webp"))
         self.assertNotIn("/04.webp", json.dumps(scene("s90", 3)))
@@ -91,21 +96,24 @@ class TalkingBag(unittest.TestCase):
         self.assertEqual(fourth[-1]["name"], "My spoons don't do that.")
         self.assertGreater(script(fourth[-1])["audio"]["pauseMs"], 0)
 
-    def test_follow_up_with_a_new_question_before_the_parrot_answers(self):
+    def test_follow_up_with_a_new_question_before_recognizing_idas_voice(self):
         rows = lines("s90", 5)
-        for n in range(1, 6):
+        for n in range(1, 7):
             d = scene("s90", n)
+            self.assertNotRegex(json.dumps(d, ensure_ascii=False).lower(), r"parrot|попуга|鹦鹉|perroquet|ببغاء")
             if n < 5:
-                self.assertNotIn("parrot", json.dumps(d).lower())
+                self.assertNotIn("recorder", json.dumps(d).lower())
             for a in d["actors"]:
                 self.assertEqual(a["image"], "/story/s90/img/" + a["id"].lower() + ".webp")
         prompt = rows[3]
         self.assertEqual((prompt["replyActor"], prompt["meta"], prompt["dialogType"]),
                          ("Lena", "sentenceCheck", "Write"))
-        self.assertNotIn("parrot", json.dumps(rows[:5]).lower())
+        self.assertNotIn("recorder", json.dumps(rows[:5]).lower())
         answers = accepted(prompt)
         self.assertEqual(len(answers), len(prompt["actions"]))
         for yes in ("What was in your bag?", "What’s inside?", "What is inside?",
+                    "What have you got in your bag?", "Could you describe the contents of your bag?",
+                    "Can you tell me what you packed in it?", "What items were in your bag?",
                     "Could you tell me what you had in your bag?", "What did you pack?",
                     "Do you remember what was in your bag?", "What's in yours?"):
             self.assertIn(answer_key(yes), answers)
@@ -113,40 +121,81 @@ class TalkingBag(unittest.TestCase):
                    "Where did you lose your bag?", "What did you had in your bag?"):
             self.assertNotIn(answer_key(no), answers)
         self.assertEqual(script(prompt)["onMiss"], script(rows[4])["id"])
-        self.assertEqual(after_reply(rows, prompt)["name"], "A parrot that repeats everything.")
-        self.assertEqual((rows[6]["actor"], rows[6]["name"]), ("Voice", "Everything!"))
-        self.assertEqual(script(rows[6])["audio"]["effect"], "rattle.mp3")
-        self.assertEqual(rows[6]["optionalCardEffects"]["enter"]["type"], "sway")
+        self.assertIn("voice recorder", after_reply(rows, prompt)["name"])
+        self.assertIn("last word", rows[5]["name"])
+        self.assertEqual((rows[6]["actor"], rows[6]["name"]), ("Voice", "One more time!"))
+        voices = {a["id"]: a["voice"] for a in scene("s90", 5)["actors"]}
+        self.assertEqual(voices["Ida"], voices["Voice"])
+        self.assertNotIn("effect", script(rows[6])["audio"])
+        self.assertEqual(rows[6]["optionalCardEffects"], lines("s90", 3)[1]["optionalCardEffects"])
 
-    def test_moving_zipper_and_the_last_echo(self):
+    def test_idas_clue_works_on_a_still_picture_with_the_sound_off(self):
         rows = lines("s90", 5)
+        self.assertEqual(rows[5]["actor"], "Ida")
+        self.assertIn("zipper pull always sticks up", rows[5]["name"])
         self.assertNotIn("replyActor", rows[7])
-        self.assertIn("zipper", rows[7]["name"])
+        self.assertIn("zipper pull Ida described", rows[7]["name"])
+        self.assertNotIn("right", " ".join(r["name"] for r in rows[5:8]))
         step = script(rows[7])
         board = step["search"]
         self.assertEqual((board["width"], board["height"]), (768, 512))
         self.assertEqual(board["targets"], ["right"])
         self.assertEqual(step["mistakes"]["hintAfter"], 2)
         self.assertEqual(step["onMiss"], {"left": script(rows[8])["id"], "*": script(rows[9])["id"]})
-        self.assertIn("didn't move", rows[8]["name"])
+        self.assertEqual((rows[8]["actor"], rows[9]["actor"]), ("Musa", "Ida"))
+        self.assertIn("points down", rows[8]["name"])
+        self.assertIn("Mine sticks up", rows[9]["name"])
+        hint = step["mistakes"]["hint"]
+        self.assertIn("on the right points up", hint)
+        labels = audit.read("module/g_talking_bag.json")["storyTranslations"]
+        self.assertEqual(set(labels[hint]), audit.LANGS)
+        self.assertNotIn("Watch the zipper on the right.", labels)
         self.assertEqual(sum(s["w"] * s["h"] for s in board["spots"]), 768 * 512)
         for x, y, zone in [(665, 224, "right"), (696, 171, "right"), (537, 363, "right"),
                            (94, 288, "left"), (162, 347, "left"), (302, 29, "top"), (721, 481, "base")]:
             entry, = (s["id"] for s in board["spots"] if s["x"] <= x < s["x"] + s["w"]
                       and s["y"] <= y < s["y"] + s["h"])
             self.assertEqual(entry, zone)
-        self.assertIn("Lena points", rows[10]["name"])
+        self.assertIn("in front of Ida", rows[10]["name"])
         end = scene("s90", 6)
-        self.assertTrue(end["bg"].endswith("/parrot.webp"))
+        self.assertTrue(end["bg"].endswith("/recorder.webp"))
+        self.assertTrue((audit.ROOT / end["bg"][1:]).is_file())
         final = end["items"]
+        self.assertIn("pulls the zipper open", final[0]["name"])
         self.assertEqual(script(final[0])["audio"]["effect"], "zip.mp3")
         self.assertEqual(final[0]["optionalCardEffects"]["enter"]["type"], "curtain")
-        self.assertTrue(final[4]["bg"].endswith("/06.webp"))
+        self.assertIn("school play", final[1]["name"])
+        self.assertIn("turns off the recorder", final[4]["name"])
+        self.assertNotIn("Voice", [r["actor"] for r in final])
+
+    def test_ida_finishes_the_line_before_musa_asks_for_an_encore(self):
+        end = scene("s90", 6)
+        module = audit.read("module/g_talking_bag.json")
+        self.assertIn("letters", end["requiredStoryFeatures"])
+        final = end["items"]
+        self.assertEqual(script(final[4])["audio"]["music"], "")
+        self.assertTrue(lines("s90", 3)[1]["name"].startswith(final[5]["name"]))
+        task = final[6]
+        self.assertFalse(task["actions"])  # The reader synthesizes this action from the letters.
+        self.assertNotIn("replyActor", task)
+        step = script(task)
+        self.assertEqual(step["letters"], "bags")
+        self.assertEqual(step["mistakes"]["hintAfter"], 2)
+        self.assertEqual(set(module["storyTranslations"][step["letters"]]), audit.LANGS)
+        self.assertEqual(script(final[7])["id"], step["onMiss"])
+        self.assertIn("two", final[7]["name"])
+        self.assertEqual(after_reply(final, task), final[8])
+        self.assertIn("Don't forget your bags!", final[8]["name"])
+        self.assertTrue(final[8]["bg"].endswith("/06.webp"))
+        self.assertNotIn("/06.webp", json.dumps(final[:8]))
         self.assertEqual(script(final[2])["audio"]["effect"], "spoons.mp3")
-        self.assertEqual(script(final[2])["audio"], script(final[6])["audio"])
-        self.assertEqual(final[6]["optionalCardEffects"]["enter"]["type"], "pulse")
-        self.assertEqual(final[6]["actor"], "Voice")
-        self.assertEqual(final[-1]["name"], "Now it speaks spoon.")
+        self.assertEqual(script(final[2])["audio"], script(final[9])["audio"])
+        self.assertIn("clap", final[9]["name"])
+        effect = final[9]["optionalCardEffects"]["enter"]
+        self.assertEqual((effect["type"], effect["repeat"]), ("pulse", 2))
+        self.assertLessEqual(effect["durationMs"] * effect["repeat"], script(final[9])["audio"]["pauseMs"])
+        self.assertEqual(script(final[-2])["audio"]["music"], module["apath"])
+        self.assertEqual((final[-1]["actor"], final[-1]["name"]), ("Musa", lines("s90", 1)[2]["name"]))
 
 
 class BackstageCrowns(unittest.TestCase):
