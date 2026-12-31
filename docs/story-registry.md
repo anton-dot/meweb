@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 50 из 151. Осталось 101.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 55 из 151. Осталось 96.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -52,7 +52,11 @@
 
 [№31 The Second Adam](story-reviews/individuality-10.md#g_second_adam) · [№32 The City Below](story-reviews/individuality-10.md#g_city_below) · [№33 Borrowed Lives](story-reviews/individuality-10.md#g_borrowed_lives) · [№34 Day 100](story-reviews/individuality-10.md#g_day_100) · [№35 My First Apartment](story-reviews/individuality-10.md#g_my_first_apartment)
 
-Далее №36, 37, 38, 39, 40. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит одиннадцатой пятёрки](story-reviews/individuality-11-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-11.md).
+
+[№36 Radio Midnight](story-reviews/individuality-11.md#g_radio_midnight) · [№37 Undercover](story-reviews/individuality-11.md#g_undercover) · [№38 The Daily Truth](story-reviews/individuality-11.md#g_daily_truth) · [№39 The Ambassador](story-reviews/individuality-11.md#g_ambassador) · [№40 The Last Experiment](story-reviews/individuality-11.md#g_last_experiment)
+
+Далее №41, 43, 45, 46, 47. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 
