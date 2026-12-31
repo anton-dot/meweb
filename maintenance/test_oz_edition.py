@@ -65,8 +65,12 @@ class OzEdition(unittest.TestCase):
                             for version in (r, updated):
                                 self.assertEqual(version["dialogType"], r["dialogType"])
                                 self.assertEqual(version["replyActor"], "Lexi")
-                            self.assertEqual([a for a in r["actions"] if a["isCorrect"]],
-                                             [a for a in updated["actions"] if a["isCorrect"]])
+                            # All original answers, localizations, scores and results must survive.
+                            original = [a for a in r["actions"] if a["isCorrect"]]
+                            current = [a for a in updated["actions"] if a["isCorrect"]]
+                            self.assertEqual(original, current[:len(original)])
+                            extras = {(9, 1): 4, (10, 3): 2}
+                            self.assertEqual(len(current) - len(original), extras.get((n, k), 0))
                     visited += 1
         self.assertEqual(visited, 75)
 
@@ -108,6 +112,10 @@ class OzEdition(unittest.TestCase):
         response = next(k for k, r in enumerate(reunion) if r["name"].startswith("…the classroom!"))
         question, answer = reunion[response-1:response+1]
         self.assertEqual((question["actor"], answer["actor"]), ("Lexi", "Sister"))
+        # The two alternate reactions and the sisters' conversation share the same shot.
+        for line in reunion[response+2:-1]:
+            self.assertEqual(line.get("bg"), reunion[response+2]["bg"])
+        self.assertTrue(reunion[response+2]["bg"].endswith("/10_reunion.webp"))
 
         def variants(row):
             return {"en": row["name"], **{t["lang"]: t["name"] for t in row["translates"]}}
@@ -120,13 +128,15 @@ class OzEdition(unittest.TestCase):
                 self.assertIn(fragment, lexi[lang])
                 self.assertIn(last[lang].strip("…。.।"), mia[lang])
 
-    def test_leon_keeps_his_promise_in_the_optional_epilogue(self):
+    def test_leon_keeps_his_promise_before_optional_practice(self):
         self.assertTrue(any(r["actor"] == "Leon" and "Even if the door's open." in r["name"]
                             for r in self.episodes[9][1]))
         school = self.episodes[9][5]
         pos = next(i for i, r in enumerate(school) if r.get("meta") == "practiceMenu")
         self.assertEqual(school[pos]["actions"][0]["story"]["next"], "@end")
-        door, knock, teacher = school[pos+1:pos+4]
+        door, knock, teacher = school[pos-1:pos+2]
+        self.assertEqual(knock["name"], "A big paw knocks anyway.")
+        self.assertEqual(knock["actions"][1]["name"], "Help Eli")
         self.assertIn("At ten the next morning", door["name"])
         self.assertEqual(door["story"]["stage"], [])
         self.assertEqual(door["bg"], dialog("loc10/pause-01")["bg"])
@@ -134,3 +144,34 @@ class OzEdition(unittest.TestCase):
         self.assertEqual(knock["story"]["audio"]["effect"], "one.mp3")
         self.assertEqual(teacher["actor"], "Teacher")
         self.assertEqual(teacher["bg"], dialog("loc10/pause-06")["bg"])
+
+    def test_extra_answers_preserve_the_meaning_and_score(self):
+        for part, expected in (
+            ((9, 1), ("When Mia answers from outside.",
+                      "He can leave when Mia answers from outside.",
+                      "Until Mia answers from outside.",
+                      "When Mia answers from outside OZ.")),
+            ((10, 3), ("If you hear a tap, turn it blue.", "When you hear a tap, turn it blue.")),
+        ):
+            chapter, episode = part
+            prompt, = (r for r in self.episodes[chapter-1][episode-1] if r['actions'])
+            for reply in expected:
+                ans, = (a for a in prompt["actions"] if a["name"] == reply)
+                self.assertTrue(ans["isCorrect"])
+                self.assertEqual(ans["score"], 1)
+                self.assertEqual(len(ans["translates"]), 12)
+                self.assertEqual(ans["story"]["results"]["words"][0]["translates"], ans["translates"])
+                self.assertEqual("grammar" in ans["story"]["results"], reply.startswith("If "))
+                if chapter == 9:
+                    self.assertEqual(ans["story"]["next"], "heardRule")
+
+    def test_seat_request_and_pilot_story_carry_over_in_translation(self):
+        def localized(chapter, episode, text):
+            line, = (r for r in self.episodes[chapter-1][episode-1] if r["name"] == text)
+            return {v["lang"]: v["name"] for v in line["translates"]}
+
+        self.assertEqual(localized(6, 3, "A little closer."), localized(10, 6, "A little closer."))
+        question = localized(2, 4, 'Our teacher asked me what I wanted to be. Mia said, “A pilot.”')
+        for lang, answer in localized(10, 5, "A pilot.").items():
+            with self.subTest(language=lang):
+                self.assertIn(answer.rstrip(".。।").casefold(), question[lang].casefold())

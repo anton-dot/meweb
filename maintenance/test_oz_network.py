@@ -343,14 +343,23 @@ class OzNetwork(unittest.TestCase):
             # should never mask an accidental three-line episode.
             for part, length in lengths.items():
                 self.assertGreaterEqual(length, 8, part)
-            self.assertEqual(((10, 6), "A big paw knocks anyway.") in trail, practice)
+            self.assertLess(trail.index(((10, 6), "I said I'd come home with you.")),
+                            trail.index(((10, 6), "A big paw knocks anyway.")))
             self.assertEqual(trail[-1][1], 'Wait. Ask her to say “banana.”' if practice
-                             else "I said I'd come home with you.")
-            self.assertEqual(trail.count(((8, 2), "Mia's here at your desk. She can hear you.")),
-                             1 + interrupt)
-            self.assertEqual(trail.count(((8, 2), "I found Mia!")), 1 + interrupt if contact == "mic" else 0)
-            self.assertEqual(trail.count(((8, 2), "Tap, tap. Eli kept his promise.")),
-                             1 + interrupt if contact == "box" else 0)
+                             else "A big paw knocks anyway.")
+            # The dot rewinds inside OZ. The child outside reacts to Lexi exactly once.
+            self.assertEqual(trail.count(((8, 2), "Mia's here at your desk. She can hear you.")), 1)
+            self.assertEqual(trail.count(((8, 2), "I found Mia!")), int(contact == "mic"))
+            self.assertEqual(trail.count(((8, 2), "Tap, tap. Eli kept his promise.")), int(contact == "box"))
+            self.assertEqual(((8, 2), "Lexi? She heard you. She's right here.") in trail, interrupt)
+            self.assertEqual(((10, 5), "You called my name. Then it went quiet.") in trail, interrupt)
+            self.assertEqual(((10, 5), "Eli said you could hear us. Why didn't you answer?") in trail,
+                             not interrupt)
+            for scene in ((6, 3), (10, 6)):
+                self.assertEqual((scene, "A little closer.") in trail, message == "seat")
+            self.assertEqual(((6, 3), "Only when we try to be quiet.") in trail, message == "laugh")
+            self.assertEqual(((10, 6), "They try to be quiet. That makes it worse.") in trail,
+                             message == "laugh")
             self.assertEqual(sum(trail.count(((8, 3), text)) for text in prompts), int(contact_practice))
             self.assertEqual(trail.count(((8, 3), "So… did he find her?")), int(contact_practice))
             self.assertEqual(trail.count(((8, 3), "From the first word to the last.")), 1)
@@ -374,7 +383,10 @@ class OzNetwork(unittest.TestCase):
             trail, _, _ = self.play(None, None, start=start)
             self.assertFalse(any(((8, 3), text) in trail for text in prompts))
             self.assertEqual(self.play(None, None, start=start, contact_practice=True)[0], trail)
-            self.assertEqual(trail[-1][1], "I said I'd come home with you.")
+            self.assertEqual(trail[-1][1], "A big paw knocks anyway.")
+            if start > (8, 2):
+                self.assertFalse(any("You called my name." in t or "Why didn't you answer?" in t
+                                     for _, t in trail))
             self.assertFalse(any("I got your message" in text for _, text in trail))
 
     def test_language_credit_follows_the_matched_answer(self):
