@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 140 из 151. Осталось 11.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 145 из 151. Осталось 6.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -124,7 +124,11 @@
 
 [№132 A Crown for a Frog](story-reviews/individuality-28.md#g_frog_crown) · [№133 The Magpie’s Alibi](story-reviews/individuality-28.md#g_magpie_alibi) · [№134 The Five-Minute Market](story-reviews/individuality-28.md#g_five_minute_market) · [№135 One Pancake for a Giant](story-reviews/individuality-28.md#g_giant_pancake) · [№136 Keep Pedaling!](story-reviews/individuality-28.md#g_keep_pedaling)
 
-Далее №137, 138, 139, 141, 142. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит двадцать девятой пятёрки](story-reviews/individuality-29-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-29.md).
+
+[№137 The Badge Shop](story-reviews/individuality-29.md#g_magic_badges) · [№138 When Pigs Fly](story-reviews/individuality-29.md#g_when_pigs_fly) · [№139 A Whale in the Fountain](story-reviews/individuality-29.md#g_fountain_whale) · [№141 The Elephant Shortcut](story-reviews/individuality-29.md#g_elephant_path) · [№142 Leonardo’s Apprentice](story-reviews/individuality-29.md#g_leonardos_apprentice)
+
+Далее №146, 147, 148, 149, 150. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 

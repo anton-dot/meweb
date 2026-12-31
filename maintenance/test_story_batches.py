@@ -1,4 +1,5 @@
 """Regression checks for the story routes reviewed from batch 02 onward."""
+import json
 import re
 import unittest
 
@@ -119,7 +120,7 @@ class StoryBatches(unittest.TestCase):
             production = "talk" if key in {"g_the_final_minute", "g_one_seat_to_earth"} else "write"
             expected = {"recognition", "sentence", production}
             if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below", "g_customer_support_universe",
-                       "g_the_wedding_disaster", "g_hello_egg"}:
+                       "g_the_wedding_disaster", "g_hello_egg", "g_leonardos_apprentice"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -1074,7 +1075,7 @@ class StoryBatches(unittest.TestCase):
     def test_elephant_detour_and_predictions(self):
         routes, = written_answers('g_elephant_path', '05-scene')
         self.assertIn('They walk through here because the fence blocks their way to the pond.', routes)
-        self.assertTrue(all('through ' in s and 'because ' in s and 'fence ' in s for s in routes))
+        self.assertTrue(all('through ' in s and 'because ' in s.lower() and 'fence ' in s for s in routes))
         forecast, = written_answers('g_leonardos_apprentice', '05-scene')
         self.assertIn("I think it'll land on the table.", forecast)
         self.assertIn('It would land more gently.', forecast)
@@ -1086,11 +1087,15 @@ class StoryBatches(unittest.TestCase):
         self.assertIn('Would you mind pulling the screen back before six?', requests)
         self.assertTrue(all('screen' in s and (' by ' in s or ' before ' in s) for s in requests))
         for key, line in [('g_fountain_whale', 5), ('g_elephant_path', 3),
-                          ('g_leonardos_apprentice', 3), ('g_bed_by_window', 3)]:
+                          ('g_bed_by_window', 3)]:
             scene = dict(scenes(key))['06-scene']
             self.assertFalse(scene['bg'].endswith('/06.webp'))
             self.assertFalse(any(r.get('bg') for r in scene['items'][:line-1]))
             self.assertTrue(scene['items'][line-1]['bg'].endswith('/06.webp'))
+
+        flight = dict(scenes("g_leonardos_apprentice"))["06-scene"]
+        self.assertNotIn("/06.webp", json.dumps([flight["bg"], flight["items"][:5]]))
+        self.assertTrue(flight["items"][5]["bg"].endswith("/06.webp"))
 
     def test_the_letter_or_the_drawing(self):
         key = 'g_ink_on_your_cuff'
