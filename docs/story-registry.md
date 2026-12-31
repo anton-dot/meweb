@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 20 из 151. Осталось 131.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 25 из 151. Осталось 126.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -28,7 +28,11 @@
 
 [№87 The Slowest Boat](story-reviews/individuality-04.md#g_slowest_boat) · [№88 The Wandering Bench](story-reviews/individuality-04.md#g_bench_in_yazd) · [№109 My Shoe Says Meow](story-reviews/individuality-04.md#g_meowing_shoe) · [№110 Two Doors, One Number](story-reviews/individuality-04.md#g_two_sevens) · [№144 Ink on Your Cuff](story-reviews/individuality-04.md#g_ink_on_your_cuff)
 
-Далее №1, 2, 3, 4, 7. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит пятой пятёрки](story-reviews/individuality-05-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-05.md).
+
+[№1 The Rolling Bun](story-reviews/individuality-05.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/individuality-05.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/individuality-05.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/individuality-05.md#g_redr) · [№7 Broken Time](story-reviews/individuality-05.md#g_time)
+
+Далее №8, 9, 12, 13, 14. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 

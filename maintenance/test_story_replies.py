@@ -115,13 +115,13 @@ class StoryReplies(unittest.TestCase):
             for i, line in enumerate(lines):
                 step = line.get("story", {})
                 key = step.get("onMiss")
-                check = key in ("turnAgain", "checkAgain", "reportAgain", "grip", "anotherTry")
+                check = key in ("turnAgain", "checkAgain", "reportAgain", "grip", "netAgain", "anotherTry")
                 self.assertEqual(line.get("meta") == "tenseCheck", check, (path, i))
                 if check:
                     checks[key] += 1
                 if "replyActor" in line:
                     self.portrait(scene, line)
-                if key in ("timeKey", "turnAgain", "reportAgain", "grip", "anotherTry"):
+                if key in ("timeKey", "turnAgain", "reportAgain", "grip", "netAgain", "anotherTry"):
                     self.assertEqual(line["replyActor"], "Rin", (path, i))
                 if step.get("words") or "Write one word." in line["name"]:
                     echo = lines[i + 1 + int(bool(key))]
@@ -129,7 +129,7 @@ class StoryReplies(unittest.TestCase):
                     if "Lumo’s question" in line["name"]:
                         self.assertEqual(echo["actor"], "Lumo")
         self.assertEqual(checks, {"turnAgain": 12, "checkAgain": 3,
-                                  "reportAgain": 3, "grip": 1, "anotherTry": 3})
+                                  "reportAgain": 3, "grip": 1, "netAgain": 1, "anotherTry": 3})
 
     def test_chapters_and_map_do_not_name_the_answer(self):
         module = audit.read("module/g_time.json")
