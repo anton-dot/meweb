@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 55 из 151. Осталось 96.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 60 из 151. Осталось 91.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -56,7 +56,11 @@
 
 [№36 Radio Midnight](story-reviews/individuality-11.md#g_radio_midnight) · [№37 Undercover](story-reviews/individuality-11.md#g_undercover) · [№38 The Daily Truth](story-reviews/individuality-11.md#g_daily_truth) · [№39 The Ambassador](story-reviews/individuality-11.md#g_ambassador) · [№40 The Last Experiment](story-reviews/individuality-11.md#g_last_experiment)
 
-Далее №41, 43, 45, 46, 47. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит двенадцатой пятёрки](story-reviews/individuality-12-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-12.md).
+
+[№41 Behind the Scenes](story-reviews/individuality-12.md#g_behind_the_scenes) · [№43 Table for Six](story-reviews/individuality-12.md#g_table_for_six) · [№45 We Come in Peace](story-reviews/individuality-12.md#g_we_come_in_peace) · [№46 One Seat to Earth](story-reviews/individuality-12.md#g_one_seat_to_earth) · [№47 The Generation Ship](story-reviews/individuality-12.md#g_the_generation_ship)
+
+Далее №48, 49, 50, 51, 52. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 

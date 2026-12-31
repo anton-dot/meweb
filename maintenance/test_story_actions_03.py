@@ -171,7 +171,7 @@ class TowerAndSpaceStories(unittest.TestCase):
             ("s02", "g_table_for_six", 5, "Pip", "more light",
              ["Would you mind bringing me some more light?", "Could I get a little bit more light?"],
              "Could I have some more salad?", "Keep pedaling"),
-            ("s05", "g_one_seat_to_earth", 6, "Bea", "longer but safer",
+            ("s05", "g_one_seat_to_earth", 6, "Bea", "but",
              ["Going around the station would take five minutes longer, but it would be safer.",
               "The detour will take longer, but it's safer."],
              "Going around is safer but takes longer.", "ship swings around"),
@@ -179,10 +179,11 @@ class TowerAndSpaceStories(unittest.TestCase):
             with self.subTest(story=folder):
                 audit.check_story(module)
                 rows = lines(folder, n)
-                prompt, = (r for r in rows if r["dialogType"] == "Write")
+                mode = "Talk" if folder == "s05" else "Write"
+                prompt, = (r for r in rows if r["dialogType"] == mode)
                 self.assertEqual(prompt["replyActor"], actor)
                 self.assertNotIn("condition", script(prompt))
-                answers = writing(folder, n)
+                answers = accepted(prompt) if mode == "Talk" else writing(folder, n)
                 self.assertEqual(answers, accepted(prompt))
                 self.assertEqual(len(answers), len(prompt["actions"]))
                 for key in words.split():
@@ -195,7 +196,12 @@ class TowerAndSpaceStories(unittest.TestCase):
                 self.assertTrue(any(all(a[k] == model[k] for k in ("name", "translates"))
                                     for a in prompt["actions"]))
                 self.assertEqual(script(rows[rows.index(prompt) + 1])["id"], script(prompt)["onMiss"])
-                self.assertIn(outcome, after_reply(rows, prompt)["name"])
+                response = after_reply(rows, prompt)
+                if mode == "Talk":
+                    self.assertEqual(response["name"], model["name"])  # On skip only
+                    target, = {script(a)["next"] for a in prompt["actions"]}
+                    response, = (row for row in rows if script(row).get("id") == target)
+                self.assertIn(outcome, response["name"])
 
 
 class SignalStories(unittest.TestCase):
@@ -300,7 +306,11 @@ class SignalStories(unittest.TestCase):
             ("s05", 6, ["Going around takes longer, but is safer."],
              "Going around is faster, but it's safer."),
         ]:
-            answers = writing(folder, chapter)
+            if folder == "s05":
+                call, = (r for r in lines(folder, chapter) if r["dialogType"] == "Talk")
+                answers = accepted(call)
+            else:
+                answers = writing(folder, chapter)
             for phrase in examples:
                 self.assertIn(answer_key(phrase), answers)
             self.assertNotIn(answer_key(counterexample), answers)

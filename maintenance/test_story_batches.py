@@ -116,7 +116,7 @@ class StoryBatches(unittest.TestCase):
                         else:
                             modes.add("recognition")
                             self.assertTrue(any(not a["isCorrect"] for a in choices))
-            production = "talk" if key == "g_the_final_minute" else "write"
+            production = "talk" if key in {"g_the_final_minute", "g_one_seat_to_earth"} else "write"
             expected = {"recognition", "sentence", production}
             if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below"}:
                 expected.add("talk")  # Both speaking and writing have a separate transfer scene.
@@ -178,9 +178,12 @@ class StoryBatches(unittest.TestCase):
         intent, = written_answers("g_we_come_in_peace", "06-scene")
         self.assertIn("They might be thanking the crew.", intent)
         self.assertNotIn("They are thanking the crew.", intent)
-        route, = written_answers("g_one_seat_to_earth", "06-scene")
-        for line in route:
-            self.assertRegex(line.lower(), r"longer.*\bbut\b.*safer")
+        last = dict(scenes("g_one_seat_to_earth"))["06-scene"]
+        call, = (r for r in last["items"] if r["dialogType"] == "Talk")
+        for reply in call["actions"]:
+            self.assertRegex(reply["name"].lower(),
+                             r"(longer|(?:five|5) (?:extra minutes|more minutes|minutes more)).*"
+                             r"\bbut\b.*(safer|less risk|avoid the antenna|won't hit the antenna)")
         field, = written_answers("g_the_generation_ship", "06-scene")
         self.assertIn("According to the report, wheat might grow here.", field)
         self.assertTrue(all("report" in s.lower() and "wheat" in s.lower() for s in field))
