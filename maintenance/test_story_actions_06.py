@@ -5,7 +5,7 @@ import unittest
 
 import check_story_translations as audit
 from story_actions import sequence
-from test_story_actions import accepted, lines, scene, script, writing
+from test_story_actions import accepted, lines, scene, script
 from test_story_genres import after_reply, answer_key
 
 
@@ -25,7 +25,8 @@ class StationCourtAndMountain(unittest.TestCase):
             with self.subTest(folder=folder):
                 early, = (r for r in lines(folder, choice) if r["actions"])
                 middle, = (r for r in lines(folder, build) if "words" in script(r))
-                end, = (r for r in lines(folder, final) if r["dialogType"] == "Write")
+                mode = "Talk" if folder == "s19" else "Write"
+                end, = (r for r in lines(folder, final) if r["dialogType"] == mode)
                 self.assertEqual([r["replyActor"] for r in (early, middle, end)], roles)
                 self.assertEqual(accepted(early), {answer_key(recognized)})
                 self.assertEqual(" ".join(script(middle)["words"]), assembled)
@@ -71,8 +72,40 @@ class StationCourtAndMountain(unittest.TestCase):
         self.assertIn("judges", after_reply(last_car, prompt)["name"].lower())
         self.assertNotIn("judges", " ".join(r["name"] for r in last_car[:last_car.index(prompt)]))
 
+    def test_leo_needs_both_a_command_and_encouragement_without_a_script(self):
+        model = lines("s19", 2)[-1]
+        self.assertEqual(model["actor"], "Fran")
+        self.assertEqual(model["name"], "Pass to the corner. You can do this, Eli.")
+        play = scene("s19", 5)
+        self.assertIn("talk", play["requiredStoryFeatures"])
+        self.assertNotIn("write", play["requiredStoryFeatures"])
+        call, = (r for r in play["items"] if r["dialogType"] == "Talk")
+        self.assertNotIn("meta", call)
+        self.assertEqual(call["replyActor"], "Eli")
+        self.assertEqual(call["image"], next(a["image"] for a in play["actors"] if a["id"] == "Eli"))
+        self.assertIn("No time for another pass", call["name"])
+        for text in [call["name"], *(t["name"] for t in call["translates"])]:
+            self.assertNotRegex(text.lower(), r"\b(shoot|can)\b")
+        self.assertNotIn("seconds", script(call))
+        self.assertNotIn("words", script(call))
+        self.assertNotIn("condition", script(call))
+        self.assertEqual(call["optionalCardEffects"]["correct"]["target"], "item")
+        forms = accepted(call)
+        for answer in ["Shoot! I believe in you!", "I trust you! Shoot it!",
+                       "Leo, take the shot! You've got this!", "You have got this! Take the shot!",
+                       "Take it! I trust you!", "Take it! You got this!", "Shoot now! You've got this!",
+                       "Take the shot! You can do it!", "Shoot the ball! You got this!"]:
+            self.assertIn(answer_key(answer), forms)
+        for answer in ["Shoot!", "Take it!", "You've got this!", "Pass to the corner. You can do this, Eli.",
+                       "Don't shoot! I believe in you!", "Take the shot! You can't make it!"]:
+            self.assertNotIn(answer_key(answer), forms)
+        retry = play["items"][play["items"].index(call) + 1]
+        self.assertEqual(script(retry)["id"], script(call)["onMiss"])
+        self.assertEqual(retry["actor"], "Leo")
+        self.assertEqual(script(call)["mistakes"]["hint"], "✓ Shoot! You can do it!")
+
     def test_gesture_reaches_the_right_ending_and_never_replaces_the_call_to_leo(self):
-        self.assertEqual(list(sequence("g_the_final_minute")), ["choice", "words", "decision", "write"])
+        self.assertEqual(list(sequence("g_the_final_minute")), ["choice", "words", "decision", "talk"])
         timeout = lines("s19", 4)
         task, = (r for r in timeout if any("set" in script(a) for a in r["actions"]))
         self.assertEqual(task["replyActor"], "Eli")
@@ -103,7 +136,7 @@ class StationCourtAndMountain(unittest.TestCase):
 
                 play = list(filter(visible, lines("s19", 5)))
                 bench = list(filter(visible, lines("s19", 6)))
-                prompt, = (r for r in play if r["dialogType"] == "Write")
+                prompt, = (r for r in play if r["dialogType"] == "Talk")
                 before = " ".join(r["name"] for r in play[:play.index(prompt)])
                 for token in ("thumb", "heart"):
                     chosen = state.get("s19Signal") == token
@@ -280,10 +313,13 @@ class DoorAndTheater(unittest.TestCase):
             ("s23", 6, "I can sew a button back on and fix the rip.", "I can't sew a button back on or fix the rip."),
         ]:
             with self.subTest(folder=folder):
-                answers = writing(folder, n)
+                mode = "Talk" if folder == "s19" else "Write"
+                prompt, = (r for r in lines(folder, n) if r["dialogType"] == mode)
+                if mode == "Write":
+                    self.assertEqual(prompt["meta"], "sentenceCheck")
+                answers = accepted(prompt)
                 self.assertIn(answer_key(good), answers)
                 self.assertNotIn(answer_key(bad), answers)
-                prompt, = (r for r in lines(folder, n) if r["dialogType"] == "Write")
                 self.assertFalse(script(prompt).get("words"))
                 self.assertEqual(len(answers), len(prompt["actions"]))
                 self.assertEqual(script(prompt)["mistakes"]["hintAfter"], 2)
