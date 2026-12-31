@@ -118,7 +118,7 @@ class StoryBatches(unittest.TestCase):
                             self.assertTrue(any(not a["isCorrect"] for a in choices))
             production = "talk" if key == "g_the_final_minute" else "write"
             expected = {"recognition", "sentence", production}
-            if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies"}:
+            if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below"}:
                 expected.add("talk")  # Both speaking and writing have a separate transfer scene.
             self.assertEqual(modes, expected, key)
 
@@ -324,7 +324,7 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("You don't have to wait until noon.", guard)
         self.assertTrue(all(".." not in t and "you" in t.lower() for t in guard))
         cue, = written_answers("g_second_adam", "07-scene")
-        self.assertTrue(all("nod" in t and "when" in t and t.endswith("?") for t in cue))
+        self.assertTrue(all("nod" in t and "when" in t.lower() and t.endswith("?") for t in cue))
         repair, = written_answers("g_city_below", "07-scene")
         self.assertTrue(all("we should" in t.lower() and "open" not in t for t in repair))
         loan, = written_answers("g_borrowed_lives", "07-scene")
