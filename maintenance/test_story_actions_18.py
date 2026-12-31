@@ -11,7 +11,7 @@ from test_story_genres import after_reply, answer_key
 
 class TheCartAndTheArm(unittest.TestCase):
     def test_ask_about_the_bag_before_the_second_bucket_is_poured(self):
-        self.assertEqual(list(sequence("g_giant_pancake")), ["choice", "words", "write", "identify"])
+        self.assertEqual(list(sequence("g_giant_pancake")), ["choice", "words", "write", "pack"])
         self.assertEqual(accepted(lines("s95", 3)[2]), {"six buckets of flour"})
         bag = scene("s95", 4)
         self.assertTrue(bag["bg"].endswith("/03.webp"))
@@ -30,11 +30,14 @@ class TheCartAndTheArm(unittest.TestCase):
         self.assertIn("could you bring us three bags of flour", writing("s95", 5))
         step = script(rows[3])
         load = step["puzzle"]
-        self.assertEqual(load["answer"], "Three bags and milk")
-        self.assertEqual({e["name"] for e in load["entries"]} - {load["answer"]}, set(step["onMiss"]))
-        self.assertEqual(step["onMiss"], {"Four bags": "milk", "Two bags and milk": "short"})
+        self.assertEqual(load["units"], ["Spaces", "Buckets", "Milk"])
+        self.assertEqual(load["min"], load["max"])
+        self.assertEqual(load["max"], [4, 6, 1])
+        self.assertEqual(step["onMiss"], {"0": "milk", "*": "short"})
+        self.assertEqual(set(step["onMiss"].values()), {script(r)["id"] for r in rows[4:6]})
         self.assertIn("head", rows[4]["name"])
-        self.assertIn("four buckets", rows[5]["name"])
+        self.assertIn("each bag", rows[5]["name"].lower())
+        self.assertEqual(rows.index(rows[3]) + 1 + len(set(step["onMiss"].values())), 6)
         self.assertTrue(rows[6]["bg"].endswith("/three.webp"))
         crowd = scene("s95", 6)
         self.assertTrue(crowd["bg"].endswith("/pan.webp"))

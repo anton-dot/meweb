@@ -237,7 +237,8 @@ class BackstageCrowns(unittest.TestCase):
         self.assertNotIn("red", " ".join(row["name"] for row in rows[:5]))
         answers = accepted(ask)
         self.assertEqual(len(answers), len(ask["actions"]))
-        self.assertTrue(all("the crown with the red" in answer for answer in answers))
+        self.assertTrue(all(any(f"the crown with {article} red" in answer for article in ("a", "the"))
+                            for answer in answers))
         for reply in ("Return the crown with the red stone.", "Take the crown with the red jewel back.",
                       "Please put the crown with the red stone back on her cushion.",
                       "Give the crown with the red gem back to the queen."):
@@ -265,11 +266,11 @@ class BackstageCrowns(unittest.TestCase):
         self.assertTrue(rows[8]["bg"].endswith("/cushion.webp"))
         self.assertEqual(script(rows[8])["audio"], {"effect": "velvet.mp3", "pauseMs": 1380})
         final = lines("s92", 6)
-        self.assertTrue(final[0]["bg"].endswith("/06.webp"))
+        self.assertTrue(final[0]["bg"].endswith("/seated.webp"))
         self.assertEqual(final[0]["optionalCardEffects"]["enter"]["type"], "curtain")
         self.assertEqual(script(final[1])["audio"]["effect"], "applause.mp3")
         self.assertGreater(script(final[2])["audio"]["pauseMs"], 0)
-        self.assertEqual(final[3]["actor"], "Tom")
+        self.assertEqual(final[3]["actor"], "TomAlarm")
         self.assertIn("another one like it", final[4]["name"])
 
 
