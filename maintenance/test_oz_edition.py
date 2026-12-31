@@ -100,3 +100,37 @@ class OzEdition(unittest.TestCase):
         self.assertTrue(any(r["actor"] == "Buzz" for r in gate[gate.index(clues[0])+1:prompt]))
         self.assertNotIn("Three seconds of silence.", [r["name"] for r in self.episodes[4][1]])
         self.assertFalse(any("All in a row." in r["name"] for r in self.episodes[5][1]))
+
+    def test_mia_finishes_the_message_in_person_in_every_locale(self):
+        call, = (r for r in self.episodes[0][0] if r.get("story", {}).get("listen") == "call")
+        ending, = (r for r in self.episodes[6][3] if r["name"] == "…the classroom.")
+        reunion = self.episodes[9][4]
+        response = next(k for k, r in enumerate(reunion) if r["name"].startswith("…the classroom!"))
+        question, answer = reunion[response-1:response+1]
+        self.assertEqual((question["actor"], answer["actor"]), ("Lexi", "Sister"))
+
+        def variants(row):
+            return {"en": row["name"], **{t["lang"]: t["name"] for t in row["translates"]}}
+
+        first, last = variants(call), variants(ending)
+        lexi, mia = variants(question), variants(answer)
+        self.assertEqual(len(first), 13)
+        for lang, fragment in first.items():
+            with self.subTest(lang=lang):
+                self.assertIn(fragment, lexi[lang])
+                self.assertIn(last[lang].strip("…。.।"), mia[lang])
+
+    def test_leon_keeps_his_promise_in_the_optional_epilogue(self):
+        self.assertTrue(any(r["actor"] == "Leon" and "Even if the door's open." in r["name"]
+                            for r in self.episodes[9][1]))
+        school = self.episodes[9][5]
+        pos = next(i for i, r in enumerate(school) if r.get("meta") == "practiceMenu")
+        self.assertEqual(school[pos]["actions"][0]["story"]["next"], "@end")
+        door, knock, teacher = school[pos+1:pos+4]
+        self.assertIn("At ten the next morning", door["name"])
+        self.assertEqual(door["story"]["stage"], [])
+        self.assertEqual(door["bg"], dialog("loc10/pause-01")["bg"])
+        self.assertEqual(knock["bg"], door["bg"])
+        self.assertEqual(knock["story"]["audio"]["effect"], "one.mp3")
+        self.assertEqual(teacher["actor"], "Teacher")
+        self.assertEqual(teacher["bg"], dialog("loc10/pause-06")["bg"])

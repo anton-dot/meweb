@@ -343,6 +343,7 @@ class OzNetwork(unittest.TestCase):
             # should never mask an accidental three-line episode.
             for part, length in lengths.items():
                 self.assertGreaterEqual(length, 8, part)
+            self.assertEqual(((10, 6), "A big paw knocks anyway.") in trail, practice)
             self.assertEqual(trail[-1][1], 'Wait. Ask her to say “banana.”' if practice
                              else "I said I'd come home with you.")
             self.assertEqual(trail.count(((8, 2), "Mia's here at your desk. She can hear you.")),
@@ -351,7 +352,7 @@ class OzNetwork(unittest.TestCase):
             self.assertEqual(trail.count(((8, 2), "Tap, tap. Eli kept his promise.")),
                              1 + interrupt if contact == "box" else 0)
             self.assertEqual(sum(trail.count(((8, 3), text)) for text in prompts), int(contact_practice))
-            self.assertEqual(trail.count(((8, 3), "And he did! Where is she now?")), int(contact_practice))
+            self.assertEqual(trail.count(((8, 3), "So… did he find her?")), int(contact_practice))
             self.assertEqual(trail.count(((8, 3), "From the first word to the last.")), 1)
             self.assertEqual(trail.count(((8, 3), "Mia's at my desk. We need her to hear us from the core.")), 1)
             self.assertEqual(((9, 1), "Until someone answers from outside. We found the rest.")
