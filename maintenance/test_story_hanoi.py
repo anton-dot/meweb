@@ -7,7 +7,7 @@ import unittest
 import check_story_translations as audit
 from story_actions import sequence
 from test_story_actions import lines, script, writing
-from test_story_genres import scenes
+from test_story_genres import answer_key, scenes
 
 
 SWORD = "g_returned_sword"
@@ -137,3 +137,79 @@ class HanoiLegends(unittest.TestCase):
         self.assertIn("grandpa could you put the leaf under the frog", answers)
         self.assertIn("could you put the leaf under the frog please", answers)
         self.assertNotIn("put the leaf on the frog", answers)
+
+    def test_three_catches_prepare_the_signal_on_the_lake(self):
+        first = lines("s112", 1)
+        hits = [n for n, r in enumerate(first)
+                if script(r).get("audio", {}).get("effect") == "clunk.mp3"]
+        self.assertEqual(len(hits), 3)
+        self.assertIn("bottom of his boat", first[hits[0]]["name"])
+        self.assertIn("same piece", first[hits[1]]["name"])
+        self.assertIn("third", first[hits[2]]["name"])
+        self.assertFalse(any("/01.webp" in r.get("bg", "") for r in first[:hits[-1]]))
+        self.assertTrue(first[hits[-1]]["bg"].endswith("/01.webp"))
+        lake = lines("s112", 4)
+        knock, = (n for n, r in enumerate(lake)
+                  if script(r).get("audio", {}).get("effect") == "knocks.mp3")
+        self.assertIn("three times", lake[knock+1]["name"])
+
+    def test_balancing_the_roof_and_rescuing_the_passenger(self):
+        fall = lines("s113", 2)
+        self.assertIn("one side", fall[4]["name"])
+        self.assertTrue(fall[5]["bg"].endswith("/fall.webp"))
+        self.assertIn("middle", lines("s113", 4)[0]["name"])
+        answers = writing("s113", 5)
+        for form in ("Put the frog on the leaf.", "Put the frog onto the leaf.",
+                     "Grandpa, can you put the big leaf under the frog?",
+                     "Put your leaf under the little frog.",
+                     "Put the leaf under the frog in the bucket.",
+                     "Put the leaf under the frog and lift her out.",
+                     "Put the frog on the leaf and lift her out."):
+            self.assertIn(answer_key(form), answers)
+        for form in ("Put the frog under the leaf.", "Put the leaf on the frog.",
+                     "Put the leaf in the bucket.", "Put the roof on the model."):
+            self.assertNotIn(answer_key(form), answers)
+        self.assertFalse(any(r["actions"] for r in lines("s113", 6)))
+
+    def test_asking_to_row_home(self):
+        offers = writing("s112", 6)
+        for form in ("Could I borrow your oar for a bit?", "Thận, can I borrow the oar?",
+                     "Could you lend me your oar for a second?",
+                     "May I borrow the oar until we reach shore?",
+                     "Could I borrow your oar to row us home?",
+                     "Do you mind lending me your oar?"):
+            self.assertIn(answer_key(form), offers)
+        for form in ("Could I borrow your lamp?", "Could you borrow my oar?",
+                     "Could I lend you my oar?", "Can you lend me your sword?"):
+            self.assertNotIn(answer_key(form), offers)
+
+    def test_independent_prompts_and_both_examples_in_review(self):
+        for key, folder, chapter, actor, expected in (
+            (SWORD, "s112", 6, "loi", {"Could I borrow your oar?", "Could you lend me your oar?"}),
+            (PAGODA, "s113", 5, "Mai", {"Put the leaf under the frog.", "Put the frog on the leaf."}),
+        ):
+            with self.subTest(key=key):
+                rows = lines(folder, chapter)
+                task, = (r for r in rows if r["dialogType"] == "Write")
+                self.assertEqual(task["replyActor"], actor)
+                self.assertEqual(task["meta"], "sentenceCheck")
+                self.assertNotIn("words", script(task))
+                answers = writing(folder, chapter)
+                self.assertEqual(len(answers), len(task["actions"]))
+                earlier = [r for n in range(1, chapter) for r in lines(folder, n)]
+                self.assertNotIn(answer_key(task["name"]), answers)
+                for r in earlier + rows[:rows.index(task)]:
+                    self.assertNotIn(answer_key(r["name"]), answers)
+                    for a in r["actions"]:
+                        self.assertNotIn(answer_key(a["name"]), answers)
+                retry = rows[rows.index(task)+1]
+                self.assertEqual(script(retry)["id"], script(task)["onMiss"])
+                self.assertFalse(retry["actions"])
+                help_rule = script(task)["mistakes"]
+                self.assertFalse(help_rule["penalty"])
+                self.assertEqual(help_rule["hintAfter"], 2)
+                examples = script(task)["results"]["words"]
+                self.assertEqual({r["name"] for r in examples}, expected)
+                for example in examples:
+                    match, = (a for a in task["actions"] if a["name"] == example["name"])
+                    self.assertEqual(example["translates"], match["translates"])

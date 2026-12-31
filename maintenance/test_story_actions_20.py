@@ -42,7 +42,8 @@ class TwoDrafts(unittest.TestCase):
         self.assertEqual(script(rule[-1])["audio"]["effect"], "pencil.mp3")
         self.assertEqual(rule[-1]["optionalCardEffects"]["enter"]["type"], "ink")
         self.assertIn("we'll share the berth until both of us have permission to leave", writing("s108", 5))
-        self.assertTrue(all("both" in s for s in writing("s108", 5)))
+        self.assertTrue(all(any(cue in s for cue in ("both", "each ", "the two "))
+                            for s in writing("s108", 5)))
         dawn = scene("s108", 6)
         self.assertTrue(dawn["bg"].endswith("/05.webp"))
         self.assertTrue(dawn["items"][3]["bg"].endswith("/06.webp"))
@@ -51,7 +52,7 @@ class TwoDrafts(unittest.TestCase):
 
 class OnBackground(unittest.TestCase):
     def test_the_guest_chooses_what_she_will_say_herself(self):
-        self.assertEqual(list(sequence("g_off_the_record")), ["choice", "words", "write", "identify"])
+        self.assertEqual(list(sequence("g_off_the_record")), ["choice", "words", "write", "sort"])
         self.assertEqual(script(lines("s110", 2)[4])["audio"]["effect"], "breath.mp3")
         self.assertIn("paraphrase", next(iter(accepted(lines("s110", 3)[6]))))
         talk = lines("s110", 4)
@@ -69,20 +70,22 @@ class OnBackground(unittest.TestCase):
         page = scene("s110", 6)
         rows = page["items"]
         self.assertTrue(page["bg"].endswith("/studio.webp"))
-        self.assertNotIn("/06.webp", json.dumps([page["actors"], rows[:2]]))
+        self.assertNotIn("/06.webp", json.dumps([page["actors"], rows[:4]]))
         step = script(rows[0])
-        p = step["puzzle"]
-        self.assertEqual({x["name"]: x["image"].split("/")[-1] for x in p["entries"]},
+        board = step["puzzle"]
+        self.assertEqual(board["kind"], "sort")
+        self.assertEqual({x["name"]: x["image"].split("/")[-1] for x in board["slots"] if x.get("image")},
                          {"Take 1": "green.webp", "Take 2": "purple.webp"})
-        self.assertEqual(p["answer"], "Take 2")
-        self.assertEqual(script(rows[1])["id"], step["onMiss"])
-        self.assertNotIn("audio", script(rows[1]))
-        self.assertEqual(after_reply(rows, rows[0]), rows[2])
-        self.assertEqual(script(rows[2])["audio"]["effect"], "beep.mp3")
-        self.assertEqual(rows[2]["optionalCardEffects"]["enter"]["type"], "glow")
-        self.assertTrue(rows[2]["bg"].endswith("/06.webp"))
-        self.assertEqual([r["actor"] for r in rows[3:]], ["Lia"] * 3)
-        self.assertNotIn("Mom!", json.dumps(rows[:4]))
+        self.assertEqual({x["name"]: x["answer"] for x in board["slots"]},
+                         {"Take 1": "Leave out", "Take 2": "Air", "Lia's name": "Air", "The fan's name": "Leave out"})
+        self.assertEqual({script(r)["id"] for r in rows[1:3]}, set(step["onMiss"].values()))
+        self.assertFalse(any("audio" in script(r) for r in rows[:3]))
+        self.assertTrue(rows[3]["bg"].endswith("/purple.webp"))
+        self.assertEqual(script(rows[4])["audio"]["effect"], "beep.mp3")
+        self.assertEqual(rows[4]["optionalCardEffects"]["enter"]["type"], "glow")
+        self.assertTrue(rows[4]["bg"].endswith("/06.webp"))
+        self.assertEqual([r["actor"] for r in rows[5:]], ["Lia"] * 3)
+        self.assertNotIn("Mom!", json.dumps(rows[:6]))
         self.assertIn("Mom!", rows[-2]["name"])
 
 
@@ -164,7 +167,7 @@ class LettersFromSunday(unittest.TestCase):
 
 class SevenMinutes(unittest.TestCase):
     def test_the_kettle_precedes_recognition(self):
-        self.assertEqual(list(sequence("g_right_to_forget")), ["choice", "words", "elimination", "write"])
+        self.assertEqual(list(sequence("g_right_to_forget")), ["choice", "words", "elimination", "write", "write"])
         for chapter in (1, 2):
             self.assertTrue(scene("s107", chapter)["bg"].endswith("/blank.webp"))
         notice = lines("s107", 2)
@@ -179,9 +182,9 @@ class SevenMinutes(unittest.TestCase):
         self.assertIn("Someone else", scar[-1]["name"])
         self.assertEqual(lines("s107", 4)[1]["actor"], "Reviewer")
         close = lines("s107", 6)
-        self.assertEqual(script(close[3])["audio"]["effect"], "kettle.mp3")
-        self.assertIn("both whistle", close[3]["name"])
-        self.assertIn("out of tune", close[4]["name"])
+        self.assertEqual(script(close[-3])["audio"]["effect"], "kettle.mp3")
+        self.assertIn("both whistle", close[-3]["name"])
+        self.assertIn("out of tune", close[-2]["name"])
         self.assertTrue(close[-1]["bg"].endswith("/smile.webp"))
         self.assertIn("sing along", close[-1]["name"])
 

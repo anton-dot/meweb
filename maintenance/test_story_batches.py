@@ -1,4 +1,5 @@
 """Regression checks for the story routes reviewed from batch 02 onward."""
+import json
 import re
 import unittest
 
@@ -119,7 +120,7 @@ class StoryBatches(unittest.TestCase):
             production = "talk" if key in {"g_the_final_minute", "g_one_seat_to_earth"} else "write"
             expected = {"recognition", "sentence", production}
             if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below", "g_customer_support_universe",
-                       "g_the_wedding_disaster"}:
+                       "g_the_wedding_disaster", "g_hello_egg", "g_leonardos_apprentice"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -522,12 +523,14 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("two short", mare["items"][0]["name"])
         terms, = written_answers("g_shadow_with_a_day_job", "05-scene")
         self.assertIn("She never agreed to give you her arm.", terms)
-        self.assertTrue(all("never agreed" in s and "arm" in s for s in terms))
+        self.assertTrue(all(re.match(r"She (?:never agreed|didn't agree|did not agree) to give\b", s)
+                            and "arm" in s for s in terms))
 
     def test_offers_waiting_and_priorities(self):
         lid, = written_answers("g_smallest_loaf", "05-scene")
         self.assertIn("Would you like to close the lid yourself?", lid)
-        self.assertTrue(all("close" in s and "lid" in s and s.endswith("?") for s in lid))
+        self.assertTrue(all(("close" in s or re.search(r"put the (?:basket )?lid (?:back )?on\b", s))
+                            and "lid" in s and s.endswith("?") for s in lid))
         chapter = dict(scenes("g_slowest_boat"))["04-scene"]
         stop, = written_answers("g_slowest_boat", "04-scene")
         self.assertIn("Wait. Let them pass first.", stop)
@@ -628,9 +631,13 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(all("gate" in s for s in order))
         key = "g_rocs_first_landing"
         lower, = written_answers(key, "04-scene")
-        self.assertIn("Lower the boat first. Then let go.", lower)
+        self.assertIn("Lower the boat until it floats. Then let go.", lower)
+        self.assertIn("Lower the boat into the water, then open your claws.", lower)
+        self.assertNotIn("Lower the boat first. Then let go.", lower)
+        self.assertNotIn("Let go of the boat first, then lower it.", lower)
         self.assertIn("Set the boat down on the water and then let go.", lower)
-        self.assertTrue(all(re.search(r"(lower|set|put|bring).+(let go|release)", s.lower())
+        self.assertTrue(all(re.search(r"(lower|set|put|bring).+(let go|release|open your claws)", s.lower())
+                            and ("water" in s.lower() or "float" in s.lower())
                             for s in lower))
         landing = dict(scenes(key))["04-scene"]["items"]
         task, = [i for i, item in enumerate(landing) if item["dialogType"] == "Write"]
@@ -660,7 +667,7 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("Maybe they're following us. Hold the pearl up.", trail)
         self.assertTrue(all("must" not in line for line in trail))
         fog = dict(scenes(key))["05-scene"]
-        self.assertTrue(fog["bg"].endswith("04.webp"))
+        self.assertTrue(fog["bg"].endswith("/fog.webp"))
         reveal, = [i for i, line in enumerate(fog["items"]) if line.get("bg", "").endswith("05.webp")]
         self.assertEqual(fog["items"][reveal - 3]["dialogType"], "Write")
         key = "g_ask_the_donkey"
@@ -700,10 +707,11 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(old["bg"].endswith("06.webp"))
         self.assertEqual(old["items"][5]["replyActor"], "Guard")
         answers, = written_answers(key, "06-scene")
-        self.assertTrue(all("left" in s and "water" in s for s in answers))
+        self.assertTrue(all("left" in s.lower() and re.search(r"\b(water|waves|sea)\b", s.lower())
+                            for s in answers))
         self.assertIn("Restore the light on the left because it's the only one reflected in the water.", answers)
         end = chapters["08-scene"]
-        self.assertTrue(end["bg"].endswith("07.webp"))
+        self.assertTrue(end["bg"].endswith("mural.webp"))
         self.assertTrue(end["items"][-1]["bg"].endswith("08.webp"))
 
     def test_greeting_and_paint_are_used_again_with_a_new_partner(self):
@@ -711,7 +719,9 @@ class StoryBatches(unittest.TestCase):
         chapters = dict(scenes(key))
         for ch in ("01-scene", "02-scene"):
             self.assertEqual({a["id"] for a in chapters[ch]["actors"]}, {"Egg", "Mia"})
-        names, = written_answers(key, "04-scene")
+        call, = (r for r in chapters["04-scene"]["items"] if r["dialogType"] == "Talk")
+        names = [a["name"] for a in call["actions"] if a["isCorrect"]]
+        self.assertIn("Hi, Pip!", names)
         self.assertTrue(all("Pip" in s for s in names))
         meet, = written_answers(key, "05-scene")
         self.assertIn("What's your name?", meet)
@@ -803,7 +813,7 @@ class StoryBatches(unittest.TestCase):
         self.assertEqual(card["translates"], module["translates"])
         key = "g_grandpas_beach"
         ask, = written_answers(key, "04-scene")
-        self.assertTrue(all("bucket" in s.lower() for s in ask))
+        self.assertTrue(all("bucket" in s.lower() or "pail" in s.lower() for s in ask))
         self.assertIn("My bucket, please.", ask)
         self.assertIn("Could you bring me the red bucket, please?", ask)
         tower = dict(scenes(key))["05-scene"]
@@ -835,7 +845,7 @@ class StoryBatches(unittest.TestCase):
             self.assertTrue(callbacks[0].startswith(line))
         comfort, = written_answers(key, "05-scene")
         self.assertTrue({"It's OK. I'm here.", "I won't let go.", "Yes, I'll stay."} <= comfort)
-        self.assertTrue(chapters["06-scene"]["items"][1]["bg"].endswith("/06.webp"))
+        self.assertTrue(chapters["06-scene"]["items"][1]["bg"].endswith("/pug.webp"))
 
     def test_candles_are_confirmed_before_the_balloon_order(self):
         key = "g_candle_mixup"
@@ -873,19 +883,27 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue({"Turn right!", "Into the snowbank!"} <= turn)
         self.assertTrue(all("left" not in s and ("right" in s.lower() or "snow" in s.lower()) for s in turn))
         last = dict(scenes(key))["06-scene"]
-        self.assertTrue(last["bg"].endswith("/05.webp"))
+        self.assertTrue(last["bg"].endswith("/drift.webp"))
         self.assertTrue(last["items"][1]["bg"].endswith("/06.webp"))
 
     def test_toy_orders_are_heard_before_the_courier_asks_again(self):
         key = 'g_two_red_boxes'
         chapters = dict(scenes(key))
-        for chapter, voice, line, clue in [('02-scene', 'Tom', 'A ship.', 'sail'),
-                                           ('04-scene', 'Sam', 'A sheep, please.', 'ear')]:
-            task, = [x for x in chapters[chapter]['items'] if x['actions']]
-            self.assertEqual((task['actor'], task['name'], task['replyActor']), (voice, line, 'Nina'))
-            self.assertEqual(task['story']['listen'], 'call')
-            answer, = [a['name'] for a in task['actions'] if a['isCorrect']]
-            self.assertIn(clue, answer)
+        task, = [x for x in chapters['02-scene']['items'] if x['actions']]
+        self.assertEqual((task['actor'], task['name'], task['replyActor']), ('Tom', 'A ship.', 'Nina'))
+        self.assertEqual(task['story']['listen'], 'call')
+        answer, = [a['name'] for a in task['actions'] if a['isCorrect']]
+        self.assertIn('sail', answer)
+        order = chapters['04-scene']['items']
+        step = order[2]['story']
+        self.assertNotIn('replyActor', order[2])
+        self.assertEqual(step['puzzle']['kind'], 'voices')
+        slot, = step['puzzle']['slots']
+        self.assertEqual(slot['say'], 'A sheep, please.')
+        correct, = [a for a in step['puzzle']['options'] if a['name'] == slot['answer']]
+        self.assertTrue(correct['image'].endswith('/ear.webp'))
+        self.assertEqual(order[4]['actor'], 'Nina')
+        self.assertIn('ear', order[4]['name'])
         self.assertIn('Can you repeat that?', written_answers(key, '05-scene')[0])
 
     def test_two_shifts_and_one_salad(self):
@@ -935,8 +953,10 @@ class StoryBatches(unittest.TestCase):
                     if cond and state[cond['variable']] == cond['value']:
                         self.assertEqual(cond['operator'], '==')
                         lines.append(item['name'])
-            self.assertEqual(len(lines), 3)
-            self.assertIn('line was ' + value, lines[0])
+            self.assertEqual(len(lines), 5)
+            self.assertEqual(lines[0], 'Maya, does your shot count?')
+            self.assertIn('big feet', lines[1])
+            self.assertIn('line was ' + value, lines[2])
             self.assertEqual(lines[-1], winner)
         teams, = written_answers(key, '04-scene')
         self.assertIn('How about three on three?', teams)
@@ -962,7 +982,9 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(all('dishwasher' in s and ('soap' in s or 'liquid' in s) for s in what))
         requests, = written_answers('g_pepper_haircut', '05-scene')
         self.assertIn("Can you cut Pepper's hair at ten?", requests)
-        self.assertIn('Could you give Pepper a haircut before noon?', requests)
+        self.assertIn('Could you give Pepper a haircut at ten?', requests)
+        self.assertNotIn('Could you give Pepper a haircut before noon?', requests)
+        self.assertNotIn('Could you give Pepper a haircut at eleven thirty?', requests)
         self.assertFalse(any('at three' in s or 'at 3' in s for s in requests))
 
     def test_mail_recipients_and_lost_property(self):
@@ -970,7 +992,11 @@ class StoryBatches(unittest.TestCase):
         chapters = dict(scenes(key))
         targets = [a['name'] for i in ['03-scene', '05-scene'] for r in chapters[i]['items']
                    if r['dialogType'] == 'Normal' for a in r['actions'] if a['isCorrect']]
-        self.assertEqual(targets, ["I'll reply to everyone.", "I'll email Leo and Ruby."])
+        self.assertEqual(targets, ["I'll reply to everyone."])
+        edit = chapters['05-scene']['items'][3]['story']['puzzle']
+        self.assertEqual(edit['kind'], 'proofread')
+        self.assertEqual([t if isinstance(t, str) else t['options'][t['answer']] for t in edit['tokens']],
+                         ['To:', 'Leo and Ruby', 'Cc:', 'Nobody'])
         self.assertIn("Could you bring the projector?", written_answers(key, '05-scene')[0])
         asks, = written_answers('g_talking_bag', '05-scene')
         self.assertTrue({"What's inside?", 'What did you have in your bag?'} <= asks)
@@ -996,7 +1022,7 @@ class StoryBatches(unittest.TestCase):
         request = next(r for r in dict(scenes(key))['04-scene']['items'] if r['actions'])
         self.assertEqual(' '.join(request['story']['words']), 'Please give Flora a paper crown.')
         crown, = written_answers(key, '05-scene')
-        self.assertTrue(all('the crown with the red' in s.lower() for s in crown))
+        self.assertTrue(all(re.search(r'\bthe crown with (?:a|the) red\b', s.lower()) for s in crown))
         self.assertIn('Return the crown with the red stone.', crown)
         places, = written_answers('g_magpie_alibi', '05-scene')
         self.assertTrue({'Where did you find it?', 'Where did you find the ring?'} <= places)
@@ -1049,7 +1075,7 @@ class StoryBatches(unittest.TestCase):
     def test_elephant_detour_and_predictions(self):
         routes, = written_answers('g_elephant_path', '05-scene')
         self.assertIn('They walk through here because the fence blocks their way to the pond.', routes)
-        self.assertTrue(all('through ' in s and 'because ' in s and 'fence ' in s for s in routes))
+        self.assertTrue(all('through ' in s and 'because ' in s.lower() and 'fence ' in s for s in routes))
         forecast, = written_answers('g_leonardos_apprentice', '05-scene')
         self.assertIn("I think it'll land on the table.", forecast)
         self.assertIn('It would land more gently.', forecast)
@@ -1061,11 +1087,15 @@ class StoryBatches(unittest.TestCase):
         self.assertIn('Would you mind pulling the screen back before six?', requests)
         self.assertTrue(all('screen' in s and (' by ' in s or ' before ' in s) for s in requests))
         for key, line in [('g_fountain_whale', 5), ('g_elephant_path', 3),
-                          ('g_leonardos_apprentice', 3), ('g_bed_by_window', 3)]:
+                          ('g_bed_by_window', 3)]:
             scene = dict(scenes(key))['06-scene']
             self.assertFalse(scene['bg'].endswith('/06.webp'))
             self.assertFalse(any(r.get('bg') for r in scene['items'][:line-1]))
             self.assertTrue(scene['items'][line-1]['bg'].endswith('/06.webp'))
+
+        flight = dict(scenes("g_leonardos_apprentice"))["06-scene"]
+        self.assertNotIn("/06.webp", json.dumps([flight["bg"], flight["items"][:5]]))
+        self.assertTrue(flight["items"][5]["bg"].endswith("/06.webp"))
 
     def test_the_letter_or_the_drawing(self):
         key = 'g_ink_on_your_cuff'

@@ -5,13 +5,13 @@
     "Notes_ru": "Новый интерфейс и обновленное приложение. \nБыстрое и надежное!",
     "Version": 19,
     "Appversion": "2.1",
-    "AndroidversionNumber": 46,
-    "googlePlayVersionNumber": 46,
-    "ruStoreVersionNumber": 46,
-    "winversionNumber": 46,
-    "macversionNumber": 46,
-    "lgversionNumber": 46,
-    "webversionNumber": 46,
+    "AndroidversionNumber": 47,
+    "googlePlayVersionNumber": 47,
+    "ruStoreVersionNumber": 47,
+    "winversionNumber": 47,
+    "macversionNumber": 47,
+    "lgversionNumber": 47,
+    "webversionNumber": 47,
     "DownloadSizeMB": 150,
     "DownloadLinks": [
         "https://anton-dot.github.io/meweb/offline/cards/v19-1.zip",
@@ -83,41 +83,52 @@
         "oz": {
             "Version": 1,
             "CompatibilityVersion": 1,
-            "MinBuild": 46,
-            "Source": "27b19f2d7941f787e0675266d0fbf2df3e36ead72c74425f2183613c0b9c68d9",
+            "MinBuild": 47,
+            "Source": "f7623299d283cb38470bd9d380a1f646df5a3117aa18f3890c9388cd525989df",
             "Archives": [
                 {
                     "Url": "https://anton-dot.github.io/meweb/offline/games/oz/v1-1.zip",
-                    "Bytes": 23123149,
-                    "Sha256": "8d71b9e25f2d15375c1467dac311114579abe26901ff7e5d8ec4f6cf234d9649"
+                    "Bytes": 23123150,
+                    "Sha256": "ccdb27fb8cf1aa178a69dedf0ed84ace83303a471fa19809240b6cf5d9783783"
                 }
             ]
         },
         "patrol": {
-            "id": "patrol",
             "Version": 1,
-            "CompatibilityVersion": 4,
+            "CompatibilityVersion": 1,
             "MinBuild": 47,
-            "AssetsSha256": "9c7dd47675006c339a7d8c73a9ead320c8ad3982d9196e9d45a8f671c083219d",
-            "Source": "9c7dd47675006c339a7d8c73a9ead320c8ad3982d9196e9d45a8f671c083219d",
+            "Source": "eb1ea20695cdc71550381fbdcfdc6058b8152a6e6a51395f77863a0ceb7a0d29",
             "Archives": [
                 {
                     "Url": "https://anton-dot.github.io/meweb/offline/games/patrol/v1-1.zip",
-                    "Bytes": 2973437,
-                    "Sha256": "c3aba1a70dd448b2979a65e1caeae472392b5ff4365612171cc8e3245c3e7e48"
+                    "Bytes": 2973434,
+                    "Sha256": "4d1347e26ee1852b0dc322427e892b019e7a417fad37c9280e2b278bf7bca3d8"
                 }
-            ],
-            "Signature": "G/7KS/Gn4MhstKacgmdNVQB04pWryLTpyKuvk/SInfYRIm2ED3JjUg+BYms4ajBwdezasGZvkmOk3DiHiDUjIshj1mmEQIQLS9LhbSzOajBy/kAvCdj8ZHrkLsQKrJWAZ0FGQhtk08ipFqM0rMyBHjnA4sjlhY0htWesT7FdBwhl+wZXLlmGe0FZbzGecVxd58xmX/YvN/sQR7qmVyNuNP1dU7+9htpNnaH4c4amsPv2Xn8FRRfcD3VhVifoe8e1ej2bs8VAvsrK+A3JwKArW8OiSN1dfXG2nZ4PhHnpLqYIHFBVmbiJw5Zz/u+Idz17ePOlsN//907o1vBTgQ1Zcnd9zURHaH7iRARCQM93Mczrds6hD3lARmJXdiEnkmCVtVMmpL8rzOjHiKZ5tIOHOpjdaGz5zUV7zIb3Kn6Hm7SOAkvd1E/F1t5t2PDLvr477RqLq90td6fFdgPysv4KQH19j0p9LLRXHRQU3f+MJRmLRn3/2fJt84oFGtW532GG"
+            ]
         },
         "paths": {
             "Version": 1,
-            "MinBuild": 46,
+            "CompatibilityVersion": 1,
+            "MinBuild": 47,
             "Source": "1de6c554ed4e05b9ba29f020c2d862cfb311e0f0bd024d0e8bf5b2fd5839503c",
             "Archives": [
                 {
                     "Url": "https://anton-dot.github.io/meweb/offline/games/paths/v1-1.zip",
                     "Bytes": 373117,
                     "Sha256": "c018eec0d18265ce75647ab07ce32c6ac0b4edd06315f2c5bc908dd52728a585"
+                }
+            ]
+        },
+        "chef": {
+            "Version": 1,
+            "CompatibilityVersion": 1,
+            "MinBuild": 47,
+            "Source": "dddd26f8de43fa76bfb4b17a813afe4219a66e334e9ac06ce413cb80cdb9aa96",
+            "Archives": [
+                {
+                    "Url": "https://anton-dot.github.io/meweb/offline/games/chef/v1-1.zip",
+                    "Bytes": 1215827,
+                    "Sha256": "383c9ec541c48def9771f938c93470e1f07ae36637b59e4317d3152a5a8b8db5"
                 }
             ]
         }

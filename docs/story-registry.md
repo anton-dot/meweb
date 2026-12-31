@@ -10,7 +10,7 @@
 
 ## Легенды Ханоя
 
-Эти две истории добавлены после исходной подборки из 151 истории. Нумерация двух предыдущих проверок сохранена. [Замысел, источники и иллюстрации](story-reviews/hanoi-initial.md) · [Читательская и методическая проверка](story-reviews/hanoi.md).
+Каталог расширен до 153 историй. Открыты №1–6, остальные 147 остаются черновиками. Номера и результаты предыдущих проверок относятся к исходным 151 историям. [Замысел, источники и иллюстрации](story-reviews/hanoi-initial.md) · [Читательская и методическая проверка](story-reviews/hanoi.md).
 
 - [№152. Озеро Возвращённого меча](story-reviews/hanoi.md#g_returned_sword) · B1 · `g_returned_sword` · просьбы с *borrow* и *lend*.
 - [№153. Пагода на одном столбе](story-reviews/hanoi.md#g_one_pillar_pagoda) · A2 · `g_one_pillar_pagoda` · инструкции с *put*, *on* и *under*.
@@ -19,7 +19,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 90 из 151. Осталось 61.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 151 из 151. Осталось 0.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -91,7 +91,59 @@
 
 [№74 The Art of Saying No](story-reviews/individuality-18.md#g_the_art_of_saying_no) · [№75 The Last Human](story-reviews/individuality-18.md#g_the_last_human) · [№76 The Museum of Humans](story-reviews/individuality-18.md#g_the_museum_of_humans) · [№77 The Man Who Never Lied](story-reviews/individuality-18.md#g_the_man_who_never_lied) · [№78 The Happiness Department](story-reviews/individuality-18.md#g_the_happiness_department)
 
-Далее №79, 80, 81, 82, 83. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит девятнадцатой пятёрки](story-reviews/individuality-19-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-19.md).
+
+[№79 The Universe Is Hiring](story-reviews/individuality-19.md#g_the_universe_is_hiring) · [№80 The Umbrella Under the Bed](story-reviews/individuality-19.md#g_umbrella_under_the_bed) · [№81 One Stop for a Fare](story-reviews/individuality-19.md#g_one_stop_for_a_fare) · [№82 The Dragon in the Margins](story-reviews/individuality-19.md#g_dragon_in_the_margins) · [№83 The Key in the Wooden Fish](story-reviews/individuality-19.md#g_key_in_the_wooden_fish)
+
+[Первичный аудит двадцатой пятёрки](story-reviews/individuality-20-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-20.md).
+
+[№84 The Foal of the North Wind](story-reviews/individuality-20.md#g_foal_of_the_north_wind) · [№85 A Shadow with a Day Job](story-reviews/individuality-20.md#g_shadow_with_a_day_job) · [№86 The Smallest Loaf](story-reviews/individuality-20.md#g_smallest_loaf) · [№91 Room for One Name](story-reviews/individuality-20.md#g_room_for_one_name) · [№92 Lanterns for the Moon](story-reviews/individuality-20.md#g_lanterns_for_the_moon)
+
+[Первичный аудит двадцать первой пятёрки](story-reviews/individuality-21-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-21.md).
+
+[№93 The Carp That Turned Back](story-reviews/individuality-21.md#g_carp_that_turned_back) · [№94 The Bird That Paid Too Much](story-reviews/individuality-21.md#g_bird_that_paid_too_much) · [№95 The Roc’s First Landing](story-reviews/individuality-21.md#g_rocs_first_landing) · [№96 The Jinni Needs a Signature](story-reviews/individuality-21.md#g_jinni_needs_a_signature) · [№97 A Pearl for Baba Darya](story-reviews/individuality-21.md#g_pearl_for_baba_darya)
+
+[Первичный аудит двадцать второй пятёрки](story-reviews/individuality-22-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-22.md).
+
+[№98 Has Anyone Asked the Donkey?](story-reviews/individuality-22.md#g_ask_the_donkey) · [№99 The Last Word in Marrakesh](story-reviews/individuality-22.md#g_last_word_in_marrakesh) · [№100 A Wedding in Two Voices](story-reviews/individuality-22.md#g_wedding_in_two_voices) · [№101 Why Artists Paint](story-reviews/individuality-22.md#g_why_artists_paint) · [№102 Hello, Egg!](story-reviews/individuality-22.md#g_hello_egg)
+
+[Первичный аудит двадцать третьей пятёрки](story-reviews/individuality-23-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-23.md).
+
+[№103 A Green Sun](story-reviews/individuality-23.md#g_green_sun) · [№104 Ten Little Boots](story-reviews/individuality-23.md#g_ten_boots) · [№105 A Door for Dot](story-reviews/individuality-23.md#g_door_for_dot) · [№106 Whose Tail?](story-reviews/individuality-23.md#g_whose_tail) · [№107 Two Noses!](story-reviews/individuality-23.md#g_two_noses)
+
+[Первичный аудит двадцать четвёртой пятёрки](story-reviews/individuality-24-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-24.md).
+
+[№108 Lunch for a Dragon](story-reviews/individuality-24.md#g_dragon_lunch) · [№111 Milo and the Red Sock](story-reviews/individuality-24.md#g_milos_sock) · [№112 Grandpa’s Beach](story-reviews/individuality-24.md#g_grandpas_beach) · [№113 Help! People!](story-reviews/individuality-24.md#g_scared_of_people) · [№114 Thirteen or Thirty?](story-reviews/individuality-24.md#g_candle_mixup)
+
+[Первичный аудит двадцать пятой пятёрки](story-reviews/individuality-25-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-25.md).
+
+[№115 The 8:15 Boat](story-reviews/individuality-25.md#g_boat_tickets) · [№117 A Cloud on a String](story-reviews/individuality-25.md#g_cloud_on_a_string) · [№118 A Stove on Skates](story-reviews/individuality-25.md#g_stove_on_skates) · [№119 Two Red Boxes](story-reviews/individuality-25.md#g_two_red_boxes) · [№120 The Moon’s Night Off](story-reviews/individuality-25.md#g_moon_night_off)
+
+[Первичный аудит двадцать шестой пятёрки](story-reviews/individuality-26-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-26.md).
+
+[№121 Lunch with a Capybara](story-reviews/individuality-26.md#g_capybara_lunch) · [№122 The Recipe Hunt](story-reviews/individuality-26.md#g_recipe_hats) · [№123 Six Hundred Left Shoes](story-reviews/individuality-26.md#g_left_shoes) · [№124 Chalk Lines](story-reviews/individuality-26.md#g_chalk_lines) · [№125 A Tent for Two](story-reviews/individuality-26.md#g_tent_for_two)
+
+[Первичный аудит двадцать седьмой пятёрки](story-reviews/individuality-27-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-27.md).
+
+[№126 Moving Day Already?](story-reviews/individuality-27.md#g_moving_day) · [№127 Bubbles in the Hall](story-reviews/individuality-27.md#g_bubbles_in_the_hall) · [№128 A Haircut for Pepper](story-reviews/individuality-27.md#g_pepper_haircut) · [№129 Reply All](story-reviews/individuality-27.md#g_reply_all) · [№131 A Floating Picnic](story-reviews/individuality-27.md#g_floating_picnic)
+
+[Первичный аудит двадцать восьмой пятёрки](story-reviews/individuality-28-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-28.md).
+
+[№132 A Crown for a Frog](story-reviews/individuality-28.md#g_frog_crown) · [№133 The Magpie’s Alibi](story-reviews/individuality-28.md#g_magpie_alibi) · [№134 The Five-Minute Market](story-reviews/individuality-28.md#g_five_minute_market) · [№135 One Pancake for a Giant](story-reviews/individuality-28.md#g_giant_pancake) · [№136 Keep Pedaling!](story-reviews/individuality-28.md#g_keep_pedaling)
+
+[Первичный аудит двадцать девятой пятёрки](story-reviews/individuality-29-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-29.md).
+
+[№137 The Badge Shop](story-reviews/individuality-29.md#g_magic_badges) · [№138 When Pigs Fly](story-reviews/individuality-29.md#g_when_pigs_fly) · [№139 A Whale in the Fountain](story-reviews/individuality-29.md#g_fountain_whale) · [№141 The Elephant Shortcut](story-reviews/individuality-29.md#g_elephant_path) · [№142 Leonardo’s Apprentice](story-reviews/individuality-29.md#g_leonardos_apprentice)
+
+[Первичный аудит тридцатой пятёрки](story-reviews/individuality-30-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-30.md).
+
+[№146 Letters from Next Sunday](story-reviews/individuality-30.md#g_letters_from_sunday) · [№147 Forgetting Is a Crime](story-reviews/individuality-30.md#g_right_to_forget) · [№148 Until the Ice Melts](story-reviews/individuality-30.md#g_waiting_for_ice) · [№149 The Mayor Cuts a Ribbon](story-reviews/individuality-30.md#g_mayors_ribbon) · [№150 Off the Record](story-reviews/individuality-30.md#g_off_the_record)
+
+[Первичный аудит заключительной истории](story-reviews/individuality-31-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-31.md).
+
+[№151 Room for Two Pianos](story-reviews/individuality-31.md#g_room_for_two_pianos)
+
+[Итоги прохода по 151 истории](story-reviews/individuality-summary.md) включают охват эффектов, неиспользованные механики, оставшиеся повторы и ограничения проверки.
 
 ## Игровые действия
 

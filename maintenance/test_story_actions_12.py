@@ -62,7 +62,7 @@ class TheDonkeyKnocks(unittest.TestCase):
 class ASignalInTheFog(unittest.TestCase):
     def test_hamad_tests_the_rhythm_and_the_sailor_remembers_it(self):
         key = "g_pearl_for_baba_darya"
-        self.assertEqual(list(sequence(key)), ["choice", "decision", "words", "write"])
+        self.assertEqual(list(sequence(key)), ["choice", "decision", "words", "write", "write"])
         for n in (1, 2):
             self.assertNotIn("/03.webp", json.dumps(scene("s57", n)))
         first = lines("s57", 3)
