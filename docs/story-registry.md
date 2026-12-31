@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 120 из 151. Осталось 31.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 125 из 151. Осталось 26.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -108,7 +108,11 @@
 
 [№108 Lunch for a Dragon](story-reviews/individuality-24.md#g_dragon_lunch) · [№111 Milo and the Red Sock](story-reviews/individuality-24.md#g_milos_sock) · [№112 Grandpa’s Beach](story-reviews/individuality-24.md#g_grandpas_beach) · [№113 Help! People!](story-reviews/individuality-24.md#g_scared_of_people) · [№114 Thirteen or Thirty?](story-reviews/individuality-24.md#g_candle_mixup)
 
-Далее №115, 117, 118, 119, 120. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит двадцать пятой пятёрки](story-reviews/individuality-25-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-25.md).
+
+[№115 The 8:15 Boat](story-reviews/individuality-25.md#g_boat_tickets) · [№117 A Cloud on a String](story-reviews/individuality-25.md#g_cloud_on_a_string) · [№118 A Stove on Skates](story-reviews/individuality-25.md#g_stove_on_skates) · [№119 Two Red Boxes](story-reviews/individuality-25.md#g_two_red_boxes) · [№120 The Moon’s Night Off](story-reviews/individuality-25.md#g_moon_night_off)
+
+Далее №121, 122, 123, 124, 125. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 

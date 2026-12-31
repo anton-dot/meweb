@@ -882,19 +882,27 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue({"Turn right!", "Into the snowbank!"} <= turn)
         self.assertTrue(all("left" not in s and ("right" in s.lower() or "snow" in s.lower()) for s in turn))
         last = dict(scenes(key))["06-scene"]
-        self.assertTrue(last["bg"].endswith("/05.webp"))
+        self.assertTrue(last["bg"].endswith("/drift.webp"))
         self.assertTrue(last["items"][1]["bg"].endswith("/06.webp"))
 
     def test_toy_orders_are_heard_before_the_courier_asks_again(self):
         key = 'g_two_red_boxes'
         chapters = dict(scenes(key))
-        for chapter, voice, line, clue in [('02-scene', 'Tom', 'A ship.', 'sail'),
-                                           ('04-scene', 'Sam', 'A sheep, please.', 'ear')]:
-            task, = [x for x in chapters[chapter]['items'] if x['actions']]
-            self.assertEqual((task['actor'], task['name'], task['replyActor']), (voice, line, 'Nina'))
-            self.assertEqual(task['story']['listen'], 'call')
-            answer, = [a['name'] for a in task['actions'] if a['isCorrect']]
-            self.assertIn(clue, answer)
+        task, = [x for x in chapters['02-scene']['items'] if x['actions']]
+        self.assertEqual((task['actor'], task['name'], task['replyActor']), ('Tom', 'A ship.', 'Nina'))
+        self.assertEqual(task['story']['listen'], 'call')
+        answer, = [a['name'] for a in task['actions'] if a['isCorrect']]
+        self.assertIn('sail', answer)
+        order = chapters['04-scene']['items']
+        step = order[2]['story']
+        self.assertNotIn('replyActor', order[2])
+        self.assertEqual(step['puzzle']['kind'], 'voices')
+        slot, = step['puzzle']['slots']
+        self.assertEqual(slot['say'], 'A sheep, please.')
+        correct, = [a for a in step['puzzle']['options'] if a['name'] == slot['answer']]
+        self.assertTrue(correct['image'].endswith('/ear.webp'))
+        self.assertEqual(order[4]['actor'], 'Nina')
+        self.assertIn('ear', order[4]['name'])
         self.assertIn('Can you repeat that?', written_answers(key, '05-scene')[0])
 
     def test_two_shifts_and_one_salad(self):

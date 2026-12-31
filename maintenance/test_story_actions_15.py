@@ -22,7 +22,7 @@ class HarborAndGarden(unittest.TestCase):
 
     def test_check_both_landmarks_between_phone_calls(self):
         self.assertEqual(list(sequence("g_boat_tickets")), ["choice", "words", "search", "write"])
-        self.assertEqual(accepted(lines("s75", 2)[3]), {"no eight fifteen"})
+        self.assertEqual(accepted(lines("s75", 2)[3]), {"the island boat at eight fifteen the mainland boat at eight fifty"})
         model = lines("s75", 4)
         self.assertEqual(script(model[3])["words"], ["Go", "straight."])
         self.assertIn("mainland", model[5]["name"])
