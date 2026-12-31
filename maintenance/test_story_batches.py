@@ -118,7 +118,7 @@ class StoryBatches(unittest.TestCase):
                             self.assertTrue(any(not a["isCorrect"] for a in choices))
             production = "talk" if key == "g_the_final_minute" else "write"
             expected = {"recognition", "sentence", production}
-            if key in {"g_pocket_hello", "g_ink_on_your_cuff"}:
+            if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies"}:
                 expected.add("talk")  # Both speaking and writing have a separate transfer scene.
             self.assertEqual(modes, expected, key)
 
