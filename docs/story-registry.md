@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 90 из 151. Осталось 61.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 95 из 151. Осталось 56.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -84,7 +84,11 @@
 
 [№74 The Art of Saying No](story-reviews/individuality-18.md#g_the_art_of_saying_no) · [№75 The Last Human](story-reviews/individuality-18.md#g_the_last_human) · [№76 The Museum of Humans](story-reviews/individuality-18.md#g_the_museum_of_humans) · [№77 The Man Who Never Lied](story-reviews/individuality-18.md#g_the_man_who_never_lied) · [№78 The Happiness Department](story-reviews/individuality-18.md#g_the_happiness_department)
 
-Далее №79, 80, 81, 82, 83. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит девятнадцатой пятёрки](story-reviews/individuality-19-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-19.md).
+
+[№79 The Universe Is Hiring](story-reviews/individuality-19.md#g_the_universe_is_hiring) · [№80 The Umbrella Under the Bed](story-reviews/individuality-19.md#g_umbrella_under_the_bed) · [№81 One Stop for a Fare](story-reviews/individuality-19.md#g_one_stop_for_a_fare) · [№82 The Dragon in the Margins](story-reviews/individuality-19.md#g_dragon_in_the_margins) · [№83 The Key in the Wooden Fish](story-reviews/individuality-19.md#g_key_in_the_wooden_fish)
+
+Далее №84, 85, 86, 91, 92. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 

@@ -244,13 +244,16 @@ class TheLastBus(unittest.TestCase):
         self.assertEqual(home[2]["optionalCardEffects"]["enter"]["type"], "pageTurn")
         self.assertIn("your dumplings", home[3]["name"])
         self.assertNotIn("plate", " ".join(r["name"] for r in home[:-1]))
-        self.assertEqual(home[-1]["name"], "Three plates.")
+        self.assertIn("horn", home[-2]["name"])
+        self.assertEqual(home[-1]["actor"], "Pul")
+        self.assertTrue(home[-1]["image"].endswith("/faces.webp"))
+        self.assertEqual(home[-1]["name"], "You drew me first.")
 
 
 class TheEighthRib(unittest.TestCase):
     def test_pick_the_screw_between_bell_and_red_pencil(self):
         key = "g_umbrella_under_the_bed"
-        self.assertEqual(list(sequence(key)), ["choice", "search", "words", "write"])
+        self.assertEqual(list(sequence(key)), ["choice", "search", "words", "write", "decision"])
         rows = lines("s40", 2)
         search, = (r for r in rows if "search" in script(r))
         self.assertIn("below the bell, next to the red pencil", search["name"])
