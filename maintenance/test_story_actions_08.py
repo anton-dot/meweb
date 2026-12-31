@@ -93,7 +93,7 @@ class LondonConcert(unittest.TestCase):
 class TwoSleeves(unittest.TestCase):
     def test_rick_can_make_the_concert_without_adding_a_shift_for_nina(self):
         key = "g_the_art_of_saying_no"
-        self.assertEqual(list(sequence(key)), ["choice", "words", "schedule", "write"])
+        self.assertEqual(list(sequence(key)), ["choice", "words", "schedule", "write", "decision"])
         fair = lines("s34", 5)
         task, = (r for r in fair if "puzzle" in script(r))
         self.assertNotIn("replyActor", task)
@@ -165,7 +165,7 @@ class TwoSleeves(unittest.TestCase):
         final = rows[-1]
         self.assertTrue(final["bg"].endswith("/06.webp"))
         self.assertEqual(final["image"], final["bg"])
-        self.assertEqual(portraits.pop("Joy"), final["image"])
+        self.assertTrue(portraits["Joy"].endswith("/wave.webp"))
         self.assertNotIn(final["bg"], json.dumps([rows[:-1], portraits, concert["bg"]]))
         self.assertIn("waving at us", rows[4]["name"])
         self.assertIn("Hold my coat", rows[4]["name"])

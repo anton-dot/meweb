@@ -118,8 +118,9 @@ class StoryBatches(unittest.TestCase):
                             self.assertTrue(any(not a["isCorrect"] for a in choices))
             production = "talk" if key in {"g_the_final_minute", "g_one_seat_to_earth"} else "write"
             expected = {"recognition", "sentence", production}
-            if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below", "g_customer_support_universe"}:
-                expected.add("talk")  # Both speaking and writing have a separate transfer scene.
+            if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below", "g_customer_support_universe",
+                       "g_the_wedding_disaster"}:
+                expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
     def assert_paths(self, key, fork, join, variable, outcomes, required):
@@ -521,12 +522,14 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("two short", mare["items"][0]["name"])
         terms, = written_answers("g_shadow_with_a_day_job", "05-scene")
         self.assertIn("She never agreed to give you her arm.", terms)
-        self.assertTrue(all("never agreed" in s and "arm" in s for s in terms))
+        self.assertTrue(all(re.match(r"She (?:never agreed|didn't agree|did not agree) to give\b", s)
+                            and "arm" in s for s in terms))
 
     def test_offers_waiting_and_priorities(self):
         lid, = written_answers("g_smallest_loaf", "05-scene")
         self.assertIn("Would you like to close the lid yourself?", lid)
-        self.assertTrue(all("close" in s and "lid" in s and s.endswith("?") for s in lid))
+        self.assertTrue(all(("close" in s or re.search(r"put the (?:basket )?lid (?:back )?on\b", s))
+                            and "lid" in s and s.endswith("?") for s in lid))
         chapter = dict(scenes("g_slowest_boat"))["04-scene"]
         stop, = written_answers("g_slowest_boat", "04-scene")
         self.assertIn("Wait. Let them pass first.", stop)
@@ -627,9 +630,13 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(all("gate" in s for s in order))
         key = "g_rocs_first_landing"
         lower, = written_answers(key, "04-scene")
-        self.assertIn("Lower the boat first. Then let go.", lower)
+        self.assertIn("Lower the boat until it floats. Then let go.", lower)
+        self.assertIn("Lower the boat into the water, then open your claws.", lower)
+        self.assertNotIn("Lower the boat first. Then let go.", lower)
+        self.assertNotIn("Let go of the boat first, then lower it.", lower)
         self.assertIn("Set the boat down on the water and then let go.", lower)
-        self.assertTrue(all(re.search(r"(lower|set|put|bring).+(let go|release)", s.lower())
+        self.assertTrue(all(re.search(r"(lower|set|put|bring).+(let go|release|open your claws)", s.lower())
+                            and ("water" in s.lower() or "float" in s.lower())
                             for s in lower))
         landing = dict(scenes(key))["04-scene"]["items"]
         task, = [i for i, item in enumerate(landing) if item["dialogType"] == "Write"]
@@ -659,7 +666,7 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("Maybe they're following us. Hold the pearl up.", trail)
         self.assertTrue(all("must" not in line for line in trail))
         fog = dict(scenes(key))["05-scene"]
-        self.assertTrue(fog["bg"].endswith("04.webp"))
+        self.assertTrue(fog["bg"].endswith("/fog.webp"))
         reveal, = [i for i, line in enumerate(fog["items"]) if line.get("bg", "").endswith("05.webp")]
         self.assertEqual(fog["items"][reveal - 3]["dialogType"], "Write")
         key = "g_ask_the_donkey"
