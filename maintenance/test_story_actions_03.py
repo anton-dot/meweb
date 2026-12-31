@@ -24,8 +24,14 @@ class TowerAndSpaceStories(unittest.TestCase):
             self.assertEqual(state, {"etMemory": key})
             states.append(state)
             reply = labels[key]
-            self.assertIn("Two quick taps" if key == "knock" else "yesterday", action["name"])
-            self.assertIn("knee" if key == "knock" else "goodbye", reply["name"])
+            # The private key is in existing saves. Only the shared memory changes.
+            self.assertIn("her palm" if key == "knock" else "yesterday", action["name"])
+            self.assertIn("fix that L" if key == "knock" else "goodbye", reply["name"])
+            self.assertEqual(reply["actor"], "Ravi")
+            if key == "knock":
+                self.assertIn("L backward", action["name"])
+                for line in (action, reply):
+                    self.assertTrue(all("L" in t["name"] for t in line["translates"]))
             self.assertEqual(script(reply)["next"], "lastPage")
             self.assertLess(rows.index(choice), rows.index(reply))
             self.assertLess(rows.index(reply), rows.index(labels["lastPage"]))
@@ -41,11 +47,17 @@ class TowerAndSpaceStories(unittest.TestCase):
                 end.append(row)
             text = " ".join(r["name"] for r in end)
             effects = [script(r)["audio"]["effect"] for r in end if "effect" in script(r).get("audio", {})]
-            knock = state.get("etMemory") == "knock"
+            palm = state.get("etMemory") == "knock"
             joke = state.get("etMemory") == "joke"
-            self.assertEqual("taps the table twice" in text, knock)
-            self.assertEqual("knocked on my door" in text, knock)
-            self.assertEqual(effects.count("knock.mp3"), int(knock))
+            self.assertEqual("my name on my palm" in text, palm)
+            self.assertEqual("that backward L" in text, palm)
+            self.assertNotIn("knock.mp3", effects)
+            self.assertNotRegex(text, r"\b(knock\w*|taps?)\b")
+            if palm:
+                motion, memory = end[3:5]
+                self.assertEqual([motion["actor"], memory["actor"]], ["Lin", "Lin"])
+                self.assertGreater(script(motion)["audio"]["pauseMs"], 0)
+                self.assertTrue(all("L" in t["name"] for t in memory["translates"]))
             self.assertEqual("See you yesterday" in text, joke)
             self.assertEqual("See you tomorrow, Lin" in text, joke)
             self.assertIn("She woke me up with it", text)
@@ -122,10 +134,38 @@ class TowerAndSpaceStories(unittest.TestCase):
         self.assertIn("Fifty minutes", after[-1]["name"])
         self.assertIn("Sol, we see you", lines("s05", 6)[0]["name"])
 
-    def test_independent_prompts_keep_key_words_in_all_locales(self):
+    def test_lin_can_express_hope_without_being_given_the_grammar(self):
+        rows = lines("et", 6)
+        prompt, = (r for r in rows if r["dialogType"] == "Write")
+        step = script(prompt)
+        self.assertNotIn("words", step)
+        self.assertIn("can't promise", prompt["name"])
+        self.assertNotRegex(prompt["name"].lower(), r"\b(if|might|may|could)\b")
+        for t in prompt["translates"]:
+            self.assertNotRegex(t["name"], r"\b(if|wait|might)\b")
+        retry = rows[rows.index(prompt) + 1]
+        self.assertIn("If we wait", retry["name"])
+        self.assertEqual(retry["actor"], "Ravi")
+        self.assertEqual(step["mistakes"]["hintAfter"], 2)
+        self.assertEqual(step["mistakes"]["hint"], "✓ If we wait, Mom might remember me tomorrow.")
+        answers = accepted(prompt)
+        for phrase in answers:
+            self.assertIn("if we wait", phrase)
+            self.assertRegex(phrase, r"\b(remember|recognize)\b")
+            self.assertRegex(phrase, r"\b(might|may|could|maybe|hope)\b")
+            self.assertRegex(phrase, r"\b(tomorrow|next day|next morning)\b")
+        self.assertNotIn(answer_key("If we wait, Mom will remember me tomorrow."), answers)
+        self.assertNotIn(answer_key("If we wait, Mom might remember me."), answers)
+
+    def test_independent_prompts_preserve_intent_and_required_words(self):
         for folder, module, n, actor, words, valid, invalid, outcome in [
-            ("et", "g_end_of_time", 6, "Lin", "if wait might",
+            ("et", "g_end_of_time", 6, "Lin", "",
              ["If we wait, Mom might remember who I am tomorrow.",
+              "If we wait, Mom may remember my name tomorrow.",
+              "Mom could remember me tomorrow if we wait.",
+              "If we wait, I hope Mom will remember me tomorrow.",
+              "If we wait, she might recognize me tomorrow.",
+              "Maybe she will remember me tomorrow if we wait.",
               "Mom might remember my name tomorrow if we wait."],
              "If we wait, Mom might forget me tomorrow.", "keep you safe"),
             ("s02", "g_table_for_six", 5, "Pip", "more light",
