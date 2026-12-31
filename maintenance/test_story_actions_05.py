@@ -151,7 +151,7 @@ class LilyAndSchool(unittest.TestCase):
     def test_actions_follow_the_clues(self):
         for key, order in [("g_after_the_signal", "choice lock words write"),
                            ("g_identity_for_sale", "choice words identify write"),
-                           ("g_one_day_in_pompeii", "choice words decision write"),
+                           ("g_one_day_in_pompeii", "choice changes words decision write"),
                            ("g_the_empty_tomb", "choice words search write"),
                            ("g_below_zero", "choice words overlay write")]:
             self.assertEqual(list(sequence(key)), order.split())
