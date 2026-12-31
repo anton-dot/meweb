@@ -99,8 +99,10 @@ class GenreStories(unittest.TestCase):
                                 self.assertTrue(line.get("image"))
             self.assertEqual(features, set(module["requiredStoryFeatures"]))
             self.assertEqual(features, set(cards[key]["requiredStoryFeatures"]))
-            for feature in ("branch", "memory"):
-                self.assertEqual(feature in features, key in (SHIFT, WITNESS, ISLAND, KINGDOM, ROAD))
+            choices = (SHIFT, WITNESS, ISLAND, KINGDOM, ROAD)
+            # A successful call skips the model answer without saving a story choice.
+            self.assertEqual("branch" in features, key in choices + (HOTEL,))
+            self.assertEqual("memory" in features, key in choices)
             self.assertTrue(features.isdisjoint({"cardEffects", "cardTargets", "cardTiming"}))
 
     def test_reactions_do_not_gate_the_successful_path(self):
@@ -143,6 +145,7 @@ class GenreStories(unittest.TestCase):
             (KINGDOM, 4): ("Bernard", "May I pass?", "I must pass."),
             (KINGDOM, 14): ("Oliver", "The captain must open the gates.", "The captain may open the gates."),
             (ROAD, 8): ("Alex", "How long will it take?", "How much will it cost?"),
+            (ROAD, 10): ("Alex", "Can we record your story?", "We recorded your story."),
             (ROAD, 17): ("Alex", "How much longer will it take?", "How long will it take?"),
             (HOTEL, 4): ("Maya", "What time should I call you?", "What is your room number?"),
             (HOTEL, 12): ("Maya", "Could I have your sister's phone number, please?", "What is your number?"),
@@ -217,7 +220,7 @@ class GenreStories(unittest.TestCase):
             for route, scene in scenes(key):
                 for line in scene["items"]:
                     actions = line["actions"]
-                    if len(actions) < 2 or line["dialogType"] == "Write":
+                    if len(actions) < 2 or line["dialogType"] in ("Write", "Talk"):
                         continue
                     for lang in audit.REQUIRED:
                         with self.subTest(story=key, scene=route, locale=lang):
@@ -249,6 +252,9 @@ class GenreStories(unittest.TestCase):
                  "If I had left the safety lock on, the ring would have cracked."]),
             (CITY, 5): ("Leo", ["Plug it in!", "Please plug it in.", "Could you please plug it in?"],
                         ["Plug in it.", "Turn it on."]),
+            (CITY, 13): ("Leo", ["Look for it!", "Please look for it.", "Could you look for it?",
+                                 "Grace, could you please look for it on the tape?"],
+                         ["Look it for!", "Look for him!", "Look it up!"]),
             (CITY, 14): ("Grace", ["Put it off!", "Please put it off.", "Please push it back."],
                          ["Put off it.", "Call it off."]),
             (WAITER, 3): ("Toby", [
@@ -535,4 +541,6 @@ class GenreStories(unittest.TestCase):
             self.assertEqual([test for test in callbacks if test["operator"] == "==" and
                               state.get(test["variable"]) == test["value"]],
                              [{"variable": "nsRoute", "operator": "==", "value": route}])
-        self.assertFalse(any(has_task(line) for chapter in chapters[5:] for line in chapter))
+        guide, = filter(has_task, chapters[5])
+        self.assertEqual((guide["dialogType"], guide["replyActor"]), ("Talk", "Tessa"))
+        self.assertFalse(any(has_task(line) for chapter in chapters[6:] for line in chapter))

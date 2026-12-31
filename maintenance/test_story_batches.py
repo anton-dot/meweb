@@ -116,9 +116,9 @@ class StoryBatches(unittest.TestCase):
                         else:
                             modes.add("recognition")
                             self.assertTrue(any(not a["isCorrect"] for a in choices))
-            production = "talk" if key == "g_the_final_minute" else "write"
+            production = "talk" if key in {"g_the_final_minute", "g_one_seat_to_earth"} else "write"
             expected = {"recognition", "sentence", production}
-            if key in {"g_pocket_hello", "g_ink_on_your_cuff"}:
+            if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below", "g_customer_support_universe"}:
                 expected.add("talk")  # Both speaking and writing have a separate transfer scene.
             self.assertEqual(modes, expected, key)
 
@@ -178,9 +178,12 @@ class StoryBatches(unittest.TestCase):
         intent, = written_answers("g_we_come_in_peace", "06-scene")
         self.assertIn("They might be thanking the crew.", intent)
         self.assertNotIn("They are thanking the crew.", intent)
-        route, = written_answers("g_one_seat_to_earth", "06-scene")
-        for line in route:
-            self.assertRegex(line.lower(), r"longer.*\bbut\b.*safer")
+        last = dict(scenes("g_one_seat_to_earth"))["06-scene"]
+        call, = (r for r in last["items"] if r["dialogType"] == "Talk")
+        for reply in call["actions"]:
+            self.assertRegex(reply["name"].lower(),
+                             r"(longer|(?:five|5) (?:extra minutes|more minutes|minutes more)).*"
+                             r"\bbut\b.*(safer|less risk|avoid the antenna|won't hit the antenna)")
         field, = written_answers("g_the_generation_ship", "06-scene")
         self.assertIn("According to the report, wheat might grow here.", field)
         self.assertTrue(all("report" in s.lower() and "wheat" in s.lower() for s in field))
@@ -284,7 +287,7 @@ class StoryBatches(unittest.TestCase):
             self.assertRegex(text.lower(), r"roof could.*let('s| us).*here")
         report, = written_answers("g_the_empty_tomb", "06-scene")
         for text in report:
-            self.assertRegex(text, r"(may|might|could) have .*memorial")
+            self.assertRegex(text, r"(?:(?:may|might|could) have|(?:might|could)['’]ve) .*memorial")
             self.assertNotIn("tomb", text)
         course, = written_answers("g_below_zero", "06-scene")
         for text in course:
@@ -324,7 +327,7 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("You don't have to wait until noon.", guard)
         self.assertTrue(all(".." not in t and "you" in t.lower() for t in guard))
         cue, = written_answers("g_second_adam", "07-scene")
-        self.assertTrue(all("nod" in t and "when" in t and t.endswith("?") for t in cue))
+        self.assertTrue(all("nod" in t and "when" in t.lower() and t.endswith("?") for t in cue))
         repair, = written_answers("g_city_below", "07-scene")
         self.assertTrue(all("we should" in t.lower() and "open" not in t for t in repair))
         loan, = written_answers("g_borrowed_lives", "07-scene")

@@ -31,10 +31,10 @@ def writing(folder, n):
 class StoryActions(unittest.TestCase):
     def test_player_sequences(self):
         for key, expected in {
-            "g_city_of_lies": "contradiction choice words write",
+            "g_city_of_lies": "contradiction choice words talk write",
             "g_parallel_worlds": "choice decision words write",
             "g_wordsmith": "choice words write write",
-            "g_mirror_republic": "choice words deduction write",
+            "g_mirror_republic": "choice decision words deduction write",
             "g_second_adam": "choice words game game write",
         }.items():
             with self.subTest(story=key):

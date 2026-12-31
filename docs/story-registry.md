@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 20 из 151. Осталось 131.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 70 из 151. Осталось 81.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -28,7 +28,47 @@
 
 [№87 The Slowest Boat](story-reviews/individuality-04.md#g_slowest_boat) · [№88 The Wandering Bench](story-reviews/individuality-04.md#g_bench_in_yazd) · [№109 My Shoe Says Meow](story-reviews/individuality-04.md#g_meowing_shoe) · [№110 Two Doors, One Number](story-reviews/individuality-04.md#g_two_sevens) · [№144 Ink on Your Cuff](story-reviews/individuality-04.md#g_ink_on_your_cuff)
 
-Далее №1, 2, 3, 4, 7. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит пятой пятёрки](story-reviews/individuality-05-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-05.md).
+
+[№1 The Rolling Bun](story-reviews/individuality-05.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/individuality-05.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/individuality-05.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/individuality-05.md#g_redr) · [№7 Broken Time](story-reviews/individuality-05.md#g_time)
+
+[Первичный аудит шестой пятёрки](story-reviews/individuality-06-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-06.md).
+
+[№8 Night Shift](story-reviews/individuality-06.md#g_night_shift) · [№9 The World's Worst Waiter](story-reviews/individuality-06.md#g_the_worlds_worst_waiter) · [№12 The Island of IF](story-reviews/individuality-06.md#g_island_of_if) · [№13 Phrasal City](story-reviews/individuality-06.md#g_phrasal_city) · [№14 The Modal Kingdom](story-reviews/individuality-06.md#g_modal_kingdom)
+
+[Первичный аудит седьмой пятёрки](story-reviews/individuality-07-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-07.md).
+
+[№15 Lost in America](story-reviews/individuality-07.md#g_lost_in_america) · [№16 Hotel 13](story-reviews/individuality-07.md#g_hotel_13) · [№17 The Great Escape](story-reviews/individuality-07.md#g_great_escape) · [№18 The Thirteenth Island](story-reviews/individuality-07.md#g_thirteenth_island) · [№19 The Impossible Journey](story-reviews/individuality-07.md#g_impossible_journey)
+
+[Первичный аудит восьмой пятёрки](story-reviews/individuality-08-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-08.md).
+
+[№21 The Department of Lost Things](story-reviews/individuality-08.md#g_department_of_lost_things) · [№22 The Memory Thief](story-reviews/individuality-08.md#g_memory_thief) · [№23 Mission Mars](story-reviews/individuality-08.md#g_mission_mars) · [№24 The Last Juror](story-reviews/individuality-08.md#g_last_juror) · [№25 The City of Lies](story-reviews/individuality-08.md#g_city_of_lies)
+
+[Первичный аудит девятой пятёрки](story-reviews/individuality-09-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-09.md).
+
+[№26 The Interview](story-reviews/individuality-09.md#g_interview) · [№27 Parallel Worlds](story-reviews/individuality-09.md#g_parallel_worlds) · [№28 The Silent Planet](story-reviews/individuality-09.md#g_silent_planet) · [№29 The Wordsmith](story-reviews/individuality-09.md#g_wordsmith) · [№30 The Mirror Republic](story-reviews/individuality-09.md#g_mirror_republic)
+
+[Первичный аудит десятой пятёрки](story-reviews/individuality-10-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-10.md).
+
+[№31 The Second Adam](story-reviews/individuality-10.md#g_second_adam) · [№32 The City Below](story-reviews/individuality-10.md#g_city_below) · [№33 Borrowed Lives](story-reviews/individuality-10.md#g_borrowed_lives) · [№34 Day 100](story-reviews/individuality-10.md#g_day_100) · [№35 My First Apartment](story-reviews/individuality-10.md#g_my_first_apartment)
+
+[Первичный аудит одиннадцатой пятёрки](story-reviews/individuality-11-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-11.md).
+
+[№36 Radio Midnight](story-reviews/individuality-11.md#g_radio_midnight) · [№37 Undercover](story-reviews/individuality-11.md#g_undercover) · [№38 The Daily Truth](story-reviews/individuality-11.md#g_daily_truth) · [№39 The Ambassador](story-reviews/individuality-11.md#g_ambassador) · [№40 The Last Experiment](story-reviews/individuality-11.md#g_last_experiment)
+
+[Первичный аудит двенадцатой пятёрки](story-reviews/individuality-12-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-12.md).
+
+[№41 Behind the Scenes](story-reviews/individuality-12.md#g_behind_the_scenes) · [№43 Table for Six](story-reviews/individuality-12.md#g_table_for_six) · [№45 We Come in Peace](story-reviews/individuality-12.md#g_we_come_in_peace) · [№46 One Seat to Earth](story-reviews/individuality-12.md#g_one_seat_to_earth) · [№47 The Generation Ship](story-reviews/individuality-12.md#g_the_generation_ship)
+
+[Первичный аудит тринадцатой пятёрки](story-reviews/individuality-13-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-13.md).
+
+[№48 The Other Earth](story-reviews/individuality-13.md#g_the_other_earth) · [№49 Customer Support: Universe](story-reviews/individuality-13.md#g_customer_support_universe) · [№50 High Noon in Dustwood](story-reviews/individuality-13.md#g_high_noon_in_dustwood) · [№51 The Pirate's Contract](story-reviews/individuality-13.md#g_the_pirates_contract) · [№52 After the Signal](story-reviews/individuality-13.md#g_after_the_signal)
+
+[Первичный аудит четырнадцатой пятёрки](story-reviews/individuality-14-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-14.md).
+
+[№53 Identity for Sale](story-reviews/individuality-14.md#g_identity_for_sale) · [№54 One Day in Pompeii](story-reviews/individuality-14.md#g_one_day_in_pompeii) · [№55 The Empty Tomb](story-reviews/individuality-14.md#g_the_empty_tomb) · [№56 Below Zero](story-reviews/individuality-14.md#g_below_zero) · [№57 The Honest Thieves](story-reviews/individuality-14.md#g_the_honest_thieves)
+
+Далее №58, 59, 61, 62, 63. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 

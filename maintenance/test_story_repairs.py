@@ -39,7 +39,7 @@ def connected(board, turns):
 
 class RepairScenes(unittest.TestCase):
     def test_stop_the_inflow_before_turning_the_pipes(self):
-        self.assertEqual(list(sequence("g_city_below")), ["choice", "words", "write", "pipes"])
+        self.assertEqual(list(sequence("g_city_below")), ["choice", "words", "talk", "write", "pipes"])
         rows = lines("cb", 7)
         board, = (r for r in rows if "puzzle" in script(r))
         order, = (r for r in rows if r["dialogType"] == "Write")
@@ -98,7 +98,8 @@ class RepairScenes(unittest.TestCase):
         cues = [(n, r, script(r)["audio"]["effect"]) for n in range(1, 9) for r in lines("rm", n)
                 if script(r).get("audio", {}).get("effect")]
         self.assertEqual([(n, f) for n, _, f in cues],
-                         [(4, "harbor.mp3"), (5, "sill.mp3"), (7, "ferry.mp3")])
+                         [(2, "tick.mp3"), (3, "rewind.mp3"), (4, "harbor.mp3"),
+                          (5, "sill.mp3"), (7, "ferry.mp3")])
         rows = lines("rm", 7)
         order, = (r for r in rows if r["dialogType"] == "Write")
         count = after_reply(rows, order)

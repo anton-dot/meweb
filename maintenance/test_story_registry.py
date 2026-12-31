@@ -6,6 +6,46 @@ import check_story_translations as audit
 
 
 class StoryRegistry(unittest.TestCase):
+    def test_individuality_reports_and_next_batch(self):
+        docs = audit.ROOT / "docs"
+        registry = (docs / "story-registry.md").read_text(encoding="utf-8")
+        section = registry.split("## Индивидуальность историй\n", 1)[1].split("\n## ", 1)[0]
+        cards = [card for group in audit.read("module/stories.json")["cats"]
+                 for card in group["activities"]]
+        progress = re.search(r"Проверено (\d+) из (\d+)\. Осталось (\d+)\.", section)
+        self.assertIsNotNone(progress)
+        done, total, left = map(int, progress.groups())
+        self.assertEqual(total, 151)  # Fixed cohort, even if new stories are appended.
+        self.assertEqual(done + left, total)
+        self.assertLessEqual(total, len(cards))
+        links = re.findall(r"\[№(\d+) ([^\]]+)\]\(story-reviews/individuality-(\d+)\.md#(g_\w+)\)", section)
+        self.assertEqual(len(links), done)
+        self.assertEqual(len(set(key for _, _, _, key in links)), done)
+        covered = set()
+        for offset in range(0, done, 5):
+            batch = f"{1 + offset // 5:02d}"
+            stem = f"story-reviews/individuality-{batch}"
+            self.assertIn(f"]({stem}-initial.md)", section)
+            self.assertTrue((docs / f"{stem}-initial.md").is_file())
+            report = (docs / f"{stem}.md").read_text(encoding="utf-8")
+            group = links[offset:offset + 5]
+            self.assertEqual(len(group), min(5, total - offset))
+            self.assertCountEqual(re.findall(r'<a id="(g_\w+)"></a>', report),
+                                  [key for _, _, _, key in group])
+            for index, title, number, key in group:
+                with self.subTest(index=index, story=key):
+                    self.assertEqual(number, batch)
+                    self.assertIn(int(index), range(1, total + 1))
+                    card = cards[int(index) - 1]
+                    self.assertEqual((title, key), (card["name"], card["rUrl"]))
+                    covered.add(int(index))
+        remaining = [str(i) for i in range(1, total + 1) if i not in covered]
+        self.assertEqual(len(remaining), left)
+        if remaining:
+            self.assertIn("Далее №" + ", ".join(remaining[:5]) + ".", section)
+        else:
+            self.assertNotIn("Далее №", section)
+
     def test_catalog_coverage_and_reports(self):
         registry = (audit.ROOT / "docs/story-registry.md").read_text(encoding="utf-8")
         rows = [[cell.strip() for cell in line.split("|")[1:-1]]
