@@ -11,7 +11,7 @@ from test_story_genres import after_reply, answer_key
 
 class ProofAndDirections(unittest.TestCase):
     def test_the_photo_and_bill_establish_facts_but_not_intent_or_payment(self):
-        self.assertEqual(list(sequence("g_the_trial_of_humanity")), ["choice", "words", "sort", "write"])
+        self.assertEqual(list(sequence("g_the_trial_of_humanity")), ["choice", "words", "sort", "write", "switches"])
         net = lines("s24", 2)
         objection, = (r for r in net if r["actions"])
         self.assertEqual(objection["replyActor"], "Ruth")
@@ -49,7 +49,8 @@ class ProofAndDirections(unittest.TestCase):
         prompt, = (r for r in beach if r["dialogType"] == "Write")
         self.assertEqual((build["replyActor"], prompt["replyActor"]), ("Corvin", "Corvin"))
         self.assertIn("blackout", after_reply(beach, prompt)["name"])
-        self.assertIn("Keep the beach dark", beach[-2]["name"])
+        shutters, = (r for r in beach if script(r).get("puzzle", {}).get("kind") == "switches")
+        self.assertIn("Keep the beach dark", beach[beach.index(shutters) - 2]["name"])
         self.assertEqual(script(beach[-1])["audio"]["effect"], "surf.mp3")
         self.assertTrue(beach[-1]["image"].endswith("/dark.webp"))
         self.assertNotIn(beach[-1]["image"], json.dumps(beach[:-1]))
@@ -182,7 +183,7 @@ class MilosFridayShow(unittest.TestCase):
 
 class Babysitter(unittest.TestCase):
     def test_eddies_role_changes_who_saves_whom_and_the_bedtime_callback(self):
-        self.assertEqual(list(sequence("g_the_accidental_babysitter")), ["choice", "words", "decision", "write"])
+        self.assertEqual(list(sequence("g_the_accidental_babysitter")), ["choice", "words", "decision", "search", "write"])
         dinner = lines("s28", 3)
         choice, = (r for r in dinner if any("set" in script(a) for a in r["actions"]))
         self.assertEqual(choice["replyActor"], "Eddie")
@@ -271,7 +272,7 @@ class Babysitter(unittest.TestCase):
 
 class WeddingBanks(unittest.TestCase):
     def test_announcement_reaches_grandma_before_the_whole_crowd(self):
-        self.assertEqual(list(sequence("g_the_wedding_disaster")), ["choice", "words", "write", "search"])
+        self.assertEqual(list(sequence("g_the_wedding_disaster")), ["choice", "words", "write", "search", "talk"])
         opening = lines("s30", 1)
         choice, build, reply = (next(r for r in lines("s30", chapter) if r["actions"]) for chapter in (2, 4, 5))
         self.assertIn("if you can hear me", opening[2]["name"])

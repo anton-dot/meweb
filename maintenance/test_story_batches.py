@@ -118,8 +118,9 @@ class StoryBatches(unittest.TestCase):
                             self.assertTrue(any(not a["isCorrect"] for a in choices))
             production = "talk" if key in {"g_the_final_minute", "g_one_seat_to_earth"} else "write"
             expected = {"recognition", "sentence", production}
-            if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below"}:
-                expected.add("talk")  # Both speaking and writing have a separate transfer scene.
+            if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below", "g_customer_support_universe",
+                       "g_the_wedding_disaster"}:
+                expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
     def assert_paths(self, key, fork, join, variable, outcomes, required):
@@ -287,7 +288,7 @@ class StoryBatches(unittest.TestCase):
             self.assertRegex(text.lower(), r"roof could.*let('s| us).*here")
         report, = written_answers("g_the_empty_tomb", "06-scene")
         for text in report:
-            self.assertRegex(text, r"(may|might|could) have .*memorial")
+            self.assertRegex(text, r"(?:(?:may|might|could) have|(?:might|could)['’]ve) .*memorial")
             self.assertNotIn("tomb", text)
         course, = written_answers("g_below_zero", "06-scene")
         for text in course:
