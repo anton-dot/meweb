@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 95 из 151. Осталось 56.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 100 из 151. Осталось 51.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -88,7 +88,11 @@
 
 [№79 The Universe Is Hiring](story-reviews/individuality-19.md#g_the_universe_is_hiring) · [№80 The Umbrella Under the Bed](story-reviews/individuality-19.md#g_umbrella_under_the_bed) · [№81 One Stop for a Fare](story-reviews/individuality-19.md#g_one_stop_for_a_fare) · [№82 The Dragon in the Margins](story-reviews/individuality-19.md#g_dragon_in_the_margins) · [№83 The Key in the Wooden Fish](story-reviews/individuality-19.md#g_key_in_the_wooden_fish)
 
-Далее №84, 85, 86, 91, 92. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит двадцатой пятёрки](story-reviews/individuality-20-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-20.md).
+
+[№84 The Foal of the North Wind](story-reviews/individuality-20.md#g_foal_of_the_north_wind) · [№85 A Shadow with a Day Job](story-reviews/individuality-20.md#g_shadow_with_a_day_job) · [№86 The Smallest Loaf](story-reviews/individuality-20.md#g_smallest_loaf) · [№91 Room for One Name](story-reviews/individuality-20.md#g_room_for_one_name) · [№92 Lanterns for the Moon](story-reviews/individuality-20.md#g_lanterns_for_the_moon)
+
+Далее №93, 94, 95, 96, 97. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 

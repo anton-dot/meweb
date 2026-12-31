@@ -522,12 +522,14 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("two short", mare["items"][0]["name"])
         terms, = written_answers("g_shadow_with_a_day_job", "05-scene")
         self.assertIn("She never agreed to give you her arm.", terms)
-        self.assertTrue(all("never agreed" in s and "arm" in s for s in terms))
+        self.assertTrue(all(re.match(r"She (?:never agreed|didn't agree|did not agree) to give\b", s)
+                            and "arm" in s for s in terms))
 
     def test_offers_waiting_and_priorities(self):
         lid, = written_answers("g_smallest_loaf", "05-scene")
         self.assertIn("Would you like to close the lid yourself?", lid)
-        self.assertTrue(all("close" in s and "lid" in s and s.endswith("?") for s in lid))
+        self.assertTrue(all(("close" in s or re.search(r"put the (?:basket )?lid (?:back )?on\b", s))
+                            and "lid" in s and s.endswith("?") for s in lid))
         chapter = dict(scenes("g_slowest_boat"))["04-scene"]
         stop, = written_answers("g_slowest_boat", "04-scene")
         self.assertIn("Wait. Let them pass first.", stop)
