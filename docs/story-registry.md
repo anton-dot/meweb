@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 85 из 151. Осталось 66.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 90 из 151. Осталось 61.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -80,7 +80,11 @@
 
 [№69 My Boss Is a Robot](story-reviews/individuality-17.md#g_my_boss_is_a_robot) · [№70 The Wedding Disaster](story-reviews/individuality-17.md#g_the_wedding_disaster) · [№71 Startup in Trouble](story-reviews/individuality-17.md#g_startup_in_trouble) · [№72 The Neighbor from Hell](story-reviews/individuality-17.md#g_the_neighbor_from_hell) · [№73 The Great British Mix-Up](story-reviews/individuality-17.md#g_the_great_british_mix_up)
 
-Далее №74, 75, 76, 77, 78. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит восемнадцатой пятёрки](story-reviews/individuality-18-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-18.md).
+
+[№74 The Art of Saying No](story-reviews/individuality-18.md#g_the_art_of_saying_no) · [№75 The Last Human](story-reviews/individuality-18.md#g_the_last_human) · [№76 The Museum of Humans](story-reviews/individuality-18.md#g_the_museum_of_humans) · [№77 The Man Who Never Lied](story-reviews/individuality-18.md#g_the_man_who_never_lied) · [№78 The Happiness Department](story-reviews/individuality-18.md#g_the_happiness_department)
+
+Далее №79, 80, 81, 82, 83. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 
