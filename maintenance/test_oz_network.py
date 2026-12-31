@@ -584,6 +584,26 @@ class OzNetwork(unittest.TestCase):
         self.assertLess(next(i for i, r in enumerate(silence) if script(r).get("id") == "paw"),
                         silence.index(pause))
 
+    def test_box_light_and_recurring_props(self):
+        def illustration(chapter, episode, cue):
+            row, = (r for r in self.scenes[chapter, episode]["items"] if cue in r["name"])
+            return row["image"]
+
+        closed = illustration(2, 1, "under Lexi's shoe")
+        opened = illustration(2, 1, "That was loud!")
+        lit = illustration(10, 6, "blue light comes on")
+        self.assertEqual(len({closed, opened, lit}), 3)
+        self.assertEqual(illustration(2, 5, "taking the box"), closed)
+        self.assertEqual(illustration(8, 2, "box shakes"), closed)
+        self.assertEqual(illustration(10, 4, "Lexi taps the box"), opened)
+        # The indicator comes on only after the sisters have reunited.
+        self.assertEqual([part for part, scene in self.scenes.items()
+                          for r in scene["items"] if r.get("image") == lit], [(10, 6)])
+        self.assertEqual(illustration(2, 4, "A soft roll"), illustration(10, 5, "pen back"))
+        self.assertNotEqual(illustration(3, 1, "Three little robots"),
+                            illustration(3, 1, "take his hands"))
+        self.assertTrue(illustration(5, 2, "BEFORE, six seconds").endswith("/mia_recordings.webp"))
+
     def test_recording_and_knock_pattern(self):
         call, = (r for r in self.scenes[1, 1]["items"] if script(r).get("listen") == "call")
         self.assertEqual(call["name"], "Lexi? I'm still in…")
