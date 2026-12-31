@@ -952,8 +952,10 @@ class StoryBatches(unittest.TestCase):
                     if cond and state[cond['variable']] == cond['value']:
                         self.assertEqual(cond['operator'], '==')
                         lines.append(item['name'])
-            self.assertEqual(len(lines), 3)
-            self.assertIn('line was ' + value, lines[0])
+            self.assertEqual(len(lines), 5)
+            self.assertEqual(lines[0], 'Maya, does your shot count?')
+            self.assertIn('big feet', lines[1])
+            self.assertIn('line was ' + value, lines[2])
             self.assertEqual(lines[-1], winner)
         teams, = written_answers(key, '04-scene')
         self.assertIn('How about three on three?', teams)
