@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 35 из 151. Осталось 116.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 40 из 151. Осталось 111.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -40,7 +40,11 @@
 
 [№15 Lost in America](story-reviews/individuality-07.md#g_lost_in_america) · [№16 Hotel 13](story-reviews/individuality-07.md#g_hotel_13) · [№17 The Great Escape](story-reviews/individuality-07.md#g_great_escape) · [№18 The Thirteenth Island](story-reviews/individuality-07.md#g_thirteenth_island) · [№19 The Impossible Journey](story-reviews/individuality-07.md#g_impossible_journey)
 
-Далее №21, 22, 23, 24, 25. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит восьмой пятёрки](story-reviews/individuality-08-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-08.md).
+
+[№21 The Department of Lost Things](story-reviews/individuality-08.md#g_department_of_lost_things) · [№22 The Memory Thief](story-reviews/individuality-08.md#g_memory_thief) · [№23 Mission Mars](story-reviews/individuality-08.md#g_mission_mars) · [№24 The Last Juror](story-reviews/individuality-08.md#g_last_juror) · [№25 The City of Lies](story-reviews/individuality-08.md#g_city_of_lies)
+
+Далее №26, 27, 28, 29, 30. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 
