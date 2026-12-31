@@ -1,4 +1,5 @@
 """Assets, continuity and language checks for the two Hanoi legends."""
+import filecmp
 import json
 import re
 import unittest
@@ -14,6 +15,18 @@ PAGODA = "g_one_pillar_pagoda"
 
 
 class HanoiLegends(unittest.TestCase):
+    def test_each_legend_has_its_own_music(self):
+        for key in (SWORD, PAGODA):
+            game = audit.read(f"module/{key}.json")
+            folder = game["dpath"]
+            self.assertEqual(game["apath"], f"/story/{folder}/mus/{folder}.mp3")
+            track = audit.ROOT / game["apath"].lstrip("/")
+            self.assertTrue(track.is_file())
+            for other in (audit.ROOT / "story").glob("*/mus/*.mp3"):
+                if other != track:
+                    self.assertFalse(filecmp.cmp(track, other, shallow=False),
+                                     f"{key} reuses {other.name}")
+
     def test_cards_scenes_and_art(self):
         catalog = [a for group in audit.read("module/stories.json")["cats"]
                    for a in group["activities"]]
@@ -97,6 +110,8 @@ class HanoiLegends(unittest.TestCase):
         self.assertTrue(reveal[reveal.index(give_back)+1]["bg"].endswith("/return.webp"))
         answers = writing("s112", 6)
         self.assertTrue({"can i borrow your oar", "could you lend me your oar"} <= answers)
+        self.assertIn("could you lend the oar to me", answers)
+        self.assertIn("is it okay if i borrow the oar", answers)
         self.assertNotIn("could i lend you my oar", answers)
 
     def test_frog_and_roof_reveals(self):
@@ -119,4 +134,6 @@ class HanoiLegends(unittest.TestCase):
         answers = writing("s113", 5)
         self.assertIn("put the leaf under the frog", answers)
         self.assertIn("could you put the leaf underneath the frog", answers)
+        self.assertIn("grandpa could you put the leaf under the frog", answers)
+        self.assertIn("could you put the leaf under the frog please", answers)
         self.assertNotIn("put the leaf on the frog", answers)
