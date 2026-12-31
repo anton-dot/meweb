@@ -96,7 +96,7 @@ class FathersThreeSteps(unittest.TestCase):
 
 class AStarForCuoi(unittest.TestCase):
     def test_undo_the_two_knots_in_grandmas_order(self):
-        self.assertEqual(list(sequence("g_lanterns_for_the_moon")), ["choice", "words", "write", "search"])
+        self.assertEqual(list(sequence("g_lanterns_for_the_moon")), ["lighting", "choice", "words", "write", "search"])
         rows = lines("s52", 5)
         search, = (r for r in rows if "search" in script(r))
         self.assertIn("from left to right", search["name"])
