@@ -218,7 +218,7 @@ class TheMovingDate(unittest.TestCase):
         self.assertEqual(script(ask)["onMiss"], script(rows[3])["id"])
         confirmation = after_reply(rows, ask)
         self.assertEqual((confirmation["actor"], confirmation["name"]),
-                         ("Dispatcher", "June fifth. June, then five. I'll write out the month."))
+                         ("Dispatcher", "June fifth. I'll write out the month this time."))
 
     def test_mixing_up_month_and_day_has_a_different_retry_from_moving_a_day_late(self):
         rows = lines("s86", 5)

@@ -12,7 +12,7 @@ from test_story_genres import after_reply, answer_key
 class PepperAndTheMagpie(unittest.TestCase):
     def test_pick_the_groomer_after_the_barbers_question(self):
         self.assertEqual(list(sequence("g_pepper_haircut")), ["choice", "search", "words", "write"])
-        self.assertEqual(accepted(lines("s88", 2)[5]), {"he's here for a haircut"})
+        self.assertEqual(accepted(lines("s88", 2)[5]), {"we booked a haircut for two o'clock"})
         shops = lines("s88", 3)
         task = script(shops[8])
         self.assertEqual(task["search"]["targets"], ["groomer"])
@@ -36,7 +36,7 @@ class PepperAndTheMagpie(unittest.TestCase):
         self.assertIn("eleven", after_reply(rows, rows[2])["name"])
         chapter = scene("s88", 6)
         end = chapter["items"]
-        self.assertNotIn("/06.webp", json.dumps([chapter["actors"], chapter["bg"], end[:-1]]))
+        self.assertNotIn("/06.webp", json.dumps([chapter["actors"], chapter["bg"], end[:4]]))
         self.assertEqual([r["name"] for r in end[2:4]], ["How many legs?", "Two."])
         self.assertEqual(script(end[3])["audio"]["effect"], "chair.mp3")
         self.assertEqual(end[4]["optionalCardEffects"]["enter"]["type"], "curtain")

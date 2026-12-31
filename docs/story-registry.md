@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 130 из 151. Осталось 21.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 135 из 151. Осталось 16.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -116,7 +116,11 @@
 
 [№121 Lunch with a Capybara](story-reviews/individuality-26.md#g_capybara_lunch) · [№122 The Recipe Hunt](story-reviews/individuality-26.md#g_recipe_hats) · [№123 Six Hundred Left Shoes](story-reviews/individuality-26.md#g_left_shoes) · [№124 Chalk Lines](story-reviews/individuality-26.md#g_chalk_lines) · [№125 A Tent for Two](story-reviews/individuality-26.md#g_tent_for_two)
 
-Далее №126, 127, 128, 129, 131. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит двадцать седьмой пятёрки](story-reviews/individuality-27-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-27.md).
+
+[№126 Moving Day Already?](story-reviews/individuality-27.md#g_moving_day) · [№127 Bubbles in the Hall](story-reviews/individuality-27.md#g_bubbles_in_the_hall) · [№128 A Haircut for Pepper](story-reviews/individuality-27.md#g_pepper_haircut) · [№129 Reply All](story-reviews/individuality-27.md#g_reply_all) · [№131 A Floating Picnic](story-reviews/individuality-27.md#g_floating_picnic)
+
+Далее №132, 133, 134, 135, 136. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 
