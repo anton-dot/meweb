@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 80 из 151. Осталось 71.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 85 из 151. Осталось 66.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -76,7 +76,11 @@
 
 [№64 Almost Super](story-reviews/individuality-16.md#g_almost_super) · [№65 The Trial of Humanity](story-reviews/individuality-16.md#g_the_trial_of_humanity) · [№66 Flight 404](story-reviews/individuality-16.md#g_flight_404) · [№67 Doctor, I Feel Strange](story-reviews/individuality-16.md#g_doctor_i_feel_strange) · [№68 The Accidental Babysitter](story-reviews/individuality-16.md#g_the_accidental_babysitter)
 
-Далее №69, 70, 71, 72, 73. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит семнадцатой пятёрки](story-reviews/individuality-17-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-17.md).
+
+[№69 My Boss Is a Robot](story-reviews/individuality-17.md#g_my_boss_is_a_robot) · [№70 The Wedding Disaster](story-reviews/individuality-17.md#g_the_wedding_disaster) · [№71 Startup in Trouble](story-reviews/individuality-17.md#g_startup_in_trouble) · [№72 The Neighbor from Hell](story-reviews/individuality-17.md#g_the_neighbor_from_hell) · [№73 The Great British Mix-Up](story-reviews/individuality-17.md#g_the_great_british_mix_up)
+
+Далее №74, 75, 76, 77, 78. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 
