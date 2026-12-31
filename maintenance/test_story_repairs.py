@@ -98,7 +98,8 @@ class RepairScenes(unittest.TestCase):
         cues = [(n, r, script(r)["audio"]["effect"]) for n in range(1, 9) for r in lines("rm", n)
                 if script(r).get("audio", {}).get("effect")]
         self.assertEqual([(n, f) for n, _, f in cues],
-                         [(4, "harbor.mp3"), (5, "sill.mp3"), (7, "ferry.mp3")])
+                         [(2, "tick.mp3"), (3, "rewind.mp3"), (4, "harbor.mp3"),
+                          (5, "sill.mp3"), (7, "ferry.mp3")])
         rows = lines("rm", 7)
         order, = (r for r in rows if r["dialogType"] == "Write")
         count = after_reply(rows, order)
