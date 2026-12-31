@@ -11,14 +11,14 @@ from test_story_genres import after_reply, answer_key
 
 class RightShoe(unittest.TestCase):
     def test_explain_both_steps_then_try_one_shoe(self):
-        self.assertEqual(list(sequence("g_left_shoes")), ["choice", "words", "write", "search"])
+        self.assertEqual(list(sequence("g_left_shoes")), ["choice", "words", "write", "search", "search"])
         rows = lines("s83", 5)
         self.assertEqual(rows[4]["replyActor"], "Rosa")
         self.assertEqual(after_reply(rows, rows[4]), rows[6])
         self.assertEqual(rows[6]["actor"], "Luis")
         step = script(rows[6])
         board = step["search"]
-        self.assertEqual(board["targets"], ["right", "button"])
+        self.assertEqual(board["targets"], ["right"])
         self.assertEqual((board["width"], board["height"]), (768, 512))
         self.assertEqual(sum(s["w"] * s["h"] for s in board["spots"]), 768 * 512)
         self.assertEqual(step["mistakes"]["hintAfter"], 2)
@@ -27,14 +27,18 @@ class RightShoe(unittest.TestCase):
             entry, = (s["id"] for s in board["spots"] if s["x"] <= x < s["x"] + s["w"]
                       and s["y"] <= y < s["y"] + s["h"])
             self.assertEqual(entry, zone)
-        self.assertEqual(set(step["onMiss"].values()), {script(r)["id"] for r in rows[7:11]})
+        self.assertEqual(set(step["onMiss"].values()), {script(r)["id"] for r in rows[7:10]})
         self.assertEqual(step["onMiss"]["button"], "early")
         self.assertIn("another left shoe", rows[7]["name"])
-        self.assertIn("right spot", rows[8]["name"])
+        self.assertIn("right spot", rows[11]["name"])
+        moved = script(rows[10])
+        self.assertEqual(moved["search"]["targets"], ["button"])
+        self.assertNotEqual(moved["search"]["image"], board["image"])
+        self.assertEqual(moved["onMiss"], script(rows[11])["id"])
 
     def test_click_after_lever_and_open_warehouse_on_the_punch_line(self):
         trial = lines("s83", 5)
-        self.assertEqual([script(row)["audio"]["effect"] for row in trial[11:13]], ["lever.mp3", "click.mp3"])
+        self.assertEqual([script(row)["audio"]["effect"] for row in trial[10:13:2]], ["lever.mp3", "click.mp3"])
         self.assertEqual(trial[12]["optionalCardEffects"]["enter"]["type"], "pulse")
         finish = scene("s83", 6)
         final = finish["items"]
@@ -49,7 +53,7 @@ class RightShoe(unittest.TestCase):
 class RecipeHats(unittest.TestCase):
     def test_read_the_recipe_and_give_the_children_their_jobs(self):
         key = "g_recipe_hats"
-        self.assertEqual(list(sequence(key)), ["choice", "words", "write", "place", "write"])
+        self.assertEqual(list(sequence(key)), ["choice", "words", "write", "recipe", "write"])
         milk, eggs, halves = (lines("s82", n) for n in (2, 4, 5))
         self.assertEqual(accepted(milk[1]), {"how much milk do we have"})
         self.assertIn("eggs", milk[2]["name"])
@@ -68,19 +72,18 @@ class RecipeHats(unittest.TestCase):
         self.assertIn("Lola brings the cocoa", after_reply(halves, halves[3])["name"])
         self.assertNotIn("replyActor", halves[6])
         board = script(halves[6])["puzzle"]
-        self.assertEqual(board["kind"], "place")
-        cards = {x["name"]: x["image"].split("/")[-1] for x in board["options"]}
-        self.assertEqual(cards, {"Eggs": "eggs.webp", "Cocoa": "cocoa.webp"})
-        slots = {s["name"]: s["answer"] for s in board["slots"]}
-        self.assertEqual(list(slots), ["Three", "One spoonful"])
-        wins = [p for p in itertools.permutations(cards) if list(p) == list(slots.values())]
-        self.assertEqual(wins, [("Eggs", "Cocoa")])
+        self.assertEqual(board["kind"], "recipe")
+        self.assertEqual(set(board["options"]), {"Egg", "Spoonful of cocoa"})
+        slots = {s["name"]: (s["answer"], s["count"]) for s in board["slots"]}
+        self.assertEqual(slots, {"Tim": ("Egg", 3), "Lola": ("Spoonful of cocoa", 1)})
         ui = audit.read("module/g_recipe_hats.json")["storyTranslations"]
-        for name in [*slots, *cards, board["hint"]]:
+        for name in [*slots, *board["options"], board["hint"]]:
             self.assertEqual(set(ui[name]), audit.LANGS)
-        self.assertEqual(script(halves[6])["onMiss"], script(halves[7])["id"])
-        self.assertIn("three eggs on one spoon", halves[7]["name"])
-        oven = after_reply(halves, halves[6])
+        self.assertEqual(script(halves[6])["onMiss"],
+                         {r["actor"]: script(r)["id"] for r in halves[7:9]})
+        self.assertIn("One egg", halves[7]["name"])
+        self.assertIn("spoonful of cocoa", halves[8]["name"])
+        oven = halves[9]
         self.assertEqual(script(oven)["audio"], {"effect": "spoon.mp3", "pauseMs": 1330})
 
     def test_ask_about_mugs_before_the_bell_and_the_hat_reveal(self):
@@ -104,7 +107,8 @@ class RecipeHats(unittest.TestCase):
         self.assertEqual(script(task)["onMiss"], script(rows[2])["id"])
         self.assertIn("two little ones", after_reply(rows, task)["name"])
         self.assertEqual(script(rows[4])["audio"], {"effect": "bell.mp3", "pauseMs": 1710})
-        self.assertFalse(any("bg" in r for r in rows[:7]))
+        self.assertNotIn("/06.webp", json.dumps(rows[:7]))
+        self.assertTrue(rows[4]["bg"].endswith("/ready.webp"))
         self.assertTrue(rows[7]["bg"].endswith("/06.webp"))
         self.assertEqual(rows[7]["optionalCardEffects"]["enter"]["type"], "curtain")
         self.assertIn("recipes", rows[-2]["name"])
