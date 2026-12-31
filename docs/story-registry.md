@@ -10,7 +10,9 @@
 
 ## Игровые действия
 
-После проверки эффектов 101 история из 151 имела одну и ту же последовательность из трёх заданий. В [первой пятёрке](story-reviews/activities-01.md) разобраны №25, 27, 29, 30 и 31. После первой пятёрки осталось 96.
+**Проход завершён.** В 101 истории повторялась одна и та же последовательность «выбор → сборка → ввод». Все они прошли доработку за двадцать пятёрок и один заключительный проход. Очередь пуста по итогам повторной проверки каталога из 151 истории. По-прежнему доступны шесть историй, 145 остаются черновиками. [Итоги последних 56 историй](story-reviews/activities-21.md#totals).
+
+В [первой пятёрке](story-reviews/activities-01.md) разобраны №25, 27, 29, 30 и 31. После первой пятёрки осталось 96.
 
 [Вторая пятёрка](story-reviews/activities-02.md) охватывает №32, 33, 35, 36 и 37. Игрок соединяет трубы, выбирает читателя на ночь, осматривает квартиру, восстанавливает расписание звуков и готовит фотографию к публикации. [Первичный аудит](story-reviews/activities-02-initial.md). Осталась 91 история.
 
@@ -48,7 +50,9 @@
 
 [Девятнадцатая пятёрка](story-reviews/activities-19.md) охватывает №140–143 и 145. Игрок [ловит объявление](story-reviews/activities-19.md#g_tour_by_ferry), [накладывает план на снимок](story-reviews/activities-19.md#g_elephant_path), [выбирает сгиб крыльев](story-reviews/activities-19.md#g_leonardos_apprentice), [различает два срока](story-reviews/activities-19.md#g_bed_by_window) и [отделяет наблюдение от догадки](story-reviews/activities-19.md#g_postman_at_war). [Первичный аудит](story-reviews/activities-19-initial.md). Осталось шесть историй.
 
-[Двадцатая пятёрка](story-reviews/activities-20.md) охватывает №146–150. Игрок [решает, что прочитать первым](story-reviews/activities-20.md#g_letters_from_sunday), [запрашивает строку журнала](story-reviews/activities-20.md#g_right_to_forget), [проверяет разрешения на выход](story-reviews/activities-20.md#g_waiting_for_ice), [снимает преграду для велосипедистов](story-reviews/activities-20.md#g_mayors_ribbon) и [выбирает дубль для эфира](story-reviews/activities-20.md#g_off_the_record). [Первичный аудит](story-reviews/activities-20-initial.md). Осталась №151.
+[Двадцатая пятёрка](story-reviews/activities-20.md) охватывает №146–150. Игрок [решает, что прочитать первым](story-reviews/activities-20.md#g_letters_from_sunday), [запрашивает строку журнала](story-reviews/activities-20.md#g_right_to_forget), [проверяет разрешения на выход](story-reviews/activities-20.md#g_waiting_for_ice), [снимает преграду для велосипедистов](story-reviews/activities-20.md#g_mayors_ribbon) и [выбирает дубль для эфира](story-reviews/activities-20.md#g_off_the_record). [Первичный аудит](story-reviews/activities-20-initial.md).
+
+[№151 «Место для двух пианино»](story-reviews/activities-21.md#g_room_for_two_pianos) завершает проход. Нора улавливает паузу и просит перевернуть сиденье. Найдя отцовские отметки, она сама предлагает Вере испытать обе высоты вместе. [Первичный аудит](story-reviews/activities-21-initial.md).
 
 Команда `python3 maintenance/story_actions.py` выводит [очередь по пять](../maintenance/story_actions.py) с учётом черновиков. Она считает действия в файлах диалогов. При выборе изменений нужно отдельно пройти путь игрока. Если дополнительные задания ломают ритм, сохранить исходную сцену и отметить причину в разборе.
 
