@@ -118,8 +118,8 @@ class StoryBatches(unittest.TestCase):
                             self.assertTrue(any(not a["isCorrect"] for a in choices))
             production = "talk" if key == "g_the_final_minute" else "write"
             expected = {"recognition", "sentence", production}
-            if key == "g_pocket_hello":
-                expected.add("talk")  # Ask about the button, then write who owns it.
+            if key in {"g_pocket_hello", "g_ink_on_your_cuff"}:
+                expected.add("talk")  # Both speaking and writing have a separate transfer scene.
             self.assertEqual(modes, expected, key)
 
     def assert_paths(self, key, fork, join, variable, outcomes, required):
@@ -533,7 +533,9 @@ class StoryBatches(unittest.TestCase):
         self.assertEqual(chapter["items"][action - 2]["dialogType"], "Write")
         time, = written_answers("g_bench_in_yazd", "04-scene")
         self.assertIn("Let's wait until the sun reaches the wall.", time)
-        self.assertTrue(all("until the sun" in s and "wall" in s for s in time))
+        self.assertIn("Can we wait here until the sun touches the wall?", time)
+        self.assertIn("We can wait till the sun reaches the wall.", time)
+        self.assertTrue(all(re.search(r"\b(?:until|till) the sun\b", s) and "wall" in s for s in time))
 
     def test_new_story_resume_addresses_and_unassisted_prompts(self):
         cards = {c["rUrl"]: c for group in audit.read("module/stories.json")["cats"]
@@ -770,7 +772,9 @@ class StoryBatches(unittest.TestCase):
         self.assertEqual([x["story"]["audio"]["effect"] for x in chapter["items"]
                           if x.get("story", {}).get("audio", {}).get("effect")], ["toy.mp3", "cat.mp3"])
         place, = written_answers(key, "05-scene")
-        self.assertTrue(all("shelf" in answer.lower() and "on " in answer.lower() for answer in place))
+        self.assertIn("On the bookcase!", place)
+        self.assertTrue(all(("shelf" in answer.lower() or "bookcase" in answer.lower() or "the books" in answer.lower())
+                            and "on " in answer.lower() for answer in place))
         self.assertIn("He's on the top shelf!", place)
         key = "g_two_sevens"
         way, = written_answers(key, "05-scene")
@@ -778,7 +782,8 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("Which way do I go?", way)
         last = dict(scenes(key))["06-scene"]
         self.assertTrue(last["bg"].endswith("/05.webp"))
-        self.assertTrue(last["items"][2]["bg"].endswith("/06.webp"))
+        self.assertEqual(last["items"][1]["story"]["search"]["targets"], ["drum"])
+        self.assertTrue(last["items"][6]["bg"].endswith("/06.webp"))
 
     def test_asking_for_a_dog_or_a_bucket(self):
         key = "g_milos_sock"
@@ -1060,27 +1065,80 @@ class StoryBatches(unittest.TestCase):
 
     def test_the_letter_or_the_drawing(self):
         key = 'g_ink_on_your_cuff'
+        chapters = dict(scenes(key))
+        for i in range(2, 7):
+            portraits = {actor['id']: actor['image'] for actor in chapters[f'0{i}-scene']['actors']}
+            self.assertEqual(portraits, {'Lea': '/story/s104/img/lea.webp', 'Theo': '/story/s104/img/theo.webp'})
+            for image in portraits.values():
+                self.asset(image)
+        self.assertIn('two dots for eyes', chapters['04-scene']['items'][4]['name'])
         question, = written_answers(key, '05-scene')
         self.assertIn('May I ask why you drew a snail?', question)
+        self.assertIn('May I ask why a snail?', question)
+        self.assertIn('Would you mind if I asked why you chose a snail?', question)
+        self.assertIn('Could you tell me the story behind the blue snail?', question)
         self.assertNotIn('Did you write to me?', question)
-        last = dict(scenes(key))['06-scene']['items']
+        scarf = chapters['05-scene']['items'][-1]
+        self.assertIn('scarf, too', scarf['name'])
+        self.assertEqual(scarf['bg'], chapters['06-scene']['bg'])
+        self.assertTrue(scarf['bg'].endswith('/scarf.webp'))
+        self.asset(scarf['bg'])
+        self.assertEqual(scarf['story']['audio']['effect'], 'pen.mp3')
+        last = chapters['06-scene']['items']
         labels = {line['story']['id']: i for i, line in enumerate(last)
                   if line.get('story', {}).get('id')}
-        self.assertEqual(set(labels), {'letter', 'drawing', 'together'})
+        self.assertEqual(set(labels), {'letter', 'drawing', 'together', 'when', 'invited'})
         self.assertEqual(len(last[0]['actions']), 2)
+        self.assertEqual({a['story']['next'] for a in last[0]['actions']}, {'letter', 'drawing'})
         for action in last[0]['actions']:
             self.assertFalse(action['countsAsAnswer'])
             self.assertTrue(action['isCorrect'])
             self.assertEqual(action['score'], 0)
             target = action['story']['next']
             i, path = labels[target], []
-            while i < len(last):
+            self.assertTrue(last[i]['bg'].endswith(f'/{target}.webp'))
+            self.asset(last[i]['bg'])
+            while last[i]['dialogType'] != 'Talk':
                 self.assertNotIn(i, path)
                 path.append(i)
                 following = last[i].get('story', {}).get('next')
                 i = labels[following] if following else i + 1
-            self.assertEqual(path, ([1, 2] if target == 'letter' else [3, 4]) + list(range(5, 10)))
+            self.assertEqual(path, ([1, 2] if target == 'letter' else [3, 4]) + [5, 6, 7])
+            self.assertEqual(i, 8)
+            self.assertEqual([last[j].get('story', {}).get('audio', {}).get('effect') for j in path]
+                             .count('pen.mp3'), 1)
             self.assertTrue(last[path[2]]['bg'].endswith('/06.webp'))
+            self.assertTrue(last[path[-1]]['bg'].endswith('/ink.webp'))
+            self.asset(last[path[-1]]['bg'])
+
+    def test_lea_can_invite_theo_or_hear_the_invitation_on_skip(self):
+        scene = dict(scenes('g_ink_on_your_cuff'))['06-scene']
+        self.assertIn('talk', scene['requiredStoryFeatures'])
+        task, = [row for row in scene['items'] if row['dialogType'] == 'Talk']
+        self.assertEqual(task['replyActor'], 'Lea')
+        self.assertNotIn('same table', task['name'].lower())
+        self.assertNotIn('words', task['story'])
+        self.assertEqual(task['story']['mistakes']['hintAfter'], 2)
+        self.assertFalse(task['story']['mistakes']['penalty'])
+        answers = {answer_key(a['name']) for a in task['actions']}
+        self.assertEqual(len(answers), len(task['actions']))
+        for text in ('Same table tomorrow?', 'Would you like to share this table again tomorrow?',
+                     'Can we meet here tomorrow?', 'I was hoping we could sit here again tomorrow.'):
+            self.assertIn(answer_key(text), answers)
+        for text in ('Do you mind if I sit here?', 'Meet me here today.', 'Same table next week?'):
+            self.assertNotIn(answer_key(text), answers)
+        # On skip, the player hears Lea's example after the retry line is skipped.
+        # On success, every accepted answer leads directly to Theo.
+        retry, example, response, ending = scene['items'][scene['items'].index(task) + 1:]
+        self.assertEqual(task['story']['onMiss'], retry['story']['id'])
+        self.assertEqual((example['actor'], example['name']), ('Lea', 'Same table tomorrow?'))
+        self.assertNotIn('next', task['story'])
+        self.assertNotIn('next', example.get('story', {}))
+        self.assertTrue(all(a['isCorrect'] and a['story']['next'] == response['story']['id']
+                            for a in task['actions']))
+        self.assertEqual(response['actor'], 'Theo')
+        self.assertIn('mailman', response['name'])
+        self.assertEqual((ending['actor'], ending['name']), ('Lea', "Let's give him the day off."))
 
     def test_what_vera_saw_and_what_ada_regrets(self):
         sighting, = written_answers('g_postman_at_war', '05-scene')

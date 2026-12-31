@@ -10,8 +10,69 @@ from test_story_genres import after_reply, answer_key
 
 
 class FathersThreeSteps(unittest.TestCase):
+    def test_the_sign_is_recalled_before_the_sun_touches_the_wall(self):
+        side = lines("s48", 3)
+        self.assertEqual(" ".join(script(side[6])["words"]), "Please wait until the side gate opens.")
+        self.assertIn("walk over to the side gate", side[8]["name"])
+        chapter = scene("s48", 4)
+        rows = chapter["items"]
+        self.assertTrue(chapter["bg"].endswith("/drill.webp"))
+        self.assertIn("sun was right on top", rows[2]["name"])
+        self.assertIn("above the wall", rows[3]["name"])
+        ask = rows[4]
+        self.assertEqual(ask["replyActor"], "Laleh")
+        self.assertNotRegex(ask["name"].lower(), r"\b(until|sun|wall)\b")
+        self.assertNotIn("words", script(ask))
+        self.assertEqual(script(ask)["mistakes"]["hintAfter"], 2)
+        self.assertIn("Where should the sun be", rows[5]["name"])
+        self.assertEqual(after_reply(rows, ask), rows[6])
+        self.assertEqual(rows[6]["optionalEffects"][0]["type"], "sunbeams")
+        self.assertNotIn("sunbeams", json.dumps(rows[:6]))
+        answers = accepted(ask)
+        for yes in ("We can wait until the sun touches the wall.",
+                    "Can we wait here until the sun touches the wall?",
+                    "Could you wait till the sun reaches the top of the wall?",
+                    "Let's wait until the sun is right on top of the wall."):
+            self.assertIn(answer_key(yes), answers)
+        for no in ("I'll wait until six.", "Please wait until the side gate opens.",
+                   "Wait until the sun will reach the wall.", "Wait until the wall touches the sun."):
+            self.assertNotIn(answer_key(no), answers)
+
+    def test_the_new_marks_can_be_found_before_the_father_arrives(self):
+        before = lines("s48", 2)[-1]
+        self.assertEqual(before["image"], before["bg"])
+        self.assertTrue(before["image"].endswith("/five.webp"))
+        chapter = scene("s48", 4)
+        self.assertIn("search", chapter["requiredStoryFeatures"])
+        rows = chapter["items"]
+        self.assertNotIn("Father", json.dumps(chapter))
+        self.assertTrue(rows[6]["image"].endswith("/04.webp"))
+        self.assertEqual(rows[6]["image"], rows[6]["bg"])
+        self.assertNotIn("04.webp", json.dumps(rows[:6]))
+        self.assertNotIn("replyActor", rows[7])
+        step = script(rows[7])
+        board = step["search"]
+        self.assertEqual((board["width"], board["height"]), (768, 512))
+        self.assertTrue(board["image"].endswith("/marks.webp"))
+        self.assertEqual(board["targets"], ["fresh"])
+        self.assertEqual(step["mistakes"]["hintAfter"], 2)
+        self.assertEqual(step["onMiss"], {"old": script(rows[8])["id"], "*": script(rows[9])["id"]})
+        self.assertIn("at five", rows[8]["name"])
+        self.assertIn("in the sand", rows[9]["name"])
+        self.assertIn("Two fresh marks", rows[10]["name"])
+        self.assertIn("three steps closer to the gate", lines("s48", 5)[5]["name"])
+        self.assertEqual(sum(s["w"] * s["h"] for s in board["spots"]), 768 * 512)
+        for a, b in itertools.combinations(board["spots"], 2):
+            self.assertTrue(any(a[p] + a[s] <= b[p] or b[p] + b[s] <= a[p]
+                                for p, s in [("x", "w"), ("y", "h")]))
+        for x, y, zone in [(143, 330, "old"), (180, 339, "old"), (272, 334, "fresh"),
+                           (314, 336, "fresh"), (517, 332, "bench"), (338, 196, "sky")]:
+            found, = (s["id"] for s in board["spots"] if s["x"] <= x < s["x"] + s["w"]
+                      and s["y"] <= y < s["y"] + s["h"])
+            self.assertEqual(found, zone)
+
     def test_distance_and_direction_both_belong_to_the_father(self):
-        self.assertEqual(list(sequence("g_bench_in_yazd")), ["choice", "words", "write", "identify"])
+        self.assertEqual(list(sequence("g_bench_in_yazd")), ["choice", "words", "write", "search", "identify"])
         wishes = lines("s48", 5)
         self.assertIn("three more steps toward the roses", wishes[-1]["name"])
         self.assertEqual(wishes[-1]["actor"], "Father")

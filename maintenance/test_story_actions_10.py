@@ -288,18 +288,36 @@ class SlowestBoat(unittest.TestCase):
             else:
                 self.assertIn("bell rings", cue["name"])
                 self.assertLess(rows.index(cue), rows.index(task))
-                self.assertIn("wait for the children", " ".join(script(task)["words"]))
+                self.assertNotIn("slow down", " ".join(r["name"].lower() for r in rows[:7]))
+                model = "Could you slow down a little, please?"
+                self.assertEqual(" ".join(script(task)["words"]), model)
+                self.assertEqual(task["actions"][0]["name"], model)
+                self.assertEqual(script(task)["mistakes"]["hint"], "✓ " + model)
+                self.assertIn("Faster or slower", rows[8]["name"])
+                self.assertIn("take it easy", after_reply(rows, task)["name"])
         bend = scene("s47", 4)
         rows = bend["items"]
         ask, = (r for r in rows if r["actions"])
         self.assertEqual(ask["replyActor"], "Mali")
-        self.assertIn("wait, let, and pass", ask["name"])
+        self.assertNotIn("words", script(ask))
+        self.assertNotRegex(ask["name"], r"\b(wait|let|pass)\b")
+        self.assertIn("beat them", rows[2]["name"])
         answers = accepted(ask)
         self.assertEqual(len(answers), len(ask["actions"]))
         self.assertIn("could you please wait and let the kids pass first", answers)
         self.assertIn("wait a second and let their boat pass", answers)
         self.assertIn("let's wait and let them pass first", answers)
-        self.assertTrue(all({"wait", "let", "pass"} <= set(a.split()) for a in answers))
+        for yes in ("Please let the children pass first.", "Could you let them go first?",
+                    "Let the school boat pass.", "Let's let the kids go ahead.", "Let them go by."):
+            self.assertIn(answer_key(yes), answers)
+        for no in ("Could you slow down a little, please?", "Please wait.", "Let us pass first.",
+                   "Wait until we pass them.", "Could you let us go first?"):
+            self.assertNotIn(answer_key(no), answers)
+        for text in answers:
+            self.assertRegex(text, r"\b(them|the kids|the children|their boat|the school boat)\b")
+            self.assertRegex(text, r"\b(pass|go|get through|give way)\b")
+        self.assertEqual(script(ask)["mistakes"]["hintAfter"], 2)
+        self.assertEqual(script(ask)["mistakes"]["hint"], "✓ Could you let them go first?")
         self.assertIn("Who should go first", rows[rows.index(ask) + 1]["name"])
         passing = after_reply(rows, ask)
         self.assertNotIn("04.webp", json.dumps(rows[:rows.index(passing)]))
@@ -332,6 +350,8 @@ class SlowestBoat(unittest.TestCase):
             self.assertIn(phrase, outcome["name"])
             self.assertEqual(outcome["optionalCardEffects"]["enter"]["type"], effect)
             self.assertEqual(script(outcome)["next"], "math")
+        self.assertIn("blue book", labels["each"]["name"])
+        self.assertIn("red one", labels["each"]["name"])
         self.assertEqual(labels["math"]["bg"], chapter["bg"])
         self.assertIn("math book", labels["math"]["name"])
         self.assertIn("wasn't your paddle", rows[-3]["name"])
@@ -340,6 +360,8 @@ class SlowestBoat(unittest.TestCase):
 
         saved = {}
         finale = lines("s47", 6)
+        self.assertEqual(script(finale[-1])["audio"], script(lines("s47", 2)[8])["audio"])
+        self.assertNotIn("audio", script(finale[-2]))
         for action in [None, *offer["actions"], offer["actions"][0]]:
             if action:
                 saved.update(script(action)["set"])
