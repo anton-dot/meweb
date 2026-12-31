@@ -193,8 +193,9 @@ class OzNetwork(unittest.TestCase):
 
     def play(self, contact, message, start=(1, 1), retry=False, resume=False,
              interrupt=False, practice=False, skip_gate=False, skip_mia=False, contact_practice=False):
-        """Walk the JSON with persistent decisions, skipping reaction-only labels."""
+        """Walk the JSON with persistent decisions and inventory, skipping reaction-only labels."""
         memory, journal, trail, questions = {}, {}, [], Counter()
+        bag, grants = {}, []
         for part, scene in self.scenes.items():
             if part < start:
                 continue
@@ -219,6 +220,10 @@ class OzNetwork(unittest.TestCase):
                     if equal != (test["operator"] == "=="):
                         continue
                 trail.append((part, row["name"]))
+                if "give" in s:
+                    gift = s["give"]
+                    grants.append((part, gift["id"] not in bag))
+                    bag[gift["id"]] = gift
                 if "journal" in s:
                     note = s["journal"]
                     self.assertNotIn(note["id"], journal)
@@ -311,7 +316,16 @@ class OzNetwork(unittest.TestCase):
                     i = labels[target]
                 if resume:
                     self.assertIn("resume", scene["requiredStoryFeatures"])
-                    memory, journal, i = json.loads(json.dumps([memory, journal, i]))
+                    memory, journal, bag, i = json.loads(json.dumps([memory, journal, bag, i]))
+            if start == (1, 1):
+                if part < (2, 5):
+                    self.assertFalse(bag)
+                else:
+                    self.assertEqual(set(bag), {"ozBlueBox"})
+                    expected = "signal_box_lit" if part == (10, 6) else "signal_box"
+                    self.assertEqual(bag["ozBlueBox"]["image"], f"/story/oz1/img/{expected}.webp")
+        if start == (1, 1):
+            self.assertEqual(grants, [((2, 5), True), ((10, 6), False)])
         return trail, journal, questions
 
     def test_all_routes_and_saved_decisions(self):
@@ -603,6 +617,35 @@ class OzNetwork(unittest.TestCase):
         self.assertNotEqual(illustration(3, 1, "Three little robots"),
                             illustration(3, 1, "take his hands"))
         self.assertTrue(illustration(5, 2, "BEFORE, six seconds").endswith("/mia_recordings.webp"))
+
+    def test_one_box_changes_on_the_light_cue(self):
+        labels = self.module["storyTranslations"]
+        pickup, light = [r for scene in self.scenes.values() for r in scene["items"]
+                         if "give" in script(r)]
+        self.assertEqual(pickup["name"], "I'm taking the box with me.")
+        self.assertEqual(light["name"], "A little blue light comes on inside the box.")
+        self.assertEqual(pickup["optionalCardEffects"]["collect"], "flyToBag")
+        self.assertNotIn("collect", light["optionalCardEffects"])
+        for part, row in (((2, 5), pickup), ((10, 6), light)):
+            self.assertIn("inventory", self.scenes[part]["requiredStoryFeatures"])
+            gift = script(row)["give"]
+            self.assertEqual(gift["image"], row["image"])
+            self.assertEqual(gift["name"], "Blue box")
+            self.assertFalse(row["actions"])
+            for field in ("name", "text"):
+                self.assertEqual(set(labels[gift[field]]), audit.LANGS)
+        before, after = (labels[script(r)["give"]["text"]] for r in (pickup, light))
+        self.assertTrue(all(before[lang] != after[lang] for lang in audit.LANGS))
+        shake = self.scenes[8, 2]["items"][0]
+        self.assertEqual(shake["image"], pickup["image"])
+        for item, kind in ((shake, "shake"), (light, "shine")):
+            cue = item["optionalCardEffects"]["enter"]
+            self.assertEqual((cue["type"], cue["target"]), (kind, "item"))
+        self.assertEqual(script(light)["audio"]["effect"], "wings.mp3")
+        finale = self.scenes[10, 6]["items"]
+        self.assertEqual(finale[finale.index(light) + 1]["actor"], "Buzz")
+        self.assertLess(finale.index(light), next(i for i, r in enumerate(finale)
+                                                 if r.get("meta") == "practiceMenu"))
 
     def test_recording_and_knock_pattern(self):
         call, = (r for r in self.scenes[1, 1]["items"] if script(r).get("listen") == "call")
