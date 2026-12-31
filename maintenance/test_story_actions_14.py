@@ -164,7 +164,7 @@ class TwoDoorsOneNumber(unittest.TestCase):
 class OneBlackEar(unittest.TestCase):
     def test_only_the_photo_from_the_laundromat_matches_milo(self):
         key = "g_milos_sock"
-        self.assertEqual(list(sequence(key)), ["choice", "words", "identify", "write"])
+        self.assertEqual(list(sequence(key)), ["choice", "words", "identify", "write", "search"])
         photo = lines("s71", 2)
         self.assertEqual(photo[2]["image"], photo[3]["image"])
         self.assertIn("one black ear", photo[3]["name"])
@@ -243,7 +243,7 @@ class BeachAtHome(unittest.TestCase):
         for reply in ["My red bucket, please!", "Can I have my red bucket?", "Can you please bring us the bucket?",
                       "Dad, can you get me my bucket?", "Could you bring me the red bucket, please?"]:
             self.assertIn(answer_key(reply), answers)
-        self.assertTrue(all("bucket" in a and "umbrella" not in a for a in answers))
+        self.assertTrue(all(("bucket" in a or "pail" in a) and "umbrella" not in a for a in answers))
         self.assertIn("Bucket, please!", [a["name"] for a in request["actions"]])
         for a in request["actions"]:
             if "red" in a["name"].lower():

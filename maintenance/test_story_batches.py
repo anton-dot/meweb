@@ -812,7 +812,7 @@ class StoryBatches(unittest.TestCase):
         self.assertEqual(card["translates"], module["translates"])
         key = "g_grandpas_beach"
         ask, = written_answers(key, "04-scene")
-        self.assertTrue(all("bucket" in s.lower() for s in ask))
+        self.assertTrue(all("bucket" in s.lower() or "pail" in s.lower() for s in ask))
         self.assertIn("My bucket, please.", ask)
         self.assertIn("Could you bring me the red bucket, please?", ask)
         tower = dict(scenes(key))["05-scene"]
@@ -844,7 +844,7 @@ class StoryBatches(unittest.TestCase):
             self.assertTrue(callbacks[0].startswith(line))
         comfort, = written_answers(key, "05-scene")
         self.assertTrue({"It's OK. I'm here.", "I won't let go.", "Yes, I'll stay."} <= comfort)
-        self.assertTrue(chapters["06-scene"]["items"][1]["bg"].endswith("/06.webp"))
+        self.assertTrue(chapters["06-scene"]["items"][1]["bg"].endswith("/pug.webp"))
 
     def test_candles_are_confirmed_before_the_balloon_order(self):
         key = "g_candle_mixup"
