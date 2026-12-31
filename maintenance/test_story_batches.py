@@ -117,7 +117,10 @@ class StoryBatches(unittest.TestCase):
                             modes.add("recognition")
                             self.assertTrue(any(not a["isCorrect"] for a in choices))
             production = "talk" if key == "g_the_final_minute" else "write"
-            self.assertEqual(modes, {"recognition", "sentence", production}, key)
+            expected = {"recognition", "sentence", production}
+            if key == "g_pocket_hello":
+                expected.add("talk")  # Ask about the button, then write who owns it.
+            self.assertEqual(modes, expected, key)
 
     def assert_paths(self, key, fork, join, variable, outcomes, required):
         chapters = dict(scenes(key))
@@ -344,7 +347,11 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("I'm getting used to landing on both feet.", landing)
         invite, = written_answers("g_last_passenger", "08-scene")
         self.assertIn("Will you walk back here with me tomorrow?", invite)
-        self.assertTrue(all("tomorrow" in a and ("here" in a or "back" in a) for a in invite))
+        self.assertIn("Would you walk back to the bridge with me tomorrow?", invite)
+        self.assertIn("Can we walk to the bridge together tomorrow?", invite)
+        self.assertTrue(all("tomorrow" in a.lower() and
+                            any(place in a.lower() for place in ("here", "back", "bridge"))
+                            for a in invite))
         flock, = written_answers("g_department_of_lost_things", "07-scene")
         self.assertTrue(all("duck" in a for a in flock))
         guess, = written_answers("g_memory_thief", "06-scene")
@@ -1077,9 +1084,10 @@ class StoryBatches(unittest.TestCase):
 
     def test_what_vera_saw_and_what_ada_regrets(self):
         sighting, = written_answers('g_postman_at_war', '05-scene')
-        self.assertIn('Vera saw Ruth walking toward North Station this morning.', sighting)
-        self.assertIn('She was last seen heading towards North Station.', sighting)
-        self.assertTrue(all('North Station' in s and 'train' not in s for s in sighting))
+        self.assertIn('Vera saw someone carrying a red thermos toward North Station.', sighting)
+        self.assertIn('Someone with a red thermos was seen heading towards North Station.', sighting)
+        self.assertTrue(all('North Station' in s and 'red thermos' in s and
+                            'Ruth' not in s and 'train' not in s for s in sighting))
         regret, = written_answers('g_letters_from_sunday', '05-scene')
         self.assertIn("I wish I'd told you sooner that I was scared.", regret)
         self.assertIn('If only I had told you how afraid I was.', regret)

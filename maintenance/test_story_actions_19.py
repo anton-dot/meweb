@@ -269,52 +269,76 @@ class NoSuchStreet(unittest.TestCase):
         self.assertEqual(script(cot[1])["audio"]["effect"], "tin.mp3")
         self.assertEqual(accepted(neighbor[3]), {"so you heard about it from someone else"})
         self.assertEqual(" ".join(script(steps[1])["words"]), "She is thought to have left yesterday.")
-        self.assertIn("wall", steps[6]["name"])
+        self.assertIn("crooked eight", cot[2]["name"])
+        self.assertIn("red thermos", steps[4]["name"])
+        self.assertIn("North Station", steps[5]["name"])
+        self.assertIn("lends that thermos out", steps[6]["name"])
         task = script(steps[7])
         self.assertNotIn("replyActor", steps[7])
         puzzle = task["puzzle"]
         slots = puzzle["slots"]
         by_source = {item["answer"]: item["name"] for item in slots}
-        self.assertEqual(by_source, {"No source": "Ruth boarded a train this morning.",
+        self.assertEqual(by_source, {"No source": "Ruth carried a red thermos at dawn.",
                                      "Hearsay": "Ruth took yesterday’s train north.",
-                                     "Eyewitness": "Ruth carried a red thermos at dawn."})
+                                     "Eyewitness": "Someone carried a red thermos at dawn."})
         self.assertEqual(set(puzzle["options"]), set(by_source))
-        self.assertEqual(task["onMiss"][by_source["No source"]], "wall")
+        self.assertEqual(task["onMiss"][by_source["No source"]], "loan")
         self.assertEqual(task["onMiss"][by_source["Hearsay"]], "soup")
         self.assertEqual(task["onMiss"][by_source["Eyewitness"]], "steps")
         self.assertEqual(set(task["onMiss"].values()), {script(row)["id"] for row in steps[8:11]})
-        self.assertEqual(steps[11]["optionalCardEffects"]["enter"]["type"], "scan")
-        self.assertIn("Boarded", steps[11]["name"])
+        self.assertEqual([r["actor"] for r in steps[8:11]], ["Vera", "Sam", "Vera"])
+        self.assertIn("who was carrying it", steps[8]["name"])
+        self.assertIn("soup line", steps[9]["name"])
+        self.assertIn("red thermos myself", steps[10]["name"])
+        self.assertEqual(steps[11]["optionalCardEffects"]["enter"]["type"], "ink")
+        self.assertIn("for a name blank", steps[11]["name"])
         labels = audit.read("module/g_postman_at_war.json")["storyTranslations"]
         for label in [*by_source, *by_source.values(), puzzle["hint"]]:
             self.assertEqual(set(labels[label]), audit.LANGS)
 
-    def test_report_a_direction_without_claiming_ruth_boarded(self):
+    def test_the_postmaster_needs_a_lead_without_a_claim_of_identity(self):
         rows = lines("s105", 5)
         prompt = rows[3]
         self.assertEqual((prompt["replyActor"], prompt["meta"]), ("Sam", "sentenceCheck"))
-        self.assertNotIn("North Station", prompt["name"])
+        self.assertIn("Vera", rows[1]["name"])
+        self.assertNotRegex(prompt["name"].lower(), r"\b(north station|red|thermos|saw|seen)\b")
         answers = writing("s105", 5)
-        self.assertTrue({"vera saw ruth walking toward north station this morning",
-                         "vera saw ruth heading for north station this morning",
-                         "vera saw her headed for north station at dawn",
-                         "this morning vera saw mrs bell headed toward north station",
-                         "according to vera ruth was heading toward north station",
-                         "she was last seen heading toward north station",
-                         "vera saw mrs bell walking toward north station at dawn"} <= answers)
-        self.assertFalse(any("boarded" in text or "train" in text or "arrived" in text for text in answers))
-        self.assertEqual(after_reply(rows, prompt)["actor"], "Postmaster")
-        russian = {a["name"]: a["translates"][0]["name"] for a in prompt["actions"]}
-        self.assertIn("на рассвете", russian["Vera saw Ruth walking toward North Station at dawn."].lower())
-        self.assertIn("Вера сказала", russian["Vera said she saw Ruth walking toward North Station."])
-        self.assertNotIn("утром", russian["Vera saw Ruth walking toward North Station."])
-        translations = {a["name"]: a["translates"] for a in prompt["actions"]}
+        self.assertTrue({"vera saw someone carrying a red thermos toward north station",
+                         "vera saw someone heading for north station with a red thermos this morning",
+                         "vera saw somebody with a red thermos headed for north station",
+                         "at dawn vera saw someone with a red thermos walking toward north station",
+                         "according to vera someone was heading toward north station with a red thermos",
+                         "someone with a red thermos was seen heading towards north station",
+                         "a witness saw someone with a red thermos heading for north station"} <= answers)
         self.assertEqual(len(answers), len(prompt["actions"]))
+        for text in answers:
+            self.assertIn("red thermos", text)
+            self.assertIn("north station", text)
+            self.assertRegex(text, r"\b(someone|somebody|a person)\b")
+            self.assertRegex(text, r"\b(vera|was seen|witness saw)\b")
+            self.assertNotRegex(text, r"\b(ruth|bell|her|woman|boarded|train|arrived)\b")
+        step = script(prompt)
+        self.assertEqual(step["onMiss"], script(rows[4])["id"])
+        self.assertEqual(rows[4]["actor"], "Postmaster")
+        self.assertIn("Vera saw someone", rows[4]["name"])
+        self.assertNotIn("thermos", rows[4]["name"])
+        self.assertIn("could be Ruth", after_reply(rows, prompt)["name"])
+        self.assertEqual(after_reply(rows, prompt)["actor"], "Postmaster")
+        self.assertEqual(step["mistakes"]["hintAfter"], 2)
+        model, = step["results"]["words"]
+        self.assertEqual(step["mistakes"]["hint"], "✓ " + model["name"])
+        translations = {a["name"]: a["translates"] for a in prompt["actions"]}
+        self.assertEqual(model["translates"], translations[model["name"]])
         for name, localized in translations.items():
+            self.assertEqual({t["lang"] for t in localized}, audit.REQUIRED)
             if "heading toward " in name:
-                self.assertEqual(len(localized), 12)
                 for wording in ("heading for", "headed for", "headed toward"):
                     self.assertEqual(localized, translations[name.replace("heading toward ", wording + " ")])
+        russian = {name: tr[0]["name"] for name, tr in translations.items()}
+        stem = "Vera saw someone with a red thermos heading toward North Station"
+        self.assertIn("на рассвете", russian[stem + " at dawn."].lower())
+        self.assertIn("Вера сказала", russian[stem.replace("Vera saw", "Vera said she saw") + "."])
+        self.assertNotIn("утром", russian[stem + "."])
 
     def test_the_thermos_precedes_the_cups_and_the_crooked_eight(self):
         final = scene("s105", 6)
@@ -340,7 +364,8 @@ class NineteenthGroup(unittest.TestCase):
             ("s101", 5, "They walk through here because the fence blocks their way to the pond.", "They walk around the bakery."),
             ("s102", 5, "It would land more gently.", "It landed on the table."),
             ("s103", 5, "Could you move the green screen by six?", "Could you move the screen at seven?"),
-            ("s105", 5, "Vera saw Ruth heading for North Station this morning.", "Vera saw Ruth board the train."),
+            ("s105", 5, "Vera saw someone with a red thermos heading for North Station.",
+             "Vera saw Ruth with a red thermos heading for North Station."),
         ]:
             with self.subTest(folder=folder):
                 answers = writing(folder, chapter)

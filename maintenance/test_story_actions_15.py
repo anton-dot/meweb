@@ -66,7 +66,7 @@ class HarborAndGarden(unittest.TestCase):
 
 class AVoiceInThePocket(unittest.TestCase):
     def test_ama_asks_about_the_bird_then_names_a_new_owner(self):
-        self.assertEqual(list(sequence("g_pocket_hello")), ["choice", "words", "write", "search"])
+        self.assertEqual(list(sequence("g_pocket_hello")), ["choice", "words", "talk", "write", "search"])
         self.assertIn("Esi", lines("s76", 1)[3]["name"])
         self.assertIn("Ama's", lines("s76", 1)[5]["name"])
         one = lines("s76", 2)[4]
