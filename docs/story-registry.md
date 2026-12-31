@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 40 из 151. Осталось 111.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 45 из 151. Осталось 106.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -44,7 +44,11 @@
 
 [№21 The Department of Lost Things](story-reviews/individuality-08.md#g_department_of_lost_things) · [№22 The Memory Thief](story-reviews/individuality-08.md#g_memory_thief) · [№23 Mission Mars](story-reviews/individuality-08.md#g_mission_mars) · [№24 The Last Juror](story-reviews/individuality-08.md#g_last_juror) · [№25 The City of Lies](story-reviews/individuality-08.md#g_city_of_lies)
 
-Далее №26, 27, 28, 29, 30. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит девятой пятёрки](story-reviews/individuality-09-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-09.md).
+
+[№26 The Interview](story-reviews/individuality-09.md#g_interview) · [№27 Parallel Worlds](story-reviews/individuality-09.md#g_parallel_worlds) · [№28 The Silent Planet](story-reviews/individuality-09.md#g_silent_planet) · [№29 The Wordsmith](story-reviews/individuality-09.md#g_wordsmith) · [№30 The Mirror Republic](story-reviews/individuality-09.md#g_mirror_republic)
+
+Далее №31, 32, 33, 34, 35. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 
