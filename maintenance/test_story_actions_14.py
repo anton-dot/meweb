@@ -14,6 +14,9 @@ class MeowingMouse(unittest.TestCase):
         self.assertEqual(list(sequence("g_meowing_shoe")), ["choice", "words", "search", "write"])
         self.assertIn("shelf", lines("s69", 1)[-1]["name"])
         self.assertEqual(script(lines("s69", 2)[0])["audio"]["effect"], "torch.mp3")
+        shoe = lines("s69", 2)[3]
+        self.assertTrue(shoe["bg"].endswith("under.webp"))
+        self.assertEqual(accepted(shoe), {"under the bed"})
         r = lines("s69", 4)
         task = script(r[2])
         board = task["search"]
@@ -30,6 +33,11 @@ class MeowingMouse(unittest.TestCase):
         mirror = scene("s69", 5)
         self.assertNotIn("/05.webp", json.dumps([mirror["actors"], mirror["items"][:2], mirror["bg"]]))
         self.assertTrue(mirror["items"][2]["bg"].endswith("/05.webp"))
+        zoom, = mirror["items"][2]["optionalEffects"]
+        self.assertEqual((zoom["type"], zoom["x"], zoom["y"]), ("zoom", .7, .26))
+        where = accepted(mirror["items"][4])
+        self.assertTrue({"on the shelf", "on the bookcase", "on the books", "on the shelf by the books"} <= where)
+        self.assertTrue({"under the shelf", "in the mirror"}.isdisjoint(where))
         self.assertEqual(script(lines("s69", 6)[4])["audio"], script(r[5])["audio"])
         self.assertTrue(lines("s69", 6)[-1]["bg"].endswith("/sleep.webp"))
 
@@ -65,7 +73,7 @@ class CandlesAndBalloons(unittest.TestCase):
 
 class TwoDoorsOneNumber(unittest.TestCase):
     def test_walk_across_the_hall_before_the_teacher_opens_the_door(self):
-        self.assertEqual(list(sequence("g_two_sevens")), ["choice", "words", "search", "write"])
+        self.assertEqual(list(sequence("g_two_sevens")), ["choice", "words", "search", "write", "search"])
         self.assertEqual(accepted(lines("s70", 2)[5]), {answer_key("Where's Room 7?")})
         guard = lines("s70", 3)
         self.assertEqual(" ".join(script(guard[1])["words"]), "Excuse me, where's Room 7?")
@@ -121,11 +129,35 @@ class TwoDoorsOneNumber(unittest.TestCase):
         self.assertIn("Wait for the bell", after_reply(minute, request)["name"])
         stage = scene("s70", 6)
         rows = stage["items"]
-        self.assertNotIn("/06.webp", json.dumps([stage["actors"], stage["bg"], rows[:2]]))
-        self.assertTrue(rows[2]["bg"].endswith("/06.webp"))
+        self.assertNotIn("/05.webp", json.dumps([scene("s70", 5)["bg"], scene("s70", 5)["actors"], minute[:5]]))
+        self.assertTrue(after_reply(minute, request)["bg"].endswith("/05.webp"))
+        self.assertIn("crown", minute[-2]["name"])
+        self.assertNotIn("/06.webp", json.dumps([stage["actors"], stage["bg"], rows[:6]]))
+        self.assertTrue(rows[6]["bg"].endswith("/06.webp"))
+        self.assertNotIn("replyActor", rows[1])
+        cue = script(rows[1])
+        self.assertEqual(cue["mistakes"]["hintAfter"], 2)
+        self.assertEqual(set(cue["onMiss"].values()), {script(r)["id"] for r in rows[2:5]})
+        self.assertEqual(script(rows[5])["audio"]["effect"], "drum.mp3")
+        board = cue["search"]
+        self.assertEqual(board["targets"], ["drum"])
+        self.assertEqual(board["image"], "/story/s70/img/instruments.webp")
+        self.assertEqual((board["width"], board["height"]), (768, 512))
+        image = bytearray(768 * 512)
+        for i, spot in enumerate(board["spots"], 1):
+            x, y, w, h = (spot[k] for k in ("x", "y", "w", "h"))
+            self.assertTrue(0 <= x < x + w <= 768 and 0 <= y < y + h <= 512)
+            for j in range(y, y + h):
+                start = 768 * j + x
+                self.assertFalse(any(image[start:start + w]))
+                image[start:start + w] = bytes([i]) * w
+        self.assertNotIn(0, image)
+        for x, y, expected in ((105, 230, "triangle"), (382, 310, "drum"),
+                               (638, 267, "tambourine"), (745, 40, "rightTop")):
+            self.assertEqual(board["spots"][image[768*y + x]-1]["id"], expected)
         self.assertEqual([script(row)["audio"]["effect"] for row in rows if "audio" in script(row)],
                          ["bell.mp3", "drum.mp3", "wheels.mp3"])
-        self.assertEqual(rows[4]["optionalCardEffects"]["enter"]["type"], "slide")
+        self.assertEqual(rows[8]["optionalCardEffects"]["enter"]["type"], "slide")
         self.assertEqual(rows[-1]["name"], "Where do you want it?")
 
 
