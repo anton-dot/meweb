@@ -51,21 +51,42 @@ class Signals(unittest.TestCase):
         self.assertIn("yellow scarf", ask["story"]["mistakes"]["hint"])
 
     def test_oz_two_taps_get_one_reply(self):
-        question, choice = scene("oz1/dlg/loc6/echo-06")["items"][3:5]
-        reunion = scene("oz1/dlg/loc10/echo-05")["items"][7]
-        for row, sound, count in ((question, "two.mp3", 2), (reunion, "one.mp3", 1)):
+        module = audit.read("module/g_oz_a2.json")
+
+        def rows(chapter, episode):
+            activity = module["storyChapters"][chapter - 1]["activities"][episode - 1]
+            return scene(f"{module['dpath']}/dlg/{activity['rUrl']}")["items"]
+
+        wall = rows(6, 2)
+        triple, = (r for r in wall if r.get("story", {}).get("audio", {}).get("effect") == "three.mp3")
+        question, = (r for r in wall if r.get("story", {}).get("audio", {}).get("effect") == "two.mp3")
+        choice, = (r for r in wall if any(a["name"] == "Tap once." for a in r["actions"]))
+        self.assertLess(wall.index(triple), wall.index(question))
+        between = wall[wall.index(question) + 1:wall.index(choice)]
+        self.assertIn("This time the girl waits.", [r["name"] for r in between])
+        self.assertFalse(any(r["actions"] or "effect" in r.get("story", {}).get("audio", {})
+                             for r in between))
+        reunion, = (r for r in rows(10, 5) if r["name"] == "Lexi taps once on Mia's hand. Mia holds on.")
+        call, reply = (r for r in rows(10, 4)
+                       if r.get("story", {}).get("audio", {}).get("effect") in ("one.mp3", "two.mp3"))
+        for row, sound, count in ((triple, "three.mp3", 3), (question, "two.mp3", 2),
+                                  (call, "two.mp3", 2), (reply, "one.mp3", 1), (reunion, "one.mp3", 1)):
             self.assertEqual(row["story"]["audio"]["effect"], sound)
             self.assertTrue((audit.ROOT / "story/oz1/audio" / sound).is_file())
             cue = row["optionalCardEffects"]["enter"]
             self.assertEqual((cue["target"], cue["type"], cue.get("repeat", 1)), ("dialog", "pulse", count))
+            self.assertEqual(cue["durationMs"], 260)
         self.assertEqual(choice["optionalCardEffects"]["correct"], reunion["optionalCardEffects"]["enter"])
         answer, = (a for a in choice["actions"] if a["isCorrect"])
         self.assertEqual(answer["story"]["audio"]["effect"], "one.mp3")
         self.assertTrue(all(not a["countsAsAnswer"] and not a["score"] for a in choice["actions"]))
-        practice = scene("oz1/dlg/loc10/echo-06")["items"]
-        self.assertTrue(all(a["story"]["next"] == "piano" for a in practice[16]["actions"] if a["isCorrect"]))
-        self.assertEqual(practice[19]["story"]["id"], "piano")
-        request = practice[21]
+        practice = rows(10, 6)
+        spoken, = (r for r in practice if r["dialogType"] == "Talk")
+        self.assertEqual({a["story"]["next"] for a in spoken["actions"] if a["isCorrect"]}, {"piano"})
+        piano, = (r for r in practice if r.get("story", {}).get("id") == "piano")
+        request, = (r for r in practice if r["dialogType"] == "Write" and "phone" in r["name"])
+        self.assertLess(practice.index(spoken), practice.index(piano))
+        self.assertLess(practice.index(piano), practice.index(request))
         self.assertNotRegex(request["name"].lower(), r"\b(if|call|find)\b")
         self.assertIn("If you see it first, call me.", [a["name"] for a in request["actions"]])
         for action in request["actions"]:
