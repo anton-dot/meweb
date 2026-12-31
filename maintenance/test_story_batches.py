@@ -119,7 +119,7 @@ class StoryBatches(unittest.TestCase):
             production = "talk" if key in {"g_the_final_minute", "g_one_seat_to_earth"} else "write"
             expected = {"recognition", "sentence", production}
             if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below", "g_customer_support_universe",
-                       "g_the_wedding_disaster"}:
+                       "g_the_wedding_disaster", "g_hello_egg"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -706,10 +706,11 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(old["bg"].endswith("06.webp"))
         self.assertEqual(old["items"][5]["replyActor"], "Guard")
         answers, = written_answers(key, "06-scene")
-        self.assertTrue(all("left" in s and "water" in s for s in answers))
+        self.assertTrue(all("left" in s.lower() and re.search(r"\b(water|waves|sea)\b", s.lower())
+                            for s in answers))
         self.assertIn("Restore the light on the left because it's the only one reflected in the water.", answers)
         end = chapters["08-scene"]
-        self.assertTrue(end["bg"].endswith("07.webp"))
+        self.assertTrue(end["bg"].endswith("mural.webp"))
         self.assertTrue(end["items"][-1]["bg"].endswith("08.webp"))
 
     def test_greeting_and_paint_are_used_again_with_a_new_partner(self):
@@ -717,7 +718,9 @@ class StoryBatches(unittest.TestCase):
         chapters = dict(scenes(key))
         for ch in ("01-scene", "02-scene"):
             self.assertEqual({a["id"] for a in chapters[ch]["actors"]}, {"Egg", "Mia"})
-        names, = written_answers(key, "04-scene")
+        call, = (r for r in chapters["04-scene"]["items"] if r["dialogType"] == "Talk")
+        names = [a["name"] for a in call["actions"] if a["isCorrect"]]
+        self.assertIn("Hi, Pip!", names)
         self.assertTrue(all("Pip" in s for s in names))
         meet, = written_answers(key, "05-scene")
         self.assertIn("What's your name?", meet)

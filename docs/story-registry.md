@@ -12,7 +12,7 @@
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
 
-**Проверено 105 из 151. Осталось 46.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
+**Проверено 110 из 151. Осталось 41.** [Первичный аудит первой пятёрки](story-reviews/individuality-01-initial.md) · [Читательский и методический проходы](story-reviews/individuality-01.md).
 
 [№10 Starship Academy](story-reviews/individuality-01.md#g_starship_academy) · [№44 The Sleeper](story-reviews/individuality-01.md#g_the_sleeper) · [№60 The Final Minute](story-reviews/individuality-01.md#g_the_final_minute) · [№89 A Strip of Indigo](story-reviews/individuality-01.md#g_a_strip_of_indigo) · [№140 Our First Tour](story-reviews/individuality-01.md#g_tour_by_ferry)
 
@@ -96,7 +96,11 @@
 
 [№93 The Carp That Turned Back](story-reviews/individuality-21.md#g_carp_that_turned_back) · [№94 The Bird That Paid Too Much](story-reviews/individuality-21.md#g_bird_that_paid_too_much) · [№95 The Roc’s First Landing](story-reviews/individuality-21.md#g_rocs_first_landing) · [№96 The Jinni Needs a Signature](story-reviews/individuality-21.md#g_jinni_needs_a_signature) · [№97 A Pearl for Baba Darya](story-reviews/individuality-21.md#g_pearl_for_baba_darya)
 
-Далее №98, 99, 100, 101, 102. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
+[Первичный аудит двадцать второй пятёрки](story-reviews/individuality-22-initial.md) · [Чтение и проверка навыков](story-reviews/individuality-22.md).
+
+[№98 Has Anyone Asked the Donkey?](story-reviews/individuality-22.md#g_ask_the_donkey) · [№99 The Last Word in Marrakesh](story-reviews/individuality-22.md#g_last_word_in_marrakesh) · [№100 A Wedding in Two Voices](story-reviews/individuality-22.md#g_wedding_in_two_voices) · [№101 Why Artists Paint](story-reviews/individuality-22.md#g_why_artists_paint) · [№102 Hello, Egg!](story-reviews/individuality-22.md#g_hello_egg)
+
+Далее №103, 104, 105, 106, 107. Идём по порядку каталога, пропуская уже проверенные ключи. В последней партии может быть меньше пяти.
 
 ## Игровые действия
 
