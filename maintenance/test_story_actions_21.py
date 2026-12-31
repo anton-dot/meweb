@@ -13,7 +13,7 @@ class TwoPianos(unittest.TestCase):
     key = "g_room_for_two_pianos"
 
     def test_the_same_words_can_mean_different_things(self):
-        self.assertEqual(list(sequence(self.key)), ["choice", "words", "search", "write"])
+        self.assertEqual(list(sequence(self.key)), ["choice", "words", "search", "write", "decision"])
         box, pause = (lines("s111", i) for i in (2, 3))
         replies = (box[1], box[4], pause[4])
         self.assertEqual({r["name"] for r in replies}, {"By all means, take it."})
@@ -77,13 +77,17 @@ class TwoPianos(unittest.TestCase):
         for i in range(1, 5):
             self.assertTrue(offers.isdisjoint(answer_key(r["name"]) for r in lines("s111", i)))
         self.assertEqual(after_reply(rows, q), rows[5])
-        self.assertTrue(rows[6]["bg"].endswith("/turn.webp"))
-        self.assertEqual(script(rows[6])["audio"]["effect"], "screw.mp3")
-        self.assertIn("low", rows[7]["name"])
-        self.assertIn("half turn", rows[8]["name"])
-        self.assertIn("wrists", rows[8]["name"])
-        self.assertTrue(rows[8]["bg"].endswith("/keys.webp"))
-        self.assertIn("You win", rows[9]["name"])
+        self.assertEqual(rows[5]["replyActor"], "Nora")
+        self.assertEqual({script(a)["next"] for a in rows[5]["actions"]}, {"noraFirst", "veraFirst"})
+        for i in (7, 11, 14):
+            self.assertTrue(rows[i]["bg"].endswith("/turn.webp"))
+            self.assertEqual(script(rows[i])["audio"]["effect"], "screw.mp3")
+        self.assertIn("low", rows[8]["name"])
+        self.assertIn("high", rows[12]["name"])
+        for i, image in [(9, "/keys.webp"), (13, "/nora-keys.webp")]:
+            self.assertIn("half turn", rows[i]["name"].lower().replace("-", " "))
+            self.assertTrue(rows[i]["bg"].endswith(image))
+        self.assertIn("You win", rows[15]["name"])
 
     def test_ray_answers_with_a_page_turn(self):
         last = scene("s111", 6)
