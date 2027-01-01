@@ -28,7 +28,7 @@ class StoveOnSkates(unittest.TestCase):
         cls.cast = [{a["id"]: a["image"] for a in d["actors"]} for d in cls.chapters]
 
     def test_who_smells_like_apples_and_what_can_she_do(self):
-        self.assertEqual(list(sequence(KEY)), ["choice", "words", "identify", "write"])
+        self.assertEqual(list(sequence(KEY)), ["choice", "words", "identify", "talk", "write"])
         intro, lesson = self.rows[:2]
         self.assertIn("smell like apples", self.game["description"])
         self.assertNotIn("stop", self.game["description"])
@@ -71,7 +71,7 @@ class StoveOnSkates(unittest.TestCase):
 
     def test_see_the_fort_before_giving_a_new_command(self):
         rows = self.rows[4]
-        task = rows[4]
+        task = rows[6]
         self.assertEqual(self.chapters[4]["name"], "The Snow Fort")
         self.assertIn("straight ahead", rows[0]["name"])
         self.assertIn("on her left", rows[3]["name"])

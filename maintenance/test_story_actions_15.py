@@ -21,7 +21,7 @@ class HarborAndGarden(unittest.TestCase):
             self.assertEqual(entry, zone)
 
     def test_check_both_landmarks_between_phone_calls(self):
-        self.assertEqual(list(sequence("g_boat_tickets")), ["choice", "words", "search", "write"])
+        self.assertEqual(list(sequence("g_boat_tickets")), ["choice", "words", "search", "talk", "write"])
         self.assertEqual(accepted(lines("s75", 2)[3]), {"the island boat at eight fifteen the mainland boat at eight fifty"})
         model = lines("s75", 4)
         self.assertEqual(script(model[3])["words"], ["Go", "straight."])
@@ -35,9 +35,10 @@ class HarborAndGarden(unittest.TestCase):
         self.assertEqual(set(task["onMiss"].values()), {script(r)["id"] for r in call[1:5]})
         self.assertTrue(all(r["actor"] == "Luz" for r in call[1:5]))
         self.assertEqual(script(call[5])["audio"]["effect"], "ring.mp3")
-        self.assertEqual(call[8]["dialogType"], "Write")
+        self.assertEqual(call[8]["dialogType"], "Talk")
+        self.assertEqual(call[10]["dialogType"], "Write")
         self.assertEqual(call[8]["replyActor"], "Luz")
-        self.assertIn("Luz!", after_reply(call, call[8])["name"])
+        self.assertIn("Luz!", after_reply(call, call[10])["name"])
         cups = lines("s75", 6)
         self.assertTrue(cups[5]["bg"].endswith("/cups.webp"))
         self.assertEqual(script(cups[5])["audio"]["effect"], "cups.mp3")
@@ -120,7 +121,7 @@ class AVoiceInThePocket(unittest.TestCase):
 
 class AStoveLearnsToStop(unittest.TestCase):
     def test_no_pies_or_stove_in_the_first_frame_then_two_movements_to_choose_from(self):
-        self.assertEqual(list(sequence("g_stove_on_skates")), ["choice", "words", "identify", "write"])
+        self.assertEqual(list(sequence("g_stove_on_skates")), ["choice", "words", "identify", "talk", "write"])
         intro = scene("s78", 1)
         self.assertNotIn("Stove", json.dumps(intro["actors"]))
         self.assertNotIn("/02.webp", json.dumps(intro))
@@ -155,7 +156,7 @@ class AStoveLearnsToStop(unittest.TestCase):
 
     def test_reverse_the_direction_and_keep_the_pies_hidden_until_the_door_opens(self):
         fort = lines("s78", 5)
-        task = fort[4]
+        task = fort[6]
         self.assertEqual(task["replyActor"], "Vera")
         correct = accepted(task)
         self.assertEqual(len(correct), len(task["actions"]))
