@@ -10,7 +10,7 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **65 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **70 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -37,6 +37,8 @@
 Пятёрка 12 · [Первичный аудит](story-reviews/transfer-12-initial.md) · [№45 We Come in Peace](story-reviews/transfer-12.md#g_we_come_in_peace) · [№47 The Generation Ship](story-reviews/transfer-12.md#g_the_generation_ship) · [№48 The Other Earth](story-reviews/transfer-12.md#g_the_other_earth) · [№49 Customer Support: Universe](story-reviews/transfer-12.md#g_customer_support_universe) · [№50 High Noon in Dustwood](story-reviews/transfer-12.md#g_high_noon_in_dustwood)
 
 Пятёрка 13 · [Первичный аудит](story-reviews/transfer-13-initial.md) · [№51 The Pirate's Contract](story-reviews/transfer-13.md#g_the_pirates_contract) · [№52 After the Signal](story-reviews/transfer-13.md#g_after_the_signal) · [№53 Identity for Sale](story-reviews/transfer-13.md#g_identity_for_sale) · [№54 One Day in Pompeii](story-reviews/transfer-13.md#g_one_day_in_pompeii) · [№55 The Empty Tomb](story-reviews/transfer-13.md#g_the_empty_tomb)
+
+Пятёрка 14 · [Первичный аудит](story-reviews/transfer-14-initial.md) · [№56 Below Zero](story-reviews/transfer-14.md#g_below_zero) · [№57 The Honest Thieves](story-reviews/transfer-14.md#g_the_honest_thieves) · [№58 The Wrong Agent](story-reviews/transfer-14.md#g_the_wrong_agent) · [№59 Don't Answer the Door](story-reviews/transfer-14.md#g_dont_answer_the_door) · [№61 A Date with a Stranger](story-reviews/transfer-14.md#g_a_date_with_a_stranger)
 
 В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 
