@@ -14,7 +14,7 @@ class Lighthouse(unittest.TestCase):
         cls.module = audit.read(f"module/{TIDE}.json")
 
     def test_chart_halves_meet_at_the_turn(self):
-        self.assertEqual(list(sequence(TIDE)), "choice words choice write choice overlay write".split())
+        self.assertEqual(list(sequence(TIDE)), "choice words choice write talk overlay write".split())
         rows = self.chapters[12]["items"]
         placement, = (r for r in rows if script(r).get("puzzle"))
         self.assertFalse(placement["actions"])
