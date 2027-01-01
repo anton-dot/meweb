@@ -14,15 +14,23 @@ KEY = "g_recipe_hats"
 
 class LittleChefs(unittest.TestCase):
     def test_look_under_the_hats_then_read_with_the_children(self):
-        self.assertEqual(list(sequence(KEY)), ["choice", "words", "write", "recipe", "write"])
+        self.assertEqual(list(sequence(KEY)), ["choice", "pour", "words", "write", "recipe", "write"])
         milk = lines("s82", 2)
         self.assertIn("How much milk", lines("s82", 1)[3]["name"])
         self.assertEqual(accepted(milk[1]), {"how much milk do we have"})
         self.assertIn("count eggs", milk[2]["name"])
         self.assertIn("measure milk", milk[2]["name"])
         full = after_reply(milk, milk[1])
-        self.assertTrue(full["bg"].endswith("/found.webp"))
-        self.assertNotIn(full["bg"], json.dumps(milk[:3]))
+        self.assertIn("Eight cups", full["name"])
+        self.assertIn("cold milk", full["name"])
+        task = milk[milk.index(full) + 1]
+        sound = after_reply(milk, task)
+        self.assertIn("empty pitcher", sound["name"])
+        self.assertEqual(script(sound)["audio"], {"effect": "rustle.mp3", "pauseMs": 880})
+        hats = milk[milk.index(sound) + 1]
+        self.assertTrue(hats["bg"].endswith("/found.webp"))
+        self.assertNotIn(hats["bg"], json.dumps(milk[:milk.index(hats)]))
+        self.assertIn("paper hats", hats["name"])
         clues = lines("s82", 3)
         self.assertIn("Cocoa", clues[3]["name"])
         self.assertIn("sug", clues[4]["name"])
@@ -36,6 +44,56 @@ class LittleChefs(unittest.TestCase):
         self.assertEqual([r["actor"] for r in card[1:3]], ["Tim", "Lola"])
         self.assertIn("two cups, three, half a cup, one spoonful", card[1]["name"])
         self.assertIn("flour, eggs, sugar, cocoa", card[2]["name"])
+
+    def test_measure_cold_milk_without_losing_the_rest(self):
+        chapter = scene("s82", 2)
+        self.assertTrue({"hints", "pour"} <= set(chapter["requiredStoryFeatures"]))
+        task, = (r for r in chapter["items"] if "puzzle" in script(r))
+        self.assertFalse(task["actions"])
+        self.assertNotIn("replyActor", task)
+        self.assertIn("one cup in the middle pitcher", task["name"])
+        step = script(task)
+        board = step["puzzle"]
+        self.assertEqual(board["kind"], "pour")
+        self.assertEqual(board["amounts"], [8, 0, 0])
+        self.assertEqual(board["target"], [7, 1, 0])
+        self.assertEqual(step["onMiss"], script(chapter["items"][5])["id"])
+        rules = step["mistakes"]
+        self.assertEqual(rules["kind"], "game")
+        self.assertFalse(rules["penalty"])
+        self.assertEqual((rules["limit"], rules["hintAfter"], rules["simplifyAfter"]), (0, 2, 3))
+        self.assertEqual(rules["hint"], board["hint"])
+        labels = audit.read(f"module/{KEY}.json")["storyTranslations"]
+        self.assertEqual(labels[board["hint"]].keys(), audit.LANGS)
+        # Each pair of taps empties the source or fills its destination.
+        def pour(state, i, j):
+            result = list(state)
+            amount = min(state[i], board["sizes"][j] - state[j])
+            result[i] -= amount
+            result[j] += amount
+            return tuple(result)
+
+        state = tuple(board["amounts"])
+        demo = board["demo"]
+        self.assertEqual(len(demo), 6)
+        for i, j in zip(demo[::2], demo[1::2]):
+            before = state
+            state = pour(state, i, j)
+            self.assertNotEqual(state, before)
+            self.assertEqual(sum(state), 8)
+        self.assertEqual(list(state), board["target"])
+        # Every reachable mistake is recoverable without a restart.
+        pairs = list(itertools.permutations(range(3), 2))
+        states = {tuple(board["amounts"])}
+        while True:
+            expanded = states | {pour(s, i, j) for s in states for i, j in pairs}
+            if states == expanded:
+                break
+            states = expanded
+        recoverable = {tuple(board["target"])}
+        for _ in range(4):
+            recoverable |= {s for s in states if any(pour(s, i, j) in recoverable for i, j in pairs)}
+        self.assertEqual(recoverable, states)
 
     def test_each_chef_checks_both_the_ingredient_and_the_amount(self):
         card = lines("s82", 5)

@@ -53,7 +53,7 @@ class RightShoe(unittest.TestCase):
 class RecipeHats(unittest.TestCase):
     def test_read_the_recipe_and_give_the_children_their_jobs(self):
         key = "g_recipe_hats"
-        self.assertEqual(list(sequence(key)), ["choice", "words", "write", "recipe", "write"])
+        self.assertEqual(list(sequence(key)), ["choice", "pour", "words", "write", "recipe", "write"])
         milk, eggs, halves = (lines("s82", n) for n in (2, 4, 5))
         self.assertEqual(accepted(milk[1]), {"how much milk do we have"})
         self.assertIn("eggs", milk[2]["name"])
@@ -64,9 +64,12 @@ class RecipeHats(unittest.TestCase):
         self.assertEqual(halves[0]["optionalCardEffects"]["enter"]["type"], "slide")
         quantity = accepted(halves[3])
         self.assertEqual(len(halves[3]["actions"]), len(quantity))
-        for yes in ["Half a cup.", "We need half a cup of sugar.", "1/2 cup", "½ a cup of sugar"]:
+        for yes in ["Half a cup.", "We need half a cup of sugar.", "One-half cup.", "½ a cup of sugar"]:
             self.assertIn(answer_key(yes), quantity)
         self.assertFalse({"half", "one spoonful", "two cups of sugar"} & quantity)
+        # The engine drops slashes in written replies, so "1/2" also matches "12".
+        self.assertIn("Spell out", halves[3]["name"])
+        self.assertFalse(any("12" in form.replace("/", "") for form in quantity))
         self.assertEqual(script(halves[3])["onMiss"], script(halves[4])["id"])
         self.assertIn("Half a cup, one spoonful. Sugar, cocoa.", halves[4]["name"])
         self.assertIn("Lola brings the cocoa", after_reply(halves, halves[3])["name"])

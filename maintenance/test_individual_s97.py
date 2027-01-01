@@ -1,4 +1,5 @@
 """Olive can keep the painting. Kim can keep the arm."""
+import itertools
 import json
 import unittest
 
@@ -11,7 +12,7 @@ from test_story_genres import after_reply, answer_key
 class BadgeShop(unittest.TestCase):
     def test_two_smiles_explain_why_kim_can_switch_badges(self):
         audit.check_story("g_magic_badges")
-        self.assertEqual(list(sequence("g_magic_badges")), ["choice", "words", "write", "search"])
+        self.assertEqual(list(sequence("g_magic_badges")), ["choice", "compounds", "words", "write", "search"])
         shop = scene("s97", 2)
         demo = shop["items"]
         self.assertIn("piano", demo[1]["name"])
@@ -28,6 +29,75 @@ class BadgeShop(unittest.TestCase):
         self.assertIn("Both of you are smiling", wall[4]["name"])
         cue = wall[4]["optionalCardEffects"]["enter"]
         self.assertEqual((cue["target"], cue["type"]), ("item", "dissolve"))
+
+    def test_fix_the_drawer_before_using_the_spare_badges(self):
+        chapter = scene("s97", 3)
+        self.assertTrue({"compounds", "hints", "mistakes", "reactions"} <= set(chapter["requiredStoryFeatures"]))
+        rows = chapter["items"]
+        row, = (r for r in rows if "puzzle" in script(r))
+        self.assertEqual(row["dialogType"], "Normal")
+        self.assertFalse(row["actions"])
+        self.assertNotIn("replyActor", row)
+        step = script(row)
+        self.assertEqual(step["onMiss"], script(rows[rows.index(row) + 1])["id"])
+        puzzle = step["puzzle"]
+        self.assertEqual(puzzle["kind"], "compounds")
+        table, = puzzle["tables"]
+        self.assertNotIn("allowed", table)
+        stems, suffixes = puzzle["subjects"], table["options"]
+        self.assertEqual(len(set(stems)), 3)
+        self.assertEqual(len(set(suffixes)), 3)
+        target = ["pianist", "painter", "magician"]
+        before = json.dumps(rows[:rows.index(row) + 1], ensure_ascii=False).lower()
+        self.assertTrue(all(job not in before for job in [*target, "inventor", "climber"]))
+        for clue in ("piano", "paintbrush", "rabbit"):
+            self.assertIn(clue, before)
+        policy = step["mistakes"]
+        self.assertFalse(policy["penalty"])
+        self.assertEqual((policy["limit"], policy["hintAfter"], policy["simplifyAfter"]), (0, 2, 3))
+        self.assertEqual(policy["hint"], puzzle["hint"])
+        labels = audit.read("module/g_magic_badges.json")["storyTranslations"]
+        for label in [puzzle["hint"], table["name"]]:
+            self.assertEqual(set(labels[label]), audit.LANGS)
+        # One MatchBoard table. A used ending moves to the new row, tapping
+        # it a second time clears it. Focus jumps to the first empty slot.
+        def play(moves):
+            slots = [None] * len(stems)
+            focus = 0
+            for button in moves:
+                if isinstance(button, str):
+                    self.assertIn(button, ("r0.0", "r0.1", "r0.2"))
+                    focus = int(button.split(".")[1])
+                    continue
+                self.assertIn(button, range(len(suffixes)))
+                old = slots.index(button) if button in slots else None
+                if old is not None:
+                    slots[old] = None
+                slots[focus] = None if old == focus else button
+                if None in slots:
+                    focus = slots.index(None)
+            return slots
+
+        demo = puzzle["demo"]
+        self.assertEqual(len(demo), 3)
+        for n in range(len(demo)):
+            self.assertIn(None, play(demo[:n]))
+        self.assertEqual(play(demo), table["answer"])
+        solutions = []
+        for route in itertools.permutations(range(3)):
+            slots = play(route)
+            words = [s + suffixes[n] for s, n in zip(stems, slots)]
+            self.assertEqual(slots == table["answer"], words == target)
+            if words == target:
+                solutions.append(route)
+        self.assertEqual(solutions, [tuple(demo)])
+        self.assertEqual(play([demo[0], demo[0]]), [None, demo[0], None])
+        self.assertEqual(play(["r0.1", demo[1], demo[0], demo[2]]), table["answer"])
+        self.assertEqual(play([demo[1], demo[0], demo[2], "r0.0", demo[0], demo[1]]), table["answer"])
+        opened = after_reply(rows, row)
+        self.assertIn("spare badges", opened["name"])
+        self.assertEqual(script(opened)["audio"]["effect"], "click.mp3")
+        self.assertTrue(any("magician" in r["name"] for r in rows[rows.index(opened) + 1:]))
 
     def test_ask_for_a_different_skill_in_her_own_words(self):
         build = lines("s97", 4)

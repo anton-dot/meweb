@@ -54,7 +54,7 @@ class ModalKingdom(unittest.TestCase):
         self.assertEqual(set(self.module["requiredStoryFeatures"]), features)
         self.assertEqual(list(sequence(KEY)), [
             "choice", "words", "write", "choice", "decision", "choice",
-            "sort", "choice", "write"])
+            "sort", "choice", "write", "rule"])
 
     def test_record_an_observation_without_turning_it_into_law(self):
         rows = self.rows[10]
@@ -119,9 +119,17 @@ class ModalKingdom(unittest.TestCase):
         self.assertFalse({"the captain may open the gates", "the king must open the gates",
                           "the captain must close the gates", "you may open the gates"} & answers)
         self.assertEqual(task["story"]["mistakes"]["hintAfter"], 2)
-        self.assertIn("deputy", self.rows[15][7]["name"])
-        self.assertEqual(self.rows[15][10]["optionalCardEffects"]["enter"]["type"], "ink")
-        self.assertTrue(self.rows[15][12]["bg"].endswith("/16.webp"))
+        law, retry, decision = self.rows[15][7:10]
+        rule = law["story"]["puzzle"]
+        self.assertEqual(rule["kind"], "rule")
+        self.assertCountEqual(rule["options"], ["may", "must", "must not"])
+        self.assertEqual(rule["slots"], [{"name": "The deputy ___ take over.", "answer": "must"}])
+        self.assertIn("And if I can't?", self.rows[15][6]["name"])
+        self.assertEqual(retry["story"]["id"], law["story"]["onMiss"])
+        self.assertIn("Seven people", retry["name"])
+        self.assertIn("deputy must take over", decision["name"])
+        self.assertEqual(self.rows[15][12]["optionalCardEffects"]["enter"]["type"], "ink")
+        self.assertTrue(self.rows[15][14]["bg"].endswith("/16.webp"))
         self.assertEqual(self.rows[15][-1]["name"], "Then I'll stay.")
 
 
