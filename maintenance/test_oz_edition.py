@@ -69,10 +69,22 @@ class OzEdition(unittest.TestCase):
                             original = [a for a in r["actions"] if a["isCorrect"]]
                             current = [a for a in updated["actions"] if a["isCorrect"]]
                             self.assertEqual(original, current[:len(original)])
-                            extras = {(9, 1): 4, (10, 3): 2}
+                            extras = {(9, 1): 4, (10, 3): 2, (10, 6): 64 if r["name"].startswith("Mia may see") else 0}
                             self.assertEqual(len(current) - len(original), extras.get((n, k), 0))
                     visited += 1
         self.assertEqual(visited, 75)
+
+    def test_headset_request_accepts_see_and_retains_the_if_correction(self):
+        row, = (r for r in self.episodes[9][5] if r["name"].startswith("Mia may see"))
+        by_name = {a["name"]: a for a in row["actions"]}
+        for phrase in ("Please call me if you see it.", "Can you call me if you see the headset?"):
+            answer = by_name[phrase]
+            self.assertTrue(answer["isCorrect"])
+            word, = answer["story"]["results"]["words"]
+            self.assertEqual(word["name"], phrase)
+            for obj in (answer, word):
+                self.assertEqual({t["lang"] for t in obj["translates"]}, audit.REQUIRED)
+        self.assertFalse(by_name["If you will find it, call me."]["isCorrect"])
 
     def test_punch_lines_and_payoffs_do_not_require_another_launch(self):
         for chapter, number, setup, payoff in (

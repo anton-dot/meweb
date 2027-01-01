@@ -117,9 +117,9 @@ class StoryBatches(unittest.TestCase):
                         else:
                             modes.add("recognition")
                             self.assertTrue(any(not a["isCorrect"] for a in choices))
-            production = "talk" if key in {"g_the_final_minute", "g_one_seat_to_earth"} else "write"
-            expected = {"recognition", "sentence", production}
-            if key in {"g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below", "g_customer_support_universe",
+            expected = {"recognition", "sentence", "write"}
+            if key in {"g_the_final_minute", "g_one_seat_to_earth",
+                       "g_seven_days_alone", "g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below", "g_customer_support_universe",
                        "g_the_wedding_disaster", "g_hello_egg", "g_leonardos_apprentice"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
@@ -184,7 +184,7 @@ class StoryBatches(unittest.TestCase):
         call, = (r for r in last["items"] if r["dialogType"] == "Talk")
         for reply in call["actions"]:
             self.assertRegex(reply["name"].lower(),
-                             r"(longer|(?:five|5) (?:extra minutes|more minutes|minutes more)).*"
+                             r"(longer|(?:five|5) (?:extra minutes|more minutes|minutes more)|costs us (?:five|5) minutes).*"
                              r"\bbut\b.*(safer|less risk|avoid the antenna|won't hit the antenna)")
         field, = written_answers("g_the_generation_ship", "06-scene")
         self.assertIn("According to the report, wheat might grow here.", field)
@@ -196,7 +196,7 @@ class StoryBatches(unittest.TestCase):
     def test_customs_booth_and_dragon_improvisation_survive_until_the_finale(self):
         self.assert_paths("g_ambassador", "04-scene", "terms", "amBooth",
                           {"post": "post office", "fruit": "fruit stand"}, ["07-scene"])
-        self.assert_paths("g_behind_the_scenes", "06-scene", "crowd", "bsDragon",
+        self.assert_paths("06-scene", "crowd", "bsDragon",
                           {"rematch": "cucumber", "chef": "colander"}, ["07-scene"])
 
     def test_batch_06_conditions_commands_and_requests(self):
@@ -205,7 +205,7 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("Both cities must approve any changes to the treaty.", treaty)
         buzz, = written_answers("g_last_experiment", "08-scene")
         self.assertTrue(all("orange" in x.lower() and "should" in x.lower() for x in buzz))
-        wings, = written_answers("g_behind_the_scenes", "07-scene")
+        wings, = written_answers("07-scene")
         self.assertTrue(all(all(word in x.lower() for word in ("wings", "flap", "roar")) for x in wings))
         time, = written_answers("g_end_of_time", "06-scene")
         self.assertIn("If we wait, Mom might remember me tomorrow.", time)
@@ -257,7 +257,7 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("You can do it! Shoot!", team)
         for text in team:
             self.assertRegex(text.lower(), r"\b(shoot|take the shot|take it)\b")
-            self.assertRegex(text.lower(), r"\b(can|trust|believe|got this)\b")
+            self.assertRegex(text.lower(), r"\b(can|trust|believe|got this|come on)\b")
         memory, = written_answers("g_dads_old_car", "05-scene")
         self.assertIn("I remember losing my shoe in the creek.", memory)
         for text in memory:

@@ -13,7 +13,7 @@ KEY = 'g_one_seat_to_earth'
 class PickupAtTheStation(unittest.TestCase):
     def test_readout_and_two_hatches(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), 'choice words report talk'.split())
+        self.assertEqual(list(sequence(KEY)), 'choice words report talk write'.split())
         air = lines('s05', 2)
         self.assertEqual(accepted(air[4]), {"it's risky but you'd get thirty extra minutes"})
         plan = lines('s05', 4)
@@ -36,7 +36,7 @@ class PickupAtTheStation(unittest.TestCase):
     def test_radio_recommendation_success_retry_and_skip(self):
         last = scene('s05', 6)
         self.assertTrue({'talk', 'branch', 'resume', 'reactions'} <= set(last['requiredStoryFeatures']))
-        self.assertNotIn('write', last['requiredStoryFeatures'])
+        self.assertIn('write', last['requiredStoryFeatures'])
         rows = last['items']
         call, = (r for r in rows if r['dialogType'] == 'Talk')
         self.assertEqual(call['replyActor'], 'Bea')
@@ -54,17 +54,20 @@ class PickupAtTheStation(unittest.TestCase):
                          "going around takes longer but it's less risky"} <= forms)
         self.assertFalse({"it's safer", "it takes longer", "it takes longer but it's riskier",
                           "it's faster but safer", "it is safer but takes longer"} & forms)
-        retry, model, ship = rows[rows.index(call) + 1:rows.index(call) + 4]
+        retry, typed, again, ship = rows[rows.index(call) + 1:rows.index(call) + 5]
         self.assertEqual(script(retry)['id'], script(call)['onMiss'])
         self.assertEqual(script(call)['mistakes']['hintAfter'], 2)
         self.assertFalse(script(call)['mistakes']['penalty'])
-        self.assertIs(after_reply(rows, call), model)
-        self.assertEqual(model['actor'], 'Bea')
+        self.assertIs(after_reply(rows, call), typed)
+        self.assertEqual(script(typed)['id'], script(call)['next'])
+        self.assertEqual((typed['replyActor'], typed['meta']), ('Bea', 'sentenceCheck'))
+        self.assertEqual(script(again)['id'], script(typed)['onMiss'])
+        self.assertIs(after_reply(rows, typed), ship)
         variants = {a['name']: a['translates'] for a in call['actions']}
-        self.assertEqual(model['translates'], variants[model['name']])
+        self.assertEqual({a['name']: a['translates'] for a in typed['actions']}, variants)
         self.assertNotEqual(variants["Using the back hatch takes longer, but it's safer."],
-                            variants[model['name']])
-        self.assertEqual(model['name'], script(call)['results']['words'][0]['name'])
+                            variants["Going around takes longer, but it's safer."])
+        self.assertEqual(script(call)['results'], script(typed)['results'])
         self.assertEqual({script(a)['next'] for a in call['actions']}, {script(ship)['id']})
         self.assertIn('ship swings around', ship['name'])
         self.assertEqual(script(ship)['audio']['effect'], 'radio.mp3')

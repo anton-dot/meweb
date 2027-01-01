@@ -2,11 +2,46 @@
 import json
 import unittest
 
-from test_story_actions import lines, scene, script
+import check_story_translations as audit
+from test_story_actions import accepted, lines, scene, script
 from test_story_genres import after_reply
 
 
 class CloudMemory(unittest.TestCase):
+    def test_radio_response_locates_sam_before_the_helicopter_returns(self):
+        audit.check_story("g_seven_days_alone")
+        wind = scene("s22", 5)
+        self.assertIn("talk", wind["requiredStoryFeatures"])
+        rows = wind["items"]
+        task, = (r for r in rows if r["dialogType"] == "Talk")
+        self.assertEqual(task["replyActor"], "Sam")
+        self.assertIn("your tent", rows[1]["name"])
+        self.assertIn("at dawn", rows[1]["name"])
+        self.assertNotIn("words", script(task))
+        self.assertIn("from the air", task["name"])
+        self.assertIn("shelter", task["name"])
+        self.assertNotRegex(task["name"].lower(), r"\b(tent|outside|beside)\b|next to")
+        self.assertEqual(script(task)["onMiss"], script(rows[3])["id"])
+        self.assertEqual(rows[3]["actor"], "Rescue")
+        self.assertIn("inside", rows[3]["name"])
+        forms = accepted(task)
+        self.assertEqual(len(forms), len(task["actions"]))
+        self.assertTrue({"i'll wait by the tent", "i will be outside my tent",
+                         "copy i'll wait beside my tent", "i'll wait next to the tent at dawn",
+                         "at dawn i will be waiting outside my tent"} <= forms)
+        self.assertFalse({"i'll wait inside my tent", "i'll wait by the plane",
+                          "i'm above twin lakes", "please send help"} & forms)
+        self.assertTrue(all("tent" in s.split() for s in forms))
+        self.assertNotIn("next", script(task))
+        model = after_reply(rows, task)
+        self.assertEqual(model["actor"], "Sam")
+        self.assertEqual(model["name"], task["actions"][0]["name"])
+        self.assertEqual(script(task)["mistakes"]["hint"], "✓ " + model["name"])
+        night = rows[rows.index(model) + 1]
+        self.assertEqual({script(a)["next"] for a in task["actions"]}, {script(night)["id"]})
+        self.assertIn("boots on", night["name"])
+        self.assertTrue(all(not r["actions"] for r in rows[rows.index(night):]))
+
     def test_window_view_depends_only_on_sams_ungraded_answer(self):
         night = lines("s22", 2)
         question, = (r for r in night if any("set" in script(a) for a in r["actions"]))

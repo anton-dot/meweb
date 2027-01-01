@@ -101,7 +101,7 @@ class GenreStories(unittest.TestCase):
             self.assertEqual(features, set(cards[key]["requiredStoryFeatures"]))
             choices = (SHIFT, WITNESS, ISLAND, KINGDOM, ROAD)
             # A successful call skips the model answer without saving a story choice.
-            self.assertEqual("branch" in features, key in choices + (HOTEL,))
+            self.assertEqual("branch" in features, key in choices + (HOTEL, CADETS))
             self.assertEqual("memory" in features, key in choices)
             self.assertTrue(features.isdisjoint({"cardEffects", "cardTargets", "cardTiming"}))
 
@@ -426,10 +426,16 @@ class GenreStories(unittest.TestCase):
         chapters = [scene for _, scene in scenes(CADETS)]
         for i, chapter in enumerate(chapters, 1):
             for line in chapter["items"]:
-                if i in (1, 4, 6):
+                if i in (1, 6):
                     self.assertFalse(has_task(line))
                 for item in [line, *line.get("actions", [])]:
-                    self.assertTrue({"next", "set", "condition"}.isdisjoint(item.get("story", {})))
+                    state = item.get("story", {})
+                    self.assertTrue({"set", "condition", "onSuccess"}.isdisjoint(state))
+                    # The one technical jump only avoids a duplicate voice line.
+                    if i == 4 and line["dialogType"] == "Talk":
+                        self.assertEqual(state["next"], "askAgain" if item is line else "ring")
+                    else:
+                        self.assertNotIn("next", state)
         wave = chapters[1]["items"]
         readback, = filter(has_task, wave)
         self.assertEqual((readback["actor"], readback["replyActor"]), ("", "Jo"))
@@ -459,8 +465,39 @@ class GenreStories(unittest.TestCase):
                          ["Stay where you are. Wait for my call."])
         self.assertEqual(len(miss_labels(stop)), 2)
         self.assertIn("tug stops", after_reply(cargo, stop)["name"])
-        self.assertTrue(any(x["actor"] == "Max" and x["name"] == "Could you repeat that?"
-                            for x in eva["items"]))
+        rope = eva["items"]
+        radio, = filter(has_task, rope)
+        self.assertEqual((radio["dialogType"], radio["replyActor"]), ("Talk", "Max"))
+        self.assertTrue({"branch", "talk", "mistakes", "reactions"} <= set(eva["requiredStoryFeatures"]))
+        self.assertNotIn("words", radio["story"])
+        self.assertEqual(radio["story"]["audio"]["effect"], "radio.mp3")
+        self.assertGreaterEqual(radio["story"]["audio"]["pauseMs"], 650)
+        self.assertEqual(rope[rope.index(radio) - 1]["name"], "Tie it to the…")
+        answers = {answer_key(a["name"]) for a in radio["actions"] if a["isCorrect"]}
+        self.assertEqual(len(answers), len(radio["actions"]))
+        for example in ("Could you repeat that?", "Can you say that again, please?",
+                        "Jo, could you repeat the last word?", "Say again.", "Tie it to what?"):
+            self.assertIn(answer_key(example), answers)
+        for wrong in ("Got it.", "Repeat the distance.", "Hold your position.", "The ring."):
+            self.assertNotIn(answer_key(wrong), answers)
+        for line in rope[:rope.index(radio) + 1]:
+            self.assertNotIn(answer_key(line["name"]), answers)
+            self.assertNotIn("Could you repeat that?", line["name"])
+            self.assertNotIn("ring", line["name"].lower().split())
+        correction, fallback, instruction, confirmation = rope[rope.index(radio) + 1:rope.index(radio) + 5]
+        self.assertEqual(correction["story"]["id"], radio["story"]["onMiss"])
+        self.assertIn("captain", correction["name"])
+        self.assertNotIn("repeat that", correction["name"])
+        self.assertEqual(fallback["story"]["id"], "askAgain")
+        self.assertEqual((fallback["actor"], fallback["name"]), ("Max", "Could you repeat that?"))
+        self.assertEqual(radio["story"]["mistakes"]["hintAfter"], 2)
+        self.assertEqual(radio["story"]["mistakes"]["hint"], fallback["name"])
+        self.assertEqual(radio["story"]["results"]["words"], [
+            {"name": fallback["name"], "translates": fallback["translates"]}])
+        self.assertEqual(instruction["story"]["id"], "ring")
+        self.assertEqual(instruction["actor"], "Jo")
+        self.assertIn("ring on the box", instruction["name"])
+        self.assertEqual(confirmation["name"], "The ring. Got it.")
         question, call = filter(has_task, chapters[4]["items"])
         self.assertEqual(question["dialogType"], "Write")
         docking = chapters[4]["items"]

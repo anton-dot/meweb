@@ -79,7 +79,7 @@ class StationCourtAndMountain(unittest.TestCase):
         self.assertEqual(model["name"], "Pass to the corner. You can do this, Eli.")
         play = scene("s19", 5)
         self.assertIn("talk", play["requiredStoryFeatures"])
-        self.assertNotIn("write", play["requiredStoryFeatures"])
+        self.assertIn("write", play["requiredStoryFeatures"])
         call, = (r for r in play["items"] if r["dialogType"] == "Talk")
         self.assertNotIn("meta", call)
         self.assertEqual(call["replyActor"], "Eli")
@@ -106,7 +106,7 @@ class StationCourtAndMountain(unittest.TestCase):
         self.assertEqual(script(call)["mistakes"]["hint"], "✓ Shoot! You can do it!")
 
     def test_gesture_reaches_the_right_ending_and_never_replaces_the_call_to_leo(self):
-        self.assertEqual(list(sequence("g_the_final_minute")), ["choice", "words", "decision", "talk"])
+        self.assertEqual(list(sequence("g_the_final_minute")), ["choice", "words", "decision", "talk", "write"])
         timeout = lines("s19", 4)
         task, = (r for r in timeout if any("set" in script(a) for a in r["actions"]))
         self.assertEqual(task["replyActor"], "Eli")
@@ -144,7 +144,13 @@ class StationCourtAndMountain(unittest.TestCase):
                     self.assertEqual(token in before, chosen)
                     self.assertEqual(token in bench[-1]["name"], chosen)
                     self.assertEqual(bench[-1].get("image", "").endswith(f"/{token}.webp"), chosen)
-                self.assertIn("shoots", after_reply(play, prompt)["name"])
+                typed = after_reply(play, prompt)
+                self.assertEqual(script(typed)["id"], script(prompt)["next"])
+                self.assertEqual(typed["dialogType"], "Write")
+                self.assertEqual(accepted(typed), accepted(prompt))
+                shot = after_reply(play, typed)
+                self.assertEqual({script(a)["next"] for a in prompt["actions"]}, {script(shot)["id"]})
+                self.assertIn("shoots", shot["name"])
                 sounds = [script(r)["audio"]["effect"] for r in play if script(r).get("audio", {}).get("effect")]
                 self.assertLess(sounds.index("buzzer.mp3"), sounds.index("swish.mp3"))
                 made, = (r for r in play if script(r).get("audio", {}).get("effect") == "swish.mp3")
@@ -152,7 +158,7 @@ class StationCourtAndMountain(unittest.TestCase):
                 self.assertNotIn(made["image"], json.dumps(play[:play.index(made)]))
 
     def test_only_the_pair_of_lakes_can_trigger_the_radio_call(self):
-        self.assertEqual(list(sequence("g_seven_days_alone")), ["choice", "decision", "words", "search", "write"])
+        self.assertEqual(list(sequence("g_seven_days_alone")), ["choice", "decision", "words", "search", "write", "talk"])
         evening = lines("s22", 4)
         task, = (r for r in evening if script(r).get("search"))
         self.assertNotIn("replyActor", task)
@@ -219,7 +225,10 @@ class StationCourtAndMountain(unittest.TestCase):
         self.assertLess(rows.index(rumble), rows.index(found))
         self.assertNotIn(found["image"], json.dumps([wind["bg"], wind["actors"], rows[:rows.index(found)]]))
         flight = lines("s22", 6)
-        self.assertFalse(any(r["actions"] for r in rows + flight))
+        call, = (r for r in rows + flight if r["actions"])
+        self.assertEqual(call["dialogType"], "Talk")
+        self.assertLess(rows.index(call), rows.index(rumble))
+        self.assertFalse(any(r["actions"] for r in rows[rows.index(rumble):] + flight))
         self.assertIn("window seat", flight[-1]["name"])
 
 

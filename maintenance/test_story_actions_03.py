@@ -198,7 +198,10 @@ class TowerAndSpaceStories(unittest.TestCase):
                 self.assertEqual(script(rows[rows.index(prompt) + 1])["id"], script(prompt)["onMiss"])
                 response = after_reply(rows, prompt)
                 if mode == "Talk":
-                    self.assertEqual(response["name"], model["name"])  # On skip only
+                    self.assertEqual(response["dialogType"], "Write")  # On skip only
+                    self.assertEqual(script(prompt)["next"], script(response)["id"])
+                    self.assertEqual(accepted(response), answers)
+                    self.assertNotIn(model["name"], response["name"])
                     target, = {script(a)["next"] for a in prompt["actions"]}
                     response, = (row for row in rows if script(row).get("id") == target)
                 self.assertIn(outcome, response["name"])
