@@ -57,3 +57,13 @@
 | [№75 · Последний человек](cutaway-scenes.md#g_the_last_human) | Вернуться к накрытому на двоих столу, когда за ним обещают собраться трое. | As the airlock drains, Rune sets a third plate beside the two old ones. Iris pulls up a chair for him. |
 | [№80 · Зонт под кроватью](cutaway-scenes.md#g_umbrella_under_the_bed) | Дать почувствовать размер города в момент, когда папа поднимает коробку. | Dad lifts the box. A tiny city covers the floor. |
 | [№82 · Дракон на полях карты](cutaway-scenes.md#g_dragon_in_the_margins) | Связать икоту дракона с появлением на карте нового озера. | The little pond by the dock grows into a round lake. |
+
+## Пятёрка 6
+
+| История | Зачем нужен кадр | Следующая реплика |
+|---|---|---|
+| [№92 · Фонарики для Луны](cutaway-scenes.md#g_lanterns_for_the_moon) | Вернуть красную заплатку на лунном фонарике крупным планом. | There! I can see my little red patch! |
+| [№95 · Первая посадка птицы Рух](cutaway-scenes.md#g_rocs_first_landing) | Поймать мгновение, когда обе лапы на земле, а крылья ещё расправлены. | Both feet hit the sand. For a second, the wings stay wide open. |
+| [№101 · Зачем художники пишут картины](cutaway-scenes.md#g_why_artists_paint) | Показать, как кто-то на другой стороне картины отвечает художнику. | From the other side of the painted window, a small paw sets a second lamp on the sill. |
+| [№117 · Тучка на верёвочке](cutaway-scenes.md#g_cloud_on_a_string) | После просьбы напоить цветы дать увидеть первый дождь. | Rain falls on the flowers. The cloud gets smaller. |
+| [№121 · Обед с капибарой](cutaway-scenes.md#g_capybara_lunch) | После заказа одного салата дать разглядеть, сколько ещё будет гостей. | Five more wet noses pop out of the water. |
