@@ -67,3 +67,13 @@
 | [№101 · Зачем художники пишут картины](cutaway-scenes.md#g_why_artists_paint) | Показать, как кто-то на другой стороне картины отвечает художнику. | From the other side of the painted window, a small paw sets a second lamp on the sill. |
 | [№117 · Тучка на верёвочке](cutaway-scenes.md#g_cloud_on_a_string) | После просьбы напоить цветы дать увидеть первый дождь. | Rain falls on the flowers. The cloud gets smaller. |
 | [№121 · Обед с капибарой](cutaway-scenes.md#g_capybara_lunch) | После заказа одного салата дать разглядеть, сколько ещё будет гостей. | Five more wet noses pop out of the water. |
+
+## Пятёрка 7
+
+| История | Зачем нужен кадр | Следующая реплика |
+|---|---|---|
+| [№127 · Пена в прихожей](cutaway-scenes.md#g_bubbles_in_the_hall) | После признания про средство для посуды вернуть неожиданную деталь домашнего потопа. | A yellow rubber duck floats down the hall. |
+| [№132 · Корона для лягушки](cutaway-scenes.md#g_frog_crown) | Сделать маленькую паузу между возвращением настоящей короны и прыжком. | Two queens. Two paper crowns. One big jump! |
+| [№134 · Рынок на пять минут](cutaway-scenes.md#g_five_minute_market) | Найти Чипа на слух. Сохранить неожиданное место, где он уснул. | A tiny snore comes from between the two bells. |
+| [№136 · Крути педали!](cutaway-scenes.md#g_keep_pedaling) | Показать, что ещё несколько оборотов педалей выровняли город. | The green light comes on. The town levels out. |
+| [№141 · Слоны срезают путь](cutaway-scenes.md#g_elephant_path) | Нарушить тишину пекарни одним стуком в окно. | Tap. A single trunk reaches through the open window. |

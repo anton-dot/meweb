@@ -28,6 +28,8 @@
 
 Кадры · пятёрка 6 · [№92](story-reviews/cutaway-scenes.md#g_lanterns_for_the_moon) · [№95](story-reviews/cutaway-scenes.md#g_rocs_first_landing) · [№101](story-reviews/cutaway-scenes.md#g_why_artists_paint) · [№117](story-reviews/cutaway-scenes.md#g_cloud_on_a_string) · [№121](story-reviews/cutaway-scenes.md#g_capybara_lunch)
 
+Кадры · пятёрка 7 · [№127](story-reviews/cutaway-scenes.md#g_bubbles_in_the_hall) · [№132](story-reviews/cutaway-scenes.md#g_frog_crown) · [№134](story-reviews/cutaway-scenes.md#g_five_minute_market) · [№136](story-reviews/cutaway-scenes.md#g_keep_pedaling) · [№141](story-reviews/cutaway-scenes.md#g_elephant_path)
+
 ## Самостоятельные ответы и механики
 
 Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **153 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
