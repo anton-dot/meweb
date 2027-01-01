@@ -60,7 +60,9 @@ class WeddingDisaster(unittest.TestCase):
         answers = accepted(write)
         self.assertEqual(len(answers), len(write["actions"]))
         self.assertTrue(answers.isdisjoint(answer_key(r["name"]) for c in self.chapters[:4] for r in c))
-        for t in ("Change of plans! We're getting married right here. Please wave if you can hear me!",
+        for t in ("We're getting married here on this barge. Wave if you can hear me!",
+                  "We're getting married right here. Give us a wave if you can hear us!",
+                  "Change of plans! We're getting married right here. Please wave if you can hear me!",
                   "Change of plans! We are getting married here. Wave if you can hear us!",
                   "If you can hear us, wave! We're getting married here."):
             self.assertIn(answer_key(t), answers)

@@ -119,7 +119,8 @@ class AccidentalBabysitter(unittest.TestCase):
         self.assertIn("towel or the blanket", orders[orders.index(write)+1]["name"])
         answers = accepted(write)
         self.assertTrue(answers.isdisjoint(accepted(egg) | accepted(build)))
-        for text in ("Dry him off first. Then tuck him in under the blanket.",
+        for text in ("Dry the captain off with the towel first. Then tuck him in.",
+                     "Dry him off first. Then tuck him in under the blanket.",
                      "First, dry him. Then tuck him in.", "Dry the captain before you tuck him in."):
             self.assertIn(answer_key(text), answers)
         self.assertTrue(all(a.index("dry ") < a.index("tuck ") for a in answers))

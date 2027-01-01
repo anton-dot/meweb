@@ -92,7 +92,9 @@ class MyBossIsARobot(unittest.TestCase):
             self.assertIn("until", line["name"])
             self.assertNotIn("Wednesday", line["name"])
         forms = accepted(ask)
-        self.assertTrue({"could i have until wednesday to send the notes",
+        self.assertTrue({"could i have until wednesday to email the notes",
+                         "could you give me until wednesday to submit the notes",
+                         "could i have until wednesday to send the notes",
                          "could you give me until wednesday to send you the notes",
                          "can we get until wednesday to send the meeting notes",
                          "would it be okay if i waited until wednesday to send the notes"} <= forms)
