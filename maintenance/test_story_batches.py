@@ -132,7 +132,7 @@ class StoryBatches(unittest.TestCase):
                        "g_smallest_loaf", "g_lanterns_for_the_moon", "g_jinni_needs_a_signature",
                        "g_why_artists_paint", "g_ten_boots", "g_whose_tail",
                        "g_dragon_lunch", "g_candle_mixup", "g_boat_tickets",
-                       "g_stove_on_skates"}:
+                       "g_stove_on_skates", "g_moving_day"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
