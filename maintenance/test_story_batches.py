@@ -128,7 +128,8 @@ class StoryBatches(unittest.TestCase):
                        "g_radio_midnight", "g_table_for_six", "g_high_noon_in_dustwood",
                        "g_after_the_signal", "g_dont_answer_the_door", "g_almost_super",
                        "g_flight_404", "g_the_neighbor_from_hell", "g_the_man_who_never_lied",
-                       "g_the_happiness_department", "g_one_stop_for_a_fare", "g_foal_of_the_north_wind"}:
+                       "g_the_happiness_department", "g_one_stop_for_a_fare", "g_foal_of_the_north_wind",
+                       "g_smallest_loaf"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -542,13 +543,13 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("two short", mare["items"][0]["name"])
         terms, = written_answers("g_shadow_with_a_day_job", "05-scene")
         self.assertIn("She never agreed to give you her arm.", terms)
-        self.assertTrue(all(re.match(r"She (?:never agreed|didn't agree|did not agree) to give\b", s)
+        self.assertTrue(all(re.match(r"She (?:never agreed|didn't agree|did not agree|never promised|didn't promise|did not promise) to give\b", s)
                             and "arm" in s for s in terms))
 
     def test_offers_waiting_and_priorities(self):
         lid, = written_answers("g_smallest_loaf", "05-scene")
         self.assertIn("Would you like to close the lid yourself?", lid)
-        self.assertTrue(all(("close" in s or re.search(r"put the (?:basket )?lid (?:back )?on\b", s))
+        self.assertTrue(all(("close" in s or "shut" in s or re.search(r"put the (?:basket )?lid (?:back )?on\b", s))
                             and "lid" in s and s.endswith("?") for s in lid))
         chapter = dict(scenes("g_slowest_boat"))["04-scene"]
         stop, = written_answers("g_slowest_boat", "04-scene")

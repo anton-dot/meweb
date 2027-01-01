@@ -10,7 +10,7 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **90 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **95 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -47,6 +47,8 @@
 Пятёрка 17 · [Первичный аудит](story-reviews/transfer-17-initial.md) · [№75 The Last Human](story-reviews/transfer-17.md#g_the_last_human) · [№76 The Museum of Humans](story-reviews/transfer-17.md#g_the_museum_of_humans) · [№77 The Man Who Never Lied](story-reviews/transfer-17.md#g_the_man_who_never_lied) · [№78 The Happiness Department](story-reviews/transfer-17.md#g_the_happiness_department) · [№79 The Universe Is Hiring](story-reviews/transfer-17.md#g_the_universe_is_hiring)
 
 Пятёрка 18 · [Первичный аудит](story-reviews/transfer-18-initial.md) · [№80 The Umbrella Under the Bed](story-reviews/transfer-18.md#g_umbrella_under_the_bed) · [№81 One Stop for a Fare](story-reviews/transfer-18.md#g_one_stop_for_a_fare) · [№82 The Dragon in the Margins](story-reviews/transfer-18.md#g_dragon_in_the_margins) · [№83 The Key in the Wooden Fish](story-reviews/transfer-18.md#g_key_in_the_wooden_fish) · [№84 The Foal of the North Wind](story-reviews/transfer-18.md#g_foal_of_the_north_wind)
+
+Пятёрка 19 · [Первичный аудит](story-reviews/transfer-19-initial.md) · [№85 A Shadow with a Day Job](story-reviews/transfer-19.md#g_shadow_with_a_day_job) · [№86 The Smallest Loaf](story-reviews/transfer-19.md#g_smallest_loaf) · [№87 The Slowest Boat](story-reviews/transfer-19.md#g_slowest_boat) · [№88 The Wandering Bench](story-reviews/transfer-19.md#g_bench_in_yazd) · [№89 A Strip of Indigo](story-reviews/transfer-19.md#g_a_strip_of_indigo)
 
 В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 

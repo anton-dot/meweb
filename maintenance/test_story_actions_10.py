@@ -169,7 +169,7 @@ class TheShadowSignsOnce(unittest.TestCase):
 
 class SmallestLoaf(unittest.TestCase):
     def test_the_promise_needs_one_whole_loaf(self):
-        self.assertEqual(list(sequence("g_smallest_loaf")), ["choice", "words", "identify", "write"])
+        self.assertEqual(list(sequence("g_smallest_loaf")), ["choice", "words", "identify", "talk", "write"])
         opening = scene("s46", 1)
         self.assertNotIn("/02.webp", json.dumps(opening))
         self.assertIn("Would you like to see", opening["items"][-2]["name"])
