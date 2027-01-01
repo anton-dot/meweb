@@ -26,7 +26,7 @@ class Door(unittest.TestCase):
         self.assertIn("Three times", ending[-2]["name"])
         self.assertIn("Your turn", opening[2]["name"])
         self.assertIn("Your turn", ending[-1]["name"])
-        for r in [opening[0], opening[3], lines("s18", 5)[5], ending[-2]]:
+        for r in [opening[0], opening[3], lines("s18", 5)[-4], ending[-2]]:
             cue = script(r)["audio"]
             self.assertEqual(cue["effect"], "knocks.mp3")
             self.assertGreater(cue["pauseMs"], 1542)
@@ -69,7 +69,8 @@ class Door(unittest.TestCase):
         self.assertTrue(rows[-1]["image"].endswith("/window.webp"))
 
     def test_fact_or_guess(self):
-        first, build, final = (next(r for r in lines("s18", n) if r["actions"]) for n in (2, 3, 5))
+        first, build, final = (next(r for r in lines("s18", n) if r["actions"] and r["dialogType"] != "Talk")
+                               for n in (2, 3, 5))
         self.assertEqual({r["replyActor"] for r in (first, build, final)}, {"Lily"})
         self.assertEqual(first["image"], lines("s18", 2)[0]["image"])
         for a in first["actions"]:

@@ -70,7 +70,8 @@ class DateWithAStranger(unittest.TestCase):
             self.assertEqual(script(contact)["audio"]["effect"], "camera.mp3")
             self.assertEqual(script(contact)["next"], "wave")
             self.assertNotIn("next", script(labels["wave"]))
-            self.assertIn("tomorrow", rain[3]["name"])
+            self.assertIn("next day", rain[3]["name"])
+            self.assertNotIn("tomorrow", rain[3]["name"])
             visible = []
             for row in photo:
                 check = script(row).get("condition")
