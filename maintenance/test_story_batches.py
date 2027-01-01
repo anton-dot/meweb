@@ -532,7 +532,9 @@ class StoryBatches(unittest.TestCase):
             self.assertTrue(module["apath"].startswith(prefix + "mus/"))
             self.assertEqual(module["artStyle"], cards[key]["artStyle"])
             self.assertEqual(cards[key]["img"], prefix + "ico.webp")
-            self.assertEqual(module["startMap"]["image"], prefix + "map.webp")
+            map_file = "map/v1/map.webp" if key == "g_one_stop_for_a_fare" else "map.webp"
+            self.assertEqual(module["startMap"]["image"], prefix + map_file)
+            self.assertTrue((audit.ROOT / prefix[1:] / "map.webp").is_file())
             for scene, data in scenes(key):
                 self.assertTrue(data["bg"].startswith(prefix))
                 self.assertTrue(all(a["image"].startswith(prefix) for a in data["actors"]))
