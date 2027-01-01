@@ -46,7 +46,8 @@ class TheNextFlight(unittest.TestCase):
         self.assertNotIn("words", script(ask))
         self.assertEqual(script(ask)["onMiss"], script(end[4])["id"])
         self.assertEqual(script(ask)["mistakes"]["hintAfter"], 2)
-        self.assertIn("opens the window", after_reply(end, ask)["name"])
+        self.assertEqual(after_reply(end, ask)["name"], ask["actions"][0]["name"])
+        self.assertIn("opens the window", end[6]["name"])
 
     def test_new_questions_instead_of_the_previous_fold(self):
         answers = accepted(lines("s102", 6)[3])

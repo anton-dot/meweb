@@ -10,7 +10,7 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **140 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **145 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -67,6 +67,8 @@
 Пятёрка 27 · [Первичный аудит](story-reviews/transfer-27-initial.md) · [№130 The Talking Bag](story-reviews/transfer-27.md#g_talking_bag) · [№131 A Floating Picnic](story-reviews/transfer-27.md#g_floating_picnic) · [№132 A Crown for a Frog](story-reviews/transfer-27.md#g_frog_crown) · [№133 The Magpie’s Alibi](story-reviews/transfer-27.md#g_magpie_alibi) · [№134 The Five-Minute Market](story-reviews/transfer-27.md#g_five_minute_market)
 
 Пятёрка 28 · [Первичный аудит](story-reviews/transfer-28-initial.md) · [№135 One Pancake for a Giant](story-reviews/transfer-28.md#g_giant_pancake) · [№136 Keep Pedaling!](story-reviews/transfer-28.md#g_keep_pedaling) · [№138 When Pigs Fly](story-reviews/transfer-28.md#g_when_pigs_fly) · [№139 A Whale in the Fountain](story-reviews/transfer-28.md#g_fountain_whale) · [№140 Our First Tour](story-reviews/transfer-28.md#g_tour_by_ferry)
+
+Пятёрка 29 · [Первичный аудит](story-reviews/transfer-29-initial.md) · [№141 The Elephant Shortcut](story-reviews/transfer-29.md#g_elephant_path) · [№142 Leonardo’s Apprentice](story-reviews/transfer-29.md#g_leonardos_apprentice) · [№143 The Bed by the Window](story-reviews/transfer-29.md#g_bed_by_window) · [№144 Ink on Your Cuff](story-reviews/transfer-29.md#g_ink_on_your_cuff) · [№145 No Such Street](story-reviews/transfer-29.md#g_postman_at_war)
 
 В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 
