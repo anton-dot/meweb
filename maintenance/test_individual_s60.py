@@ -53,7 +53,8 @@ class TwoVoices(unittest.TestCase):
         self.assertEqual(script(write)["mistakes"]["hintAfter"], 2)
         choices = accepted(write)
         self.assertEqual(len(choices), len(write["actions"]))
-        for reply in ["Go first. Do you think he meant the order of the dances?",
+        for reply in ["Sami said go first. Could he have meant the first dance?",
+                      "Go first. Do you think he meant the order of the dances?",
                       "He said go first. Could he have meant our family should dance first?",
                       "I heard him say go first. Did he mean we should dance first?",
                       "He said go first. Could he be asking us to dance first?"]:

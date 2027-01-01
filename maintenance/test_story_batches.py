@@ -129,7 +129,8 @@ class StoryBatches(unittest.TestCase):
                        "g_after_the_signal", "g_dont_answer_the_door", "g_almost_super",
                        "g_flight_404", "g_the_neighbor_from_hell", "g_the_man_who_never_lied",
                        "g_the_happiness_department", "g_one_stop_for_a_fare", "g_foal_of_the_north_wind",
-                       "g_smallest_loaf", "g_lanterns_for_the_moon", "g_jinni_needs_a_signature"}:
+                       "g_smallest_loaf", "g_lanterns_for_the_moon", "g_jinni_needs_a_signature",
+                       "g_why_artists_paint", "g_ten_boots"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -723,7 +724,8 @@ class StoryBatches(unittest.TestCase):
         track = chapters["04-scene"]
         self.assertTrue(track["bg"].endswith("02.webp"))
         self.assertEqual(track["items"][2]["replyActor"], "Lina")
-        self.assertTrue(track["items"][4]["bg"].endswith("04.webp"))
+        self.assertEqual(track["items"][2]["dialogType"], "Talk")
+        self.assertTrue(track["items"][5]["bg"].endswith("04.webp"))
         old = chapters["06-scene"]
         self.assertTrue(old["bg"].endswith("06.webp"))
         self.assertEqual(old["items"][5]["replyActor"], "Guard")

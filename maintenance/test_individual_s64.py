@@ -18,7 +18,7 @@ KEY = "g_ten_boots"
 class TenBoots(unittest.TestCase):
     def test_kit_sees_the_same_feet_on_a_retry(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words write write place write".split())
+        self.assertEqual(list(sequence(KEY)), "choice words talk write place write".split())
         first, jump, path, count = [lines("s64", n) for n in range(1, 5)]
         self.assertEqual(first[1]["image"], jump[0]["image"])
         self.assertEqual(jump[0]["name"], "Two feet. Two boots.")
@@ -35,7 +35,12 @@ class TenBoots(unittest.TestCase):
             self.assertEqual({r["image"] for r in rows[i-1:i+2]}, {rows[i-1]["bg"]})
             self.assertEqual(script(rows[i])["onMiss"], script(rows[i+1])["id"])
         self.assertIn("eight", count[7]["name"].lower())
-        self.assertIn("missing", after_reply(count, count[6])["name"])
+        talk, retry, model, missing = count[6:10]
+        self.assertNotIn("next", script(talk))
+        self.assertEqual(model["image"], talk["image"])
+        self.assertEqual((model["actor"], model["name"]), ("Kit", "Nine."))
+        self.assertEqual({script(a)["next"] for a in talk["actions"]}, {script(missing)["id"]})
+        self.assertIn("missing", missing["name"])
 
     @unittest.skipIf(Image is None, "Pillow is needed to sample the illustrated feet")
     def test_four_pairs_and_maxs_bare_foot(self):
@@ -65,7 +70,7 @@ class TenBoots(unittest.TestCase):
         ui = audit.read(f"module/{KEY}.json")["storyTranslations"]
         prior = set()
         cases = {
-            4: (["Nine.", "Nine boots.", "We've got nine on.", "We are wearing nine boots.",
+            4: (["9", "9 boots", "Nine.", "Nine boots.", "We've got nine on.", "We are wearing nine boots.",
                  "We have nine boots on.", "I counted nine."], ["Ten.", "Nine boot.", "Nine feet."]),
             5: (["Ten.", "Ten boots.", "I see ten.", "We have ten boots in all!"],
                 ["Nine.", "Ten boats.", "One boot."]),
@@ -73,9 +78,11 @@ class TenBoots(unittest.TestCase):
         }
         for n in range(1, 7):
             for row in lines("s64", n):
-                if row["dialogType"] == "Write":
+                if row["dialogType"] in {"Talk", "Write"}:
                     yes, no = cases[n]
                     forms = accepted(row)
+                    if n != 4:
+                        self.assertTrue(all(not any(c.isdigit() for c in f) for f in forms))
                     self.assertEqual(len(forms), len(row["actions"]))
                     self.assertTrue(forms.isdisjoint(prior))
                     self.assertTrue(forms.issuperset(map(answer_key, yes)))

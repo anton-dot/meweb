@@ -29,7 +29,7 @@ class HelloEgg(unittest.TestCase):
     def test_one_reply_with_a_name_gets_one_chick(self):
         fair = scene("s62", 4)
         rows = fair["items"]
-        group, hello, retry, one, answer = rows[-5:]
+        group, hello, retry, model, one, answer = rows[-6:]
         self.assertTrue(group["bg"].endswith("/chorus.webp"))
         self.assertIn("talk", fair["requiredStoryFeatures"])
         self.assertEqual((hello["dialogType"], hello["replyActor"]), ("Talk", "Mia"))
@@ -39,7 +39,11 @@ class HelloEgg(unittest.TestCase):
         self.assertTrue({"hi", "pip", "hi mia", "hi bea"}.isdisjoint(accepted(hello)))
         self.assertEqual(script(hello)["onMiss"], script(retry)["id"])
         self.assertNotIn("/one.webp", json.dumps(rows[:-2]))
-        self.assertTrue(after_reply(rows, hello)["bg"].endswith("/one.webp"))
+        self.assertNotIn("next", script(hello))
+        self.assertEqual((model["actor"], model["name"]), ("Mia", "Hi, Pip!"))
+        self.assertEqual(model["translates"], script(hello)["results"]["words"][0]["translates"])
+        self.assertEqual({script(a)["next"] for a in hello["actions"]}, {script(one)["id"]})
+        self.assertTrue(one["bg"].endswith("/one.webp"))
         self.assertEqual(one["optionalCardEffects"]["enter"]["direction"], "right")
         self.assertEqual((answer["actor"], answer["name"]), ("Pip", "Hi, Mia!"))
 
@@ -50,6 +54,7 @@ class HelloEgg(unittest.TestCase):
         task = rows[4]
         self.assertEqual((task["dialogType"], task["meta"]), ("Write", "sentenceCheck"))
         self.assertTrue({answer_key(t) for t in ["What's your name?", "What is your name?", "And you? What's your name?"]} <= accepted(task))
+        self.assertIn(answer_key("Hi, little chick! What's your name?"), accepted(task))
         self.assertNotIn("Bea", " ".join(r["name"] for r in rows[:6]))
         self.assertEqual(after_reply(rows, task)["name"], "I'm Bea!")
         self.assertEqual(rows[-1]["name"], "Hi, Bea!")

@@ -69,7 +69,7 @@ class TenLittleBoots(unittest.TestCase):
     def test_count_pairs_then_add_the_boot_in_the_water(self):
         key = "g_ten_boots"
         audit.check_story(key)
-        self.assertEqual(list(sequence(key)), ["choice", "words", "write", "write", "place", "write"])
+        self.assertEqual(list(sequence(key)), ["choice", "words", "talk", "write", "place", "write"])
         group = lines("s64", 1)[3]["bg"]
         self.assertEqual(group, lines("s64", 1)[1]["bg"])
         jump = scene("s64", 2)
@@ -86,10 +86,11 @@ class TenLittleBoots(unittest.TestCase):
         count = lines("s64", 4)
         self.assertEqual(script(count[3])["words"], ["How", "many", "boots?"])
         self.assertIn("Stand still", after_reply(count, count[3])["name"])
-        self.assertEqual(count[6]["name"], "How many boots do we have on? Say it in words.")
+        self.assertEqual(count[6]["name"], "How many boots do we have on?")
         self.assertTrue({"nine", "nine boots", "we have nine boots"} <= accepted(count[6]))
         self.assertIn("two, four, six, eight", count[7]["name"].lower())
-        self.assertIn("missing a boot", after_reply(count, count[6])["name"])
+        self.assertEqual(count[8]["name"], "Nine.")
+        self.assertIn("missing a boot", count[9]["name"])
         pond = lines("s64", 5)
         self.assertEqual(pond[0]["optionalCardEffects"]["enter"]["type"], "float")
         self.assertIn("Count that one", pond[2]["name"])
@@ -160,14 +161,16 @@ class TenLittleBoots(unittest.TestCase):
             avatars = {a["id"]: a["image"] for a in chapter["actors"]}
             self.assertEqual(avatars["Kit"], avatars["Max"])
             self.assertTrue(avatars["Kit"].endswith("/img/ducks.webp"))
-            task, = (r for r in chapter["items"] if r["dialogType"] == "Write")
+            mode = "Talk" if n == 4 else "Write"
+            task, = (r for r in chapter["items"] if r["dialogType"] == mode)
             self.assertEqual((task["actor"], task["replyActor"]), ("Max", "Kit"))
             self.assertNotIn("words", script(task))
             self.assertEqual(script(task)["mistakes"]["hintAfter"], 2)
             self.assertFalse(script(task)["mistakes"]["penalty"])
-            forms = writing("s64", n)
+            forms = accepted(task) if n == 4 else writing("s64", n)
             self.assertEqual(len(forms), len(task["actions"]))
-            self.assertTrue(forms.isdisjoint(answer_key(r["name"]) for r in chapter["items"]))
+            prior = chapter["items"][:chapter["items"].index(task) + 1] if n == 4 else chapter["items"]
+            self.assertTrue(forms.isdisjoint(answer_key(r["name"]) for r in prior))
             for phrase in yes:
                 self.assertIn(answer_key(phrase), forms)
             for phrase in no:

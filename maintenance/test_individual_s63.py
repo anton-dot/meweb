@@ -67,7 +67,8 @@ class TwoPaintedSuns(unittest.TestCase):
         self.assertEqual(len(variants), len(task["actions"]))
         for a in task["actions"]:
             self.assertEqual({t["lang"] for t in a["translates"]}, audit.REQUIRED)
-        for x in ("Yellow, please.", "Yellow paint, please!", "Bear, yellow, please!",
+        for x in ("Bear, can I have my yellow paint back, please?", "Bear, please pass me the yellow paint.",
+                  "Yellow, please.", "Yellow paint, please!", "Bear, yellow, please!",
                   "Yellow paint, please, Bear!", "Could I have my yellow paint back, please?"):
             self.assertIn(answer_key(x), variants)
         for x in ("Green, please.", "Blue, please.", "Red, please.", "Please.", "Yellow."):
