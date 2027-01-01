@@ -47,3 +47,13 @@
 | [№46 · Одно место до Земли](cutaway-scenes.md#g_one_seat_to_earth) | Показать цену обходного пути после согласия потратить пять минут. | The ship swings around the station. Five minutes pass before the radio crackles again. |
 | [№49 · Служба поддержки Вселенной](cutaway-scenes.md#g_customer_support_universe) | Дать увидеть, что просьба снова открыть обращение подействовала. | The extra moon blinks out before anyone says a word. |
 | [№56 · Ниже нуля](cutaway-scenes.md#g_below_zero) | Показать крупно неожиданную находку подо льдом после наведения камеры. | A fish at every desk. |
+
+## Пятёрка 5
+
+| История | Зачем нужен кадр | Следующая реплика |
+|---|---|---|
+| [№63 · Семь дней в одиночестве](cutaway-scenes.md#g_seven_days_alone) | Сохранить сомнение Сэма между громом и шумом вертолёта до последнего вопроса. | A helicopter. They're back! |
+| [№65 · Суд над человечеством](cutaway-scenes.md#g_the_trial_of_humanity) | Закончить сцену с гостиничными огнями судьбой одного черепашонка. | I looked up that oil spill, Ruth. You sued the tanker company. |
+| [№75 · Последний человек](cutaway-scenes.md#g_the_last_human) | Вернуться к накрытому на двоих столу, когда за ним обещают собраться трое. | As the airlock drains, Rune sets a third plate beside the two old ones. Iris pulls up a chair for him. |
+| [№80 · Зонт под кроватью](cutaway-scenes.md#g_umbrella_under_the_bed) | Дать почувствовать размер города в момент, когда папа поднимает коробку. | Dad lifts the box. A tiny city covers the floor. |
+| [№82 · Дракон на полях карты](cutaway-scenes.md#g_dragon_in_the_margins) | Связать икоту дракона с появлением на карте нового озера. | The little pond by the dock grows into a round lake. |
