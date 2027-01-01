@@ -17,3 +17,13 @@
 | [№3 · Три поросёнка](cutaway-scenes.md#g_3pig) | Дать сначала услышать знакомое пыхтение. Отложить разгадку до паузы. | Nuffy! What are you doing? |
 | [№4 · Красная Шапочка](cutaway-scenes.md#g_redr) | Завершить погоню жестом. Дать бабушке и внучке побыть вместе до следующей шутки. | They hug tightly. |
 | [№5 · Снежная королева](cutaway-scenes.md#g_sq) | Увидеть первый результат рассказа Герды о варежке, сохранив интригу финала. | A crack runs across the Queen’s mirror. |
+
+## Пятёрка 2
+
+| История | Зачем нужен кадр | Следующая реплика |
+|---|---|---|
+| [№6 · Сеть OZ](cutaway-scenes.md#g_oz_a2) | Вернуть в сцену встречи условный стук Лекси и Мии. | Lexi taps once on Mia's hand. Mia holds on. |
+| [№7 · Разбитое время](cutaway-scenes.md#g_time) | Показать, почему песочные часы нужны у лиры. Важна последняя песчинка. | The last grain hits a string. The lyre plays Ada’s song. |
+| [№8 · Ночная смена](cutaway-scenes.md#g_night_shift) | Понять, почему утёнок не идёт на голос, но подходит к уборщику. | A little yellow head pops out. He takes one step toward Dot. Quack! |
+| [№11 · Последний свидетель](cutaway-scenes.md#g_last_witness) | Дать почувствовать угрозу у ворот. Сохранить неизвестные детали показаний. | A chain rattles. A lock clicks. |
+| [№13 · Город фразовых глаголов](cutaway-scenes.md#g_phrasal_city) | Отделить звонок от неожиданного результата команды. | A door slides open. A wooden train rolls out. |
