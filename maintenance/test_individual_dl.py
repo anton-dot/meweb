@@ -57,14 +57,33 @@ class DepartmentOfLostThings(unittest.TestCase):
             self.assertNotIn(image, [item.get("image"), item.get("bg")])
         self.fail("The illustration never appears")
 
+    def test_kit_keeps_the_stair_in_company_before_describing_his_laugh(self):
+        request, choice, retry, result = self.lines(1)[-4:]
+        self.assertIn("leave the door open", request["name"])
+        self.assertEqual(choice["replyActor"], "Kit")
+        self.assertEqual(choice["story"]["onMiss"], retry["story"]["id"])
+        self.assertEqual([a["name"] for a in choice["actions"] if a["isCorrect"]],
+                         ["Sure. I'll leave it open."])
+        self.assertIn("door shut", retry["name"])
+        self.assertIn("hiccuped back", result["name"])
+        self.assertIs(after_reply(self.lines(1), choice), result)
+
     def test_applause_for_a_little_longer(self):
         items = self.lines(4)
         self.assertEqual(items[0]["story"]["audio"]["effect"], "claps.mp3")
         task, = [item for item in items if item["actions"]]
         self.assertEqual(task["replyActor"], "Kit")
-        correct, = [a["name"] for a in task["actions"] if a["isCorrect"]]
-        self.assertIn("longer", correct)
-        response = after_reply(items, task)
+        self.assertEqual(task["dialogType"], "Talk")
+        self.assertTrue(all(a["isCorrect"] for a in task["actions"]))
+        correct = {answer_key(a["name"]) for a in task["actions"]}
+        self.assertEqual(len(correct), len(task["actions"]))
+        self.assertTrue({"can we leave it open a little longer", "could you keep the jar open a few more seconds",
+                         "a few more seconds please"} <= correct)
+        self.assertNotIn("can we close it for a while", correct)
+        skipped = after_reply(items, task)
+        self.assertEqual((skipped["actor"], skipped["name"]), ("Kit", task["actions"][0]["name"]))
+        response = items[items.index(skipped) + 1]
+        self.assertEqual({a["story"]["next"] for a in task["actions"]}, {response["story"]["id"]})
         self.assertEqual(response["story"]["audio"]["effect"], "applause.mp3")
         self.assertIn("takes a bow", response["name"])
         self.assert_reveal(4, "/story/dl/bg/04.webp", items[-1])

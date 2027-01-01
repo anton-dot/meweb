@@ -68,6 +68,7 @@ class MemoryThief(unittest.TestCase):
         accepted = {answer_key(a["name"]) for a in prompt["actions"] if a["isCorrect"]}
         self.assertEqual(len(accepted), len(prompt["actions"]))
         self.assertTrue({"you might've been sitting behind me", "maybe you sat behind me",
+                         "maybe you were behind me", "you might have been behind me",
                          "mom i think you were sitting behind me",
                          "could you have been sitting behind me"} <= accepted)
         self.assertFalse({"you must have been sitting behind me", "you sat behind me",
