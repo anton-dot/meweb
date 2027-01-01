@@ -29,6 +29,16 @@
 - [№152. Озеро Возвращённого меча](story-reviews/hanoi.md#g_returned_sword) · B1 · `g_returned_sword` · просьбы с *borrow* и *lend*.
 - [№153. Пагода на одном столбе](story-reviews/hanoi.md#g_one_pillar_pagoda) · A2 · `g_one_pillar_pagoda` · инструкции с *put*, *on* и *under*.
 
+## Иллюстрации историй
+
+В отдельной ветке заменены 198 изображений в 15 черновиках. Сценарии, разметка заданий и доступность не изменились.
+
+Пятёрка 1 · [№109 Ботинок мяукает](story-reviews/illustrations-01.md#g_meowing_shoe) · [№113 Спасите! Люди!](story-reviews/illustrations-01.md#g_scared_of_people) · [№124 Меловые линии](story-reviews/illustrations-01.md#g_chalk_lines) · [№127 Пена в прихожей](story-reviews/illustrations-01.md#g_bubbles_in_the_hall) · [№89 Полоска цвета индиго](story-reviews/illustrations-01.md#g_a_strip_of_indigo)
+
+Пятёрка 2 · [№102 Привет, яйцо!](story-reviews/illustrations-02.md#g_hello_egg) · [№117 Тучка на верёвочке](story-reviews/illustrations-02.md#g_cloud_on_a_string) · [№130 Говорящая сумка](story-reviews/illustrations-02.md#g_talking_bag) · [№87 Самая медленная лодка](story-reviews/illustrations-02.md#g_slowest_boat) · [№90 Колокольчик для одного](story-reviews/illustrations-02.md#g_a_bell_for_one)
+
+Пятёрка 3 · [№107 Два носа!](story-reviews/illustrations-03.md#g_two_noses) · [№110 Две двери, один номер](story-reviews/illustrations-03.md#g_two_sevens) · [№126 Уже переезжаем?](story-reviews/illustrations-03.md#g_moving_day) · [№129 Ответить всем](story-reviews/illustrations-03.md#g_reply_all) · [№91 Место для одного имени](story-reviews/illustrations-03.md#g_room_for_one_name)
+
 ## Индивидуальность историй
 
 Повторный проход по всем 151 историям, включая доступные. В каждой сохраняем или усиливаем запоминающееся действие, проверяем его связь с речью героя, разводим похожие сюжеты и сверяем ритм соседних глав. Используем [порядок работы](#порядок-работы). Результаты этого прохода считаем отдельно от предыдущих.
