@@ -306,7 +306,7 @@ class MidnightDelivery(unittest.TestCase):
 
 class AlienMuseum(unittest.TestCase):
     def test_crown_experiment_has_two_orders_and_a_recovery_route(self):
-        self.assertEqual(list(sequence("g_the_museum_of_humans")), ["choice", "combine", "words", "write"])
+        self.assertEqual(list(sequence("g_the_museum_of_humans")), ["silhouettes", "choice", "combine", "words", "write"])
         gallery = scene("s36", 4)
         rows = gallery["items"]
         task, = (r for r in rows if "puzzle" in script(r))

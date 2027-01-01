@@ -20,7 +20,7 @@ class MuseumOfHumans(unittest.TestCase):
 
     def test_portraits_do_not_display_the_next_exhibit(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice combine words write".split())
+        self.assertEqual(list(sequence(KEY)), "silhouettes choice combine words write".split())
         for scene in self.data:
             self.assertIn("resume", scene["requiredStoryFeatures"])
             actors = {p["id"]: p for p in scene["actors"]}
@@ -47,7 +47,8 @@ class MuseumOfHumans(unittest.TestCase):
     def test_both_the_evidence_and_the_uncertainty_matter(self):
         intro, crown, socks = self.chapters[:3]
         self.assertIn("All of them", intro[0]["name"])
-        self.assertIn("guide", intro[-1]["name"])
+        self.assertIn("guide", intro[4]["name"])
+        self.assertIn("royal jewels", intro[-1]["name"])
         self.assertIn("might have used", crown[-1]["name"])
         self.assertEqual(script(socks[3])["audio"]["effect"], "puff.mp3")
         self.assertIn("shoe", socks[4]["name"])

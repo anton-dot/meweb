@@ -12,7 +12,7 @@ from test_story_genres import after_reply, answer_key
 class DiplomaticMinutes(unittest.TestCase):
     def test_a_clerk_can_record_talks_without_naming_a_chair(self):
         key = "g_the_man_who_never_lied"
-        self.assertEqual(list(sequence(key)), ["choice", "words", "elimination", "write"])
+        self.assertEqual(list(sequence(key)), ["choice", "words", "elimination", "talk", "write"])
         rows = lines("s37", 3)
         board, = (r for r in rows if "puzzle" in script(r))
         i = rows.index(board)
