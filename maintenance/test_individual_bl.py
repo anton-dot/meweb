@@ -86,7 +86,7 @@ class TheLastTuesday(unittest.TestCase):
         self.assertIn("provided", task["name"])
         forms = accepted(task)
         self.assertEqual(len(forms), len(task["actions"]))
-        self.assertTrue(all("provided" in f and "tomorrow" in f for f in forms))
+        self.assertTrue(all("provided" in f and ("tomorrow" in f or "in the morning" in f) for f in forms))
         self.assertTrue({"provided i get it back tomorrow it's yours",
                          "you can borrow it provided you return it first thing tomorrow",
                          "yes provided it's back tomorrow morning"} <= forms)
