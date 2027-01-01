@@ -232,7 +232,13 @@ class CamerasAndComplaints(unittest.TestCase):
             self.assertEqual(script(prompt)["mistakes"]["hintAfter"], 2)
             self.assertTrue(all(answer_key(r["name"]) not in answers for r in rows[:rows.index(prompt)]))
             if folder == "s08":
-                self.assertFalse(any(t.startswith(("may i ", "could i ", "can i ")) for t in answers))
+                # Asking Pax to act is different from asking permission to do it yourself.
+                indirect = {t for t in answers if t.startswith(("may i ", "could i ", "can i "))}
+                self.assertIn("could i have my case reopened", indirect)
+                self.assertIn("can i get case 404 reopened", indirect)
+                for text in indirect:
+                    self.assertRegex(text, r"^(may|could|can) i (have|get) .+ reopened( please)?$")
+                self.assertNotIn("could i reopen my case", answers)
             else:
                 self.assertTrue(all({"both", "cameras", "spot"} <= set(t.split()) for t in answers))
 

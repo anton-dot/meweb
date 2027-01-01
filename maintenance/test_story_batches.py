@@ -125,7 +125,7 @@ class StoryBatches(unittest.TestCase):
                        "g_tent_for_two", "g_chalk_lines", "g_two_red_boxes",
                        "g_moon_night_off", "g_last_passenger", "g_department_of_lost_things",
                        "g_interview", "g_wordsmith", "g_my_first_apartment",
-                       "g_radio_midnight", "g_table_for_six"}:
+                       "g_radio_midnight", "g_table_for_six", "g_high_noon_in_dustwood"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -312,7 +312,7 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(all("reopen" in t.lower() for t in case))
         schedule, = written_answers("g_high_noon_in_dustwood", "06-scene")
         for text in schedule:
-            self.assertLess(text.index("this week"), text.index("next week"))
+            self.assertLess(text.lower().index("this week"), text.lower().index("next week"))
             self.assertNotIn("check", text.lower())
         contract, = written_answers("g_the_pirates_contract", "05-scene")
         self.assertIn("Provided you take the wheel, I'll row.", contract)
