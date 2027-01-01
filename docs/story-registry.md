@@ -10,7 +10,7 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **135 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **140 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -65,6 +65,8 @@
 Пятёрка 26 · [Первичный аудит](story-reviews/transfer-26-initial.md) · [№123 Six Hundred Left Shoes](story-reviews/transfer-26.md#g_left_shoes) · [№126 Moving Day Already?](story-reviews/transfer-26.md#g_moving_day) · [№127 Bubbles in the Hall](story-reviews/transfer-26.md#g_bubbles_in_the_hall) · [№128 A Haircut for Pepper](story-reviews/transfer-26.md#g_pepper_haircut) · [№129 Reply All](story-reviews/transfer-26.md#g_reply_all)
 
 Пятёрка 27 · [Первичный аудит](story-reviews/transfer-27-initial.md) · [№130 The Talking Bag](story-reviews/transfer-27.md#g_talking_bag) · [№131 A Floating Picnic](story-reviews/transfer-27.md#g_floating_picnic) · [№132 A Crown for a Frog](story-reviews/transfer-27.md#g_frog_crown) · [№133 The Magpie’s Alibi](story-reviews/transfer-27.md#g_magpie_alibi) · [№134 The Five-Minute Market](story-reviews/transfer-27.md#g_five_minute_market)
+
+Пятёрка 28 · [Первичный аудит](story-reviews/transfer-28-initial.md) · [№135 One Pancake for a Giant](story-reviews/transfer-28.md#g_giant_pancake) · [№136 Keep Pedaling!](story-reviews/transfer-28.md#g_keep_pedaling) · [№138 When Pigs Fly](story-reviews/transfer-28.md#g_when_pigs_fly) · [№139 A Whale in the Fountain](story-reviews/transfer-28.md#g_fountain_whale) · [№140 Our First Tour](story-reviews/transfer-28.md#g_tour_by_ferry)
 
 В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 

@@ -82,7 +82,7 @@ class TheCartAndTheArm(unittest.TestCase):
 
 class PedalPower(unittest.TestCase):
     def test_switch_is_a_control_and_the_lights_are_not(self):
-        self.assertEqual(list(sequence("g_keep_pedaling")), ["choice", "search", "words", "write", "write"])
+        self.assertEqual(list(sequence("g_keep_pedaling")), ["choice", "search", "words", "talk", "write", "write"])
         first, second, third = (lines("s96", n) for n in range(1, 4))
         self.assertEqual(script(first[2])["audio"]["effect"], "pedals.mp3")
         self.assertIn("stopped to drink", second[4]["name"])
@@ -112,7 +112,7 @@ class PedalPower(unittest.TestCase):
         self.assertEqual(" ".join(script(tilt[5])["words"]), "Keep pedaling until the green light comes on.")
         self.assertEqual(safe[0]["optionalCardEffects"]["enter"]["type"], "glow")
         self.assertEqual(safe[2]["replyActor"], "Liv")
-        self.assertEqual(after_reply(safe, safe[2])["name"], "Gus jumps off the bike.")
+        self.assertEqual(after_reply(safe, safe[4])["name"], "Gus jumps off the bike.")
         answers = writing("s96", 5)
         self.assertTrue({"you can stop pedaling now", "gus you can stop pedaling", "you no longer have to pedal"}
                         <= answers)
@@ -219,7 +219,7 @@ class WhenPigsFly(unittest.TestCase):
 
 class BubblesAtTheFountain(unittest.TestCase):
     def test_check_the_rumor_and_give_dan_the_correction_off_air(self):
-        self.assertEqual(list(sequence("g_fountain_whale")), ["choice", "words", "write", "search"])
+        self.assertEqual(list(sequence("g_fountain_whale")), ["choice", "words", "talk", "write", "search"])
         rumor = lines("s99", 2)
         self.assertEqual(rumor[4]["actor"], "Dan")
         self.assertIn("in the fountain", rumor[4]["name"])
@@ -248,7 +248,7 @@ class BubblesAtTheFountain(unittest.TestCase):
         self.assertTrue(rows[1]["name"].startswith("My whale"))
         self.assertEqual(script(rows[2])["audio"]["effect"], "mic.mp3")
         self.assertEqual(rows[2]["optionalCardEffects"]["enter"]["type"], "pulse")
-        prompt = rows[4]
+        prompt = rows[6]
         self.assertEqual((prompt["dialogType"], prompt["meta"], prompt["replyActor"]),
                          ("Write", "sentenceCheck", "Ellie"))
         self.assertNotIn("said", prompt["name"])
@@ -270,20 +270,20 @@ class BubblesAtTheFountain(unittest.TestCase):
                     "Lily told me her toy whale had a blue star on its tail.", "Lily said her whale has a yellow star."):
             self.assertNotIn(answer_key(bad), answers)
         self.assertIn("step back", after_reply(rows, prompt)["name"])
-        self.assertEqual(rows[7]["optionalCardEffects"]["enter"]["type"], "slide")
+        self.assertEqual(rows[9]["optionalCardEffects"]["enter"]["type"], "slide")
 
     def test_distinguish_three_stars_before_the_whale_fits_on_a_palm(self):
         rows = lines("s99", 5)
-        task = rows[8]
+        task = rows[10]
         self.assertNotIn("replyActor", task)
         step = script(task)
         board = step["search"]
         self.assertEqual((board["width"], board["height"], board["targets"]), (768, 512, ["tail"]))
         self.assertEqual(sum(s["w"] * s["h"] for s in board["spots"]), 768 * 512)
         self.assertEqual(step["onMiss"], {"ball": "color", "bag": "where", "*": "floor"})
-        self.assertEqual({script(r)["id"] for r in rows[9:12]}, set(step["onMiss"].values()))
-        self.assertIn("blue", rows[9]["name"])
-        self.assertIn("bag", rows[10]["name"])
+        self.assertEqual({script(r)["id"] for r in rows[11:14]}, set(step["onMiss"].values()))
+        self.assertIn("blue", rows[11]["name"])
+        self.assertIn("bag", rows[12]["name"])
         for x, y, zone in [(353, 280, "tail"), (301, 257, "tail"), (401, 260, "tail"),
                            (101, 328, "ball"), (666, 292, "bag"), (365, 406, "under"), (500, 25, "sky")]:
             actual, = (s["id"] for s in board["spots"] if s["x"] <= x < s["x"] + s["w"]
