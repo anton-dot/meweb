@@ -249,7 +249,7 @@ class ASeatForDot(unittest.TestCase):
 
 class TwoStripedTails(unittest.TestCase):
     def test_kit_changes_my_to_your_then_whispers_a_new_answer(self):
-        self.assertEqual(list(sequence("g_whose_tail")), ["choice", "words", "write", "search", "write"])
+        self.assertEqual(list(sequence("g_whose_tail")), ["choice", "words", "talk", "search", "write"])
         photo, game, curtain = [lines("s66", n) for n in (2, 3, 4)]
         for task in (photo[5], game[0], curtain[3]):
             self.assertEqual(task["replyActor"], "Kit")
@@ -262,11 +262,17 @@ class TwoStripedTails(unittest.TestCase):
         self.assertIn("my sister", game[2]["name"])
         self.assertIn("pink bow", game[3]["name"])
         self.assertNotIn("sister", " ".join(r["name"] for r in curtain[:4]).lower())
-        replies = writing("s66", 4)
+        self.assertEqual(curtain[3]["dialogType"], "Talk")
+        replies = accepted(curtain[3])
         self.assertTrue({"your sister", "it's your sister", "she is your sister",
                          "your sister ben", "i think it's your sister"}.issubset(replies))
         self.assertFalse({"my sister", "your mom", "your dad", "sister"} & replies)
-        boo = after_reply(curtain, curtain[3])
+        talk, retry, model, boo = curtain[3:7]
+        self.assertNotIn("next", script(talk))
+        self.assertEqual(script(talk)["onMiss"], script(retry)["id"])
+        self.assertEqual((model["actor"], model["name"]), ("Kit", "Your sister!"))
+        self.assertNotIn("bg", model)
+        self.assertEqual({script(a)["next"] for a in talk["actions"]}, {script(boo)["id"]})
         self.assertEqual((boo["actor"], boo["name"]), ("Sister", "Boo!"))
         self.assertTrue(boo["bg"].endswith("/boo.webp"))
         self.assertEqual(boo["optionalCardEffects"]["enter"]["type"], "curtain")
@@ -330,7 +336,7 @@ class ThirteenthGroup(unittest.TestCase):
             ("s64", 5, "Ten boots!", "Nine boots!"),
             ("s64", 6, "Just one!", "Two boats!"),
             ("s65", 5, "A big square, please!", "A little square, please!"),
-            ("s66", 4, "Your sister!", "My sister!"),
+            ("s66", 6, "Your ears!", "My ears!"),
             ("s67", 5, "It's his mouth!", "It's his nose!"),
         ]:
             with self.subTest(folder=folder):

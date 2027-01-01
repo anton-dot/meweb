@@ -130,7 +130,8 @@ class StoryBatches(unittest.TestCase):
                        "g_flight_404", "g_the_neighbor_from_hell", "g_the_man_who_never_lied",
                        "g_the_happiness_department", "g_one_stop_for_a_fare", "g_foal_of_the_north_wind",
                        "g_smallest_loaf", "g_lanterns_for_the_moon", "g_jinni_needs_a_signature",
-                       "g_why_artists_paint", "g_ten_boots"}:
+                       "g_why_artists_paint", "g_ten_boots", "g_whose_tail",
+                       "g_dragon_lunch"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -774,7 +775,9 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(all("square" in s.lower() and re.search("big|large", s.lower()) for s in door))
 
     def test_tails_and_noses(self):
-        family, = written_answers("g_whose_tail", "04-scene")
+        curtain = dict(scenes("g_whose_tail"))["04-scene"]["items"]
+        task, = (r for r in curtain if r["dialogType"] == "Talk")
+        family = [a["name"] for a in task["actions"]]
         self.assertIn("Your sister!", family)
         self.assertTrue(all("your" in s.lower() and "sis" in s.lower() for s in family))
         key = "g_two_noses"
@@ -793,7 +796,8 @@ class StoryBatches(unittest.TestCase):
         key = "g_dragon_lunch"
         cast = [x["replyActor"] for _, chapter in scenes(key) for x in chapter["items"] if x["actions"]]
         self.assertEqual(cast, ["Dragon", "Nora", "Nora", "Dragon"])
-        offer, = written_answers(key, "05-scene")
+        invite, = (r for r in dict(scenes(key))["05-scene"]["items"] if r["dialogType"] == "Talk")
+        offer = [a["name"] for a in invite["actions"]]
         preference, = written_answers(key, "06-scene")
         self.assertIn("Apples?", offer)
         self.assertIn("I like apples.", preference)
@@ -813,6 +817,8 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(all(("shelf" in answer.lower() or "bookcase" in answer.lower() or "the books" in answer.lower())
                             and "on " in answer.lower() for answer in place))
         self.assertIn("He's on the top shelf!", place)
+        self.assertIn("Dad, he's on the top shelf!", place)
+        self.assertNotIn("Dad, he's under the shelf!", place)
         key = "g_two_sevens"
         way, = written_answers(key, "05-scene")
         self.assertIn("How do I get backstage?", way)
