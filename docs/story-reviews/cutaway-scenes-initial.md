@@ -37,3 +37,13 @@
 | [№20 · Последний пассажир](cutaway-scenes.md#g_last_passenger) | Сохранить загадку повторившейся музыки после того, как Сэм перестал играть. | Then the last few notes ring out again. |
 | [№23 · Миссия на Марс](cutaway-scenes.md#g_mission_mars) | Показать, что насос заработал. Урожая на Марсе пока нет. | The first drop coming back. |
 | [№32 · Город внизу](cutaway-scenes.md#g_city_below) | После усилия у вентиля показать, насколько тише стало в затопленном зале. | Together they turn the wheel. The roar fades to a drip. |
+
+## Пятёрка 4
+
+| История | Зачем нужен кадр | Следующая реплика |
+|---|---|---|
+| [№34 · Сотый день](cutaway-scenes.md#g_day_100) | Разрешить ожидание сотого дня до записи в блокноте. | Two little heads just popped up! |
+| [№42 · Конец времени](cutaway-scenes.md#g_end_of_time) | Оставить открытым решение о заводном ключе. | The key lands on the table between them. Neither reaches for it. |
+| [№46 · Одно место до Земли](cutaway-scenes.md#g_one_seat_to_earth) | Показать цену обходного пути после согласия потратить пять минут. | The ship swings around the station. Five minutes pass before the radio crackles again. |
+| [№49 · Служба поддержки Вселенной](cutaway-scenes.md#g_customer_support_universe) | Дать увидеть, что просьба снова открыть обращение подействовала. | The extra moon blinks out before anyone says a word. |
+| [№56 · Ниже нуля](cutaway-scenes.md#g_below_zero) | Показать крупно неожиданную находку подо льдом после наведения камеры. | A fish at every desk. |
