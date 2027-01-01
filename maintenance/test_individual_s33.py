@@ -1,4 +1,5 @@
 """What lift means in the lobby and at the end of the evening."""
+import itertools
 import json
 import unittest
 
@@ -20,7 +21,7 @@ class ConcertRide(unittest.TestCase):
 
     def test_london_rehearsal_map_and_portraits(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "search choice words write".split())
+        self.assertEqual(list(sequence(KEY)), "search choice words groups write".split())
         board = self.game["startMap"]
         self.assertEqual((board["imageW"], board["imageH"]), (768, 1152))
         self.assertEqual([(p["pointX"], p["pointY"]) for p in board["points"]],
@@ -69,10 +70,12 @@ class ConcertRide(unittest.TestCase):
         self.assertEqual(accepted(floor), {"so you mean one flight up"})
         self.assertEqual(script(snack)["words"], ["Do", "you", "mean", "fries?"])
         self.assertIn("crisps", after_reply(cafe, snack)["name"])
-        self.assertIn("chips are mine", cafe[-2]["name"])
-        self.assertIn("I mean fries", cafe[-2]["name"])
-        self.assertIn("my chips", cafe[-1]["name"])
-        self.assertIn("crisps", cafe[-1]["name"])
+        self.assertIn("chips are mine", cafe[5]["name"])
+        self.assertIn("I mean fries", cafe[5]["name"])
+        self.assertIn("my chips", cafe[6]["name"])
+        self.assertIn("crisps", cafe[6]["name"])
+        self.assertNotIn("ride", offer["name"].lower())
+        self.assertNotIn("take you home", offer["name"].lower())
         self.assertNotIn("words", script(offer))
         self.assertNotIn("drive", offer["name"])
         self.assertIn("lift home", concert[concert.index(offer)-1]["name"])
@@ -88,6 +91,44 @@ class ConcertRide(unittest.TestCase):
         for task in (floor, snack, offer):
             self.assertFalse(script(task)["mistakes"]["penalty"])
             self.assertEqual(script(task)["mistakes"]["hintAfter"], 2)
+
+    def test_the_three_napkin_entries_work_in_any_order(self):
+        cafe = self.rows[4]
+        self.assertTrue({"groups", "hints"} <= set(self.data[4]["requiredStoryFeatures"]))
+        setup, task, payoff = cafe[-3:]
+        self.assertIn("napkin", setup["name"])
+        self.assertIn("ketchup", payoff["name"])
+        self.assertEqual((task["dialogType"], task["actions"]), ("Normal", []))
+        self.assertNotIn("replyActor", task)
+        board = script(task)["puzzle"]
+        self.assertEqual(board["kind"], "groups")
+        pairs = [set(g["words"]) for g in board["groups"]]
+        self.assertEqual(pairs, [{"boot", "trunk"}, {"lift", "elevator"}, {"chips", "fries"}])
+        labels = self.game["storyTranslations"]
+        words = sorted(set.union(*pairs))
+        self.assertEqual(len(words), 6)
+        for label in [board["hint"], *words, *(g["name"] for g in board["groups"])]:
+            self.assertEqual(set(labels[label]), audit.LANGS)
+        # GroupBoard keeps original button IDs after removal. Repeated taps
+        # undo a selection, a wrong pair clears itself, any pair can go first.
+        def solve(taps):
+            picked, removed = set(), set()
+            for i in taps:
+                self.assertNotIn(words[i], removed)
+                picked.symmetric_difference_update([words[i]])
+                if len(picked) == 2:
+                    if picked in pairs:
+                        removed.update(picked)
+                    picked.clear()
+            return len(removed) == len(words)
+        self.assertTrue(solve(board["demo"]))
+        self.assertTrue(solve([0, 0, 0, 1] + board["demo"]))
+        self.assertEqual(sum(solve(p) for p in itertools.permutations(range(6))), 48)
+        self.assertNotIn("ride", " ".join(words))
+        reply, = (r for r in self.rows[5] if r["actions"])
+        self.assertTrue({"are you offering to drive me home", "do you mean a ride home",
+                         "you'll take me home", "are you driving me home"} <= accepted(reply))
+        self.assertFalse({"a lift home", "you mean the elevator", "a ride to work"} & accepted(reply))
 
     def test_the_same_click_now_buckles_in_the_case(self):
         concert = self.rows[-1]

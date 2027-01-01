@@ -120,7 +120,8 @@ class StoryBatches(unittest.TestCase):
             expected = {"recognition", "sentence", "write"}
             if key in {"g_the_final_minute", "g_one_seat_to_earth",
                        "g_behind_the_scenes", "g_seven_days_alone", "g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below", "g_customer_support_universe",
-                       "g_the_wedding_disaster", "g_hello_egg", "g_leonardos_apprentice"}:
+                       "g_the_wedding_disaster", "g_hello_egg", "g_leonardos_apprentice",
+                       "g_tent_for_two", "g_chalk_lines", "g_two_red_boxes", "g_moon_night_off"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -408,7 +409,12 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("We expect to make a profit of $190.", profit)
         self.assertNotIn("Our profit will be $200.", profit)
         ride, = written_answers("g_the_great_british_mix_up", "06-scene")
-        self.assertTrue(all("ride" in a and "home" in a and a.endswith("?") for a in ride))
+        for question in ride:
+            self.assertTrue(question.endswith("?"))
+            self.assertRegex(question.lower(), r"\b(home|my place|my house)\b")
+            self.assertRegex(question.lower(), r"\b(ride|drive|driving|take|taking|car|drop|dropping)\b")
+        self.assertIn("Are you offering to drive me home?", ride)
+        self.assertNotIn("Do you mean an elevator?", ride)
         self.assertIn("Are you offering me a ride home?", ride)
 
     def test_apology_depends_on_the_unresolved_complaint(self):
@@ -904,14 +910,17 @@ class StoryBatches(unittest.TestCase):
         self.assertTrue(correct['image'].endswith('/ear.webp'))
         self.assertEqual(order[4]['actor'], 'Nina')
         self.assertIn('ear', order[4]['name'])
-        self.assertIn('Can you repeat that?', written_answers(key, '05-scene')[0])
+        clarification, = written_answers(key, '05-scene')
+        self.assertTrue({'Did you say a ship or a sheep?', 'Sheep or ship?'} <= clarification)
+        self.assertFalse({'Can you repeat that?', 'Sorry?', 'Pardon?'} & clarification)
 
     def test_two_shifts_and_one_salad(self):
         key = 'g_moon_night_off'
-        shift, = written_answers(key, '05-scene')
+        shift, = (r for r in dict(scenes(key))['05-scene']['items'] if r['dialogType'] == 'Talk')
         time, = written_answers(key, '06-scene')
-        self.assertIn('The Leaves!', shift)
-        self.assertIn('At sunrise.', time)
+        self.assertIn('The Leaves!', {a['name'] for a in shift['actions'] if a['isCorrect']})
+        self.assertIn('Get up at sunrise.', time)
+        self.assertFalse({'Sunrise.', 'At sunrise.', 'At dawn.'} & time)
         self.assertNotIn('At midnight.', time)
         meal, = written_answers('g_capybara_lunch', '05-scene')
         self.assertTrue({'A salad without onions, please.', 'Salad, no onions.'} <= meal)
@@ -954,11 +963,12 @@ class StoryBatches(unittest.TestCase):
                         self.assertEqual(cond['operator'], '==')
                         lines.append(item['name'])
             self.assertEqual(len(lines), 5)
-            self.assertEqual(lines[0], 'Maya, does your shot count?')
+            self.assertEqual(lines[0], 'Maya, remind me. What did we agree about the line?')
             self.assertIn('big feet', lines[1])
-            self.assertIn('line was ' + value, lines[2])
+            self.assertIn('your shot counts' if value == 'in' else "your shot doesn't count", lines[2])
             self.assertEqual(lines[-1], winner)
-        teams, = written_answers(key, '04-scene')
+        proposal, = (r for r in chapters['04-scene']['items'] if r['dialogType'] == 'Talk')
+        teams = {a['name'] for a in proposal['actions'] if a['isCorrect']}
         self.assertIn('How about three on three?', teams)
         self.assertNotIn("Let's play two on two.", teams)
 

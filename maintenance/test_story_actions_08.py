@@ -12,7 +12,7 @@ from test_story_genres import after_reply, answer_key
 class LondonConcert(unittest.TestCase):
     def test_find_the_instrument_before_zoe_names_the_trunk(self):
         key = "g_the_great_british_mix_up"
-        self.assertEqual(list(sequence(key)), ["search", "choice", "words", "write"])
+        self.assertEqual(list(sequence(key)), ["search", "choice", "words", "groups", "write"])
         self.assertIn("boot", lines("s33", 1)[-1]["name"])
         scene2 = scene("s33", 2)
         rows = scene2["items"]
