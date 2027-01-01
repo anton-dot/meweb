@@ -73,13 +73,17 @@
 
 ## Иллюстрации историй
 
-В отдельной ветке заменены 198 изображений в 15 черновиках. Сценарии, разметка заданий и доступность не изменились.
+В первых трёх пятёрках заменены 198 изображений в 15 черновиках. Сценарии, разметка заданий и доступность не изменились.
 
 Пятёрка 1 · [№109 Ботинок мяукает](story-reviews/illustrations-01.md#g_meowing_shoe) · [№113 Спасите! Люди!](story-reviews/illustrations-01.md#g_scared_of_people) · [№124 Меловые линии](story-reviews/illustrations-01.md#g_chalk_lines) · [№127 Пена в прихожей](story-reviews/illustrations-01.md#g_bubbles_in_the_hall) · [№89 Полоска цвета индиго](story-reviews/illustrations-01.md#g_a_strip_of_indigo)
 
 Пятёрка 2 · [№102 Привет, яйцо!](story-reviews/illustrations-02.md#g_hello_egg) · [№117 Тучка на верёвочке](story-reviews/illustrations-02.md#g_cloud_on_a_string) · [№130 Говорящая сумка](story-reviews/illustrations-02.md#g_talking_bag) · [№87 Самая медленная лодка](story-reviews/illustrations-02.md#g_slowest_boat) · [№90 Колокольчик для одного](story-reviews/illustrations-02.md#g_a_bell_for_one)
 
 Пятёрка 3 · [№107 Два носа!](story-reviews/illustrations-03.md#g_two_noses) · [№110 Две двери, один номер](story-reviews/illustrations-03.md#g_two_sevens) · [№126 Уже переезжаем?](story-reviews/illustrations-03.md#g_moving_day) · [№129 Ответить всем](story-reviews/illustrations-03.md#g_reply_all) · [№91 Место для одного имени](story-reviews/illustrations-03.md#g_room_for_one_name)
+
+Пятёрка 4 · [№108 Обед для дракончика](story-reviews/illustrations-04.md#g_dragon_lunch) · [№111 Майло и красный носок](story-reviews/illustrations-04.md#g_milos_sock) · [№112 Дедушкин пляж](story-reviews/illustrations-04.md#g_grandpas_beach) · [№121 Обед с капибарой](story-reviews/illustrations-04.md#g_capybara_lunch) · [№128 Стрижка для Перца](story-reviews/illustrations-04.md#g_pepper_haircut)
+
+В пятёрке 4 заменены 94 изображения. Доступность всех пяти историй сохранена.
 
 ## Индивидуальность историй
 
