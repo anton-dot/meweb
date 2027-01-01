@@ -61,7 +61,10 @@ class StoryMapVisuals(unittest.TestCase):
         self.assertEqual([p["through"] for p in covers if p["image"].endswith("/cover.webp")],
                          list(range(5)))
         route = visuals("g_one_stop_for_a_fare")["layers"]
-        self.assertEqual([p["from"] for p in route if p["motion"] == "still"], list(range(1, 6)))
+        self.assertEqual([p["from"] for p in route
+                          if "/line" in p["image"] and p["motion"] == "still"], list(range(1, 6)))
+        envelope, = [p for p in route if p["image"].endswith("/fold.webp")]
+        self.assertEqual((envelope["from"], envelope["through"]), (3, 5))
         diary = visuals("g_tour_by_ferry")["layers"]
         self.assertEqual([p["from"] for p in diary if p["image"].endswith("/stamp.webp")],
                          list(range(1, 7)))
