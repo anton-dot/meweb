@@ -30,7 +30,7 @@ class WhyArtistsPaint(unittest.TestCase):
         cls.board = script(cls.rows[5][1])["puzzle"]
 
     def test_the_guard_watches_the_tracks_and_lowers_the_net(self):
-        self.assertEqual(list(sequence(KEY)), "choice words write differences write".split())
+        self.assertEqual(list(sequence(KEY)), "choice words talk differences write".split())
         opening, tracks, circles = self.rows[:3]
         self.assertEqual(script(opening[2])["audio"]["effect"], "drops.mp3")
         self.assertEqual(opening[-1]["image"], bg("clock"))
@@ -60,12 +60,20 @@ class WhyArtistsPaint(unittest.TestCase):
         for s in ["I think it went through the door.", "It went back toward the sea.",
                   "It came out of the portrait gallery.", "It ran toward the bench."]:
             self.assertNotIn(answer_key(s), answers)
-        self.assertEqual(after_reply(hall, prompt)["image"], bg("04"))
-        self.assertNotIn(bg("hug"), json.dumps([self.scenes[:3], hall[:6]]))
-        self.assertIn("clock", hall[5]["name"])
-        self.assertEqual(hall[6]["image"], bg("hug"))
-        self.assertIn("touch noses", hall[6]["name"])
-        self.assertIn("mother", hall[7]["name"])
+        self.assertEqual(prompt["dialogType"], "Talk")
+        self.assertNotIn("next", script(prompt))
+        self.assertEqual(script(prompt)["onMiss"], script(hall[3])["id"])
+        model, reveal, guard, hug, mother = hall[4:]
+        self.assertEqual(model["image"], prompt["image"])
+        self.assertEqual(model["actor"], "Lina")
+        self.assertIn(answer_key(model["name"]), answers)
+        self.assertEqual({script(a)["next"] for a in prompt["actions"]}, {script(reveal)["id"]})
+        self.assertEqual(reveal["image"], bg("04"))
+        self.assertNotIn(bg("hug"), json.dumps([self.scenes[:3], hall[:7]]))
+        self.assertIn("clock", guard["name"])
+        self.assertEqual(hug["image"], bg("hug"))
+        self.assertIn("touch noses", hug["name"])
+        self.assertIn("mother", mother["name"])
 
     def test_tap_both_lamps_then_use_the_reflection_as_evidence(self):
         sketch, photo = self.rows[4:6]
@@ -93,6 +101,7 @@ class WhyArtistsPaint(unittest.TestCase):
         self.assertEqual(photo[6]["image"], request["image"])
         self.assertEqual(after_reply(photo, request)["image"], bg("dip"))
         answers = accepted(request)
+        self.assertIn(answer_key("The left one. It lit up the water."), answers)
         self.assertEqual(len(answers), len(request["actions"]))
         for s in ("The left one. It casts a white line on the waves.",
                   "The one on the left. I can see its reflection in the sea.",
