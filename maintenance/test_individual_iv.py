@@ -22,7 +22,7 @@ class Interview(unittest.TestCase):
 
     def test_guest_chair_and_boss_chair_trade_places(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice decision words write".split())
+        self.assertEqual(list(sequence(KEY)), "choice talk decision words write".split())
         self.assertEqual([i for i, d in enumerate(self.chapters, 1)
                           if "stage" in d["requiredStoryFeatures"]], [3])
         self.assertIn("stage", self.game["requiredStoryFeatures"])

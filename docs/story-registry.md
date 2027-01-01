@@ -10,7 +10,7 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **35 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **40 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -25,6 +25,8 @@
 Пятёрка 6 · [Первичный аудит](story-reviews/transfer-06-initial.md) · [№13 Phrasal City](story-reviews/transfer-06.md#g_phrasal_city) · [№15 Lost in America](story-reviews/transfer-06.md#g_lost_in_america) · [№16 Hotel 13](story-reviews/transfer-06.md#g_hotel_13) · [№17 The Great Escape](story-reviews/transfer-06.md#g_great_escape) · [№18 The Thirteenth Island](story-reviews/transfer-06.md#g_thirteenth_island)
 
 Пятёрка 7 · [Первичный аудит](story-reviews/transfer-07-initial.md) · [№19 The Impossible Journey](story-reviews/transfer-07.md#g_impossible_journey) · [№20 The Last Passenger](story-reviews/transfer-07.md#g_last_passenger) · [№21 The Department of Lost Things](story-reviews/transfer-07.md#g_department_of_lost_things) · [№22 The Memory Thief](story-reviews/transfer-07.md#g_memory_thief) · [№23 Mission Mars](story-reviews/transfer-07.md#g_mission_mars)
+
+Пятёрка 8 · [Первичный аудит](story-reviews/transfer-08-initial.md) · [№24 The Last Juror](story-reviews/transfer-08.md#g_last_juror) · [№25 The City of Lies](story-reviews/transfer-08.md#g_city_of_lies) · [№26 The Interview](story-reviews/transfer-08.md#g_interview) · [№27 Parallel Worlds](story-reviews/transfer-08.md#g_parallel_worlds) · [№28 The Silent Planet](story-reviews/transfer-08.md#g_silent_planet)
 
 В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 
