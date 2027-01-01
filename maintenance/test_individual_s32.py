@@ -42,7 +42,17 @@ class Upstairs(unittest.TestCase):
         for x in cellar[:cellar.index(task)+2]:
             self.assertNotIn("/05.webp", json.dumps(x))
             self.assertNotIn("sneaker", x["name"])
-        self.assertTrue(cellar[5]["image"].endswith("/shoe.webp"))
+        self.assertEqual(task["dialogType"], "Talk")
+        retry, model, reveal = cellar[3:6]
+        self.assertEqual(script(retry)["id"], script(task)["onMiss"])
+        self.assertNotIn("next", script(task))
+        self.assertEqual(model["actor"], "Otis")
+        self.assertIn(answer_key(model["name"]), accepted(task))
+        self.assertEqual(model["translates"], script(task)["results"]["words"][0]["translates"])
+        self.assertEqual({script(a)["next"] for a in task["actions"]}, {script(reveal)["id"]})
+        self.assertIn("drum stops", reveal["name"])
+        self.assertTrue(model["image"].endswith("/key.webp"))
+        self.assertTrue(cellar[6]["image"].endswith("/shoe.webp"))
 
     def test_both_saved_promises_and_the_missing_value(self):
         fork, = (r for r in lines("s32", 3) if r["actions"])
@@ -67,6 +77,9 @@ class Upstairs(unittest.TestCase):
                 continue
             task, = writes
             other, resolved = ("ceiling", "midnight") if promise == "calls" else ("midnight", "ceiling")
+            apology = ("Hazel, I'm sorry I kept banging on the ceiling." if promise == "calls"
+                       else "Hazel, I'm sorry I kept calling you at midnight.")
+            self.assertIn(answer_key(apology), accepted(task))
             for a in accepted(task):
                 self.assertIn(other, a)
                 self.assertNotIn(resolved, a)

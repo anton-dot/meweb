@@ -127,7 +127,7 @@ class StoryBatches(unittest.TestCase):
                        "g_interview", "g_wordsmith", "g_my_first_apartment",
                        "g_radio_midnight", "g_table_for_six", "g_high_noon_in_dustwood",
                        "g_after_the_signal", "g_dont_answer_the_door", "g_almost_super",
-                       "g_flight_404"}:
+                       "g_flight_404", "g_the_neighbor_from_hell"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -454,7 +454,9 @@ class StoryBatches(unittest.TestCase):
             topic, ending = ("ceiling", "breakfast") if branch == "calls" else ("midnight", "broom")
             self.assertTrue(all(topic in a["name"] for a in answer["actions"]))
             self.assertIn(ending, visible[-1]["name"])
-        dryer, = written_answers("g_the_neighbor_from_hell", "05-scene")
+        request, = (r for r in story["05-scene"]["items"] if r["dialogType"] == "Talk")
+        dryer = [a["name"] for a in request["actions"]]
+        self.assertTrue(dryer)
         self.assertTrue(all(a.startswith("Could you") and "dryer" in a for a in dryer))
 
     def test_privacy_family_evidence_and_umbrella(self):

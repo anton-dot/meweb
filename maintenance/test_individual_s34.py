@@ -50,7 +50,8 @@ class TheFourthBook(unittest.TestCase):
             self.assertNotIn("I'd rather you didn't give", line["name"])
         forms = accepted(task)
         self.assertEqual(len(forms), len(task["actions"]))
-        self.assertTrue({"i'd rather you didn't give her my number",
+        self.assertTrue({"rick i'd rather you didn't give her my number",
+                         "i'd rather you didn't give her my number",
                          "i'd rather you not give anybody my phone number",
                          "i would rather you did not give out my number to anyone",
                          "i'd rather not give my phone number to the reporter",
