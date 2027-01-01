@@ -23,7 +23,7 @@ class ParkRadio(unittest.TestCase):
 
     def test_a_question_reaches_ellie_as_a_statement(self):
         opening, dan, boy = self.rows[:3]
-        self.assertEqual(list(sequence(KEY)), ["choice", "words", "write", "search"])
+        self.assertEqual(list(sequence(KEY)), ["choice", "words", "talk", "write", "search"])
         self.assertEqual(opening[0]["image"], background("practice"))
         self.assertEqual(script(opening[0])["audio"]["effect"], "mic.mp3")
         self.assertIn("recording", opening[0]["name"])
@@ -46,7 +46,7 @@ class ParkRadio(unittest.TestCase):
         self.assertEqual(interview[-1]["name"], "Please!")
         self.assertIn("whole park", radio[2]["name"])
         self.assertIn("Lily lost Bubbles", radio[3]["name"])
-        for number, index in [(2, 3), (3, 5), (4, 4)]:
+        for number, index in [(2, 3), (3, 5), (4, 4), (4, 6)]:
             rows = self.rows[number]
             task = rows[index]
             self.assertEqual(task["replyActor"], "Ellie")
@@ -61,7 +61,7 @@ class ParkRadio(unittest.TestCase):
         self.assertTrue(all(word in clue for word in ("his tail", "star", "yellow")))
         for group in [*self.rows[:4], radio[:5]]:
             self.assertFalse(any("yellow star" in row["name"].lower() for row in group))
-        task = radio[4]
+        task = radio[6]
         self.assertIn("one sentence", task["name"])
         self.assertIn("say or tell", task["name"])
         self.assertNotIn("words", script(task))
@@ -89,15 +89,15 @@ class ParkRadio(unittest.TestCase):
 
     def test_the_crowd_parts_then_we_search_then_lily_opens_her_hands(self):
         radio, end = self.rows[4:]
-        self.assertNotIn(background("passage"), json.dumps(radio[:7]))
-        self.assertEqual(radio[7]["image"], background("passage"))
-        self.assertEqual(radio[7]["bg"], radio[7]["image"])
-        self.assertEqual(radio[7]["optionalCardEffects"]["enter"]["target"], "item")
-        step = script(radio[8])
+        self.assertNotIn(background("passage"), json.dumps(radio[:9]))
+        self.assertEqual(radio[9]["image"], background("passage"))
+        self.assertEqual(radio[9]["bg"], radio[9]["image"])
+        self.assertEqual(radio[9]["optionalCardEffects"]["enter"]["target"], "item")
+        step = script(radio[10])
         board = step["search"]
         self.assertEqual(board["image"], "/story/s99/img/tail.webp")
         self.assertTrue((audit.ROOT / board["image"][1:]).is_file())
-        reactions = {script(r)["id"]: r["name"] for r in radio[9:12]}
+        reactions = {script(r)["id"]: r["name"] for r in radio[11:14]}
         for x, y, detail in [(102, 327, "blue"), (663, 295, "bag"), (320, 417, "down here"),
                              (353, 277, None), (300, 260, None), (400, 260, None)]:
             zone, = (s["id"] for s in board["spots"] if s["x"] <= x < s["x"] + s["w"]
@@ -108,7 +108,7 @@ class ParkRadio(unittest.TestCase):
                 self.assertNotIn(zone, board["targets"])
                 route = step["onMiss"].get(zone, step["onMiss"]["*"])
                 self.assertIn(detail, reactions[route])
-        self.assertIn("reach him", radio[12]["name"])
+        self.assertIn("reach him", radio[14]["name"])
         self.assertEqual(end[0]["image"], background("cupped"))
         self.assertEqual(script(end[0])["audio"]["effect"], "squeak.mp3")
         self.assertNotIn(background("06"), json.dumps([*self.chapters[:5], end[:4]]))
