@@ -46,7 +46,9 @@ class Happiness(unittest.TestCase):
             text = " ".join(r["name"] for r in rows)
             self.assertEqual("your name and the three miles" in text, saved == "walk")
             self.assertEqual("No names. No faces." in text, saved == "clock")
-            argument, offer = (r for r in rows if r["actions"])
+            argument, voice, offer = (r for r in rows if r["actions"])
+            self.assertEqual(voice["dialogType"], "Talk")
+            self.assertEqual(accepted(voice), accepted(offer))
             self.assertIn(answer_key("Fewer complaints don't necessarily mean that people are any happier."),
                           accepted(argument))
             self.assertEqual(len(accepted(argument)), len(argument["actions"]))
