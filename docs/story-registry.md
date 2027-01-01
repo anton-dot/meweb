@@ -10,7 +10,7 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. [Читательский разбор и задания для учеников](story-reviews/transfer-01.md). Точечно переработаны 15 историй. Во всех 153 есть обязательный ввод реплики, в 145 хотя бы один ответ требует двух слов или больше. Для проверки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. [Читательский разбор и задания для учеников](story-reviews/transfer-01.md). Точечно переработаны 20 историй. Во всех 153 есть обязательный ввод реплики, в 149 хотя бы один ответ требует двух слов или больше. Для проверки усвоения нужен отдельный замер с учениками.
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -18,7 +18,9 @@
 
 Пятёрка 3 · [№14 The Modal Kingdom](story-reviews/transfer-01.md#g_modal_kingdom) · [№41 Behind the Scenes](story-reviews/transfer-01.md#g_behind_the_scenes) · [№71 Startup in Trouble](story-reviews/transfer-01.md#g_startup_in_trouble) · [№122 The Recipe Hunt](story-reviews/transfer-01.md#g_recipe_hats) · [№137 The Badge Shop](story-reviews/transfer-01.md#g_magic_badges)
 
-Для следующего разбора выделены №124 и 125. В них можно закончить сцену, не объяснив правило или не сформулировав просьбу об обмене.
+Пятёрка 4 · [Первичный аудит](story-reviews/transfer-02-initial.md) · [№124 Chalk Lines](story-reviews/transfer-02.md#g_chalk_lines) · [№125 A Tent for Two](story-reviews/transfer-02.md#g_tent_for_two) · [№119 Two Red Boxes](story-reviews/transfer-02.md#g_two_red_boxes) · [№120 The Moon’s Night Off](story-reviews/transfer-02.md#g_moon_night_off) · [№73 The Great British Mix-Up](story-reviews/transfer-02.md#g_the_great_british_mix_up)
+
+В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 
 ## Легенды Ханоя
 

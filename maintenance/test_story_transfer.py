@@ -51,6 +51,10 @@ class Transfer(unittest.TestCase):
         results = catalog()
         self.assertTrue(results)
         self.assertEqual([key for key, flags in results.items() if not flags["reply"]], [])
+        for key in ("g_chalk_lines", "g_tent_for_two", "g_two_red_boxes", "g_moon_night_off",
+                    "g_the_great_british_mix_up"):
+            with self.subTest(story=key):
+                self.assertTrue(all(results[key].values()))
         for key in ("g_rb_a1", "g_turnip", "g_3pig", "g_redr", "g_sq", "g_oz_a2",
                     "g_starship_academy", "g_modal_kingdom", "g_behind_the_scenes",
                     "g_one_seat_to_earth", "g_the_final_minute", "g_seven_days_alone",

@@ -121,7 +121,7 @@ class RecipeHats(unittest.TestCase):
 
 class TravelingCat(unittest.TestCase):
     def test_the_receipt_and_the_tag_refer_to_different_tents(self):
-        self.assertEqual(list(sequence("g_tent_for_two")), ["choice", "words", "place", "write"])
+        self.assertEqual(list(sequence("g_tent_for_two")), ["talk", "choice", "words", "place", "write"])
         intro = scene("s85", 2)
         rows = intro["items"]
         self.assertNotIn("/02.webp", json.dumps([intro["bg"], intro["actors"], rows[:3]]))
