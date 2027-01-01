@@ -17,7 +17,7 @@ class GlassForest(unittest.TestCase):
 
     def test_silence_until_omar_taps(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words deduction write write".split())
+        self.assertEqual(list(sequence(KEY)), "choice odd words deduction write write".split())
         self.assertEqual(self.module["minStoryEngine"], 5)
         for n in (2, 3):
             data = scene("sp", n)

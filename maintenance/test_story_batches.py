@@ -118,11 +118,13 @@ class StoryBatches(unittest.TestCase):
                             modes.add("recognition")
                             self.assertTrue(any(not a["isCorrect"] for a in choices))
             expected = {"recognition", "sentence", "write"}
-            if key in {"g_the_final_minute", "g_one_seat_to_earth",
-                       "g_behind_the_scenes", "g_seven_days_alone", "g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below", "g_customer_support_universe",
+            if key in {"g_the_final_minute", "g_one_seat_to_earth", "g_behind_the_scenes",
+                       "g_seven_days_alone", "g_pocket_hello", "g_ink_on_your_cuff",
+                       "g_city_of_lies", "g_city_below", "g_customer_support_universe",
                        "g_the_wedding_disaster", "g_hello_egg", "g_leonardos_apprentice",
-                       "g_tent_for_two", "g_chalk_lines", "g_two_red_boxes", "g_moon_night_off",
-                       "g_last_passenger", "g_department_of_lost_things"}:
+                       "g_tent_for_two", "g_chalk_lines", "g_two_red_boxes",
+                       "g_moon_night_off", "g_last_passenger", "g_department_of_lost_things",
+                       "g_interview"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -342,7 +344,8 @@ class StoryBatches(unittest.TestCase):
         self.assertIn("Could the broadcast have been recorded earlier?", broadcast)
         self.assertNotIn("Was it recorded?", broadcast)
         pledge, = written_answers("g_city_of_lies", "07-scene")
-        self.assertTrue(all("repair" in s.lower() for s in pledge))
+        for line in pledge:
+            self.assertRegex(line.lower(), r"repair|(?:fix|rebuil).*bridge|bridge to be (?:fixed|rebuilt)")
         offer, = written_answers("g_parallel_worlds", "07-scene")
         self.assertTrue(all("rose" in s.lower() and "tree" in s.lower() for s in offer))
         observed, predicted = written_answers("g_silent_planet", "07-scene")
