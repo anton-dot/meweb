@@ -10,7 +10,7 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **60 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **65 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -35,6 +35,8 @@
 Пятёрка 11 · [Первичный аудит](story-reviews/transfer-11-initial.md) · [№39 The Ambassador](story-reviews/transfer-11.md#g_ambassador) · [№40 The Last Experiment](story-reviews/transfer-11.md#g_last_experiment) · [№42 The End of Time](story-reviews/transfer-11.md#g_end_of_time) · [№43 Table for Six](story-reviews/transfer-11.md#g_table_for_six) · [№44 The Sleeper](story-reviews/transfer-11.md#g_the_sleeper)
 
 Пятёрка 12 · [Первичный аудит](story-reviews/transfer-12-initial.md) · [№45 We Come in Peace](story-reviews/transfer-12.md#g_we_come_in_peace) · [№47 The Generation Ship](story-reviews/transfer-12.md#g_the_generation_ship) · [№48 The Other Earth](story-reviews/transfer-12.md#g_the_other_earth) · [№49 Customer Support: Universe](story-reviews/transfer-12.md#g_customer_support_universe) · [№50 High Noon in Dustwood](story-reviews/transfer-12.md#g_high_noon_in_dustwood)
+
+Пятёрка 13 · [Первичный аудит](story-reviews/transfer-13-initial.md) · [№51 The Pirate's Contract](story-reviews/transfer-13.md#g_the_pirates_contract) · [№52 After the Signal](story-reviews/transfer-13.md#g_after_the_signal) · [№53 Identity for Sale](story-reviews/transfer-13.md#g_identity_for_sale) · [№54 One Day in Pompeii](story-reviews/transfer-13.md#g_one_day_in_pompeii) · [№55 The Empty Tomb](story-reviews/transfer-13.md#g_the_empty_tomb)
 
 В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 

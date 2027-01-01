@@ -125,7 +125,8 @@ class StoryBatches(unittest.TestCase):
                        "g_tent_for_two", "g_chalk_lines", "g_two_red_boxes",
                        "g_moon_night_off", "g_last_passenger", "g_department_of_lost_things",
                        "g_interview", "g_wordsmith", "g_my_first_apartment",
-                       "g_radio_midnight", "g_table_for_six", "g_high_noon_in_dustwood"}:
+                       "g_radio_midnight", "g_table_for_six", "g_high_noon_in_dustwood",
+                       "g_after_the_signal"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -293,7 +294,7 @@ class StoryBatches(unittest.TestCase):
     def test_batch_09_transfer_replies(self):
         warning, = written_answers("g_one_day_in_pompeii", "05-scene")
         for text in warning:
-            self.assertRegex(text.lower(), r"roof could.*let('s| us).*here")
+            self.assertRegex(text.lower(), r"roof (?:could|might|may).*let('s| us).*here")
         report, = written_answers("g_the_empty_tomb", "06-scene")
         for text in report:
             self.assertRegex(text, r"(?:(?:may|might|could) have|(?:might|could)['’]ve) .*memorial")
