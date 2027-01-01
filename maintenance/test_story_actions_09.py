@@ -155,7 +155,7 @@ class TheLastBus(unittest.TestCase):
     def test_the_first_stop_rebuilds_the_map(self):
         key = "g_one_stop_for_a_fare"
         audit.check_story(key)
-        self.assertEqual(list(sequence(key)), ["choice", "place", "words", "write"])
+        self.assertEqual(list(sequence(key)), ["choice", "place", "words", "talk", "write"])
         opening = scene("s41", 1)
         self.assertIn("just past the school, before the park", opening["items"][3]["name"])
         self.assertEqual(script(opening["items"][-1])["audio"]["effect"], "knock.mp3")
@@ -219,7 +219,7 @@ class TheLastBus(unittest.TestCase):
         stop = scene("s41", 5)
         rows = stop["items"]
         self.assertIn("blue dot", rows[0]["name"])
-        task, = (r for r in rows if r["actions"])
+        task, written = (r for r in rows if r["actions"])
         self.assertEqual(task["replyActor"], "Jisu")
         self.assertNotIn("past the bakery", json.dumps(rows[:rows.index(task)]).lower())
         options = writing("s41", 5)
@@ -231,7 +231,7 @@ class TheLastBus(unittest.TestCase):
             self.assertIn(answer_key(reply), options)
         for reply in ["Past the bridge, before the bakery.", "Past the bakery.", "Before the bridge."]:
             self.assertNotIn(answer_key(reply), options)
-        self.assertIn("brakes", after_reply(rows, task)["name"])
+        self.assertIn("brakes", after_reply(rows, written)["name"])
         self.assertFalse(rows[-2]["actor"])
         self.assertIn("inside the paper", rows[-2]["name"])
         self.assertNotIn("Dad", {a["id"] for a in stop["actors"]})
@@ -317,10 +317,10 @@ class TheEighthRib(unittest.TestCase):
 class AMapForBlot(unittest.TestCase):
     def test_use_both_clues_then_give_the_dragon_directions(self):
         key = "g_dragon_in_the_margins"
-        self.assertEqual(list(sequence(key)), ["choice", "identify", "words", "write"])
+        self.assertEqual(list(sequence(key)), ["bridges", "choice", "identify", "words", "write"])
         opening = scene("s42", 1)
-        self.assertEqual(opening["items"][5]["actor"], "")
-        self.assertTrue(opening["items"][7]["bg"].endswith("/02.webp"))
+        self.assertEqual(opening["items"][6]["actor"], "")
+        self.assertTrue(opening["items"][8]["bg"].endswith("/02.webp"))
         ferry = scene("s42", 3)
         self.assertNotIn("/03.webp", json.dumps([ferry["actors"], ferry["items"][:6]]))
         self.assertEqual(script(ferry["items"][6])["audio"]["effect"], "dry.mp3")

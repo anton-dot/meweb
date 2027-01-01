@@ -17,7 +17,7 @@ KEY = "g_foal_of_the_north_wind"
 class TheWindTurns(unittest.TestCase):
     def test_two_wrong_names_and_two_distinct_landmarks(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words write report".split())
+        self.assertEqual(list(sequence(KEY)), "choice words talk write report".split())
         dawn = lines("s44", 1)
         self.assertIn("If it rains, we'll have to", dawn[2]["name"])
         self.assertNotIn("/lift.webp", json.dumps(scene("s44", 1)))
@@ -45,11 +45,11 @@ class TheWindTurns(unittest.TestCase):
 
     def test_warn_batu_before_his_second_guess(self):
         rows = lines("s44", 4)
-        model, warning = (r for r in rows if r["actions"])
+        model, voice, warning = (r for r in rows if r["actions"])
         self.assertEqual(" ".join(script(model)["words"]), "If we run to the well, we'll be halfway home.")
         self.assertEqual(model["image"], scene("s44", 4)["bg"])
         self.assertIn("race toward the well", after_reply(rows, model)["name"])
-        self.assertIn("Your name is...", rows[rows.index(warning)-1]["name"])
+        self.assertIn("Your name is...", rows[rows.index(voice)-1]["name"])
         self.assertEqual((warning["dialogType"], warning["meta"]), ("Write", "sentenceCheck"))
         self.assertNotIn("words", script(warning))
         for label in [warning, *warning["translates"]]:
