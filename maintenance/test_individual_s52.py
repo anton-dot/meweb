@@ -60,7 +60,7 @@ class Lanterns(unittest.TestCase):
 
     def test_glue_before_repair_and_the_view_from_the_moon(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "lighting choice words write search".split())
+        self.assertEqual(list(sequence(KEY)), "lighting choice words talk write search".split())
         game = audit.read(f"module/{KEY}.json")
         first = scene("s52", 1)
         for source in (first, game):
@@ -117,7 +117,15 @@ class Lanterns(unittest.TestCase):
         self.assertIn("door", task["name"])
         self.assertNotIn("yellow", task["name"])
         self.assertNotIn("above", task["name"])
-        self.assertEqual(task["image"], script(landing[7])["search"]["image"])
+        voice, = (r for r in landing if r["dialogType"] == "Talk")
+        self.assertIs(after_reply(landing, voice), task)
+        self.assertEqual(accepted(voice), accepted(task))
+        self.assertEqual(script(voice)["onMiss"], script(landing[landing.index(voice)+1])["id"])
+        self.assertEqual({script(a)["next"] for a in voice["actions"]},
+                         {script(after_reply(landing, task))["id"]})
+        self.assertIn("pull the yellow one that's above the door", accepted(task))
+        search, = (r for r in landing if "search" in script(r))
+        self.assertEqual(task["image"], script(search)["search"]["image"])
         variants = accepted(task)
         self.assertEqual(len(variants), len(task["actions"]))
         for text in ["The yellow one, just above the door!", "Pull the yellow cord over the door.",

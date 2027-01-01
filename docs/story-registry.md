@@ -10,7 +10,7 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **95 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **100 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -49,6 +49,8 @@
 Пятёрка 18 · [Первичный аудит](story-reviews/transfer-18-initial.md) · [№80 The Umbrella Under the Bed](story-reviews/transfer-18.md#g_umbrella_under_the_bed) · [№81 One Stop for a Fare](story-reviews/transfer-18.md#g_one_stop_for_a_fare) · [№82 The Dragon in the Margins](story-reviews/transfer-18.md#g_dragon_in_the_margins) · [№83 The Key in the Wooden Fish](story-reviews/transfer-18.md#g_key_in_the_wooden_fish) · [№84 The Foal of the North Wind](story-reviews/transfer-18.md#g_foal_of_the_north_wind)
 
 Пятёрка 19 · [Первичный аудит](story-reviews/transfer-19-initial.md) · [№85 A Shadow with a Day Job](story-reviews/transfer-19.md#g_shadow_with_a_day_job) · [№86 The Smallest Loaf](story-reviews/transfer-19.md#g_smallest_loaf) · [№87 The Slowest Boat](story-reviews/transfer-19.md#g_slowest_boat) · [№88 The Wandering Bench](story-reviews/transfer-19.md#g_bench_in_yazd) · [№89 A Strip of Indigo](story-reviews/transfer-19.md#g_a_strip_of_indigo)
+
+Пятёрка 20 · [Первичный аудит](story-reviews/transfer-20-initial.md) · [№90 A Bell for One](story-reviews/transfer-20.md#g_a_bell_for_one) · [№91 Room for One Name](story-reviews/transfer-20.md#g_room_for_one_name) · [№92 Lanterns for the Moon](story-reviews/transfer-20.md#g_lanterns_for_the_moon) · [№93 The Carp That Turned Back](story-reviews/transfer-20.md#g_carp_that_turned_back) · [№94 The Bird That Paid Too Much](story-reviews/transfer-20.md#g_bird_that_paid_too_much)
 
 В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 
