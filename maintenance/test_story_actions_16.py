@@ -190,7 +190,7 @@ class TravelingCat(unittest.TestCase):
 
 class TheMovingDate(unittest.TestCase):
     def test_hear_the_booking_and_ask_for_the_complete_date(self):
-        self.assertEqual(list(sequence("g_moving_day")), ["choice", "words", "write", "identify"])
+        self.assertEqual(list(sequence("g_moving_day")), ["choice", "words", "talk", "write", "identify"])
         for n in range(1, 7):
             for actor in scene("s86", n)["actors"]:
                 self.assertEqual(actor["image"], f"/story/s86/img/{actor['id'].lower()}.webp")
@@ -205,7 +205,7 @@ class TheMovingDate(unittest.TestCase):
         rows = lines("s86", 5)
         self.assertIn("the fifth", rows[0]["name"])
         self.assertNotIn("June", rows[0]["name"])
-        ask = rows[2]
+        ask = rows[4]
         self.assertEqual((ask["replyActor"], ask["meta"], ask["dialogType"]), ("Max", "sentenceCheck", "Write"))
         self.assertNotIn("words", script(ask))
         answers = accepted(ask)
@@ -218,7 +218,7 @@ class TheMovingDate(unittest.TestCase):
         for no in ("June fifth.", "May sixth.", "The fifth?", "What month?", "What day?",
                    "I need the truck on June fifth.", "Did you say June fifth?"):
             self.assertNotIn(answer_key(no), answers)
-        self.assertEqual(script(ask)["onMiss"], script(rows[3])["id"])
+        self.assertEqual(script(ask)["onMiss"], script(rows[5])["id"])
         confirmation = after_reply(rows, ask)
         self.assertEqual((confirmation["actor"], confirmation["name"]),
                          ("Dispatcher", "June fifth. I'll write out the month this time."))
@@ -229,17 +229,17 @@ class TheMovingDate(unittest.TestCase):
         for n in (4, 5):
             self.assertNotIn("/05.webp", json.dumps(scene("s86", n)))
             self.assertNotIn("table.webp", json.dumps(scene("s86", n)))
-        self.assertNotIn("replyActor", rows[5])
-        step = script(rows[5])
+        self.assertNotIn("replyActor", rows[7])
+        step = script(rows[7])
         board = step["puzzle"]
         self.assertEqual((board["kind"], board["answer"]), ("identify", "June 5"))
         self.assertEqual({e["name"]: e["image"].split("/")[-1] for e in board["entries"]},
                          {"May 6": "may6.webp", "June 5": "june5.webp", "June 6": "june6.webp"})
-        self.assertEqual(step["onMiss"], {"May 6": script(rows[6])["id"], "June 6": script(rows[7])["id"]})
-        self.assertIn("day first", rows[6]["name"])
-        self.assertIn("a day earlier", rows[7]["name"])
+        self.assertEqual(step["onMiss"], {"May 6": script(rows[8])["id"], "June 6": script(rows[9])["id"]})
+        self.assertIn("day first", rows[8]["name"])
+        self.assertIn("a day earlier", rows[9]["name"])
         self.assertEqual(step["mistakes"]["hintAfter"], 2)
-        self.assertIn("I'll be ready", rows[6 + len(step["onMiss"])]["name"])
+        self.assertIn("I'll be ready", rows[8 + len(step["onMiss"])]["name"])
         end = lines("s86", 6)
         self.assertEqual([row["bg"].split("/")[-1] for row in end if row.get("bg")],
                          ["table.webp", "06.webp", "cup.webp"])

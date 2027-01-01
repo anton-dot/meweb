@@ -51,11 +51,11 @@ class MovingDay(unittest.TestCase):
         self.assertEqual(phone[1]["actor"], "MoverSerious")
         self.assertEqual(phone[3]["actor"], phone[1]["actor"])
         self.assertIn("read them back", phone[3]["name"])
-        self.assertIn("June fifth.", after_reply(phone, phone[2])["name"])
-        puzzle = script(phone[5])
+        self.assertIn("June fifth.", after_reply(phone, phone[4])["name"])
+        puzzle = script(phone[7])
         self.assertEqual(puzzle["puzzle"]["answer"], "June 5")
-        self.assertEqual(puzzle["onMiss"], {"May 6": script(phone[6])["id"], "June 6": script(phone[7])["id"]})
-        self.assertEqual({r["actor"] for r in phone[6:8]}, {"MaxCheck"})
+        self.assertEqual(puzzle["onMiss"], {"May 6": script(phone[8])["id"], "June 6": script(phone[9])["id"]})
+        self.assertEqual({r["actor"] for r in phone[8:10]}, {"MaxCheck"})
         self.assertNotIn("table.webp", json.dumps(self.rows[:5]))
         self.assertIn("from May to June", finale[0]["name"])
         self.assertTrue(finale[0]["bg"].endswith("/table.webp"))
@@ -66,10 +66,11 @@ class MovingDay(unittest.TestCase):
         self.assertIn("kitchen", finale[4]["name"])
 
     def test_the_request_must_identify_both_parts_before_a_hint(self):
-        ask = self.rows[4][2]
+        ask = self.rows[4][4]
         self.assertEqual((ask["dialogType"], ask["meta"], ask["replyActor"]), ("Write", "sentenceCheck", "Max"))
         self.assertNotIn("words", script(ask))
-        self.assertIn("both the day and the month", ask["name"])
+        self.assertIn("both parts", ask["name"])
+        self.assertNotIn("day and", ask["name"])
         answers = accepted(ask)
         self.assertEqual(len(answers), len(ask["actions"]))
         for text in ("Could you tell me the full date?", "Could you read the full date back to me?",
@@ -85,7 +86,7 @@ class MovingDay(unittest.TestCase):
 
     def test_translated_replies_and_cast_keep_the_same_voices(self):
         audit.check_story("g_moving_day")
-        self.assertEqual(list(sequence("g_moving_day")), ["choice", "words", "write", "identify"])
+        self.assertEqual(list(sequence("g_moving_day")), ["choice", "words", "talk", "write", "identify"])
         labels = self.game["storyTranslations"]
         voices = {}
         for d, info in zip(self.scenes, self.game["storyChapters"]):
