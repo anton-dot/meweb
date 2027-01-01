@@ -21,7 +21,7 @@ class Dustwood(unittest.TestCase):
 
     def test_warning_trail_and_handoff(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice elimination words search write".split())
+        self.assertEqual(list(sequence(KEY)), "choice talk elimination words search write".split())
         saloon, fence, trail, map_, gate, noon = self.chapters
         self.assertIn("Watch out", saloon[0]["name"])
         self.assertIn("Take turns", fence[0]["name"])
@@ -29,7 +29,17 @@ class Dustwood(unittest.TestCase):
         self.assertEqual(fence[4]["replyActor"], "Ned")
         self.assertIn("threat", fence[5]["name"])
         self.assertIn("eleven minutes", fence[-1]["name"])
-        self.assertIn("Away from both ranches", trail[2]["name"])
+        hint, task, retry, model, action = trail[1:]
+        self.assertIn("sand", hint["name"])
+        self.assertEqual((task["actor"], task["replyActor"], task["dialogType"]), ("Ned", "Rosa", "Talk"))
+        self.assertEqual(script(task)["onMiss"], script(retry)["id"])
+        self.assertIn("Away from both ranches", model["name"])
+        self.assertEqual(model["name"], script(task)["results"]["words"][0]["name"])
+        self.assertIs(after_reply(trail, task), model)
+        self.assertEqual({script(a)["next"] for a in task["actions"]}, {script(action)["id"]})
+        self.assertIn("upstream", action["name"])
+        self.assertIn("into the desert", accepted(task))
+        self.assertNotIn("toward the ranches", accepted(task))
         self.assertEqual(script(map_[3])["puzzle"]["kind"], "elimination")
         self.assertEqual(" ".join(script(gate[0])["words"]), "Let's take turns. I'll go first.")
         self.assertEqual(gate[0]["replyActor"], "Ned")
