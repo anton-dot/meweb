@@ -47,8 +47,9 @@ class StoryMapVisuals(unittest.TestCase):
         market = visuals("g_five_minute_market")
         self.assertEqual(len(set(market["images"])), 6)
         machine = visuals("g_keep_pedaling")["layers"]
-        pedals = [p for p in machine if p["motion"] == "orbit"]
+        pedals = [p for p in machine if p["image"].endswith("/pedal.webp")]
         self.assertEqual(len(pedals), 2)
+        self.assertTrue(all(p["motion"] == "orbit" for p in pedals))
         self.assertEqual(abs(pedals[0]["degrees"] - pedals[1]["degrees"]), 180)
         gear, = [p for p in machine if p["image"].endswith("/drive.webp")]
         for p in pedals:

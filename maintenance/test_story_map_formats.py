@@ -58,10 +58,15 @@ class StoryMapFormats(unittest.TestCase):
                             self.assertTrue(0 <= x <= panel["imageW"])
                             self.assertTrue(0 <= y <= panel["imageH"])
 
-    def test_static_boards_work_without_optional_maps(self):
+    def test_illustrated_boards_have_independent_fallbacks(self):
         for key in ("g_magic_badges", "g_ink_on_your_cuff"):
             game = audit.read(f"module/{key}.json")
-            self.assertNotIn("optionalMapVisuals", game)
+            if key == "g_ink_on_your_cuff":
+                self.assertNotIn("optionalMapVisuals", game)
+            else:
+                self.assertEqual(game["optionalMapVisuals"]["images"], [game["startMap"]["image"]])
+                self.assertEqual([p["cycles"] if "cycles" in p else 1
+                                  for p in game["optionalMapVisuals"]["layers"]], [1, -2])
             panel = game["startMap"]
             self.assertTrue((audit.ROOT / panel["image"][1:]).is_file())
             self.assertTrue((audit.ROOT / "story" / game["dpath"] / "map.webp").is_file())
@@ -166,13 +171,84 @@ class StoryMapFormats(unittest.TestCase):
         self.assertIn("motor-pipe", images("keep_pedaling", 4))
         self.assertNotIn("motor-pipe", images("keep_pedaling", 3))
 
-    def test_progress_only_maps_have_distinct_stages_and_no_animation(self):
+    def test_collection_states_survive_ambient_motion(self):
         for key in ("time", "the_pirates_contract", "rocs_first_landing", "two_red_boxes",
                     "capybara_lunch", "pepper_haircut", "frog_crown", "magpie_alibi",
                     "tour_by_ferry", "waiting_for_ice"):
             with self.subTest(key=key):
                 layers = visuals(key)["layers"]
-                self.assertTrue(all(l["motion"] == "still" for l in layers))
+                if key == "magpie_alibi":
+                    self.assertTrue(all(l["motion"] == "still" for l in layers))
+                else:
+                    self.assertTrue(any(l["motion"] != "still" for l in layers))
                 count = len(audit.read(f"module/g_{key}.json")["startMap"]["points"])
                 states = {tuple(images(key, done)) for done in range(count + 1)}
                 self.assertGreaterEqual(len(states), 3)
+
+    def test_clock_keeps_both_hands_from_first_chapter_to_last(self):
+        v = visuals("time")
+        self.assertEqual(v["images"][0], "/story/bt/map.webp")
+        self.assertEqual(len(set(v["images"][1:])), 1)
+        self.assertNotEqual(v["images"][0], v["images"][1])
+        for done in (*range(15), 10, 0):
+            hands = [l for l in visible_layers("time", done)
+                     if l["image"].endswith("/hand.webp")]
+            self.assertEqual({l["cycles"] if "cycles" in l else 1 for l in hands}, {1, 6})
+            self.assertEqual(len(hands), 2)
+            self.assertEqual(len({(l["x"], l["y"]) for l in hands}), 1)
+            self.assertTrue(all(l["motion"] == "spin" and l.get("stopAt", 14) == 14
+                                for l in hands))
+            self.assertIn("escapement", images("time", done))
+
+    def test_motion_respects_chapter_boundaries_and_replay(self):
+        for key, asset, stages in (
+            ("mission_mars", "thaw", {6, 7, 8}),
+            ("left_shoes", "brass-10", {0, 1, 2, 3, 5}),
+            ("frog_crown", "clapper", {4}),
+            ("five_minute_market", "sweep", {3, 4, 5}),
+            ("bubbles_in_the_hall", "air", {1, 2, 3, 4, 5, 6}),
+            ("off_the_record", "meter", {1, 2, 3, 4, 5, 6}),
+        ):
+            with self.subTest(story=key):
+                count = len(audit.read(f"module/g_{key}.json")["startMap"]["points"])
+                for done in (*range(count + 1), count - 1, 0):
+                    self.assertEqual(asset in images(key, done), done in stages)
+        alarm = [l for l in visuals("five_minute_market")["layers"]
+                 if l["image"].endswith("/sweep.webp")]
+        self.assertEqual(len(alarm), 2)
+        self.assertGreater(alarm[0]["y"], alarm[1]["y"])
+
+    def test_dry_river_has_no_current(self):
+        for done in (0, 1, 2, 3, 4, 5, 6, 4, 2):
+            names = images("dragon_in_the_margins", done)
+            self.assertEqual(sum(n.startswith("tide-") for n in names),
+                             0 if done in (3, 4) else 2)
+            self.assertIn("sky-fog", names)
+
+    def test_sails_have_a_clear_plate_and_a_static_original(self):
+        m = audit.read("module/g_giant_pancake.json")
+        v = m["optionalMapVisuals"]
+        self.assertEqual(m["startMap"]["image"], "/story/s95/map.webp")
+        self.assertEqual(v["images"], ["/story/s95/map/v1/mill-tower.webp"])
+        rotor, = [l for l in v["layers"] if l["motion"] == "spin"]
+        self.assertEqual(Path(rotor["image"]).stem, "sails")
+        self.assertEqual((rotor["x"], rotor["y"]), (558, 158))
+
+    def test_all_optional_layer_values_fit_engine_limits(self):
+        for group in audit.read("module/stories.json")["cats"]:
+            for card in group["activities"]:
+                key = card["rUrl"]
+                m = audit.read(f"module/{key}.json")
+                panel = m["startMap"]
+                for layer in m.get("optionalMapVisuals", {}).get("layers", []):
+                    with self.subTest(story=key, image=layer["image"]):
+                        self.assertRegex(layer["image"], r"^/story/[a-zA-Z0-9_-]+/(?:[a-zA-Z0-9_-]+/)*[a-zA-Z0-9_-]+\.(?:webp|png)$")
+                        for field, low, high in (("width", 1, panel["imageW"]),
+                                                 ("height", 1, panel["imageH"]),
+                                                 ("dx", -panel["imageW"], panel["imageW"]),
+                                                 ("dy", -panel["imageH"], panel["imageH"]),
+                                                 ("degrees", -360, 360), ("cycles", -24, 24)):
+                            value = layer.get(field, 0)
+                            self.assertIs(type(value), int)
+                            self.assertTrue(low <= value <= high)
+                        self.assertNotEqual(layer.get("cycles"), 0)
