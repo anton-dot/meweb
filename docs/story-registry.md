@@ -14,6 +14,10 @@
 
 [Кадр после реплики](story-reviews/cutaways.md) · [№97](story-reviews/cutaways.md#g_pearl_for_baba_darya) · [№114](story-reviews/cutaways.md#g_candle_mixup) · [№118](story-reviews/cutaways.md#g_stove_on_skates) · [№138](story-reviews/cutaways.md#g_when_pigs_fly) · [№140](story-reviews/cutaways.md#g_tour_by_ferry)
 
+[Галерея сюжетных кадров](story-reviews/cutaway-scenes.md) · [Отбор эпизодов](story-reviews/cutaway-scenes-initial.md)
+
+Кадры · пятёрка 1 · [№1](story-reviews/cutaway-scenes.md#g_rb_a1) · [№2](story-reviews/cutaway-scenes.md#g_turnip) · [№3](story-reviews/cutaway-scenes.md#g_3pig) · [№4](story-reviews/cutaway-scenes.md#g_redr) · [№5](story-reviews/cutaway-scenes.md#g_sq)
+
 ## Самостоятельные ответы и механики
 
 Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **153 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
