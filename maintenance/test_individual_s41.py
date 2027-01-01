@@ -36,7 +36,7 @@ class OneStopForAFare(unittest.TestCase):
 
     def test_unassisted_request_can_follow_either_landmark_order(self):
         rows = lines("s41", 5)
-        prompt, = (r for r in rows if r["dialogType"] == "Write")
+        prompt, = (r for r in rows if r["dialogType"] == "Talk")
         self.assertTrue(rows[0]["image"].endswith("/dot.webp"))
         self.assertEqual(rows[0]["image"], prompt["image"])
         self.assertNotIn("words", script(prompt))
@@ -60,7 +60,7 @@ class OneStopForAFare(unittest.TestCase):
         self.assertTrue(pocket[0]["image"].endswith("/pocket.webp"))
         self.assertIn("Empty", pocket[0]["name"])
         self.assertIn("until you pay", pocket[-1]["name"])
-        prompt, = (r for r in ride if r["actions"])
+        prompt, = (r for r in ride if r["dialogType"] == "Write")
         brakes = after_reply(ride, prompt)
         self.assertTrue(brakes["image"].endswith("/sneeze.webp"))
         coin = ride[ride.index(brakes)+1]

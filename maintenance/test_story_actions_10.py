@@ -60,7 +60,7 @@ class LinhsFirstShow(unittest.TestCase):
 
 class TheFoalsName(unittest.TestCase):
     def test_both_guesses_lift_the_yurt_but_only_the_call_reverses_the_wind(self):
-        self.assertEqual(list(sequence("g_foal_of_the_north_wind")), ["choice", "words", "write", "report"])
+        self.assertEqual(list(sequence("g_foal_of_the_north_wind")), ["choice", "words", "talk", "write", "report"])
         self.assertNotIn("/02.webp", json.dumps(scene("s44", 1)))
         for row in (lines("s44", 2)[6], lines("s44", 3)[4]):
             self.assertEqual(row["optionalEffects"][0]["type"], "shockwave")
