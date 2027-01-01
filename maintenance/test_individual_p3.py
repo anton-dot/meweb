@@ -46,6 +46,10 @@ class ThreeLittlePigs(unittest.TestCase):
                 elif r is self.rows[2][4]:
                     self.assertEqual(set(r["story"]), {"words", "mistakes"})
                     self.assertEqual(r["story"]["mistakes"]["hintAfter"], 2)
+                elif "audio" in r.get("story", {}):
+                    self.assertEqual(set(r["story"]), {"audio"})
+                    self.assertFalse(r["actions"])
+                    self.assertEqual(r["dialogType"], "Normal")
                 else:
                     self.assertNotIn("story", r)
                 self.assertIn(r["dialogType"], {"Normal", "Write", "Talk"})

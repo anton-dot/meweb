@@ -44,6 +44,9 @@ class RollingBun(unittest.TestCase):
                     self.assertEqual(row["story"]["words"], ["My", "name", "is", "Bun."])
                     self.assertEqual(row["fallback"]["actions"], row["actions"])
                     self.assertEqual(row["story"]["mistakes"]["hintAfter"], 2)
+                elif row is self.line(2, 16) or row is self.line(7, 8):
+                    self.assertEqual(set(row["story"]), {"audio"})
+                    self.assertFalse(row["actions"])
                 else:
                     self.assertFalse(set(row.get("story", {})) - {"mistakes"})
                 if row["actor"]:
