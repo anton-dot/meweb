@@ -51,7 +51,7 @@ class Rescue(unittest.TestCase):
 
 class Orders(unittest.TestCase):
     def test_fix_both_soups_before_the_salad(self):
-        self.assertEqual(list(sequence(WAITER)), ["words", "proofread", "write", "choice", "write"])
+        self.assertEqual(list(sequence(WAITER)), ["choice", "words", "proofread", "write", "choice", "write"])
         chapters = [s["items"] for _, s in scenes(WAITER)]
         soup = chapters[1]
         task, = (x for x in soup if "puzzle" in script(x))

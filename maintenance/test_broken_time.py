@@ -140,7 +140,13 @@ class BrokenTime(unittest.TestCase):
                     self.assertEqual(x["dialogType"], "Write")
                     self.assertEqual(x["replyActor"], "Rin")
                     self.assertTrue(all(a["isCorrect"] for a in x["actions"]))
-                    self.assertIn(lines[i + 1]["name"], [a["name"] for a in x["actions"]])
+                    model = i + 1
+                    if chapter == 11:
+                        self.assertEqual(x["story"]["onMiss"], lines[model]["story"]["id"])
+                        self.assertIn("lens", lines[model]["name"])
+                        self.assertEqual(x["story"]["mistakes"]["hintAfter"], 2)
+                        model += 1
+                    self.assertIn(lines[model]["name"], [a["name"] for a in x["actions"]])
                     optional.add(chapter)
                 elif x.get("meta") == "tenseCheck" and x["dialogType"] == "Write":
                     required.add(chapter)

@@ -10,7 +10,7 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. [Читательский разбор и задания для учеников](story-reviews/transfer-01.md). Точечно переработаны 20 историй. Во всех 153 есть обязательный ввод реплики, в 149 хотя бы один ответ требует двух слов или больше. Для проверки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **25 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -19,6 +19,8 @@
 Пятёрка 3 · [№14 The Modal Kingdom](story-reviews/transfer-01.md#g_modal_kingdom) · [№41 Behind the Scenes](story-reviews/transfer-01.md#g_behind_the_scenes) · [№71 Startup in Trouble](story-reviews/transfer-01.md#g_startup_in_trouble) · [№122 The Recipe Hunt](story-reviews/transfer-01.md#g_recipe_hats) · [№137 The Badge Shop](story-reviews/transfer-01.md#g_magic_badges)
 
 Пятёрка 4 · [Первичный аудит](story-reviews/transfer-02-initial.md) · [№124 Chalk Lines](story-reviews/transfer-02.md#g_chalk_lines) · [№125 A Tent for Two](story-reviews/transfer-02.md#g_tent_for_two) · [№119 Two Red Boxes](story-reviews/transfer-02.md#g_two_red_boxes) · [№120 The Moon’s Night Off](story-reviews/transfer-02.md#g_moon_night_off) · [№73 The Great British Mix-Up](story-reviews/transfer-02.md#g_the_great_british_mix_up)
+
+Пятёрка 5 · [Первичный аудит](story-reviews/transfer-05-initial.md) · [№7 Broken Time](story-reviews/transfer-05.md#g_time) · [№8 Night Shift](story-reviews/transfer-05.md#g_night_shift) · [№9 The World's Worst Waiter](story-reviews/transfer-05.md#g_the_worlds_worst_waiter) · [№11 The Last Witness](story-reviews/transfer-05.md#g_last_witness) · [№12 The Island of IF](story-reviews/transfer-05.md#g_island_of_if)
 
 В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 
