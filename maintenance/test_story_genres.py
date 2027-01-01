@@ -101,7 +101,7 @@ class GenreStories(unittest.TestCase):
             self.assertEqual(features, set(cards[key]["requiredStoryFeatures"]))
             choices = (SHIFT, WITNESS, ISLAND, KINGDOM, ROAD)
             # A successful call skips the model answer without saving a story choice.
-            self.assertEqual("branch" in features, key in choices + (HOTEL, CADETS))
+            self.assertEqual("branch" in features, key in choices + (HOTEL, CADETS, TIDE))
             self.assertEqual("memory" in features, key in choices)
             self.assertTrue(features.isdisjoint({"cardEffects", "cardTargets", "cardTiming"}))
 
