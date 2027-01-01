@@ -41,7 +41,7 @@ class Invitations(unittest.TestCase):
 
 class Picnic(unittest.TestCase):
     def test_find_the_friend_before_picking_his_size(self):
-        self.assertEqual(list(sequence("g_floating_picnic")), ["choice", "words", "missing", "choice", "write"])
+        self.assertEqual(list(sequence("g_floating_picnic")), ["choice", "words", "missing", "choice", "talk", "write"])
         rows = lines("s91", 4)
         row = rows[9]
         board = script(row)["puzzle"]
@@ -66,7 +66,7 @@ class Picnic(unittest.TestCase):
         answers = accepted(rows[5])
         self.assertIn("i'm gonna bring all four life jackets", answers)
         self.assertFalse(any("paddle" in t or "canoe" in t for t in answers))
-        self.assertEqual(script(after_reply(rows, rows[5]))["audio"]["effect"], "splash.mp3")
+        self.assertEqual(script(after_reply(rows, rows[7]))["audio"]["effect"], "splash.mp3")
         end = scene("s91", 6)
         self.assertEqual([p.split("/")[-1] for p in [end["bg"], end["items"][2]["bg"], end["items"][4]["bg"]]],
                          ["paddle.webp", "net.webp", "lunch.webp"])
