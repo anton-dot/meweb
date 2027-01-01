@@ -53,10 +53,17 @@ class TwoNotes(unittest.TestCase):
     def test_identification_is_not_evidence_of_intent(self):
         end = self.rows[-1]
         self.assertIn("on purpose?", end[1]["name"])
-        task = end[2]
+        voice, task = end[2], end[4]
+        self.assertEqual((voice["replyActor"], voice["dialogType"]), ("Mira", "Talk"))
+        self.assertIn("Refer to the log", voice["name"])
+        self.assertIs(after_reply(end, voice), task)
+        self.assertEqual(accepted(voice), accepted(task))
+        self.assertEqual({script(a)["next"] for a in voice["actions"]},
+                         {script(after_reply(end, task))["id"]})
+        self.assertIn("the log doesn't answer that question", accepted(voice))
         self.assertEqual((task["actor"], task["replyActor"], task["dialogType"], task["meta"]),
                          ("", "Mira", "Write", "sentenceCheck"))
-        self.assertIn("Refer to the log", task["name"])
+        self.assertIn("what the log", task["name"])
         self.assertNotIn("words", script(task))
         forms = accepted(task)
         self.assertEqual(len(forms), len(task["actions"]))
@@ -70,7 +77,7 @@ class TwoNotes(unittest.TestCase):
                        "The log doesn't say who erased it.", "The log proves it was deliberate.",
                        "The owner erased it.", "I don't know."):
             self.assertNotIn(answer_key(phrase), forms)
-        for rows in self.rows[:-1] + [end[:4]]:
+        for rows in self.rows[:-1] + [end[:6]]:
             self.assertTrue(forms.isdisjoint(answer_key(r["name"]) for r in rows))
         self.assertIn("what they meant to do", end[3]["name"])
         self.assertIn("bring your kitchen back", after_reply(end, task)["name"])
@@ -87,12 +94,12 @@ class TwoNotes(unittest.TestCase):
         self.assertNotIn("bg", end[-2])
         self.assertIn("out of tune", end[-2]["name"])
         self.assertIn("sing along", end[-1]["name"])
-        self.assertFalse(any(r["actions"] or "puzzle" in script(r) for r in end[4:]))
+        self.assertFalse(any(r["actions"] or "puzzle" in script(r) for r in end[end.index(after_reply(end, end[4])):]))
 
     def test_retries_speakers_translated_hints_and_results(self):
         audit.check_story("g_right_to_forget")
         self.assertEqual(list(sequence("g_right_to_forget")),
-                         ["choice", "words", "elimination", "write", "write"])
+                         ["choice", "words", "elimination", "write", "talk", "write"])
         labels = self.book["storyTranslations"]
         voices = {}
         for chapter, s in zip(self.book["storyChapters"], self.scenes):

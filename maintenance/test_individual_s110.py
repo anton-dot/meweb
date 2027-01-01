@@ -26,6 +26,11 @@ class RadioDesk(unittest.TestCase):
         self.assertIn("do we have your permission to play only the second take and name you", replies)
         self.assertIn("would it be okay if we air just the new ending and credit you by name", replies)
         self.assertFalse({"can we play both", "may we name you", "can we air the first take"} & replies)
+        self.assertIn("do we have your permission to broadcast only the new ending and identify you as the speaker", replies)
+        self.assertIn("do we have your permission to air only the new ending and use your name", replies)
+        self.assertIn("may we air just the purple track and name you", replies)
+        self.assertNotIn("is just the new take on the record", replies)
+        self.assertNotIn("may we air just the green track and name you", replies)
         self.assertEqual(after_reply(rows, request)["actor"], "Lia")
 
     def test_only_one_of_sixteen_mixes_is_permitted(self):

@@ -133,7 +133,7 @@ class StoryBatches(unittest.TestCase):
                        "g_why_artists_paint", "g_ten_boots", "g_whose_tail",
                        "g_dragon_lunch", "g_candle_mixup", "g_boat_tickets",
                        "g_stove_on_skates", "g_moving_day", "g_floating_picnic",
-                       "g_keep_pedaling", "g_fountain_whale"}:
+                       "g_keep_pedaling", "g_fountain_whale", "g_right_to_forget"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -1252,7 +1252,7 @@ class StoryBatches(unittest.TestCase):
         consent, = written_answers(key, '05-scene')
         self.assertIn('May we air just the new ending and credit you by name?', consent)
         self.assertIn('Can we put just the new ending on the record?', consent)
-        self.assertTrue(all(re.search(r'\b(only|just) the (new|second)\b', s.lower())
+        self.assertTrue(all(re.search(r'\b(only|just) the (new|second|purple)\b', s.lower())
                             for s in consent))
         self.assertNotIn('May we use the interview?', consent)
         scene = dict(scenes(key))['05-scene']['items']
