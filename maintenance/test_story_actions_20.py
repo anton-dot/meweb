@@ -167,7 +167,7 @@ class LettersFromSunday(unittest.TestCase):
 
 class SevenMinutes(unittest.TestCase):
     def test_the_kettle_precedes_recognition(self):
-        self.assertEqual(list(sequence("g_right_to_forget")), ["choice", "words", "elimination", "write", "write"])
+        self.assertEqual(list(sequence("g_right_to_forget")), ["choice", "words", "elimination", "write", "talk", "write"])
         for chapter in (1, 2):
             self.assertTrue(scene("s107", chapter)["bg"].endswith("/blank.webp"))
         notice = lines("s107", 2)
@@ -295,6 +295,17 @@ class TheMayorsRibbon(unittest.TestCase):
 
 
 class TwentiethGroup(unittest.TestCase):
+    def test_equivalent_requests_keep_the_original_constraints(self):
+        for folder, good, bad in [
+            ("s106", "I wish I'd opened up to you about how scared I was.", "I wish you'd opened up to me."),
+            ("s108", "Let's share the berth until both ships have clearance to leave.", "Let's share the berth until my ship has clearance to leave."),
+            ("s109", "Can cyclists ride across the bridge from end to end today?", "Can cyclists walk across the bridge from end to end today?"),
+            ("s110", "Would it be all right if we aired just the new ending and credited you by name?", "Would it be all right if we aired both takes?"),
+        ]:
+            with self.subTest(folder=folder):
+                self.assertIn(answer_key(good), writing(folder, 5))
+                self.assertNotIn(answer_key(bad), writing(folder, 5))
+
     def test_independent_answers_and_near_misses(self):
         for folder, chapter, correct, wrong in [
             ("s106", 5, "I wish I'd told you I was scared you'd stay.", "I wish I'd canceled dinner."),
