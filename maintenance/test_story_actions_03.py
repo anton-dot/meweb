@@ -150,7 +150,7 @@ class TowerAndSpaceStories(unittest.TestCase):
         self.assertEqual(step["mistakes"]["hint"], "✓ If we wait, Mom might remember me tomorrow.")
         answers = accepted(prompt)
         for phrase in answers:
-            self.assertIn("if we wait", phrase)
+            self.assertRegex(phrase, r"\bif (?:we wait|you wait|we leave the key alone|we (?:don't|do not) turn the key)\b")
             self.assertRegex(phrase, r"\b(remember|recognize)\b")
             self.assertRegex(phrase, r"\b(might|may|could|maybe|hope)\b")
             self.assertRegex(phrase, r"\b(tomorrow|next day|next morning)\b")

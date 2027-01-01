@@ -13,7 +13,7 @@ KEY = "g_table_for_six"
 class BirthdayDinner(unittest.TestCase):
     def test_first_order_and_the_floating_guest(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words recipe write write".split())
+        self.assertEqual(list(sequence(KEY)), "choice words recipe talk write write".split())
         first = scene("s02", 1)
         rows = first["items"]
         self.assertTrue(rows[0]["image"].endswith("/five.webp"))
