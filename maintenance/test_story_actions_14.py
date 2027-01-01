@@ -44,10 +44,10 @@ class MeowingMouse(unittest.TestCase):
 
 class CandlesAndBalloons(unittest.TestCase):
     def test_two_different_numbers_on_the_same_call(self):
-        self.assertEqual(list(sequence("g_candle_mixup")), ["choice", "words", "write", "choice"])
+        self.assertEqual(list(sequence("g_candle_mixup")), ["choice", "words", "talk", "write", "choice"])
         rows = lines("s74", 5)
         for ch, i, heard, said, other in [(2, 4, "Thirteen.", "13, right?", "30, right?"),
-                                          (5, 7, "Thirty.", "30 balloons, right?", "13 balloons, right?")]:
+                                          (5, 9, "Thirty.", "30 balloons, right?", "13 balloons, right?")]:
             dialog = scene("s74", ch)
             self.assertIn("listen", dialog["requiredStoryFeatures"])
             group = dialog["items"]
@@ -61,10 +61,11 @@ class CandlesAndBalloons(unittest.TestCase):
             self.assertEqual(script(r)["onMiss"], script(group[i + 1])["id"])
             self.assertEqual(after_reply(group, r), group[i + 2])
         self.assertEqual(script(rows[2])["audio"]["effect"], "timer.mp3")
-        self.assertEqual(rows[5]["dialogType"], "Write")
-        self.assertNotIn("guests", json.dumps(rows[:9]))
-        self.assertIn("Thirty guests", rows[9]["name"])
-        self.assertEqual(script(rows[10])["audio"]["effect"], "pump.mp3")
+        self.assertEqual(rows[5]["dialogType"], "Talk")
+        self.assertEqual(rows[7]["dialogType"], "Write")
+        self.assertNotIn("guests", json.dumps(rows[:11]))
+        self.assertIn("Thirty guests", rows[11]["name"])
+        self.assertEqual(script(rows[12])["audio"]["effect"], "pump.mp3")
         ending = scene("s74", 6)
         self.assertNotIn("/06.webp", json.dumps([ending["bg"], ending["actors"], ending["items"][:2]]))
         self.assertTrue(ending["items"][2]["bg"].endswith("/06.webp"))
@@ -289,7 +290,7 @@ class FourteenthGroup(unittest.TestCase):
             ("s70", 5, "How do I get backstage?", "How do I get to the stage?"),
             ("s71", 4, "Did you see a dog with a little red sock?", "Did you see a red collar?"),
             ("s72", 4, "Can you hand me the bucket?", "Can you hand me the towels?"),
-            ("s74", 5, "Sorry, did you say thirteen or thirty?", "Did you say thirty?"),
+            ("s74", 5, "Sorry, did you say thirteen or thirty balloons?", "Did you say thirty balloons?"),
         ]:
             with self.subTest(folder=folder):
                 answers = writing(folder, chapter)

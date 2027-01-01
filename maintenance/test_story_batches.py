@@ -131,7 +131,7 @@ class StoryBatches(unittest.TestCase):
                        "g_the_happiness_department", "g_one_stop_for_a_fare", "g_foal_of_the_north_wind",
                        "g_smallest_loaf", "g_lanterns_for_the_moon", "g_jinni_needs_a_signature",
                        "g_why_artists_paint", "g_ten_boots", "g_whose_tail",
-                       "g_dragon_lunch"}:
+                       "g_dragon_lunch", "g_candle_mixup"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -886,9 +886,10 @@ class StoryBatches(unittest.TestCase):
         order, = written_answers(key, "05-scene")
         self.assertTrue(all(" or " in x and re.search("13|thirteen", x.lower())
                             and re.search("30|thirty", x.lower()) for x in order))
-        self.assertIn("Did you say thirty or thirteen?", order)
-        self.assertIn("Thirteen or thirty?", order)
-        self.assertEqual(dict(scenes(key))["05-scene"]["items"][7]["name"], "Thirty.")
+        self.assertIn("Did you say thirty or thirteen balloons?", order)
+        self.assertIn("Thirteen or thirty balloons?", order)
+        self.assertTrue(all("balloons" in text for text in order))
+        self.assertEqual(dict(scenes(key))["05-scene"]["items"][9]["name"], "Thirty.")
 
     def test_the_island_and_the_green_coat(self):
         directions, = written_answers("g_boat_tickets", "05-scene")

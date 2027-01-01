@@ -63,14 +63,14 @@ class CandleCount(unittest.TestCase):
         order = lines("s74", 5)
         self.assertTrue(order[2]["image"].endswith("/timer.webp"))
         self.assertTrue(order[4]["bg"].endswith("/wait.webp"))
-        task = order[5]
+        task = order[7]
         self.assertNotRegex(task["name"].lower(), "13|30|thirteen|thirty")
         self.assertNotIn("words", script(task))
         self.assertIn("was that thirty or thirteen balloons", accepted(task))
         self.assertNotIn("thirteen candles", accepted(task))
-        self.assertEqual(after_reply(order, task), order[7])
-        self.assertEqual(script(order[7])["listen"], "call")
-        self.assertTrue(order[10]["bg"].endswith("/05.webp"))
-        for folder, index in (("s73", 5), ("s74", 5)):
+        self.assertEqual(after_reply(order, task), order[9])
+        self.assertEqual(script(order[9])["listen"], "call")
+        self.assertTrue(order[12]["bg"].endswith("/05.webp"))
+        for folder, index in (("s73", 5), ("s74", 5), ("s74", 7)):
             for answer in lines(folder, 5)[index]["actions"]:
                 self.assertEqual({t["lang"] for t in answer["translates"]}, audit.REQUIRED)
