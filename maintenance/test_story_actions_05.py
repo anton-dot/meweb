@@ -149,7 +149,7 @@ class StudioDeliveryAndBakery(unittest.TestCase):
 
 class LilyAndSchool(unittest.TestCase):
     def test_actions_follow_the_clues(self):
-        for key, order in [("g_after_the_signal", "choice lock words write"),
+        for key, order in [("g_after_the_signal", "choice lock words supplies talk write"),
                            ("g_identity_for_sale", "choice words identify write"),
                            ("g_one_day_in_pompeii", "choice changes words decision write"),
                            ("g_the_empty_tomb", "choice words search write"),
