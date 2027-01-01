@@ -4,6 +4,11 @@ import unittest
 
 import check_story_translations as audit
 
+try:
+    from PIL import Image
+except ImportError:
+    Image = None
+
 
 def normalize(text):
     return re.sub(r"[,?!.]", "", text.lower().replace("’", "'"))
@@ -57,6 +62,30 @@ class ThreeLittlePigs(unittest.TestCase):
                     if r.get(key):
                         self.assertTrue((audit.ROOT / r[key].lstrip("/")).is_file())
         audit.check_story("g_3pig")
+
+    def test_live_map_keeps_the_published_static_route(self):
+        self.assertNotIn("storyChapters", self.game)
+        panel = self.game["startMap"]
+        self.assertEqual(panel["image"], "/story/p3/map.webp")
+        self.assertTrue((audit.ROOT / panel["image"][1:]).is_file())
+        self.assertEqual([(p["name"], p["pointX"], p["pointY"]) for p in panel["points"]],
+                         [("0", 541, 1028), ("1", 239, 988), ("2", 324, 618),
+                          ("3", 503, 379), ("4", 591, 312)])
+        visuals = self.game["optionalMapVisuals"]
+        self.assertEqual(visuals["version"], 1)
+        self.assertEqual(visuals["images"], [
+            f"/story/p3/map/v1/{i+1:02}.webp" for i in range(len(self.game["cats"]))
+        ])
+        frames = set()
+        for path in visuals["images"]:
+            file = audit.ROOT / path[1:]
+            data = file.read_bytes()
+            self.assertEqual(data[8:12], b"WEBP")
+            frames.add(data)
+            if Image is not None:
+                with Image.open(file) as image:
+                    self.assertEqual(image.size, (panel["imageW"], panel["imageH"]))
+        self.assertEqual(len(frames), len(self.game["cats"]))
 
     def test_decisions_have_a_visible_consequence(self):
         _, straw, sticks, brick, _ = self.rows
