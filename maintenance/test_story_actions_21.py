@@ -79,13 +79,14 @@ class TwoPianos(unittest.TestCase):
         self.assertEqual(after_reply(rows, q), rows[5])
         self.assertEqual(rows[5]["replyActor"], "Nora")
         self.assertEqual({script(a)["next"] for a in rows[5]["actions"]}, {"noraFirst", "veraFirst"})
-        for i in (7, 11, 14):
+        for i, sound in ((7, "screw.mp3"), (11, "screw.mp3"), (14, "three.mp3")):
             self.assertTrue(rows[i]["bg"].endswith("/turn.webp"))
-            self.assertEqual(script(rows[i])["audio"]["effect"], "screw.mp3")
+            self.assertEqual(script(rows[i])["audio"]["effect"], sound)
         self.assertIn("low", rows[8]["name"])
         self.assertIn("high", rows[12]["name"])
         for i, image in [(9, "/keys.webp"), (13, "/nora-keys.webp")]:
             self.assertIn("half turn", rows[i]["name"].lower().replace("-", " "))
+            self.assertEqual(script(rows[i])["audio"]["effect"], "half.mp3")
             self.assertTrue(rows[i]["bg"].endswith(image))
         self.assertIn("You win", rows[15]["name"])
 

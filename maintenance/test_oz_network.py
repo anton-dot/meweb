@@ -680,11 +680,11 @@ class OzNetwork(unittest.TestCase):
             self.assertEqual(script(clip)["audio"]["voice"], voices[speaker])
         self.assertLess(pieces.index(join), pieces.index(full))
         knock, = (line for line in self.scenes[6, 2]["items"] if is_knock(line))
-        self.assertEqual({a["name"]: (a["isCorrect"], script(a)["audio"]["effect"])
+        self.assertEqual({a["name"]: (a["isCorrect"], script(a).get("audio", {}).get("effect"))
                           for a in knock["actions"]},
-                         {"Tap once.": (True, "one.mp3"), "Tap twice.": (False, "two.mp3"),
+                         {"Tap once.": (True, None), "Tap twice.": (False, "two.mp3"),
                           "Tap three times.": (False, "three.mp3")})
-        for part, sounds in [((6, 2), ["three.mp3", "two.mp3"]),
+        for part, sounds in [((6, 2), ["three.mp3", "two.mp3", "one.mp3"]),
                              ((10, 4), ["two.mp3", "one.mp3", "switch.mp3"])]:
             cues = [script(line)["audio"] for line in self.scenes[part]["items"]
                     if "effect" in script(line).get("audio", {})]

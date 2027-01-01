@@ -87,9 +87,18 @@ class Signals(unittest.TestCase):
             cue = row["optionalCardEffects"]["enter"]
             self.assertEqual((cue["target"], cue["type"], cue.get("repeat", 1)), ("dialog", "pulse", count))
             self.assertEqual(cue["durationMs"], 260)
-        self.assertEqual(choice["optionalCardEffects"]["correct"], reunion["optionalCardEffects"]["enter"])
         answer, = (a for a in choice["actions"] if a["isCorrect"])
-        self.assertEqual(answer["story"]["audio"]["effect"], "one.mp3")
+        self.assertNotIn("audio", answer.get("story", {}))
+        self.assertNotIn("correct", choice.get("optionalCardEffects", {}))
+        self.assertEqual(answer["name"], "Tap once.")
+        for rows_with_taps in (wall, scene("oz1/dlg/loc6/echo-06")["items"]):
+            # The spoken answer finishes before the one-tap pulse and sound.
+            question_row, retry, success = rows_with_taps[-3:]
+            self.assertEqual(question_row["story"]["onMiss"], retry["story"]["id"])
+            self.assertEqual(success["name"], "Lexi taps once.")
+            self.assertEqual(success["optionalCardEffects"]["enter"], reunion["optionalCardEffects"]["enter"])
+            self.assertEqual(success["story"]["audio"]["effect"], "one.mp3")
+            self.assertGreaterEqual(success["story"]["audio"]["pauseMs"], 390)
         self.assertTrue(all(not a["countsAsAnswer"] and not a["score"] for a in choice["actions"]))
         practice = rows(10, 6)
         spoken, = (r for r in practice if r["dialogType"] == "Talk")
