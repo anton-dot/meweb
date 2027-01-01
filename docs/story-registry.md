@@ -12,6 +12,8 @@
 
 [Что можно оживить на 153 картах](story-reviews/map-motion-initial.md) · [Обновление 124 карт и проверка переходов](story-reviews/map-motion.md)
 
+[Кадр после реплики](story-reviews/cutaways.md) · [№97](story-reviews/cutaways.md#g_pearl_for_baba_darya) · [№114](story-reviews/cutaways.md#g_candle_mixup) · [№118](story-reviews/cutaways.md#g_stove_on_skates) · [№138](story-reviews/cutaways.md#g_when_pigs_fly) · [№140](story-reviews/cutaways.md#g_tour_by_ferry)
+
 ## Самостоятельные ответы и механики
 
 Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **153 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
