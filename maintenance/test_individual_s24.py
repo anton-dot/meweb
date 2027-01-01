@@ -63,7 +63,9 @@ class Trial(unittest.TestCase):
         self.assertNotIn("don't own", task["name"])
         variants = accepted(task)
         self.assertEqual(len(variants), len(task["actions"]))
-        for text in ["The survey shows they own the hotels, but not the beach.",
+        for text in ["Although they own the hotels, they don't own the beach.",
+                     "Even though the hotels are theirs, the beach isn't theirs.",
+                     "The survey shows they own the hotels, but not the beach.",
                      "Their survey shows the hotels are theirs, but the beach isn't theirs.",
                      "I concede they own the hotels, but they don't own the beach.",
                      "Just because they own the hotels doesn't mean they own the beach.",

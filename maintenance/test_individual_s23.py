@@ -14,7 +14,7 @@ KEY = "g_almost_super"
 class AlmostSuper(unittest.TestCase):
     def test_the_button_lands_on_his_glove(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words place write".split())
+        self.assertEqual(list(sequence(KEY)), "choice words talk place write".split())
         self.assertIn("I can find lost buttons", lines("s23", 1)[2]["name"])
         demo = lines("s23", 2)
         ask, = (r for r in demo if r["actions"])
@@ -42,6 +42,18 @@ class AlmostSuper(unittest.TestCase):
         self.assertEqual(" ".join(script(task)["words"]), "I can only find buttons within fifty feet.")
         self.assertIn("going to the theater", after_reply(trial, task)["name"])
         door = lines("s23", 4)
+        question, retry, model, answer = door[-5:-1]
+        self.assertEqual((question["dialogType"], question["replyActor"]), ("Talk", "Ollie"))
+        self.assertEqual(script(question)["onMiss"], script(retry)["id"])
+        self.assertNotIn("next", script(question))
+        self.assertIs(after_reply(door, question), model)
+        self.assertEqual(model["name"], "How far is the back row?")
+        self.assertEqual(model["actor"], "Ollie")
+        self.assertEqual(len(accepted(question)), len(question["actions"]))
+        self.assertTrue({"how far is the back row", "how far is it to the last row",
+                         "how many feet to the back row"} <= accepted(question))
+        self.assertNotIn("how far is the front row", accepted(question))
+        self.assertEqual({script(a)["next"] for a in question["actions"]}, {script(answer)["id"]})
         self.assertIn("eighty feet", door[-2]["name"])
         self.assertIn("Too far", door[-1]["name"])
         hall = scene("s23", 5)

@@ -57,7 +57,7 @@ class ProofAndDirections(unittest.TestCase):
         self.assertIn("finding their net", lines("s24", 6)[-1]["name"])
 
     def test_use_the_announced_gate_twice_without_mistaking_it_for_the_flight(self):
-        self.assertEqual(list(sequence("g_flight_404")), ["choice", "words", "write", "identify"])
+        self.assertEqual(list(sequence("g_flight_404")), ["choice", "words", "talk", "write", "identify"])
         ticket, = (r for r in lines("s25", 3) if r["actions"])
         self.assertEqual(accepted(ticket), {answer_key("The one for Chicago.")})
         baggage, = (r for r in lines("s25", 4) if "words" in script(r))

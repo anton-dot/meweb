@@ -234,8 +234,11 @@ class StationCourtAndMountain(unittest.TestCase):
 
 class DoorAndTheater(unittest.TestCase):
     def puzzle(self, key, chapter, kind):
+        prefix = ["choice", "words"]
+        if key == "g_almost_super":
+            prefix.append("talk")
         reply = ["talk", "write"] if key == "g_dont_answer_the_door" else ["write"]
-        self.assertEqual(list(sequence(key)), ["choice", "words", kind, *reply])
+        self.assertEqual(list(sequence(key)), [*prefix, kind, *reply])
         rows = chapter["items"]
         task, = (r for r in rows if "puzzle" in script(r))
         self.assertNotIn("replyActor", task)

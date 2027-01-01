@@ -21,7 +21,7 @@ class Flight404(unittest.TestCase):
 
     def test_board_then_two_passes_then_the_right_one(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words write identify".split())
+        self.assertEqual(list(sequence(KEY)), "choice words talk write identify".split())
         checkin, board, passes, bag, _, _ = self.chapters
         self.assertIn("Where do I check my bag", checkin[2]["name"])
         self.assertEqual(script(checkin[0])["audio"]["effect"], "zip.mp3")
@@ -71,7 +71,18 @@ class Flight404(unittest.TestCase):
         self.assertEqual(voice["image"], shuttle[0]["image"])
         self.assertEqual(script(shuttle[0])["audio"]["effect"], "ding.mp3")
         self.assertRegex(shuttle[1]["name"], r"Flight 404.*Chicago.*Gate Twelve")
-        request = shuttle[2]
+        speech, voice_retry, request, retry, answer = shuttle[2:7]
+        self.assertEqual(speech["dialogType"], "Talk")
+        self.assertEqual(script(speech)["next"], script(request)["id"])
+        self.assertEqual(script(speech)["onMiss"], script(voice_retry)["id"])
+        self.assertEqual(script(request)["onMiss"], script(retry)["id"])
+        self.assertEqual(accepted(speech), accepted(request))
+        self.assertEqual({script(a)["next"] for a in speech["actions"]}, {script(answer)["id"]})
+        self.assertNotRegex(speech["name"], r"12|Twelve|404")
+        for row in (voice_retry, retry):
+            self.assertIn("Where is", row["name"])
+            for label in [row, *row["translates"]]:
+                self.assertNotRegex(label["name"].lower(), r"12|twelve|404|двенадцать")
         self.assertEqual((request["dialogType"], request["meta"]), ("Write", "sentenceCheck"))
         self.assertNotIn("words", script(request))
         self.assertNotRegex(request["name"], r"12|Twelve|404")
@@ -89,7 +100,7 @@ class Flight404(unittest.TestCase):
 
     def test_the_bus_uses_both_parts_of_the_answer(self):
         shuttle = self.chapters[4]
-        question = shuttle[5]
+        question = shuttle[7]
         game = script(question)["puzzle"]
         self.assertEqual(game["kind"], "identify")
         self.assertNotIn("replyActor", question)
@@ -101,7 +112,7 @@ class Flight404(unittest.TestCase):
                 if "Terminal B" in label and limits[0] <= 12 <= limits[1]:
                     choices.append(label)
             self.assertEqual(choices, [game["answer"]])
-        self.assertIn("both parts", shuttle[6]["name"])
+        self.assertIn("both parts", shuttle[8]["name"])
         bus = after_reply(shuttle, question)
         self.assertEqual(script(bus)["audio"]["effect"], "bus.mp3")
         self.assertNotIn(bus["image"], json.dumps(shuttle[:shuttle.index(bus)]))
