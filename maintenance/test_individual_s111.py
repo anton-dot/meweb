@@ -40,7 +40,9 @@ class ThePianoStool(unittest.TestCase):
         self.assertNotIn("words", script(task))
         forms = accepted(task)
         self.assertEqual(len(forms), len(task["actions"]))
-        for phrase in ("Would you mind trying both heights together?",
+        for phrase in ("How would you feel about trying both heights together?",
+                       "Would you be open to testing both seat heights with me?",
+                       "Would you mind trying both heights together?",
                        "Do you want to try both heights together?",
                        "We could try both heights if you like.",
                        "What if we tried both heights?", "Should we try both settings?",

@@ -1,6 +1,8 @@
 """Regression tests for optional speech, short replies and alternative paths."""
+import re
 import unittest
 
+from check_story_translations import ROOT
 from story_transfer import State, catalog, scene
 
 
@@ -55,12 +57,23 @@ class Transfer(unittest.TestCase):
                     "g_the_great_british_mix_up"):
             with self.subTest(story=key):
                 self.assertTrue(all(results[key].values()))
-        for key in ("g_rb_a1", "g_turnip", "g_3pig", "g_redr", "g_sq", "g_oz_a2",
-                    "g_starship_academy", "g_modal_kingdom", "g_behind_the_scenes",
-                    "g_one_seat_to_earth", "g_the_final_minute", "g_seven_days_alone",
-                    "g_startup_in_trouble", "g_recipe_hats", "g_magic_badges"):
+        # Counting, pointing, naming the owner and shouting a direction
+        # can each be complete with just one word. Do not pad those answers.
+        short = {"g_ten_boots", "g_two_noses", "g_pocket_hello", "g_stove_on_skates"}
+        registry = (ROOT / "docs/story-registry.md").read_text(encoding="utf-8")
+        reviewed = re.findall(r"\(story-reviews/transfer-\d+\.md#(g_\w+)\)", registry)
+        self.assertGreaterEqual(len(reviewed), 153)
+        self.assertEqual(len(reviewed), len(set(reviewed)))
+        self.assertTrue(short.issubset(reviewed))
+        for key in reviewed:
+            flags = results[key]
+            if key in short:
+                continue
             with self.subTest(story=key):
-                self.assertTrue(results[key]["phrase"])
+                self.assertTrue(flags["phrase"])
+                # Jo acknowledges the command before choosing a correction.
+                if key != "g_starship_academy":
+                    self.assertTrue(flags["ordered"])
 
 
 if __name__ == "__main__":
