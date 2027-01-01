@@ -124,7 +124,7 @@ class StoryBatches(unittest.TestCase):
                        "g_the_wedding_disaster", "g_hello_egg", "g_leonardos_apprentice",
                        "g_tent_for_two", "g_chalk_lines", "g_two_red_boxes",
                        "g_moon_night_off", "g_last_passenger", "g_department_of_lost_things",
-                       "g_interview"}:
+                       "g_interview", "g_wordsmith"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -337,7 +337,8 @@ class StoryBatches(unittest.TestCase):
         repair, = written_answers("g_city_below", "07-scene")
         self.assertTrue(all("we should" in t.lower() and "open" not in t for t in repair))
         loan, = written_answers("g_borrowed_lives", "07-scene")
-        self.assertTrue(all("provided" in t.lower() and "tomorrow" in t for t in loan))
+        self.assertTrue(all("provided" in t.lower() and ("tomorrow" in t or "in the morning" in t)
+                            for t in loan))
 
     def test_claims_and_concessions(self):
         broadcast, = written_answers("g_last_juror", "06-scene")

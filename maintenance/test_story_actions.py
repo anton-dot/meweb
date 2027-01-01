@@ -33,7 +33,7 @@ class StoryActions(unittest.TestCase):
         for key, expected in {
             "g_city_of_lies": "contradiction choice words talk write",
             "g_parallel_worlds": "choice decision words write",
-            "g_wordsmith": "choice words write write",
+            "g_wordsmith": "choice words write talk write",
             "g_mirror_republic": "choice decision words deduction write",
             "g_second_adam": "choice words game game write",
         }.items():

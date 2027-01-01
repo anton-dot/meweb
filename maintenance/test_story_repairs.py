@@ -39,7 +39,7 @@ def connected(board, turns):
 
 class RepairScenes(unittest.TestCase):
     def test_stop_the_inflow_before_turning_the_pipes(self):
-        self.assertEqual(list(sequence("g_city_below")), ["choice", "words", "talk", "write", "pipes"])
+        self.assertEqual(list(sequence("g_city_below")), ["choice", "words", "talk", "write", "write", "pipes"])
         rows = lines("cb", 7)
         board, = (r for r in rows if "puzzle" in script(r))
         order, = (r for r in rows if r["dialogType"] == "Write")

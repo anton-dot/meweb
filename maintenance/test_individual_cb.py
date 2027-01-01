@@ -21,7 +21,7 @@ class TwoCities(unittest.TestCase):
 
     def test_map_and_reason_for_going_left(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words talk write pipes".split())
+        self.assertEqual(list(sequence(KEY)), "choice words talk write write pipes".split())
         square, well, cup, plan, boat = self.chapters[:5]
         self.assertIn("We should", well[4]["name"])
         self.assertIn("because", cup[6]["name"])
@@ -48,9 +48,9 @@ class TwoCities(unittest.TestCase):
         self.assertEqual(script(after_reply(boat, task))["audio"]["effect"], "approach.mp3")
         self.assertEqual(script(square[1])["audio"]["effect"], script(self.chapters[5][0])["audio"]["effect"])
 
-    def test_call_from_station_and_model_only_on_skip(self):
+    def test_call_from_station_or_send_a_message(self):
         chapter = self.chapters[5]
-        task, = (r for r in chapter if r["actions"])
+        task, written = (r for r in chapter if r["actions"])
         index = chapter.index(task)
         self.assertEqual((task["dialogType"], task["replyActor"]), ("Talk", "Yusuf"))
         self.assertIn("because", task["name"])
@@ -58,14 +58,21 @@ class TwoCities(unittest.TestCase):
         self.assertNotRegex(task["name"].lower(), "leak|crack|burst|broke")
         question = chapter[index-1]
         self.assertIn("dig up the square", question["name"])
-        retry, model, response = chapter[index+1:index+4]
+        retry, message, again, response = chapter[index+1:index+5]
         self.assertEqual(script(task)["onMiss"], script(retry)["id"])
         self.assertIn("Wednesday", retry["name"])
         self.assertEqual(script(task)["mistakes"]["hintAfter"], 2)
         self.assertFalse(script(task)["mistakes"]["penalty"])
-        self.assertEqual(model["name"], script(task)["results"]["words"][0]["name"])
-        self.assertEqual(model["actor"], task["replyActor"])
-        self.assertFalse(model["actions"])
+        self.assertIs(message, written)
+        self.assertEqual(script(task)["next"], script(written)["id"])
+        self.assertEqual(script(written)["onMiss"], script(again)["id"])
+        self.assertEqual((written["replyActor"], written["dialogType"]), ("Yusuf", "Write"))
+        self.assertIn("message", written["name"])
+        self.assertNotRegex(written["name"].lower(), "leak|crack|burst|broke")
+        self.assertEqual(script(task)["results"], script(written)["results"])
+        self.assertEqual(accepted(task), accepted(written))
+        self.assertIs(after_reply(chapter, written), response)
+        self.assertEqual(script(written)["mistakes"]["hintAfter"], 2)
         self.assertIn("wrenches", response["name"])
         self.assertEqual(script(question)["audio"]["effect"], "radio.mp3")
         self.assertEqual(script(response)["audio"]["effect"], "radio.mp3")
