@@ -10,7 +10,7 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **120 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **125 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -59,6 +59,8 @@
 Пятёрка 23 · [Первичный аудит](story-reviews/transfer-23-initial.md) · [№105 A Door for Dot](story-reviews/transfer-23.md#g_door_for_dot) · [№106 Whose Tail?](story-reviews/transfer-23.md#g_whose_tail) · [№107 Two Noses!](story-reviews/transfer-23.md#g_two_noses) · [№108 Lunch for a Dragon](story-reviews/transfer-23.md#g_dragon_lunch) · [№109 My Shoe Says Meow](story-reviews/transfer-23.md#g_meowing_shoe)
 
 Пятёрка 24 · [Первичный аудит](story-reviews/transfer-24-initial.md) · [№110 Two Doors, One Number](story-reviews/transfer-24.md#g_two_sevens) · [№111 Milo and the Red Sock](story-reviews/transfer-24.md#g_milos_sock) · [№112 Grandpa’s Beach](story-reviews/transfer-24.md#g_grandpas_beach) · [№113 Help! People!](story-reviews/transfer-24.md#g_scared_of_people) · [№114 Thirteen or Thirty?](story-reviews/transfer-24.md#g_candle_mixup)
+
+Пятёрка 25 · [Первичный аудит](story-reviews/transfer-25-initial.md) · [№115 The 8:15 Boat](story-reviews/transfer-25.md#g_boat_tickets) · [№116 Who’s in My Pocket?](story-reviews/transfer-25.md#g_pocket_hello) · [№117 A Cloud on a String](story-reviews/transfer-25.md#g_cloud_on_a_string) · [№118 A Stove on Skates](story-reviews/transfer-25.md#g_stove_on_skates) · [№121 Lunch with a Capybara](story-reviews/transfer-25.md#g_capybara_lunch)
 
 В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 

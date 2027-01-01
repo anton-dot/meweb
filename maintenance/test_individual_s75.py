@@ -76,7 +76,7 @@ class BoatTickets(unittest.TestCase):
             self.assertEqual(rows[i]["image"], chart["image"])
         self.assertIn("speaker", rows[6]["name"])
         self.assertIn("cup in each hand", rows[6]["name"])
-        task = rows[8]
+        task = rows[10]
         self.assertEqual(task["dialogType"], "Write")
         self.assertNotIn("words", script(task))
         answers = accepted(task)
@@ -109,7 +109,7 @@ class BoatTickets(unittest.TestCase):
 
     def test_localized_answers_portraits_and_cues(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), ["choice", "words", "search", "write"])
+        self.assertEqual(list(sequence(KEY)), ["choice", "words", "search", "talk", "write"])
         labels = self.module["storyTranslations"]
         for data, info in zip(self.parts, self.module["storyChapters"]):
             self.assertEqual(data["bg"], info["bgimg"])
