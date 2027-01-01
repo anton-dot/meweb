@@ -22,7 +22,7 @@ class RadioMidnight(unittest.TestCase):
 
     def test_distinguish_two_minutes_from_one_second_before_the_live_cue(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words schedule write".split())
+        self.assertEqual(list(sequence(KEY)), "choice words schedule talk write".split())
         _, shop, tapes, fog, memory, workshop, show, coffee = self.chapters
         self.assertEqual(script(shop[0])["audio"]["effect"], "tick.mp3")
         self.assertEqual(script(tapes[-1])["audio"]["effect"], "rewind.mp3")
@@ -33,13 +33,20 @@ class RadioMidnight(unittest.TestCase):
         self.assertIn("ordinary night", memory[7]["name"])
         self.assertIn("last crossing", memory[-1]["name"])
         self.assertIn("dad", workshop[6]["name"])
-        cue, = (r for r in show if r["actions"])
+        live, cue = (r for r in show if r["actions"])
+        self.assertEqual((live["dialogType"], live["replyActor"]), ("Talk", "Jin"))
+        self.assertEqual(script(live)["next"], script(cue)["id"])
+        self.assertEqual(script(live)["onMiss"], script(show[4])["id"])
+        self.assertEqual(accepted(live), accepted(cue))
+        self.assertEqual({script(a)["next"] for a in live["actions"]}, {script(show[7])["id"]})
+        self.assertNotRegex(live["name"].lower(), "three|twice|two")
+        self.assertEqual(after_reply(show, live), cue)
         self.assertEqual(cue["replyActor"], "Jin")
         self.assertEqual(cue["dialogType"], "Write")
         self.assertNotIn("words", script(cue))
         self.assertNotRegex(cue["name"].lower(), "three|twice|two")
         self.assertFalse(script(cue)["mistakes"]["penalty"])
-        self.assertEqual(script(cue)["onMiss"], script(show[4])["id"])
+        self.assertEqual(script(cue)["onMiss"], script(show[6])["id"])
         forms = accepted(cue)
         self.assertEqual(len(forms), len(cue["actions"]))
         self.assertTrue({"ring the bell twice on my count of three", "on my count of three ring it twice",
@@ -48,11 +55,11 @@ class RadioMidnight(unittest.TestCase):
         self.assertFalse(forms & {answer_key(r["name"]) for rows in self.chapters[:6] for r in rows})
         self.assertEqual(after_reply(show, cue)["name"], "One, two, three.")
         self.assertIn("bus schedule", coffee[-1]["name"])
-        self.assertFalse(any(r["actions"] for r in show[5:] + coffee))
+        self.assertFalse(any(r["actions"] for r in show[7:] + coffee))
 
     def test_reveal_bell_then_one_window_then_the_whole_town(self):
         workshop, show = self.chapters[5:7]
-        for chapter, before, revealed in [(5, 1, workshop[1]["image"]), (6, 8, show[8]["image"])]:
+        for chapter, before, revealed in [(5, 1, workshop[1]["image"]), (6, 10, show[10]["image"])]:
             scene = self.data[chapter]
             self.assertNotEqual(self.module["storyChapters"][chapter]["bgimg"], revealed)
             self.assertNotEqual(scene["bg"], revealed)
@@ -63,7 +70,7 @@ class RadioMidnight(unittest.TestCase):
         self.assertIn("captain", workshop[-1]["name"])
         self.assertIn("above the bakery", workshop[-1]["name"])
         self.assertIn("lights off", show[1]["name"])
-        bell, waiting, first, reply, town = show[6:11]
+        bell, waiting, first, reply, town = show[8:13]
         self.assertEqual(script(bell)["audio"]["effect"], "ferry.mp3")
         self.assertEqual(bell["image"], waiting["image"])
         self.assertEqual(first["image"], reply["image"])
@@ -85,7 +92,7 @@ class RadioMidnight(unittest.TestCase):
 
     @unittest.skipUnless(shutil.which("ffmpeg"), "Audio check needs FFmpeg")
     def test_taps_and_bell_match_the_captains_reply(self):
-        for chapter, line, expected in [(2, 1, [0, .5, 1, 1.5]), (5, 5, [0, 1]), (7, 7, [0, 1])]:
+        for chapter, line, expected in [(2, 1, [0, .5, 1, 1.5]), (5, 5, [0, 1]), (7, 9, [0, 1])]:
             cue = script(self.chapters[chapter-1][line-1])["audio"]
             path = audit.ROOT / "story/rm/audio" / cue["effect"]
             data = subprocess.check_output(["ffmpeg", "-v", "error", "-i", str(path),

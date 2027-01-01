@@ -124,7 +124,8 @@ class StoryBatches(unittest.TestCase):
                        "g_the_wedding_disaster", "g_hello_egg", "g_leonardos_apprentice",
                        "g_tent_for_two", "g_chalk_lines", "g_two_red_boxes",
                        "g_moon_night_off", "g_last_passenger", "g_department_of_lost_things",
-                       "g_interview", "g_wordsmith"}:
+                       "g_interview", "g_wordsmith", "g_my_first_apartment",
+                       "g_radio_midnight"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -223,7 +224,9 @@ class StoryBatches(unittest.TestCase):
                           {"club": "every door", "paper": "school paper"}, ["07-scene"])
         titles, = written_answers("g_daily_truth", "07-scene")
         self.assertIn("Library Open During Construction", titles)
-        self.assertTrue(all({"library", "open", "construction"} <= set(t.lower().split()) for t in titles))
+        self.assertTrue(all({"library", "construction"} <= set(t.lower().split()) for t in titles))
+        self.assertTrue(all({"open", "hours", "access"} & set(t.lower().split()) for t in titles))
+        self.assertIn("Library Hours Unchanged During Construction", titles)
 
     def test_batch_05_replies_keep_the_evidence_and_the_signal(self):
         nest, = written_answers("g_day_100", "06-scene")
