@@ -22,6 +22,8 @@
 
 Кадры · пятёрка 3 · [№16](story-reviews/cutaway-scenes.md#g_hotel_13) · [№17](story-reviews/cutaway-scenes.md#g_great_escape) · [№20](story-reviews/cutaway-scenes.md#g_last_passenger) · [№23](story-reviews/cutaway-scenes.md#g_mission_mars) · [№32](story-reviews/cutaway-scenes.md#g_city_below)
 
+Кадры · пятёрка 4 · [№34](story-reviews/cutaway-scenes.md#g_day_100) · [№42](story-reviews/cutaway-scenes.md#g_end_of_time) · [№46](story-reviews/cutaway-scenes.md#g_one_seat_to_earth) · [№49](story-reviews/cutaway-scenes.md#g_customer_support_universe) · [№56](story-reviews/cutaway-scenes.md#g_below_zero)
+
 ## Самостоятельные ответы и механики
 
 Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **153 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
