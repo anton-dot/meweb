@@ -1131,7 +1131,8 @@ class StoryBatches(unittest.TestCase):
 
         flight = dict(scenes("g_leonardos_apprentice"))["06-scene"]
         self.assertNotIn("/06.webp", json.dumps([flight["bg"], flight["items"][:5]]))
-        self.assertTrue(flight["items"][5]["bg"].endswith("/06.webp"))
+        self.assertEqual(flight["items"][5]["actor"], "Pietro")
+        self.assertTrue(flight["items"][6]["bg"].endswith("/06.webp"))
 
     def test_the_letter_or_the_drawing(self):
         key = 'g_ink_on_your_cuff'

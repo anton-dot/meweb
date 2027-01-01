@@ -152,7 +152,9 @@ class TheWorkshop(unittest.TestCase):
         self.assertNotIn("/06.webp", json.dumps([last["actors"], last["items"][:2]]))
         self.assertEqual(last["items"][0]["optionalCardEffects"]["enter"]["type"], "sway")
         self.assertIn("levels out", last["items"][1]["name"])
-        chair = after_reply(last["items"], last["items"][3])
+        example = after_reply(last["items"], last["items"][3])
+        self.assertEqual(example["actor"], "Pietro")
+        chair = last["items"][last["items"].index(example) + 1]
         self.assertIn("opens the window", chair["name"])
         self.assertTrue(chair["bg"].endswith("/06.webp"))
         self.assertEqual(script(chair)["audio"]["effect"], "click.mp3")
