@@ -30,6 +30,8 @@ class TwoNoses(unittest.TestCase):
         self.assertEqual(noses[7]["optionalCardEffects"]["enter"]["target"], "item")
         self.assertTrue(noses[7]["image"].endswith("/open.webp"))
         self.assertIn("his mouth", accepted(smile[3]))
+        self.assertIn("jo it's his mouth", accepted(smile[3]))
+        self.assertNotIn("jo it's his nose", accepted(smile[3]))
         self.assertNotIn("his nose", accepted(smile[3]))
         self.assertEqual(script(after_reply(smile, smile[3]))["audio"]["effect"], "click.mp3")
         self.assertTrue(end[1]["bg"].endswith("/hello.webp"))

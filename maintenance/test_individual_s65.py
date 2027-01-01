@@ -64,7 +64,7 @@ class ADoorForDot(unittest.TestCase):
         self.assertEqual(ask["image"], bg("05"))
         self.assertEqual(panel[4]["image"], ask["image"])
         self.assertEqual(len(ask["actions"]), len(accepted(ask)))
-        for answer in ["Big square!", "A big square, please!", "Big and square!", "The big square.",
+        for answer in ["Make it big and square, please!", "Big square!", "A big square, please!", "Big and square!", "The big square.",
                        "The large square, please.", "Please, a big square door!",
                        "Could I have a bigger square, please?"]:
             self.assertIn(answer_key(answer), accepted(ask))

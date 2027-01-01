@@ -31,7 +31,7 @@ class WhoseTail(unittest.TestCase):
         self.assertNotIn("ears", " ".join(r["name"].lower() for r in end[:6]))
         self.assertEqual((lines("s66", 4)[3]["replyActor"], task["replyActor"]), ("Kit", "Sister"))
         self.assertNotIn("words", script(task))
-        self.assertTrue({"your ears", "your long ears", "your big ears kit"} <= accepted(task))
+        self.assertTrue({"your ears", "your long ears", "your big ears kit", "your pink ears", "your long pink ears"} <= accepted(task))
         self.assertTrue({"my ears", "your feet", "your tail", "your sister"}.isdisjoint(accepted(task)))
         self.assertEqual(script(task)["onMiss"], script(end[6])["id"])
         self.assertFalse(script(task)["mistakes"]["penalty"])

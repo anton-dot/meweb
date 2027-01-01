@@ -21,7 +21,7 @@ class DragonLunch(unittest.TestCase):
 
     def test_wait_for_the_tummy_the_bite_and_the_baked_apples(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "search choice words write write".split())
+        self.assertEqual(list(sequence(KEY)), "search choice words talk write".split())
         for ch, info in zip(self.chapters, self.book["storyChapters"]):
             self.assertEqual(ch["bg"], info["bgimg"])
             cast = {a["id"]: a for a in ch["actors"]}
@@ -43,8 +43,8 @@ class DragonLunch(unittest.TestCase):
         self.assertTrue(bite[3]["image"].endswith("/crumbs.webp"))
         self.assertIn("plate", bite[3]["name"])
         self.assertEqual([r["name"] for r in bite[-2:]], ["Crumbs?", "No, thank you!"])
-        self.assertTrue(all(r["image"].endswith("/offer.webp") for r in fruit[:5]))
-        self.assertEqual(fruit[5]["bg"], self.chapters[-1]["bg"])
+        self.assertTrue(all(r["image"].endswith("/offer.webp") for r in fruit[:6]))
+        self.assertEqual(fruit[6]["bg"], self.chapters[-1]["bg"])
         cast = {a["id"]: a["image"] for a in self.chapters[-1]["actors"]}
         baked = end[3]["image"]
         self.assertEqual(baked, end[3]["bg"])
@@ -107,12 +107,17 @@ class DragonLunch(unittest.TestCase):
         self.assertEqual(offer[1]["replyActor"], "Nora")
         self.assertEqual(answer[1]["replyActor"], "Dragon")
         self.assertIn("full sentence", answer[1]["name"])
-        self.assertEqual(after_reply(offer, offer[1]), offer[3])
+        invite, retry, model, nod = offer[1:5]
+        self.assertNotIn("next", script(invite))
+        self.assertEqual((model["actor"], model["name"]), ("Nora", "Apples?"))
+        self.assertEqual(model["translates"], script(invite)["results"]["words"][0]["translates"])
+        self.assertEqual({script(a)["next"] for a in invite["actions"]}, {script(nod)["id"]})
+        self.assertIn("nods", nod["name"])
         self.assertEqual(after_reply(answer, answer[1]), answer[3])
         for rows in (offer, answer):
             task = rows[1]
             self.assertNotIn("apple", (rows[0]["name"] + task["name"]).lower())
-            self.assertEqual(task["dialogType"], "Write")
+            self.assertEqual(task["dialogType"], "Talk" if rows is offer else "Write")
             self.assertNotIn("words", script(task))
             self.assertEqual(len(accepted(task)), len(task["actions"]))
             self.assertEqual(script(task)["onMiss"], script(rows[2])["id"])
@@ -122,7 +127,7 @@ class DragonLunch(unittest.TestCase):
         self.assertTrue(give.isdisjoint(like))
         for text in ["An apple?", "Have an apple!", "Would you like this apple?", "Here's an apple."]:
             self.assertIn(answer_key(text), give)
-        for text in ["I like apples.", "My tummy likes apples!", "I love red apples."]:
+        for text in ["Yes, I love apples!", "I like apples.", "My tummy likes apples!", "I love red apples."]:
             self.assertIn(answer_key(text), like)
         self.assertTrue(give.isdisjoint({"i like eggs", "bread", "fruit"}))
         self.assertTrue(like.isdisjoint({"apples", "i like it", "yes please", "i like bread"}))
