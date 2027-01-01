@@ -385,7 +385,7 @@ class GenreStories(unittest.TestCase):
     def test_waiter_changes_roles_and_the_customer_responds(self):
         chapters = [scene["items"] for _, scene in scenes(WAITER)]
         self.assertEqual([[x["replyActor"] for x in lines if has_task(x)] for lines in chapters],
-                         [["Toby"], [], ["Toby"], [], ["Toby", "Boy"], []])
+                         [["Toby", "Toby"], [], ["Toby"], [], ["Toby", "Boy"], []])
         apology, = filter(has_task, chapters[2])
         self.assertEqual(after_reply(chapters[2], apology)["actor"], "Boy")
         menu = chapters[4]
