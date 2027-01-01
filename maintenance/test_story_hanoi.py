@@ -6,7 +6,7 @@ import unittest
 
 import check_story_translations as audit
 from story_actions import sequence
-from test_story_actions import lines, script, writing
+from test_story_actions import accepted, lines, script, writing
 from test_story_genres import answer_key, scenes
 
 
@@ -85,7 +85,7 @@ class HanoiLegends(unittest.TestCase):
                 self.assertEqual(files, actual)
 
     def test_one_sword_changes_hands(self):
-        self.assertEqual(list(sequence(SWORD)), "choice words combine use write".split())
+        self.assertEqual(list(sequence(SWORD)), "choice words combine talk use write".split())
         rows = lines("s112", 3)
         combine, = (r for r in rows if "puzzle" in script(r))
         puzzle = script(combine)["puzzle"]
@@ -113,6 +113,33 @@ class HanoiLegends(unittest.TestCase):
         self.assertIn("could you lend the oar to me", answers)
         self.assertIn("is it okay if i borrow the oar", answers)
         self.assertNotIn("could i lend you my oar", answers)
+
+    def test_return_question_after_assembly_before_the_oar(self):
+        rows = lines("s112", 3)
+        task, = (r for r in rows if r["dialogType"] == "Talk")
+        self.assertEqual(task["replyActor"], "loi")
+        self.assertNotIn("words", script(task))
+        self.assertNotIn("next", script(task))
+        self.assertNotIn("meta", task)
+        forms = accepted(task)
+        self.assertEqual(len(forms), len(task["actions"]))
+        for s in ("Who do we give this back to?", "Thận, who should we give the sword back to?",
+                  "Who should I return the sword to?", "Who gets it back?"):
+            self.assertIn(answer_key(s), forms)
+        for s in ("Who gave you this?", "Could you lend me the blade?", "Can we keep it?"):
+            self.assertNotIn(answer_key(s), forms)
+        i = rows.index(task)
+        self.assertTrue(script(rows[i-1])["set"]["assembled"])
+        retry, model, reply, promise = rows[i+1:]
+        self.assertEqual(script(task)["onMiss"], script(retry)["id"])
+        self.assertEqual((retry["actor"], model["actor"], reply["actor"]), ("than", "loi", "than"))
+        self.assertIn(answer_key(model["name"]), forms)
+        self.assertEqual(model["translates"], script(task)["results"]["words"][0]["translates"])
+        self.assertEqual({script(a)["next"] for a in task["actions"]}, {script(reply)["id"]})
+        self.assertTrue(all(r["bg"].endswith("/joined.webp") for r in rows[i:]))
+        self.assertNotIn("consume", json.dumps(rows[i:]))
+        self.assertIn("Ask the river", reply["name"])
+        self.assertIn("promise", promise["name"])
 
     def test_frog_and_roof_reveals(self):
         self.assertEqual(list(sequence(PAGODA)), "search choice words write".split())
@@ -159,21 +186,24 @@ class HanoiLegends(unittest.TestCase):
         self.assertTrue(fall[5]["bg"].endswith("/fall.webp"))
         self.assertIn("middle", lines("s113", 4)[0]["name"])
         answers = writing("s113", 5)
-        for form in ("Put the frog on the leaf.", "Put the frog onto the leaf.",
+        for form in ("Gently put the frog on the leaf.", "Put the leaf carefully under the frog.",
+                     "Put the frog on the leaf.", "Put the frog onto the leaf.",
                      "Grandpa, can you put the big leaf under the frog?",
                      "Put your leaf under the little frog.",
                      "Put the leaf under the frog in the bucket.",
                      "Put the leaf under the frog and lift her out.",
                      "Put the frog on the leaf and lift her out."):
             self.assertIn(answer_key(form), answers)
-        for form in ("Put the frog under the leaf.", "Put the leaf on the frog.",
+        for form in ("Gently put the frog under the leaf.", "Put the leaf carefully on the frog.",
+                     "Put the frog under the leaf.", "Put the leaf on the frog.",
                      "Put the leaf in the bucket.", "Put the roof on the model."):
             self.assertNotIn(answer_key(form), answers)
         self.assertFalse(any(r["actions"] for r in lines("s113", 6)))
 
     def test_asking_to_row_home(self):
         offers = writing("s112", 6)
-        for form in ("Could I borrow your oar for a bit?", "Thận, can I borrow the oar?",
+        for form in ("Could I borrow your oar on the way back?", "Can you lend me the oar to row us back?",
+                     "Than, could I borrow your oar?", "Could I borrow your oar for a bit?", "Thận, can I borrow the oar?",
                      "Could you lend me your oar for a second?",
                      "May I borrow the oar until we reach shore?",
                      "Could I borrow your oar to row us home?",

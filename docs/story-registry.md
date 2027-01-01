@@ -10,7 +10,9 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **150 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **153 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
+
+[Итоги по 153 историям, ограничения проверки и задания для замера с учениками](story-reviews/transfer-summary.md)
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -71,6 +73,8 @@
 Пятёрка 29 · [Первичный аудит](story-reviews/transfer-29-initial.md) · [№141 The Elephant Shortcut](story-reviews/transfer-29.md#g_elephant_path) · [№142 Leonardo’s Apprentice](story-reviews/transfer-29.md#g_leonardos_apprentice) · [№143 The Bed by the Window](story-reviews/transfer-29.md#g_bed_by_window) · [№144 Ink on Your Cuff](story-reviews/transfer-29.md#g_ink_on_your_cuff) · [№145 No Such Street](story-reviews/transfer-29.md#g_postman_at_war)
 
 Пятёрка 30 · [Первичный аудит](story-reviews/transfer-30-initial.md) · [№146 Letters from Next Sunday](story-reviews/transfer-30.md#g_letters_from_sunday) · [№147 Forgetting Is a Crime](story-reviews/transfer-30.md#g_right_to_forget) · [№148 Until the Ice Melts](story-reviews/transfer-30.md#g_waiting_for_ice) · [№149 The Mayor Cuts a Ribbon](story-reviews/transfer-30.md#g_mayors_ribbon) · [№150 Off the Record](story-reviews/transfer-30.md#g_off_the_record)
+
+Последняя тройка · [Первичный аудит](story-reviews/transfer-31-initial.md) · [№151 Room for Two Pianos](story-reviews/transfer-31.md#g_room_for_two_pianos) · [№152 The Lake of the Returned Sword](story-reviews/transfer-31.md#g_returned_sword) · [№153 The One Pillar Pagoda](story-reviews/transfer-31.md#g_one_pillar_pagoda)
 
 В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 
