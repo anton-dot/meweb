@@ -121,7 +121,8 @@ class StoryBatches(unittest.TestCase):
             if key in {"g_the_final_minute", "g_one_seat_to_earth",
                        "g_behind_the_scenes", "g_seven_days_alone", "g_pocket_hello", "g_ink_on_your_cuff", "g_city_of_lies", "g_city_below", "g_customer_support_universe",
                        "g_the_wedding_disaster", "g_hello_egg", "g_leonardos_apprentice",
-                       "g_tent_for_two", "g_chalk_lines", "g_two_red_boxes", "g_moon_night_off"}:
+                       "g_tent_for_two", "g_chalk_lines", "g_two_red_boxes", "g_moon_night_off",
+                       "g_last_passenger", "g_department_of_lost_things"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 

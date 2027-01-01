@@ -48,6 +48,8 @@ class ImpossibleJourney(unittest.TestCase):
             self.assertEqual((task["meta"], task["replyActor"]), ("sentenceCheck", actor))
             self.assertNotIn("words", task["story"])
             self.assertIn(example, [a["name"] for a in task["actions"] if a["isCorrect"]])
+        self.assertIn("I'm starting to get used to landing on both feet.",
+                      [a["name"] for a in tasks[11]["actions"] if a["isCorrect"]])
         task = tasks[9]
         self.assertIn("too heavy", self.line(9, 7)["name"])
         self.assertIn("carry", task["name"])

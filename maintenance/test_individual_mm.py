@@ -40,7 +40,7 @@ def connect(board, taps):
 class MissionMars(unittest.TestCase):
     def test_evidence_precedes_the_repair(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words decision circuit write write".split())
+        self.assertEqual(list(sequence(KEY)), "sequence choice words decision circuit write write".split())
         game = audit.read("module/" + KEY + ".json")
         self.assertEqual(game["minStoryEngine"], 5)
         self.assertIn("circuit", game["requiredStoryFeatures"])
@@ -57,8 +57,27 @@ class MissionMars(unittest.TestCase):
                 if row["actions"]:
                     self.assertIn(row["replyActor"], images)
         tank = lines("mm", 2)
-        self.assertIn("10:30 a.m. — 2 gallons", tank[2]["name"])
-        self.assertIn("11:30", tank[3]["name"])
+        task, retry, forecast = tank[2:5]
+        self.assertFalse(task["actions"])
+        self.assertNotIn("replyActor", task)
+        board = script(task)["puzzle"]
+        self.assertEqual(board["kind"], "sequence")
+        self.assertEqual(board["clues"], ["10:00 a.m. — 3 gallons. 10:30 a.m. — 2 gallons."])
+        self.assertNotIn("11:30", task["name"])
+        self.assertEqual(script(task)["onMiss"], script(retry)["id"])
+        self.assertEqual(script(task)["mistakes"]["hint"], board["hint"])
+        self.assertFalse(script(task)["mistakes"]["penalty"])
+        self.assertIs(after_reply(tank, task), forecast)
+        self.assertIn("11:30", forecast["name"])
+        self.assertEqual(board["demo"], [board["answer"]])
+        self.assertEqual(len(set(board["options"])), 3)
+        # ClueBoard lets the player change a selection. Only the last index counts.
+        for index, option in enumerate(board["options"]):
+            h, m = map(int, option.split()[0].split(":"))
+            remaining = 2 - (60 * (h - 10) + m - 30) / 30
+            self.assertEqual(remaining == 0, index == board["answer"])
+        for label in [*board["options"], *board["clues"], board["hint"]]:
+            self.assertEqual(set(game["storyTranslations"][label]), audit.LANGS)
         self.assertIn("drip is too slow", next(iter(accepted(lines("mm", 3)[3]))))
         report = lines("mm", 4)[0]
         model = " ".join(script(report)["words"])
@@ -125,6 +144,7 @@ class MissionMars(unittest.TestCase):
                 self.assertNotRegex(label["name"].lower(), r"five|5")
         self.assertIn("the battery has about five minutes left", accepted(deadline))
         self.assertIn("it should last another five minutes", accepted(deadline))
+        self.assertIn("at this rate we've only got 5 minutes left", accepted(deadline))
         self.assertNotIn("it will last ten minutes", accepted(deadline))
         self.assertIn("workbench", after_reply(rows, deadline)["name"])
         self.assertIn("station", rows[17]["name"])
