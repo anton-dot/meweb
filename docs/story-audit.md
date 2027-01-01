@@ -73,6 +73,8 @@ python3 maintenance/check_story_translations.py
 python3 -m unittest discover -s maintenance
 ```
 
+Для проверки эффектов установи FFmpeg и запусти `python3 maintenance/check_story_sounds.py`. Скрипт сверяет записи с паузами в диалогах. [Примеры сцен и проверка на устройстве](story-reviews/sound-effects.md).
+
 У черновиков с `inProgress` первая команда проверяет только карточку каталога. Для проверки диалогов вызови `check_story` явно. В примере указаны «Снежная королева» и «Разбитое время». Подставь ключи проверяемых историй в обе команды ниже.
 
 ```sh
