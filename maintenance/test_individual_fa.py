@@ -13,7 +13,7 @@ KEY = 'g_my_first_apartment'
 class MoveIn(unittest.TestCase):
     def test_observations_and_guesses(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words search search write".split())
+        self.assertEqual(list(sequence(KEY)), "choice words search talk search write".split())
         wall = scene('fa', 3)
         self.assertIn("there's a puddle by", wall['items'][0]['name'])
         rows = scene('fa', 4)['items']
@@ -66,6 +66,25 @@ class MoveIn(unittest.TestCase):
         self.assertIn('gap under the balcony door', reveal['name'])
         self.assertEqual(reveal['image'], board['image'])
         self.assertIn('torn', scene('fa', 6)['items'][0]['name'])
+
+    def test_asking_to_be_home_for_the_repair_is_optional(self):
+        data = scene("fa", 6)
+        self.assertTrue({"branch", "talk"} <= set(data["requiredStoryFeatures"]))
+        offer, request, retry, model, reply = data["items"][2:]
+        self.assertIn("repair the wall", offer["name"])
+        self.assertEqual((request["dialogType"], request["replyActor"]), ("Talk", "Nia"))
+        self.assertEqual(script(request)["onMiss"], script(retry)["id"])
+        self.assertNotIn("next", script(request))
+        self.assertEqual(len(request["actions"]), len(accepted(request)))
+        self.assertTrue({"can you give me a heads-up", "could you text me before you come back",
+                         "could i get advance notice of your next visit",
+                         "please let me know before you return"} <= accepted(request))
+        self.assertNotIn("come back tomorrow", accepted(request))
+        self.assertEqual({script(a)["next"] for a in request["actions"]}, {script(reply)["id"]})
+        self.assertIs(after_reply(data["items"], request), model)
+        self.assertEqual(model["actor"], "Nia")
+        self.assertEqual(model["name"], script(request)["results"]["words"][0]["name"])
+        self.assertIn("day before", reply["name"])
 
     def test_new_room_then_the_signed_copy(self):
         rows = scene('fa', 7)['items']

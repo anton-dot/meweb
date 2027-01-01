@@ -77,6 +77,8 @@ class Undercover(unittest.TestCase):
         forms = accepted(prompt)
         self.assertEqual(len(prompt["actions"]), len(forms))
         self.assertTrue({"can i quote you about the chicks",
+                         "may i quote you on the chicks without naming the location",
+                         "do i have your consent to quote you about the chicks",
                          "sol may i quote you on the three chicks",
                          "could i quote you about the chicks without mentioning the location",
                          "would you mind if i quoted you about the chicks"} <= forms)

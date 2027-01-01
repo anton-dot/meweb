@@ -72,7 +72,7 @@ class RepairScenes(unittest.TestCase):
         self.assertFalse(connected(puzzle, [0, 2, 3, puzzle["end"]]))
 
     def test_midnight_and_the_two_different_intervals(self):
-        self.assertEqual(list(sequence("g_radio_midnight")), ["choice", "words", "schedule", "write"])
+        self.assertEqual(list(sequence("g_radio_midnight")), ["choice", "words", "schedule", "talk", "write"])
         self.assertTrue(any("Two minutes later" in r["name"] for r in lines("rm", 2)))
         rows = lines("rm", 5)
         tap, = (r for r in rows if script(r).get("audio", {}).get("effect") == "sill.mp3")

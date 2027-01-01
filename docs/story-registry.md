@@ -10,7 +10,7 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **45 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **50 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -29,6 +29,8 @@
 Пятёрка 8 · [Первичный аудит](story-reviews/transfer-08-initial.md) · [№24 The Last Juror](story-reviews/transfer-08.md#g_last_juror) · [№25 The City of Lies](story-reviews/transfer-08.md#g_city_of_lies) · [№26 The Interview](story-reviews/transfer-08.md#g_interview) · [№27 Parallel Worlds](story-reviews/transfer-08.md#g_parallel_worlds) · [№28 The Silent Planet](story-reviews/transfer-08.md#g_silent_planet)
 
 Пятёрка 9 · [Первичный аудит](story-reviews/transfer-09-initial.md) · [№29 The Wordsmith](story-reviews/transfer-09.md#g_wordsmith) · [№30 The Mirror Republic](story-reviews/transfer-09.md#g_mirror_republic) · [№31 The Second Adam](story-reviews/transfer-09.md#g_second_adam) · [№32 The City Below](story-reviews/transfer-09.md#g_city_below) · [№33 Borrowed Lives](story-reviews/transfer-09.md#g_borrowed_lives)
+
+Пятёрка 10 · [Первичный аудит](story-reviews/transfer-10-initial.md) · [№34 Day 100](story-reviews/transfer-10.md#g_day_100) · [№35 My First Apartment](story-reviews/transfer-10.md#g_my_first_apartment) · [№36 Radio Midnight](story-reviews/transfer-10.md#g_radio_midnight) · [№37 Undercover](story-reviews/transfer-10.md#g_undercover) · [№38 The Daily Truth](story-reviews/transfer-10.md#g_daily_truth)
 
 В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 
