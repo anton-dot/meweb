@@ -27,3 +27,13 @@
 | [№8 · Ночная смена](cutaway-scenes.md#g_night_shift) | Понять, почему утёнок не идёт на голос, но подходит к уборщику. | A little yellow head pops out. He takes one step toward Dot. Quack! |
 | [№11 · Последний свидетель](cutaway-scenes.md#g_last_witness) | Дать почувствовать угрозу у ворот. Сохранить неизвестные детали показаний. | A chain rattles. A lock clicks. |
 | [№13 · Город фразовых глаголов](cutaway-scenes.md#g_phrasal_city) | Отделить звонок от неожиданного результата команды. | A door slides open. A wooden train rolls out. |
+
+## Пятёрка 3
+
+| История | Зачем нужен кадр | Следующая реплика |
+|---|---|---|
+| [№16 · Отель № 13](cutaway-scenes.md#g_hotel_13) | Дать Люси мгновение узнать знакомый свист по последней ноте. | Mom, listen! Dad's whistling the last note! |
+| [№17 · Великий побег](cutaway-scenes.md#g_great_escape) | После задачи с трубами показать, кого доставила почта. | The lid pops open. Two tiny wheels spin in the air. |
+| [№20 · Последний пассажир](cutaway-scenes.md#g_last_passenger) | Сохранить загадку повторившейся музыки после того, как Сэм перестал играть. | Then the last few notes ring out again. |
+| [№23 · Миссия на Марс](cutaway-scenes.md#g_mission_mars) | Показать, что насос заработал. Урожая на Марсе пока нет. | The first drop coming back. |
+| [№32 · Город внизу](cutaway-scenes.md#g_city_below) | После усилия у вентиля показать, насколько тише стало в затопленном зале. | Together they turn the wheel. The roar fades to a drip. |
