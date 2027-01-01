@@ -24,7 +24,7 @@ class SmallestLoaf(unittest.TestCase):
 
     def test_one_for_each_of_us(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words identify write".split())
+        self.assertEqual(list(sequence(KEY)), "choice words identify talk write".split())
         dawn, offer, promise = self.chapters[:3]
         self.assertEqual(dawn[1]["image"], bg("try"))
         self.assertIn("Would you like to see", dawn[-2]["name"])
@@ -83,7 +83,13 @@ class SmallestLoaf(unittest.TestCase):
         self.assertEqual(bread[0]["optionalEffects"][0]["type"], "embers")
         self.assertEqual(bread[1]["optionalEffects"], [])
         self.assertEqual([r["image"] for r in bread[2:4]], [bg("loaf"), bg("05")])
-        ask, = (r for r in bread if r["actions"])
+        talk, ask = (r for r in bread if r["actions"])
+        self.assertEqual((talk["dialogType"], talk["replyActor"]), ("Talk", "Aziz"))
+        self.assertIs(after_reply(bread, talk), ask)
+        self.assertEqual(script(talk)["onMiss"], script(bread[bread.index(talk)+1])["id"])
+        self.assertEqual({script(a)["next"] for a in talk["actions"]}, {script(after_reply(bread, ask))["id"]})
+        self.assertEqual(accepted(talk), accepted(ask))
+        self.assertIn("would you like to shut the lid yourself", accepted(ask))
         self.assertEqual((ask["dialogType"], ask["meta"]), ("Write", "sentenceCheck"))
         self.assertNotIn("words", script(ask))
         self.assertNotIn("Would you like", ask["name"])
