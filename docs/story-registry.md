@@ -30,6 +30,8 @@
 
 Кадры · пятёрка 7 · [№127](story-reviews/cutaway-scenes.md#g_bubbles_in_the_hall) · [№132](story-reviews/cutaway-scenes.md#g_frog_crown) · [№134](story-reviews/cutaway-scenes.md#g_five_minute_market) · [№136](story-reviews/cutaway-scenes.md#g_keep_pedaling) · [№141](story-reviews/cutaway-scenes.md#g_elephant_path)
 
+Кадры · пятёрка 8 · [№143](story-reviews/cutaway-scenes.md#g_bed_by_window) · [№144](story-reviews/cutaway-scenes.md#g_ink_on_your_cuff) · [№151](story-reviews/cutaway-scenes.md#g_room_for_two_pianos) · [№152](story-reviews/cutaway-scenes.md#g_returned_sword) · [№153](story-reviews/cutaway-scenes.md#g_one_pillar_pagoda)
+
 ## Самостоятельные ответы и механики
 
 Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **153 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.

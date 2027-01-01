@@ -77,3 +77,13 @@
 | [№134 · Рынок на пять минут](cutaway-scenes.md#g_five_minute_market) | Найти Чипа на слух. Сохранить неожиданное место, где он уснул. | A tiny snore comes from between the two bells. |
 | [№136 · Крути педали!](cutaway-scenes.md#g_keep_pedaling) | Показать, что ещё несколько оборотов педалей выровняли город. | The green light comes on. The town levels out. |
 | [№141 · Слоны срезают путь](cutaway-scenes.md#g_elephant_path) | Нарушить тишину пекарни одним стуком в окно. | Tap. A single trunk reaches through the open window. |
+
+## Пятёрка 8
+
+| История | Зачем нужен кадр | Следующая реплика |
+|---|---|---|
+| [№143 · Койка у окна](cutaway-scenes.md#g_bed_by_window) | Развернуть взгляд в обратную сторону только после поиска женщины. | She brought binoculars, too. |
+| [№144 · Чернила на манжете](cutaway-scenes.md#g_ink_on_your_cuff) | Показать маленькую подробность переписки на свежем рисунке Тео. | Theo gives this snail a red-and-white striped scarf, too. |
+| [№151 · Место для двух пианино](cutaway-scenes.md#g_room_for_two_pianos) | Оставить Рэю возможность ответить на вопрос о паузе без единого слова. | Ray turns the page. |
+| [№152 · Озеро Возвращённого меча](cutaway-scenes.md#g_returned_sword) | Сохранить три стука в лодку до конца предыдущей главы. Дать увидеть, кто подплыл снизу. | A golden turtle rises beside the boat. The sword shakes in the king's hand. |
+| [№153 · Пагода на одном столбе](cutaway-scenes.md#g_one_pillar_pagoda) | После прыжка лягушки дать увидеть, что произошло с отражением пагоды. | Grandpa! Look how many roofs she made! |
