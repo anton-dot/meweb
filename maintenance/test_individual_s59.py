@@ -74,7 +74,8 @@ class AmirasSleeves(unittest.TestCase):
                                           ("I'm", "I am"), ("it's", "it is")):
                 if contraction in name:
                     self.assertEqual(translations, variants[name.replace(contraction, expanded)])
-        for response in ["He said I'd be the next person to tell this story.",
+        for response in ["He said I'd tell the story about the stork next.",
+                         "He said I'd be the next person to tell this story.",
                          "He told me that I would be the next one to tell the story.",
                          "The storyteller told me it was my turn to tell this story.",
                          "He said I'm up next.", "He said I was up."]:

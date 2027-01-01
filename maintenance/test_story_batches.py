@@ -129,7 +129,7 @@ class StoryBatches(unittest.TestCase):
                        "g_after_the_signal", "g_dont_answer_the_door", "g_almost_super",
                        "g_flight_404", "g_the_neighbor_from_hell", "g_the_man_who_never_lied",
                        "g_the_happiness_department", "g_one_stop_for_a_fare", "g_foal_of_the_north_wind",
-                       "g_smallest_loaf", "g_lanterns_for_the_moon"}:
+                       "g_smallest_loaf", "g_lanterns_for_the_moon", "g_jinni_needs_a_signature"}:
                 expected.add("talk")  # An authored spoken reply accompanies the writing task.
             self.assertEqual(modes, expected, key)
 
@@ -669,9 +669,10 @@ class StoryBatches(unittest.TestCase):
     def test_receipt_changes_the_speaker_and_recipient(self):
         key = "g_jinni_needs_a_signature"
         speakers = [x["replyActor"] for _, chapter in scenes(key) for x in chapter["items"]
-                    if x["dialogType"] == "Write"]
+                    if x["dialogType"] in {"Talk", "Write"}]
         self.assertEqual(speakers, ["Jinni", "Yusuf"])
-        question, = written_answers(key, "04-scene")
+        ask, = (r for r in dict(scenes(key))["04-scene"]["items"] if r["dialogType"] == "Talk")
+        question = [a["name"] for a in ask["actions"]]
         self.assertIn("Whose signature do I need?", question)
         self.assertIn("Who should sign for the package?", question)
         recipient, = written_answers(key, "05-scene")

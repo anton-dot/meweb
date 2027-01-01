@@ -58,7 +58,7 @@ class Harbor(unittest.TestCase):
         self.assertEqual((task["dialogType"], task["replyActor"]), ("Write", "Maryam"))
         replies = accepted(task)
         self.assertEqual(len(replies), len(task["actions"]))
-        for line in ["It can't be a pearl.", "That cannot be a fifth pearl.", "That light can't be another pearl."]:
+        for line in ["It can't possibly be a pearl.", "It can't be a pearl.", "That cannot be a fifth pearl.", "That light can't be another pearl."]:
             self.assertIn(answer_key(line), replies)
         for line in ["It might be a pearl.", "It must be a pearl.", "It can't be.", "It can't be a lantern."]:
             self.assertNotIn(answer_key(line), replies)

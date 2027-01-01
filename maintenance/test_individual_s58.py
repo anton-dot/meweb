@@ -55,7 +55,8 @@ class HasAnyoneAskedTheDonkey(unittest.TestCase):
         self.assertNotIn("words", script(prompt))
         answers = accepted(prompt)
         self.assertEqual(len(answers), len(prompt["actions"]))
-        for phrase in ("Who are you waiting for?", "Who're you waiting for?",
+        for phrase in ("Who are you waiting for at the blue door?",
+                       "Who are you waiting for?", "Who're you waiting for?",
                        "Who are we waiting for?", "Who else are we waiting for?",
                        "Who are you picking up?", "Who's missing?", "Who is missing?",
                        "Who won't you leave without?", "Who are you waiting to pick up?"):

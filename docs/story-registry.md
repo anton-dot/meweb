@@ -10,7 +10,7 @@
 
 ## Самостоятельные ответы и механики
 
-Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **100 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
+Проверены маршруты 153 историй по данным сценариев. Индивидуальный разбор текущего прохода завершён для **105 из 153**. [Читательский разбор первых трёх пятёрок и задания для учеников](story-reviews/transfer-01.md). Для оценки усвоения нужен отдельный замер с учениками.
 
 Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
 
@@ -51,6 +51,8 @@
 Пятёрка 19 · [Первичный аудит](story-reviews/transfer-19-initial.md) · [№85 A Shadow with a Day Job](story-reviews/transfer-19.md#g_shadow_with_a_day_job) · [№86 The Smallest Loaf](story-reviews/transfer-19.md#g_smallest_loaf) · [№87 The Slowest Boat](story-reviews/transfer-19.md#g_slowest_boat) · [№88 The Wandering Bench](story-reviews/transfer-19.md#g_bench_in_yazd) · [№89 A Strip of Indigo](story-reviews/transfer-19.md#g_a_strip_of_indigo)
 
 Пятёрка 20 · [Первичный аудит](story-reviews/transfer-20-initial.md) · [№90 A Bell for One](story-reviews/transfer-20.md#g_a_bell_for_one) · [№91 Room for One Name](story-reviews/transfer-20.md#g_room_for_one_name) · [№92 Lanterns for the Moon](story-reviews/transfer-20.md#g_lanterns_for_the_moon) · [№93 The Carp That Turned Back](story-reviews/transfer-20.md#g_carp_that_turned_back) · [№94 The Bird That Paid Too Much](story-reviews/transfer-20.md#g_bird_that_paid_too_much)
+
+Пятёрка 21 · [Первичный аудит](story-reviews/transfer-21-initial.md) · [№95 The Roc’s First Landing](story-reviews/transfer-21.md#g_rocs_first_landing) · [№96 The Jinni Needs a Signature](story-reviews/transfer-21.md#g_jinni_needs_a_signature) · [№97 A Pearl for Baba Darya](story-reviews/transfer-21.md#g_pearl_for_baba_darya) · [№98 Has Anyone Asked the Donkey?](story-reviews/transfer-21.md#g_ask_the_donkey) · [№99 The Last Word in Marrakesh](story-reviews/transfer-21.md#g_last_word_in_marrakesh)
 
 В №104, 107, 116 и 118 для ответа бывает достаточно одного слова. [Методическая проверка и задания для учеников](story-reviews/transfer-02.md#методическая-проверка).
 

@@ -56,7 +56,8 @@ class FirstLanding(unittest.TestCase):
         answers = accepted(task)
         self.assertEqual(len(answers), len(task["actions"]))
         self.assertTrue(all("water" in text or "float" in text for text in answers))
-        for text in ("Lower the boat until it floats. Then let go.",
+        for text in ("Gently lower the boat until it floats. Then let go.",
+                     "Lower the boat until it floats. Then let go.",
                      "Lower the boat into the water, then open your claws.",
                      "Lower the boat. Don't let go until it floats.",
                      "Lower the boat. Do not let go until it floats.",

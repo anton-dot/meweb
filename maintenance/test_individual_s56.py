@@ -14,7 +14,7 @@ KEY = "g_jinni_needs_a_signature"
 class Receipts(unittest.TestCase):
     def test_pen_comes_first_the_jug_stays_closed(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words write write identities".split())
+        self.assertEqual(list(sequence(KEY)), "choice words talk write identities".split())
         first = lines("s56", 2)
         self.assertTrue(after_reply(first, first[3])["bg"].endswith("/04.webp"))
         self.assertIn("pencil", after_reply(first, first[3])["name"])
@@ -30,13 +30,22 @@ class Receipts(unittest.TestCase):
         before, after = (lines("s56", n) for n in [4, 5])
         ask, explain = before[4], after[4]
         self.assertEqual([r["replyActor"] for r in (ask, explain)], ["Jinni", "Yusuf"])
+        self.assertEqual([r["dialogType"] for r in (ask, explain)], ["Talk", "Write"])
         for r in (ask, explain):
-            self.assertEqual(r["dialogType"], "Write")
             self.assertNotIn("words", script(r))
             self.assertEqual(len(accepted(r)), len(r["actions"]))
         self.assertIn("whose signature do i need", accepted(ask))
         self.assertNotIn("day of delivery", json.dumps(before))
-        self.assertEqual(after_reply(before, ask)["optionalCardEffects"]["enter"]["type"], "pageTurn")
+        self.assertIn("who needs to sign this receipt", accepted(ask))
+        self.assertEqual(script(before[5])["id"], script(ask)["onMiss"])
+        model, reveal = before[6:]
+        self.assertNotIn("next", script(ask))
+        self.assertEqual(model["actor"], "Jinni")
+        self.assertEqual(model["name"], script(ask)["results"]["words"][0]["name"])
+        self.assertNotIn("bg", model)
+        self.assertEqual({script(a)["next"] for a in ask["actions"]}, {script(reveal)["id"]})
+        self.assertEqual(reveal["optionalCardEffects"]["enter"]["type"], "pageTurn")
+        self.assertIn("the package is for amal because she brought in the last ferry", accepted(explain))
         self.assertIn("day of delivery", after[2]["name"])
         self.assertIn(answer_key("It's for Amal because she docked the ferry."), accepted(explain))
         self.assertNotIn("amal", accepted(explain))
