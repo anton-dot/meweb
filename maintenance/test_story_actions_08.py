@@ -263,7 +263,7 @@ class LastHuman(unittest.TestCase):
 class MidnightDelivery(unittest.TestCase):
     def test_three_fields_and_a_distinct_response_to_each_error(self):
         key = "g_startup_in_trouble"
-        self.assertEqual(list(sequence(key)), ["choice", "words", "report", "write"])
+        self.assertEqual(list(sequence(key)), ["choice", "words", "report", "budget", "write"])
         group = lines("s31", 4)
         task, = (r for r in group if "puzzle" in script(r))
         clues = " ".join(r["name"] for r in group[:group.index(task)])

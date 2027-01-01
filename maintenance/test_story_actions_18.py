@@ -46,8 +46,12 @@ class TheCartAndTheArm(unittest.TestCase):
         self.assertEqual(script(crowd["items"][4])["audio"]["effect"], "fork.mp3")
 
     def test_a_new_skill_does_not_erase_the_invention(self):
-        self.assertEqual(list(sequence("g_magic_badges")), ["choice", "words", "write", "search"])
+        self.assertEqual(list(sequence("g_magic_badges")), ["choice", "compounds", "words", "write", "search"])
         self.assertEqual(accepted(lines("s97", 2)[5]), {"the pianist badge please"})
+        drawer = lines("s97", 3)
+        repair, = (row for row in drawer if "puzzle" in script(row))
+        self.assertEqual(script(repair)["puzzle"]["kind"], "compounds")
+        self.assertIn("drawer slides open", after_reply(drawer, repair)["name"])
         self.assertEqual(" ".join(script(lines("s97", 4)[4])["words"]), "Can I try the inventor badge?")
         wall = lines("s97", 5)
         self.assertIn("portrait", wall[3]["name"])

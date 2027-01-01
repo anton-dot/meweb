@@ -60,7 +60,10 @@ class GiantTurnip(unittest.TestCase):
                     for k in ("name", "actions", "actor", "dialogType", "translates", "replyActor"):
                         self.assertEqual(plain[k], row[k])
                     self.assertNotIn("story", plain)
-                    self.assertIn(plain["dialogType"], ("Normal", "Talk"))
+                    if (n, i) == (7, 12):
+                        self.assertEqual(plain["dialogType"], "Write")
+                    else:
+                        self.assertIn(plain["dialogType"], ("Normal", "Talk"))
                     self.assertTrue(any(a["isCorrect"] for a in plain["actions"]))
                     for a in plain["actions"]:
                         self.assertEqual(a["score"], int(a["isCorrect"]))
@@ -93,7 +96,11 @@ class GiantTurnip(unittest.TestCase):
         self.assertIn("paw", line(5, 5)["name"])
         self.assertIn("Please stop", line(5, 11)["name"])
         self.assertEqual(line(5, 15)["replyActor"], "Mouse")
-        self.assertEqual((line(6, 8)["dialogType"], line(6, 8)["replyActor"]), ("Talk", "Mouse"))
+        invite = line(6, 8)
+        self.assertEqual((invite["dialogType"], invite["replyActor"]), ("Talk", "Mouse"))
+        invitations = {answer_key(a["name"]) for a in invite["actions"] if a["isCorrect"]}
+        self.assertTrue({"have some tea", "come for tea", "join us for tea"} <= invitations)
+        self.assertNotIn("come and pull", invitations)
         self.assertIn("shockwave", [e["type"] for e in line(6, 12)["optionalEffects"]])
 
     def test_turnip_can_ask_for_help_without_knowing_jam(self):
@@ -101,14 +108,21 @@ class GiantTurnip(unittest.TestCase):
         prompt = end[11]
         self.assertIn("can't reach the jam", end[9]["name"])
         self.assertIn("planted", end[10]["name"])
-        self.assertEqual((prompt["dialogType"], prompt["replyActor"]), ("Talk", "Turnip"))
+        # Skipping the mouse's spoken invitation must still leave a whole
+        # request to write, with no printed answer or extra repetition.
+        self.assertEqual((prompt["dialogType"], prompt["meta"], prompt["replyActor"]),
+                         ("Write", "sentenceCheck", "Turnip"))
+        self.assertEqual([r["dialogType"] for r in end if r["actions"]], ["Write"])
+        self.assertNotIn("___", prompt["name"])
         self.assertNotIn("words", prompt["story"])
         self.assertNotRegex(prompt["name"].lower(), r"\b(grandpa|can|could|jam)\b")
         answers = {answer_key(a["name"]) for a in prompt["actions"] if a["isCorrect"]}
         self.assertEqual(len(answers), len(prompt["actions"]))
         for yes in ("Grandpa, can you help me?", "Could you help me, Grandpa?", "Grandpa, help!",
                     "Please help me, Grandpa!", "Grandpa, please pass the jam!",
-                    "Grandpa, can you help me reach the jam?", "Can you pass me the jam, Grandpa?"):
+                    "Grandpa, can you help me reach the jam?", "Can you pass me the jam, Grandpa?",
+                    "Help me, please, Grandpa!", "Grandpa, could you give me a hand?",
+                    "Could you please pass the jam, Grandpa?", "Pass the jam, Grandpa!"):
             self.assertIn(answer_key(yes), answers)
         for no in ("Grandma, can you help me?", "Can you help me?", "Grandpa, can I help you?",
                    "Grandpa, go away!", "Let’s pull harder!", "Grandpa, canyouhelpme?"):

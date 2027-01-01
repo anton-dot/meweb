@@ -35,7 +35,30 @@ class DirectionsAndSignals(unittest.TestCase):
         self.assertEqual(actors, ["RRH"] * 5 + ["Wolf", "Wolf", "RRH", "RRH"])
         cry = scenes[5]["items"][19]
         self.assertEqual((cry["actor"], cry["dialogType"]), ("Wolf", "Talk"))
-        self.assertIn("help me", accepted(cry))
+        self.assertIn("Help!", scenes[0]["items"][21]["name"])
+        self.assertIn("shout", cry["name"])
+        self.assertNotIn("help", cry["name"].lower())
+        self.assertNotIn("words", script(cry))
+        self.assertTrue({"help me", "help me please", "a wolf", "help there's a wolf"}
+                        <= accepted(cry))
+        self.assertIn("hears her shout", scenes[5]["items"][20]["name"])
+
+    def test_build_one_direction_and_leave_the_other_on_the_sign(self):
+        scene = list(red_scenes())[3]
+        fork = scene["items"][12]
+        self.assertEqual((fork["actor"], fork["replyActor"]), ("Wolf", "RRH"))
+        self.assertEqual(fork["fallback"]["actions"], fork["actions"])
+        self.assertNotIn("story", fork["fallback"])
+        self.assertEqual(accepted(fork), {"i'll take the path on the left"})
+        tiles = script(fork)["words"]
+        for option in fork["actions"]:
+            unused = [t for t in tiles if t in ("left.", "right.") and not option["name"].endswith(t)]
+            self.assertEqual(len(unused), 1)
+            self.assertEqual(" ".join(t for t in tiles if t not in unused), option["name"])
+        rules = script(fork)["mistakes"]
+        self.assertEqual(rules["hintAfter"], 2)
+        self.assertFalse(rules["penalty"])
+        self.assertIn(rules["hint"], scene["storyTranslations"])
 
     def test_change_from_road_to_bedroom(self):
         home, _, _, fork, _, _, room = [s["items"] for s in red_scenes()]

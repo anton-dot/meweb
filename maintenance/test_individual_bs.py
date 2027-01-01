@@ -14,7 +14,7 @@ KEY = "g_behind_the_scenes"
 class BehindTheScenes(unittest.TestCase):
     def test_the_prop_and_the_curtain_wait_for_their_cues(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words decision write".split())
+        self.assertEqual(list(sequence(KEY)), "choice words talk decision write".split())
         setup = [scene("bs", n) for n in range(1, 4)]
         self.assertNotIn("/04.webp", json.dumps(setup))
         self.assertIn("left wing", setup[0]["items"][-1]["name"])
@@ -38,6 +38,35 @@ class BehindTheScenes(unittest.TestCase):
         self.assertEqual((cue["type"], cue["target"]), ("curtain", "item"))
         self.assertLess(cue["durationMs"], script(curtain)["audio"]["pauseMs"])
         self.assertEqual(curtain["image"], scene("bs", 6)["bg"])
+
+    def test_bea_invites_the_boy_and_the_rabbit_answers_first(self):
+        scene_data = scene("bs", 5)
+        rows = scene_data["items"]
+        task, = (r for r in rows if r["dialogType"] == "Talk")
+        self.assertIn("talk", scene_data["requiredStoryFeatures"])
+        self.assertEqual(task["replyActor"], "Bea")
+        self.assertIn("rabbit with his hands", rows[2]["name"])
+        self.assertIn("backstage", task["name"])
+        self.assertNotIn("words", script(task))
+        self.assertEqual(script(task)["onMiss"], script(rows[5])["id"])
+        self.assertEqual(rows[5]["actor"], "Tim")
+        self.assertIn("choice", rows[5]["name"])
+        forms = accepted(task)
+        self.assertEqual(len(forms), len(task["actions"]))
+        self.assertTrue({"would you like to come backstage", "will you join us backstage",
+                         "can you come backstage with me", "want to go backstage"} <= forms)
+        self.assertFalse({"come backstage", "can i come backstage", "do you want to stay here"} & forms)
+        self.assertTrue(all("backstage" in s.split() for s in forms))
+        model = after_reply(rows, task)
+        self.assertEqual(model["actor"], "Bea")
+        self.assertEqual(model["name"], task["actions"][0]["name"])
+        self.assertEqual(script(task)["mistakes"]["hint"], "✓ " + model["name"])
+        response = rows[rows.index(model) + 1]
+        self.assertEqual({script(a)["next"] for a in task["actions"]}, {script(response)["id"]})
+        self.assertNotIn("next", script(task))
+        self.assertIn("rabbit nods", response["name"])
+        self.assertIn("so does the boy", response["name"])
+        self.assertIn("knight", rows[-2]["name"])
 
     def test_light_screen_tracks_the_two_performers_on_each_path(self):
         module = audit.read("module/g_behind_the_scenes.json")

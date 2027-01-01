@@ -1,4 +1,5 @@
 """Startup in Trouble. Keep the orders separate and combine the trips."""
+import itertools
 import json
 import unittest
 
@@ -20,7 +21,7 @@ class StartupInTrouble(unittest.TestCase):
 
     def test_loss_or_profit_and_the_price_of_one_trip(self):
         audit.check_story(KEY)
-        self.assertEqual(list(sequence(KEY)), "choice words report write".split())
+        self.assertEqual(list(sequence(KEY)), "choice words report budget write".split())
         opening, costs, route, *_ = self.chapters
         self.assertIn("penny", opening[0]["name"])
         self.assertIn("revenue", opening[-1]["name"])
@@ -80,6 +81,29 @@ class StartupInTrouble(unittest.TestCase):
         self.assertIn("pays online", offer[3]["name"])
         self.assertIn("legs", offer[4]["name"])
         self.assertIn("one box per hospital", offer[5]["name"])
+
+    def test_only_one_delivery_plan_feeds_every_hospital_within_budget(self):
+        offer = self.chapters[4]
+        task, = (row for row in offer if "puzzle" in script(row))
+        puzzle = script(task)["puzzle"]
+        self.assertEqual(puzzle["kind"], "budget")
+        self.assertEqual(puzzle["units"], ["Lunches", "Trips", "Cents"])
+        self.assertEqual(puzzle["min"], [100, 4, 0])
+        self.assertEqual(puzzle["max"], [100, 4, 1000])
+        self.assertEqual(len(puzzle["items"]), 4)
+        self.assertTrue({"budget", "hints"} <= set(self.data[4]["requiredStoryFeatures"]))
+        self.assertIn("25 lunches", task["name"])
+        self.assertIn("ten dollars", task["name"])
+        self.assertEqual(script(offer[offer.index(task) + 1])["id"], script(task)["onMiss"])
+        plans = []
+        for flags in itertools.product((False, True), repeat=4):
+            selected = [i for i, flag in enumerate(flags) if flag]
+            totals = [sum(puzzle["items"][i]["values"][j] for i in selected) for j in range(3)]
+            if all(lo <= amount <= hi for lo, amount, hi in zip(puzzle["min"], totals, puzzle["max"])):
+                plans.append((selected, totals))
+        self.assertEqual(plans, [([1, 3], [100, 4, 1000])])
+        self.assertEqual(puzzle["demo"], plans[0][0])
+        self.assertIn("Deal", after_reply(offer, task)["name"])
 
     def test_a_forecast_and_the_bike_joke(self):
         last = self.chapters[-1]

@@ -32,15 +32,18 @@ class ThreeLittlePigs(unittest.TestCase):
         for ch in self.chapters:
             cast = {a["id"]: a for a in ch["actors"]}
             for r in ch["items"]:
-                if r["dialogType"] == "Write":
+                if r["dialogType"] in {"Write", "Talk"}:
                     self.assertEqual(set(r["story"]), {"mistakes"})
                     rules = r["story"]["mistakes"]
                     self.assertEqual(rules["hintAfter"], 2)
                     self.assertFalse(rules["penalty"])
                     self.assertIn(rules["hint"], self.game["storyTranslations"])
+                elif r is self.rows[2][4]:
+                    self.assertEqual(set(r["story"]), {"words", "mistakes"})
+                    self.assertEqual(r["story"]["mistakes"]["hintAfter"], 2)
                 else:
                     self.assertNotIn("story", r)
-                self.assertIn(r["dialogType"], {"Normal", "Write"})
+                self.assertIn(r["dialogType"], {"Normal", "Write", "Talk"})
                 for a in r["actions"]:
                     self.assertNotIn("story", a)
                     self.assertEqual(a["score"], int(a["isCorrect"]))
@@ -93,8 +96,13 @@ class ThreeLittlePigs(unittest.TestCase):
     def test_request_for_two_after_one_pig_at_the_door(self):
         _, _, sticks, brick, _ = self.rows
         self.assertIn("alone", sticks[3]["name"])
-        self.assertIn("Let ___ in", sticks[4]["name"])
+        self.assertEqual(sticks[4]["story"]["words"], ["Let", "me", "in!", "us"])
+        self.assertEqual(sticks[4]["replyActor"], "Niffy")
+        self.assertIn("open the door", sticks[4]["name"])
         self.assertEqual({a["name"]: a["isCorrect"] for a in sticks[4]["actions"]},
+                         {"Let me in!": True, "Let us in!": False})
+        self.assertIn("Let ___ in", sticks[4]["fallback"]["name"])
+        self.assertEqual({a["name"]: a["isCorrect"] for a in sticks[4]["fallback"]["actions"]},
                          {"me": True, "us": False})
         self.assertIn("Niffy and Nuffy", brick[4]["name"])
         task = brick[5]
@@ -109,6 +117,29 @@ class ThreeLittlePigs(unittest.TestCase):
         self.assertTrue(all({"we", "us"} & set(s.split()) for s in forms))
         self.assertFalse(any(s in normalize(task["name"]) for s in forms))
         self.assertIn("come inside", brick[7]["name"])
+
+    def test_naffy_turns_the_wolf_away_without_options(self):
+        _, straw, _, brick, _ = self.rows
+        self.assertIn("Go away!", [a["name"] for a in straw[18]["actions"] if a["isCorrect"]])
+        self.assertIn("Lock the door!", brick[8]["name"])
+        self.assertFalse(brick[8]["actions"])
+        self.assertEqual(brick[11]["actor"], "Wolf")
+        task = brick[12]
+        self.assertEqual((task["dialogType"], task["replyActor"]), ("Talk", "Naffy"))
+        self.assertIn("keyhole", task["name"])
+        self.assertNotIn("go away", normalize(task["name"]))
+        forms = {normalize(a["name"]) for a in task["actions"] if a["isCorrect"]}
+        self.assertEqual(len(forms), len(task["actions"]))
+        self.assertTrue({"go away", "no no no go away", "go away wolf", "please go away",
+                         "leave us alone", "get out of here"} <= forms)
+        self.assertFalse({"come in", "let us in", "no", "stay"} & forms)
+        self.assertEqual(task["actions"], task["fallback"]["actions"])
+        self.assertNotIn("story", task["fallback"])
+        hint = task["story"]["mistakes"]["hint"]
+        self.assertEqual(hint, "✓ Go away!")
+        self.assertEqual(set(self.game["storyTranslations"][hint]), audit.LANGS)
+        self.assertIn("his shoulder", brick[13]["name"])
+        self.assertIn("starts to open", brick[13]["name"])
 
 
 if __name__ == "__main__":

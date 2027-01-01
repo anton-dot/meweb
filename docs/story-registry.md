@@ -8,6 +8,18 @@
 
 [Постановка сцен и спецэффекты](story-reviews/scene-effects.md) охватывают весь каталог. В [№22, 23 и 28](story-reviews/playable-clues.md) появились поиск улики, выбор способа диагностики и управление ровером. После этого прохода в основной очереди 15 личных решений.
 
+## Самостоятельные ответы и механики
+
+Проверены маршруты 153 историй по данным сценариев. [Читательский разбор и задания для учеников](story-reviews/transfer-01.md). Точечно переработаны 15 историй. Во всех 153 есть обязательный ввод реплики, в 145 хотя бы один ответ требует двух слов или больше. Для проверки усвоения нужен отдельный замер с учениками.
+
+Пятёрка 1 · [№1 The Rolling Bun](story-reviews/transfer-01.md#g_rb_a1) · [№2 The Giant Turnip](story-reviews/transfer-01.md#g_turnip) · [№3 The Three Little Pigs](story-reviews/transfer-01.md#g_3pig) · [№4 Little Red Riding Hood](story-reviews/transfer-01.md#g_redr) · [№5 The Snow Queen](story-reviews/transfer-01.md#g_sq)
+
+Пятёрка 2 · [№6 OZ Network](story-reviews/transfer-01.md#g_oz_a2) · [№10 Starship Academy](story-reviews/transfer-01.md#g_starship_academy) · [№46 One Seat to Earth](story-reviews/transfer-01.md#g_one_seat_to_earth) · [№60 The Final Minute](story-reviews/transfer-01.md#g_the_final_minute) · [№63 Seven Days Alone](story-reviews/transfer-01.md#g_seven_days_alone)
+
+Пятёрка 3 · [№14 The Modal Kingdom](story-reviews/transfer-01.md#g_modal_kingdom) · [№41 Behind the Scenes](story-reviews/transfer-01.md#g_behind_the_scenes) · [№71 Startup in Trouble](story-reviews/transfer-01.md#g_startup_in_trouble) · [№122 The Recipe Hunt](story-reviews/transfer-01.md#g_recipe_hats) · [№137 The Badge Shop](story-reviews/transfer-01.md#g_magic_badges)
+
+Для следующего разбора выделены №124 и 125. В них можно закончить сцену, не объяснив правило или не сформулировав просьбу об обмене.
+
 ## Легенды Ханоя
 
 Каталог расширен до 153 историй. Открыты №1–6, остальные 147 остаются черновиками. Номера и результаты предыдущих проверок относятся к исходным 151 историям. [Замысел, источники и иллюстрации](story-reviews/hanoi-initial.md) · [Читательская и методическая проверка](story-reviews/hanoi.md).

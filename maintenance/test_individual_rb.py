@@ -2,6 +2,7 @@
 import unittest
 
 import check_story_translations as audit
+from test_story_genres import answer_key
 
 
 def right(row):
@@ -38,8 +39,13 @@ class RollingBun(unittest.TestCase):
             assets.add(scene["bg"])
             choices = 0
             for row in scene["items"]:
-                self.assertIn(row["dialogType"], ("Normal", "Write"))
-                self.assertFalse(set(row.get("story", {})) - {"mistakes"})
+                self.assertIn(row["dialogType"], ("Normal", "Write", "Talk"))
+                if row is self.line(1, 13):
+                    self.assertEqual(row["story"]["words"], ["My", "name", "is", "Bun."])
+                    self.assertEqual(row["fallback"]["actions"], row["actions"])
+                    self.assertEqual(row["story"]["mistakes"]["hintAfter"], 2)
+                else:
+                    self.assertFalse(set(row.get("story", {})) - {"mistakes"})
                 if row["actor"]:
                     self.assertIn(row["actor"], cast)
                 if row.get("bg"):
@@ -66,17 +72,41 @@ class RollingBun(unittest.TestCase):
     def test_names_move_from_a_model_to_two_speakers(self):
         self.assertEqual(right(self.line(1, 13)), ["My name is Bun."])
         self.assertIn("I am Rabbit.", self.line(3, 2)["name"])
+        rabbit = self.line(3, 2)
+        self.assertEqual((rabbit["dialogType"], rabbit["actor"], rabbit["replyActor"]),
+                         ("Talk", "Rabbit", "Bun"))
+        self.assertNotIn("Bun", rabbit["name"])
+        self.assertEqual(rabbit["actions"], rabbit["fallback"]["actions"])
+        self.assertNotIn("story", rabbit["fallback"])
+        # The song has already been heard. Skipping speech cannot break the next line.
+        self.assertIn("I hear a song", self.line(2, 15)["name"])
+        self.assertIn("I heard your song", self.line(3, 3)["name"])
+        self.assertTrue({"I'm Bun.", "Hi, Rabbit! I am Bun.", "My name is Bun."}
+                        <= set(right(rabbit)))
+        self.assertTrue(all("Bun" in a for a in right(rabbit)))
         self.assertEqual(right(self.line(4, 3)), ["am"])
         self.assertIn("I ___ Bun.", self.line(4, 3)["name"])
         for chapter, i, actor, other in ((5, 3, "Bun", "Dot"), (8, 11, "Dot", "Bun")):
             task = self.line(chapter, i)
-            self.assertEqual((task["replyActor"], task["meta"]), (actor, "sentenceCheck"))
+            self.assertEqual((task["replyActor"], task["meta"], task["dialogType"]),
+                             (actor, "sentenceCheck", "Write"))
             self.assertNotIn("___", task["name"])
             self.assertIn(actor, self.line(chapter, i+1)["name"])
             answers = right(task)
+            forms = {answer_key(a) for a in answers}
             for stem in ("I'm", "I am", "My name is", "My name's"):
-                for end in ("", ".", "!"):
-                    self.assertIn(f"{stem} {actor}{end}", answers)
+                for greeting in (["Hi, ", "Hello, Grandpa! "] if actor == "Dot" else [""]):
+                    self.assertIn(answer_key(f"{greeting}{stem} {actor}."), forms)
+            if actor == "Dot":
+                self.assertIn("greet him", task["name"])
+                self.assertEqual(len(forms), len(answers))
+                self.assertTrue(all(a.split()[0] in {"hi", "hello", "hey"} and
+                                    a.endswith(" dot") for a in forms))
+                self.assertFalse({"hi", "i'm dot", "hi dot", "hi i'm bun"} & forms)
+                for scene in self.scenes[:-1]:
+                    for row in scene["items"]:
+                        for text in [row, *row["actions"]]:
+                            self.assertNotIn(answer_key(text["name"]), forms)
             for answer in answers:
                 self.assertNotIn(other, answer)
                 self.assertNotIn(answer, task["name"])
@@ -104,12 +134,12 @@ class RollingBun(unittest.TestCase):
             self.assertEqual((cue["target"], cue["type"]), ("illustration", "sway"))
             self.assertFalse(cue.get("loop"))
 
-    def test_hint_after_two_misses_for_each_written_answer(self):
+    def test_hint_after_two_misses_for_each_free_answer(self):
         audit.check_story("g_rb_a1")
-        for chapter, i, model in ((4, 3, "I am Bun."), (5, 3, "I'm Bun."),
-                                  (7, 3, "Ears up!"), (8, 11, "I'm Dot.")):
+        for chapter, i, model in ((3, 2, "I'm Bun."), (4, 3, "I am Bun."), (5, 3, "I'm Bun."),
+                                  (7, 3, "Ears up!"), (8, 11, "Hi! I'm Dot.")):
             task = self.line(chapter, i)
-            self.assertEqual(task["dialogType"], "Write")
+            self.assertEqual(task["dialogType"], "Talk" if chapter == 3 else "Write")
             self.assertNotIn(model, task["name"])
             policy = task["story"]["mistakes"]
             self.assertEqual(policy, dict(kind="language", penalty=False, hintAfter=2,
